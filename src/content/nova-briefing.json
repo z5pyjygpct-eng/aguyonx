@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,64 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-11-29",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Saturday, Nov 28) local stories from ARLnow RSS, FFXnow RSS, Potomac Local RSS, Loudoun Now, Loudoun Times-Mirror and Prince William Times pages, each verified live (HTTP 200, headline matched, Nov 28 ET publish date). Excluded: statewide/other-locality items (Spanberger emergency, Dominion-NextEra SCC), comment-section notice, features/gift guide, items dated Nov 27 ET. No verification failures.",
+      "items": [
+        {
+          "id": "2-companies-file-suits-over-loudoun-data-center-substation-d-loudounnow-2026-11-28",
+          "county": "Loudoun",
+          "headline": "2 Companies File Suits Over Loudoun Data Center, Substation Denials",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/2-companies-file-suits-over-loudoun-data-center-substation-denials/article_7ec5fa53-c6c1-4842-849b-60f4cf3c944f.html",
+          "published": "2026-11-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "today-s-small-business-saturday-is-the-last-for-kerbobble-to-pwt-2026-11-28",
+          "county": "Prince William",
+          "headline": "Today's ‘Small Business Saturday’ is the last for Kerbobble Toys",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/localnews/todays-small-business-saturday-is-the-last-for-kerbobble-toys/article_03349cff-5206-4aee-99c8-c3f0fdc7ab14.html",
+          "published": "2026-11-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "kerbobble-toys-in-manassas-to-close-sunday-after-building-is-potomaclocal-2026-11-28",
+          "county": "Prince William",
+          "headline": "Kerbobble Toys in Manassas to close Sunday after building is sold",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/11/28/kerbobble-toys-in-manassas-to-close-sunday-after-building-is-sold/",
+          "published": "2026-11-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "kim-short-joins-democratic-race-for-potomac-district-supervi-potomaclocal-2026-11-28",
+          "county": "Prince William",
+          "headline": "Kim Short joins Democratic race for Potomac District supervisor",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/11/28/kim-short-joins-democratic-race-for-potomac-district-supervisor/",
+          "published": "2026-11-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "new-driver-dies-in-barcroft-crash-after-apparent-medical-eme-arlnow-2026-11-28",
+          "county": "Arlington",
+          "headline": "NEW: Driver dies in Barcroft crash after apparent medical emergency, police say",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/11/28/new-driver-dies-in-barcroft-crash-after-apparent-medical-emergency-police-say/",
+          "published": "2026-11-28",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": [
+        "Fairfax: no Nov 28 ET items found in FFXnow feed (latest was the Nov 27 Daily Debrief)",
+        "Loudoun Times-Mirror: no Nov 28 items found",
+        "InsideNova: blocked (HTTP 403) this run"
+      ]
+    },
     {
       "date": "2026-11-28",
       "status": "ok",
