@@ -56,6 +56,18 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 export const NEWS: NewsItem[] = [
   {
+    id: "fairfax-county-schools-face-shortfall-of-nearly-200m-ednewsva-2026-11-28",
+    date: "2026-11-28",
+    filed: "2026-11-29",
+    headline: "Fairfax County Schools Face Shortfall of Nearly $200M",
+    outlet: "EdNews Virginia (opinion)",
+    url: "https://ednewsva.org/fairfax-county-schools-face-shortfall-of-nearly-200m/",
+    people: [],
+    scope: "local",
+    advocacy: true,
+    locations: ["fairfax-county"],
+  },
+  {
     id: "2-companies-file-suits-over-loudoun-data-center-substation-d-loudounnow-2026-11-28",
     date: "2026-11-28",
     filed: "2026-11-29",
