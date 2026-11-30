@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,45 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-11-30",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Sunday, Nov 29) local stories from Loudoun Now, Loudoun Times-Mirror, Prince William Times, ARLnow, FFXnow and Potomac Local, each verified live (HTTP 200, headline matched, Nov 29 ET publish date). Excluded: Army lead azide detonation (Iowa), statewide/national items, paid press releases. ARLnow, FFXnow and Potomac Local posted nothing dated Nov 29 ET (gap: Arlington, Fairfax). No verification failures.",
+      "items": [
+        {
+          "id": "leesburg-police-investigating-reported-gunfire-loudounnow-2026-11-29",
+          "county": "Loudoun",
+          "headline": "Leesburg Police Investigating Reported Gunfire",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/public_safety/leesburg-police-investigating-reported-gunfire/article_e4a8b484-1862-4b42-b735-f8340bfd4ba7.html",
+          "published": "2026-11-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-county-schools-open-11-more-school-food-pantries-pwt-2026-11-29",
+          "county": "Prince William",
+          "headline": "Prince William County schools open 11 more school food pantries",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/localnews/prince-william-county-schools-open-11-more-school-food-pantries/article_7b66c730-9b55-48d0-bc98-bfa5ab34641d.html",
+          "published": "2026-11-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "new-love-sign-debuts-at-the-neabsco-creek-boardwalk-pwt-2026-11-29",
+          "county": "Prince William",
+          "headline": "New ‘LOVE’ sign debuts at the Neabsco Creek boardwalk",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/localnews/new-love-sign-debuts-at-the-neabsco-creek-boardwalk/article_287b4750-5a66-4d0a-9145-f23fc5c8e615.html",
+          "published": "2026-11-29",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": [
+        "Arlington: no ARLnow items dated 2026-11-29 ET",
+        "Fairfax: no FFXnow items dated 2026-11-29 ET"
+      ]
+    },
     {
       "date": "2026-11-29",
       "status": "ok",
