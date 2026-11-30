@@ -56,6 +56,28 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 export const NEWS: NewsItem[] = [
   {
+    id: "prince-william-county-asks-residents-to-report-thanksgiving-storm-damage-potomaclocal-2026-11-30",
+    date: "2026-11-30",
+    headline: "Prince William County asks residents to report Thanksgiving storm damage",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/30/prince-william-county-asks-residents-to-report-thanksgiving-storm-damage/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+  {
+    id: "kaine-sees-two-paths-to-restoring-aca-subsidies-medicaid-cuts-vamercury-2026-11-30",
+    date: "2026-11-30",
+    headline: "Kaine sees two paths to restoring ACA subsidies, Medicaid cuts",
+    outlet: "Virginia Mercury",
+    url: "https://virginiamercury.com/2026/11/30/kaine-sees-two-paths-to-restoring-aca-subsidies-medicaid-cuts/",
+    people: [
+      { name: "Tim Kaine", office: "U.S. Senator" },
+      { name: "Barbara Favola", office: "State Senator" },
+    ],
+    scope: "statewide",
+  },
+  {
     id: "leesburg-police-investigating-reported-gunfire-loudounnow-2026-11-29",
     date: "2026-11-29",
     filed: "2026-11-30",
