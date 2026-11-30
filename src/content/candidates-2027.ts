@@ -118,6 +118,13 @@ export const CANDIDATES_2027: Candidate2027[] = [
     status: "declared",
   },
   {
+    id: "william-moore",
+    name: "William Moore",
+    officeSought: "Fairfax Sully District Supervisor (Democratic primary vs. Supervisor Kathy Smith)",
+    locality: "Fairfax County",
+    status: "declared",
+  },
+  {
     id: "kathy-smith",
     name: "Kathy Smith",
     officeSought: "Fairfax Sully District Supervisor (reelection)",
