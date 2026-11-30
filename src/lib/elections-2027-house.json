@@ -1,7 +1,7 @@
 {
  "office": "house",
  "election": "2027-11-02",
- "as_of": "2026-11-19",
+ "as_of": "2026-11-30",
  "source_url": "https://www.elections.virginia.gov/casting-a-ballot/candidate-list/",
  "filings_checked": [
   {
@@ -513,7 +513,7 @@
      "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/14e3beca-e495-4d1c-9a04-276b8837b333",
      "committee_name": "Friends of Irene Shin",
      "election_cycle": "11/2025",
-     "latest_report_filed": "2026-11-19",
+     "latest_report_filed": "2026-11-28",
      "do_not_use": false
     }
    },
@@ -531,7 +531,7 @@
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/14e3beca-e495-4d1c-9a04-276b8837b333",
       "committee_name": "Friends of Irene Shin",
       "election_cycle": "11/2025",
-      "latest_report_filed": "2026-11-19",
+      "latest_report_filed": "2026-11-28",
       "do_not_use": false
      }
     }
@@ -1294,7 +1294,7 @@
      "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/1d4263cf-43e3-4b1c-9943-df6c457ce5ec",
      "committee_name": "Sonia Vasquez Luna for Delegate",
      "election_cycle": "11/2026",
-     "latest_report_filed": "2026-11-13",
+     "latest_report_filed": "2026-11-28",
      "do_not_use": false
     }
    },
@@ -1313,7 +1313,7 @@
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/1d4263cf-43e3-4b1c-9943-df6c457ce5ec",
       "committee_name": "Sonia Vasquez Luna for Delegate",
       "election_cycle": "11/2026",
-      "latest_report_filed": "2026-11-13",
+      "latest_report_filed": "2026-11-28",
       "do_not_use": false
      }
     }
@@ -3463,6 +3463,7 @@
      "filed_date": null,
      "filed_date_source_url": null,
      "activity": [
+      "Statement of Organization amended in 2026 naming 2027",
       "raised $6,454 on 2026 reports",
       "current officeholder"
      ]
