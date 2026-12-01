@@ -56,6 +56,30 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 export const NEWS: NewsItem[] = [
   {
+    id: "gop-lawmakers-data-center-energy-tax-revenue-ratepayers-vamercury-2026-12-01",
+    date: "2026-12-01",
+    headline: "GOP lawmakers want to give data center energy consumption tax revenue to residential ratepayers",
+    outlet: "Virginia Mercury",
+    url: "https://virginiamercury.com/2026/12/01/republican-lawmakers-want-to-give-revenue-from-data-center-energy-consumption-tax-back-to-residential-ratepayers/",
+    people: [
+      { name: "Mitchell Cornett", office: "State Delegate" },
+      { name: "David Suetterlein", office: "State Senator" },
+    ],
+    scope: "statewide",
+    locations: ["house", "senate"],
+  },
+  {
+    id: "loudoun-county-sued-over-rejected-data-center-substation-patch-2026-11-30",
+    date: "2026-11-30",
+    filed: "2026-12-01",
+    headline: "Loudoun County Sued Over Rejected Data Center, Substation Applications: Reports",
+    outlet: "Ashburn, VA Patch",
+    url: "https://patch.com/virginia/ashburn/loudoun-county-sued-over-rejected-data-center-substation-applications-reports",
+    people: [{ name: "Phyllis Randall", office: "Loudoun Chair" }],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+  {
     id: "hearing-scheduled-ahead-of-trial-for-purcellville-mayor-loudounnow-2026-11-30",
     date: "2026-11-30",
     headline: "Hearing Scheduled Ahead of Trial for Purcellville Mayor",
