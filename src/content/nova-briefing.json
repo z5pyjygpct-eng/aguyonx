@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,234 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-01",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Monday, Nov 30) local stories from Loudoun Now, Loudoun Times-Mirror, Prince William Times, ARLnow, FFXnow and Potomac Local, each verified live (HTTP 200, headline matched, Nov 30 ET publish date). Excluded: statewide/national items, other localities (Falls Church, Spotsylvania, multi-county VRE), an Ashburn man's Montana shooting (locality unclear), sports, reviews, roundups and paid press releases. No verification failures.",
+      "items": [
+        {
+          "id": "hearing-scheduled-ahead-of-trial-for-purcellville-mayor-loudounnow-2026-11-30",
+          "county": "Loudoun",
+          "headline": "Hearing Scheduled Ahead of Trial for Purcellville Mayor",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/hearing-scheduled-ahead-of-trial-for-purcellville-mayor/article_2b688353-ecee-4053-87ac-66077fb217be.html",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "novec-appeals-deimos-substation-denial-loudounnow-2026-11-30",
+          "county": "Loudoun",
+          "headline": "NOVEC Appeals Deimos Substation Denial",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/novec-appeals-deimos-substation-denial/article_c036dba7-6018-4b79-9e39-00b022877c0e.html",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "cascades-mob-assault-shooting-under-investigation-loudounnow-2026-11-30",
+          "county": "Loudoun",
+          "headline": "Cascades Mob Assault, Shooting Under Investigation",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/public_safety/cascades-mob-assault-shooting-under-investigation/article_2f164cab-0bac-418c-b199-30e2012f8442.html",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "trial-delayed-for-girlfriend-of-man-convicted-in-fatal-lowe-loudounnow-2026-11-30",
+          "county": "Loudoun",
+          "headline": "Trial Delayed for Girlfriend of Man Convicted in Fatal Lowe’s Island Fire",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/public_safety/trial-delayed-for-girlfriend-of-man-convicted-in-fatal-lowe-s-island-fire/article_828a0ce9-8ff6-43f8-892d-385dd208929d.html",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "commonwealth-s-attorney-s-law-license-briefly-suspended-due-ltm-2026-11-30",
+          "county": "Loudoun",
+          "headline": "Commonwealth's attorney's law license briefly suspended due to missing paperwork",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/public_safety/crime_and_courts/commonwealths-attorneys-law-license-briefly-suspended-due-to-missing-paperwork/article_3092a5d6-c52d-4942-99c1-134648b0c92b.html",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "loudoun-invasive-removal-alliance-hires-first-executive-dire-ltm-2026-11-30",
+          "county": "Loudoun",
+          "headline": "Loudoun Invasive Removal Alliance hires first executive director",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/business_and_economy/loudoun-invasive-removal-alliance-hires-first-executive-director/article_67721223-063b-426f-930c-2102be7d28dd.html",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "a-boy-was-beaten-and-a-shot-fired-during-nighttime-assault-a-ltm-2026-11-30",
+          "county": "Loudoun",
+          "headline": "A boy was beaten and a shot fired during nighttime assault at Horizon Elementary on Nov. 12",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/education/a-boy-was-beaten-and-a-shot-fired-during-nighttime-assault-at-horizon-elementary-on/article_7fdcef79-098e-4336-9b45-dc1bdcc60fd9.html",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-leaders-bat-down-idea-of-zoning-regulations-for-home-ffxnow-2026-11-30",
+          "county": "Fairfax",
+          "headline": "Fairfax leaders bat down idea of zoning regulations for home pickleball courts",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/11/30/fairfax-leaders-bat-down-idea-of-zoning-regulations-for-home-pickleball-courts/",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "former-langley-high-school-teacher-re-arrested-on-stalking-c-ffxnow-2026-11-30",
+          "county": "Fairfax",
+          "headline": "Former Langley High School teacher re-arrested on stalking charge",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/11/30/former-langley-high-school-teacher-re-arrested-on-stalking-charge/",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "school-board-vice-chair-launches-campaign-for-hunter-mill-di-ffxnow-2026-11-30",
+          "county": "Fairfax",
+          "headline": "School board vice chair launches campaign for Hunter Mill District seat",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/11/30/school-board-vice-chair-launches-campaign-for-hunter-mill-district-seat/",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "just-in-fairfax-county-police-chief-kevin-davis-to-retire-in-ffxnow-2026-11-30",
+          "county": "Fairfax",
+          "headline": "JUST IN: Fairfax County Police Chief Kevin Davis to retire in January",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/11/30/just-in-fairfax-county-police-chief-kevin-davis-to-retire-in-january/",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-county-exploding-cost-of-tax-relief-for-disabled-vet-ffxnow-2026-11-30",
+          "county": "Fairfax",
+          "headline": "Fairfax County: ‘Exploding’ cost of tax relief for disabled veterans straining local budgets",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/11/30/exploding-cost-of-tax-relief-for-disabled-veterans-poses-challenge-for-fairfax-budget/",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "zoning-issue-holding-up-centreville-high-school-renovation-r-ffxnow-2026-11-30",
+          "county": "Fairfax",
+          "headline": "Zoning issue holding up Centreville High School renovation resolved",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/11/30/resolution-found-for-zoning-issue-holding-up-centreville-high-school-renovation/",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "driver-charged-after-teen-killed-in-mount-vernon-police-purs-ffxnow-2026-11-30",
+          "county": "Fairfax",
+          "headline": "Driver charged after teen killed in Mount Vernon police pursuit, crash",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/11/30/driver-charged-after-teen-killed-in-mount-vernon-police-pursuit-crash/",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-county-asks-residents-to-report-thanksgiving-storm-damage-potomaclocal-2026-11-30",
+          "county": "Prince William",
+          "headline": "Prince William County asks residents to report Thanksgiving storm damage",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/11/30/prince-william-county-asks-residents-to-report-thanksgiving-storm-damage/",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-chair-deshundra-jefferson-announces-bid-for-s-potomaclocal-2026-11-30",
+          "county": "Prince William",
+          "headline": "Prince William Chair Deshundra Jefferson announces bid for second term",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/11/30/prince-william-chair-deshundra-jefferson-announces-bid-for-second-term/",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "police-blotter-woodbridge-man-held-without-bond-after-gunsho-potomaclocal-2026-11-30",
+          "county": "Prince William",
+          "headline": "Police Blotter: Woodbridge man held without bond after gunshot in Richmond Highway fight",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/11/30/police-blotter-2026-11-30/",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "dumfries-small-area-plans-head-to-dec-1-public-hearing-potomaclocal-2026-11-30",
+          "county": "Prince William",
+          "headline": "Dumfries small area plans head to Dec. 1 public hearing",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/11/30/dumfries-small-area-plans-head-to-dec-1-public-hearing/",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "county-chair-deshundra-jefferson-announces-her-bid-for-reele-pwt-2026-11-30",
+          "county": "Prince William",
+          "headline": "County Chair Deshundra Jefferson announces her bid for reelection",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/localnews/county-chair-deshundra-jefferson-announces-her-bid-for-reelection/article_7ca0d507-ac92-4b4b-83c0-c89c2d0c1fb5.html",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "over-100-aps-employees-flagged-for-incomplete-background-che-arlnow-2026-11-30",
+          "county": "Arlington",
+          "headline": "Over 100 APS employees flagged for incomplete background checks",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/11/30/over-100-aps-employees-flagged-for-incomplete-background-checks/",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "breaking-pedestrian-seriously-injured-s-glebe-road-closed-ne-arlnow-2026-11-30",
+          "county": "Arlington",
+          "headline": "BREAKING: Pedestrian seriously injured, S. Glebe Road closed near Columbia Pike",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/11/30/breaking-pedestrian-seriously-injured-s-glebe-road-closed-near-columbia-pike/",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "arlington-chamber-of-commerce-opposes-push-to-grant-local-go-arlnow-2026-11-30",
+          "county": "Arlington",
+          "headline": "Arlington Chamber of Commerce opposes push to grant local governments more power",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/11/30/arlington-chamber-of-commerce-opposes-push-to-grant-local-governments-more-power/",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "arlington-aging-and-disabilities-services-getting-new-brand-arlnow-2026-11-30",
+          "county": "Arlington",
+          "headline": "Arlington aging and disabilities services getting new ‘brand,’ sharper priorities",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/11/30/arlington-seeks-new-brand-for-aging-and-disabilities-services/",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "man-carjacked-on-s-joyce-street-in-pentagon-city-arlnow-2026-11-30",
+          "county": "Arlington",
+          "headline": "Man carjacked on S. Joyce Street in Pentagon City",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/11/30/man-carjacked-on-s-joyce-street-near-pentagon-city/",
+          "published": "2026-11-30",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": [
+        "Loudoun/Prince William/Fairfax: WTOP county feeds returned no items; InsideNoVa blocked (HTTP 403) for automated fetch",
+        "Loudoun Now and Prince William Times RSS rate-limited (HTTP 429); section pages used instead"
+      ]
+    },
     {
       "date": "2026-11-30",
       "status": "ok",
