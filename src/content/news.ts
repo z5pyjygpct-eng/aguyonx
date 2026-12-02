@@ -56,6 +56,37 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 export const NEWS: NewsItem[] = [
   {
+    id: "ag-jones-seeks-new-powers-investigate-discrimination-voting-rights-vamercury-2026-12-02",
+    date: "2026-12-02",
+    headline: "AG Jones seeks new powers to investigate discrimination, voting rights violations",
+    outlet: "Virginia Mercury",
+    url: "https://virginiamercury.com/2026/12/02/ag-jones-seeks-new-powers-to-investigate-discrimination-voting-rights-violations/",
+    people: [
+      { name: "Jay Jones", office: "Attorney General" },
+      { name: "Rae Cousins", office: "State Delegate" },
+      { name: "Lashrecse Aird", office: "State Senator" },
+      { name: "Destiny LeVere Bolling", office: "State Delegate" },
+      { name: "Aaron Rouse", office: "State Senator" },
+      { name: "Adele McClure", office: "State Delegate" },
+    ],
+    scope: "statewide",
+  },
+  {
+    id: "companies-sue-loudoun-county-344-million-data-center-substation-wjla-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Companies sue Loudoun County for $344 million over data center, substation denials",
+    outlet: "WJLA",
+    url: "https://wjla.com/news/local/data-center-loudoun-county-lawsuit-substation-pause-board-of-supervisors-damages-ox-quantum-park-virginia-moratorium-land-use-taxes-complaints-public-technology",
+    people: [
+      { name: "Kristen Umstattd", office: "Loudoun Supervisor" },
+      { name: "Caleb Kershner", office: "Loudoun Supervisor" },
+      { name: "Sylvia Glass", office: "Loudoun Supervisor" },
+    ],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+  {
     id: "amazon-donates-100k-to-support-lef-fueled-program-loudounnow-2026-12-01",
     date: "2026-12-01",
     filed: "2026-12-02",
