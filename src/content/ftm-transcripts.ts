@@ -13680,6 +13680,16 @@ export const FTM_TRANSCRIPTS: FtmTranscript[] = [
     sourceFile: "1236391014.srt",
   },
   {
+    meetingId: "2026-11-30-1251476454",
+    venue: "loudoun-lcps",
+    url: "/files/find-the-moment/loudoun-lcps/transcripts/2026-11-30-1251476454.json",
+    windowCount: 137,
+    wordCount: 10417,
+    engine: "whisper.cpp \u00b7 large-v3-turbo",
+    generated: "2026-12-01",
+    sourceFile: "1251476454.srt",
+  },
+  {
     meetingId: "2026-11-23-1249520997",
     venue: "loudoun-lcps",
     url: "/files/find-the-moment/loudoun-lcps/transcripts/2026-11-23-1249520997.json",
