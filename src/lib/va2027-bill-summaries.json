@@ -6211,6 +6211,136 @@
         "full_text_doc1": "SJ298",
         "full_text_date1": "11/30/2026"
       }
+    },
+    "SB864": {
+      "summary": "This bill would limit the availability of absentee voting in person to beginning 15 days prior to any election. Under current law, absentee voting in person is available beginning 45 days prior to any election. The official LIS summary does not add further detail beyond those points.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-01",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Absentee voting in person; available beginning 15 days prior to election. Limits the availability of absentee voting in person to beginning 15 days prior to any election. Under current law, absentee voting in person is available beginning 45 days prior to any election.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB864/text/SB864",
+        "full_text_doc1": "SB864",
+        "full_text_date1": "11/25/2026"
+      }
+    },
+    "SB865": {
+      "summary": "This bill is about carrying a firearm in certain locations. It would allow off-duty and retired law-enforcement officers, defined in relevant law, to carry a firearm within a hospital that provides mental health services or developmental services, within Capitol Square and the surrounding area, into a building owned or leased by Virginia, or into any office where employees of Virginia are regularly present and performing their official duties. The official LIS summary does not say more than that.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-01",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Carrying a firearm in certain locations; exemption for off-duty or retired law-enforcement officers. Permits off-duty and retired law-enforcement officers, defined in relevant law, to carry a firearm within a hospital that provides mental health services or developmental services, within Capitol Square and the surrounding area, into a building owned or leased by the Commonwealth, or into any office where employees of the Commonwealth are regularly present and performing their official duties.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB865/text/SB865",
+        "full_text_doc1": "SB865",
+        "full_text_date1": "11/25/2026"
+      }
+    },
+    "HB1536": {
+      "summary": "This bill would allow residents of group homes and residential facilities to have electronic monitoring devices placed in their rooms. It would define 'electronic monitoring' as the use of a surveillance device with a fixed position video camera or audio recording device, or combination thereof, that is installed in a resident's room and broadcasts or records activities or sounds occurring within the confines of the room. This bill also contains several provisions establishing the requirements for the placement and utilization of any such electronic monitoring device in any resident's room, including requirements relating to ensuring that residents or their legal representatives and residents' roommates or their legal representatives consent to the placement and utilization of electronic monitoring devices in their rooms. It would direct the State Board of Behavioral Health and Developmental Services to promulgate regulations consistent with the bill, and the provisions of the bill become effective when such regulations become effective.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-01",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Providers licensed by the Department of Behavioral Health and Developmental Services; group homes and residential facilities; electronic monitoring in resident rooms. Permits residents of group homes and residential facilities to have electronic monitoring devices placed in their rooms. The bill defines 'electronic monitoring' as the use of a surveillance device with a fixed position video camera or audio recording device, or combination thereof, that is installed in a resident's room and broadcasts or records activities or sounds occurring within the confines of the room. The bill contains several provisions establishing the requirements for the placement and utilization of any such electronic monitoring device in any resident's room, including requirements relating to ensuring that residents or their legal representatives and residents' roommates or their legal representatives consent to the placement and utilization of electronic monitoring devices in their rooms. The bill directs the State Board of Behavioral Health and Developmental Services to promulgate regulations consistent with the bill, and the provisions of the bill become effective when such regulations become effective.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1536/text/HB1536",
+        "full_text_doc1": "HB1536",
+        "full_text_date1": "11/27/2026"
+      }
+    },
+    "SB866": {
+      "summary": "This bill would require the Department of Motor Vehicles, when notified that a license plate has been stolen, to cancel or invalidate such license plate and issue replacement license plates. It would require the Department to include a notice that such license plate has been reported stolen in its database and in any data released to third parties. It would expand existing requirements for notifying the Department of lost or mutilated license plates, decals, registration cards, or certificates of title to stolen license plates, decals, registration cards, or certificates of title.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-01",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Stolen license plates. Requires the Department of Motor Vehicles, when notified that a license plate has been stolen, to cancel or invalidate such license plate and issue replacement license plates. The bill requires the Department to include a notice that such license plate has been reported stolen in its database and in any data released to third parties. The bill expands existing requirements for notifying the Department of lost or mutilated license plates, decals, registration cards, or certificates of title to stolen license plates, decals, registration cards, or certificates of title.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB866/text/SB866",
+        "full_text_doc1": "SB866",
+        "full_text_date1": "11/30/2026"
+      }
+    },
+    "SB867": {
+      "summary": "This bill is about carrying a firearm or explosive material into a building owned or leased by the Commonwealth. It says that the prohibition on carrying a firearm or explosive material in any building owned or leased by Virginia does not apply to any rest area. The official LIS summary does not say more than that.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-01",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Carrying a firearm or explosive material into a building owned or leased by the Commonwealth; exception for rest areas. Provides that the prohibition on carrying a firearm or explosive material in any building owned or leased by the Commonwealth does not apply to any rest area.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB867/text/SB867",
+        "full_text_doc1": "SB867",
+        "full_text_date1": "11/30/2026"
+      }
+    },
+    "SB868": {
+      "summary": "This bill is about lighted vehicle headlights. It would clarify that any evidence discovered or obtained following the lawful stop by a law-enforcement officer of a vehicle displaying no lighted headlights may be offered as evidence in any trial, hearing, or other proceeding if such evidence is otherwise admissible. The official LIS summary does not say more than that.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-01",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Lighted vehicle headlights; lawful stop by law-enforcement officer. Clarifies that any evidence discovered or obtained following the lawful stop by a law-enforcement officer of a vehicle displaying no lighted headlights may be offered as evidence in any trial, hearing, or other proceeding if such evidence is otherwise admissible.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB868/text/SB868",
+        "full_text_doc1": "SB868",
+        "full_text_date1": "11/30/2026"
+      }
+    },
+    "SB869": {
+      "summary": "This bill would change the requirements relating to the staffing ratios of specialized student support positions each school board is required to provide in accordance with the Standards of Quality by requiring each school board to provide at least (i) three specialized student support positions, consisting of one licensed school nurse per school building and at least two additional specialized student support positions, as described in the bill, per 1,000 students or (ii) if such school board has received a waiver from the licensed school nurse staffing requirement from the Board of Education, three specialized student support positions per 1,000 students. Current law requires each school board to provide at least three specialized student support positions per 1,000 students but does not require any of those positions to be a licensed school nurse. It would allow any school board to request from the Board a waiver of such licensed school nurse staffing requirement for the applicable biennium. The provisions of the bill establishing the school nurse staffing requirements, including the waiver process, have a delayed effective date of July 1, 2028. The provisions of the bill are contingent on the inclusion of funding effectuating the purposes of the bill in a general appropriation act passed in 2027 by the General Assembly that becomes law.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-01",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Standards of Quality; specialized student support position staffing requirements; licensed school nurses required; staffing ratios; waivers. Changes the requirements relating to the staffing ratios of specialized student support positions each school board is required to provide in accordance with the Standards of Quality by requiring each school board to provide at least (i) three specialized student support positions, consisting of one licensed school nurse per school building and at least two additional specialized student support positions, as described in the bill, per 1,000 students or (ii) if such school board has received a waiver from the licensed school nurse staffing requirement from the Board of Education, three specialized student support positions per 1,000 students. Current law requires each school board to provide at least three specialized student support positions per 1,000 students but does not require any of those positions to be a licensed school nurse. The bill clarifies that any such specialized student support positions, including licensed school nurses, may be employed by the school board, provided through contracted services, or employed by a local health department or a local government pursuant to an agreement between the local health department or the local government and the school board. The bill permits any school board to request from the Board a waiver of such licensed school nurse staffing requirement for the applicable biennium, in accordance with the procedures and in such format as prescribed by the Board, and provides that the Board shall grant any such waiver (a) upon determining that the school board has satisfactorily demonstrated a good faith effort to provide the licensed school nurse positions in accordance with the requirement but was unable to do so within a reasonable time period or (b) for other good cause, as determined by the Board on a case-by-case basis. The bill directs the Board to develop and make available to each school board, by no later than July 1, 2028, procedures for school boards to request a waiver from the licensed school nurse staffing requirements, in accordance with the provisions of the bill. The bill also requires each school board of any school division in which one or more school buildings has an average daily membership of at least 1,300 students to strive to provide nursing services consistent with a ratio of at least one licensed school nurse per 325 students. The provisions of the bill establishing the school nurse staffing requirements, including the waiver process, have a delayed effective date of July 1, 2028. The provisions of the bill are contingent on the inclusion of funding effectuating the purposes of the bill in a general appropriation act passed in 2027 by the General Assembly that becomes law. This bill is a recommendation of the School Health Services Committee.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB869/text/SB869",
+        "full_text_doc1": "SB869",
+        "full_text_date1": "11/30/2026"
+      }
+    },
+    "SB870": {
+      "summary": "This bill would require any public elementary or secondary school that (i) employs persons or permits persons to serve as volunteers and (ii) requires a fingerprint-based criminal background check as a condition of such employment or volunteer service to enroll individuals in the Virginia Rap Back Service. Under current law, only certain governmental entities can enroll individuals in the Virginia Rap Back Service and such enrollment is elective. The official LIS summary does not add further detail beyond those points.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-01",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Virginia Rap Back Service; criminal history record monitoring; public elementary and secondary schools. Requires any public elementary or secondary school that (i) employs persons or permits persons to serve as volunteers and (ii) requires a fingerprint-based criminal background check as a condition of such employment or volunteer service to enroll individuals in the Virginia Rap Back Service. Under current law, only certain governmental entities can enroll individuals in the Virginia Rap Back Service and such enrollment is elective.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB870/text/SB870",
+        "full_text_doc1": "SB870",
+        "full_text_date1": "11/30/2026"
+      }
+    },
+    "SB871": {
+      "summary": "This bill would repeal provisions (i) requiring Dominion Energy and Appalachian Power to participate in a renewable energy portfolio standard program that requires each such utility to procure and retire renewable energy certificates; (ii) permitting the recovery of certain costs associated with compliance with such program; and (iii) requiring Dominion Energy and Appalachian Power to petition the State Corporation Commission for necessary approvals to construct, acquire, or enter into agreements to purchase specified amounts of zero-carbon electricity generating capacity and energy storage resources by certain dates. It would remove information related to compliance with the renewable energy portfolio standard program from the required contents of such utilities' integrated resource plans. This bill also contains technical amendments.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-01",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Electric utilities; renewable energy portfolio standard program. Repeals provisions (i) requiring Dominion Energy and Appalachian Power to participate in a renewable energy portfolio standard program that requires each such utility to procure and retire renewable energy certificates; (ii) permitting the recovery of certain costs associated with compliance with such program; and (iii) requiring Dominion Energy and Appalachian Power to petition the State Corporation Commission for necessary approvals to construct, acquire, or enter into agreements to purchase specified amounts of zero-carbon electricity generating capacity and energy storage resources by certain dates. The bill removes information related to compliance with the renewable energy portfolio standard program from the required contents of such utilities' integrated resource plans. The bill also contains technical amendments.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB871/text/SB871",
+        "full_text_doc1": "SB871",
+        "full_text_date1": "11/30/2026"
+      }
+    },
+    "SB872": {
+      "summary": "This bill would require local departments of social services to identify and apply for federal benefits for eligible children in their custody and seek appointment as representative payee or fiduciary. It would require conservation of such benefits, prohibit their use to reimburse foster care maintenance costs, and require an annual notice of accumulated assets. The substantive provisions of the bill have a delayed effective date of January 1, 2028.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-01",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Children in foster care; federal benefits; conservation of funds. Requires local departments of social services to identify and apply for federal benefits for eligible children in their custody and seek appointment as representative payee or fiduciary. The bill requires conservation of such benefits, prohibits their use to reimburse foster care maintenance costs, and requires an annual notice of accumulated assets. The substantive provisions of the bill have a delayed effective date of January 1, 2028.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB872/text/SB872",
+        "full_text_doc1": "SB872",
+        "full_text_date1": "12/1/2026"
+      }
     }
   }
 }
