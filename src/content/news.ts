@@ -56,6 +56,38 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 export const NEWS: NewsItem[] = [
   {
+    id: "proposed-power-substation-data-center-fairfax-county-faces-opposition-fox5dc-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Proposed power substation for data center in Fairfax County faces opposition",
+    outlet: "FOX 5 DC",
+    url: "https://www.fox5dc.com/news/proposed-power-substation-data-center-fairfax-county-faces-opposition",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+  {
+    id: "state-regulators-weigh-dominion-nextera-deal-fairfaxconnection-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "State Regulators Weigh Dominion-NextEra Deal",
+    outlet: "Fairfax Connection",
+    url: "https://www.fairfaxconnection.com/news/2026/dec/02/state-regulators-weigh-dominion-nextera-deal/",
+    people: [{ name: "Walter Alcorn", office: "Fairfax official" }],
+    scope: "local",
+  },
+  {
+    id: "local-school-divisions-do-not-say-whether-they-checked-current-employees-potomaclocal-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Local school divisions do not say whether they checked current employees after Albemarle screening failure",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/02/local-school-divisions-do-not-say-whether-they-checked-current-employees-after-albemarle-screening-failure/",
+    people: [],
+    scope: "local",
+    locations: ["albemarle"],
+  },
+  {
     id: "after-rggi-spanberger-200-million-flood-preparedness-vamercury-2026-12-01",
     date: "2026-12-01",
     filed: "2026-12-03",
