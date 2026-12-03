@@ -10504,5 +10504,45 @@
     "duration": "1h 28m",
     "provider": "granicus-page",
     "playerUrl": "https://video.fairfaxcounty.gov/player/clip/4345?redirect=true"
+  },
+  {
+    "id": "fxco-bos-4351",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Board of Supervisors Environmental Committee",
+    "date": "2026-12-01",
+    "dateLabel": "Dec 1, 2026",
+    "duration": "1h 31m",
+    "provider": "granicus-page",
+    "playerUrl": "https://video.fairfaxcounty.gov/player/clip/4351?redirect=true"
+  },
+  {
+    "id": "fxco-bos-4350",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Board of Supervisors Transportation Committee",
+    "date": "2026-12-01",
+    "dateLabel": "Dec 1, 2026",
+    "duration": "1h 5m",
+    "provider": "granicus-page",
+    "playerUrl": "https://video.fairfaxcounty.gov/player/clip/4350?redirect=true"
+  },
+  {
+    "id": "fxco-sb-kRO0uVLl8oA",
+    "venue": "fairfax-county-schools",
+    "title": "Fairfax County School Board Work Session",
+    "date": "2026-12-01",
+    "dateLabel": "Dec 1, 2026",
+    "duration": "2h 36m",
+    "provider": "youtube",
+    "playerUrl": "https://www.youtube.com/watch?v=kRO0uVLl8oA"
+  },
+  {
+    "id": "pwc-bos-3948",
+    "venue": "pwc-bos",
+    "title": "Prince William Board of County Supervisors Meeting",
+    "date": "2026-12-01",
+    "dateLabel": "Dec 1, 2026",
+    "duration": "3h 41m",
+    "provider": "granicus-page",
+    "playerUrl": "https://pwcgov.granicus.com/player/clip/3948?redirect=true"
   }
 ]

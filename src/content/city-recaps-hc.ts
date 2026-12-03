@@ -65149,5 +65149,293 @@ export const HC_RECAPS: CityRecap[] = [
         "label": "Adjournment."
       }
     ]
+  },
+  {
+    "slug": "fxco-bos-4351",
+    "meetingId": "fxco-bos-4351",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Board of Supervisors Environmental Committee",
+    "dateLabel": "Tuesday, December 1, 2026",
+    "whenWhere": "Fairfax County Board of Supervisors meeting · video 1h 31m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 3, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from Fairfax County's adopted Board of Supervisors minutes / Board Summary. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (Fairfax County)",
+          "href": "https://video.fairfaxcounty.gov/player/clip/4351"
+        },
+        {
+          "label": "Board of Supervisors page (Fairfax County)",
+          "href": "https://www.fairfaxcounty.gov/boardofsupervisors/"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-01-fairfax-county-board-of-supervisors-environmental-committee.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-01-fairfax-county-board-of-supervisors-environmental-committee.txt",
+      "pdfNote": "25 pages"
+    },
+    "shareContext": "Fairfax BOS, Dec 1, 2026",
+    "moments": [
+      {
+        "seconds": 0,
+        "label": "Meeting opens; agenda overview."
+      },
+      {
+        "seconds": 60,
+        "label": "Staff presentation: outlook for the county’s community-wide greenhouse gas reduction goals."
+      },
+      {
+        "seconds": 810,
+        "label": "Board questions and comments on the community-wide outlook."
+      },
+      {
+        "seconds": 2290,
+        "label": "Staff presentation: county operations energy strategy — progress and outlook."
+      },
+      {
+        "seconds": 4560,
+        "label": "Presentation: invasive species roadmap (urban forestry)."
+      },
+      {
+        "seconds": 5505,
+        "label": "Adjournment."
+      }
+    ]
+  },
+  {
+    "slug": "fxco-bos-4350",
+    "meetingId": "fxco-bos-4350",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Board of Supervisors Transportation Committee",
+    "dateLabel": "Tuesday, December 1, 2026",
+    "whenWhere": "Fairfax County Board of Supervisors meeting · video 1h 5m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 3, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from Fairfax County's adopted Board of Supervisors minutes / Board Summary. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (Fairfax County)",
+          "href": "https://video.fairfaxcounty.gov/player/clip/4350"
+        },
+        {
+          "label": "Board of Supervisors page (Fairfax County)",
+          "href": "https://www.fairfaxcounty.gov/boardofsupervisors/"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-01-fairfax-county-board-of-supervisors-transportation-committee.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-01-fairfax-county-board-of-supervisors-transportation-committee.txt",
+      "pdfNote": "18 pages"
+    },
+    "shareContext": "Fairfax BOS, Dec 1, 2026",
+    "moments": [
+      {
+        "seconds": 15,
+        "label": "Transportation Committee meeting called to order."
+      },
+      {
+        "seconds": 30,
+        "label": "Minutes of the previous meeting."
+      },
+      {
+        "seconds": 90,
+        "label": "Presentation: Route 7 bus rapid transit study, southern segment (Northern Virginia Transportation Commission)."
+      },
+      {
+        "seconds": 2040,
+        "label": "Staff presentation: Route 7 northern segment conceptual design and multimodal improvements."
+      },
+      {
+        "seconds": 2860,
+        "label": "Board questions and discussion."
+      },
+      {
+        "seconds": 3950,
+        "label": "Adjournment."
+      }
+    ]
+  },
+  {
+    "slug": "fxco-sb-kRO0uVLl8oA",
+    "meetingId": "fxco-sb-kRO0uVLl8oA",
+    "venue": "fairfax-county-schools",
+    "title": "Fairfax County School Board Work Session",
+    "dateLabel": "Tuesday, December 1, 2026",
+    "whenWhere": "Fairfax County School Board meeting · video 2h 36m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 3, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from the Fairfax County School Board's approved minutes (FCPS BoardDocs). Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (YouTube)",
+          "href": "https://www.youtube.com/watch?v=kRO0uVLl8oA"
+        },
+        {
+          "label": "School Board page (FCPS)",
+          "href": "https://www.fcps.edu/about-fcps/leadership/school-board"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-01-fairfax-county-school-board-work-session.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-01-fairfax-county-school-board-work-session.txt",
+      "pdfNote": "39 pages"
+    },
+    "shareContext": "FCPS, Dec 1, 2026",
+    "moments": [
+      {
+        "seconds": 23,
+        "label": "Work session called to order."
+      },
+      {
+        "seconds": 96,
+        "label": "Staff presentation: options for specialized programming at Westfield High School (business and information technology, skilled trades), in response to the board’s July 16, 2026 motion."
+      },
+      {
+        "seconds": 840,
+        "label": "Board questions and discussion on the Westfield programming options."
+      },
+      {
+        "seconds": 3843,
+        "label": "Recess; the work session resumes with the next topic."
+      },
+      {
+        "seconds": 3878,
+        "label": "Strategic Plan Goal 5 report (Leading for Tomorrow’s Innovation) begins."
+      },
+      {
+        "seconds": 3988,
+        "label": "Goal 5 presentation: high school graduation measures."
+      },
+      {
+        "seconds": 4590,
+        "label": "Remote-participation request taken up; board clarifying questions on graduation."
+      },
+      {
+        "seconds": 7200,
+        "label": "Goal 5 presentation: future readiness and employer demand for skills."
+      },
+      {
+        "seconds": 7829,
+        "label": "Further board questions and discussion on the Goal 5 report."
+      }
+    ]
+  },
+  {
+    "slug": "pwc-bos-3948",
+    "meetingId": "pwc-bos-3948",
+    "venue": "pwc-bos",
+    "title": "Prince William Board of County Supervisors Meeting",
+    "dateLabel": "Tuesday, December 1, 2026",
+    "whenWhere": "Prince William County Board of County Supervisors meeting · video 3h 41m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 3, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from Prince William County's adopted Board of County Supervisors minutes / resolutions. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (Prince William County, Granicus)",
+          "href": "https://pwcgov.granicus.com/player/clip/3948"
+        },
+        {
+          "label": "Board of County Supervisors page (Prince William County)",
+          "href": "https://www.pwcva.gov/department/board-county-supervisors"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/pwc-bos/transcripts/coraggio-transcript-pwc-bos-2026-12-01-prince-william-board-of-county-supervisors-meeting.pdf",
+      "txtUrl": "/files/find-the-moment/pwc-bos/transcripts/coraggio-transcript-pwc-bos-2026-12-01-prince-william-board-of-county-supervisors-meeting.txt",
+      "pdfNote": "48 pages"
+    },
+    "shareContext": "PWC BOCS, Dec 1, 2026",
+    "moments": [
+      {
+        "seconds": 1134,
+        "label": "Invocation / moment of silence."
+      },
+      {
+        "seconds": 1154,
+        "label": "Pledge of Allegiance."
+      },
+      {
+        "seconds": 1186,
+        "label": "Consent agenda."
+      },
+      {
+        "seconds": 1188,
+        "label": "Consent item 5.A: request for VDOT to accept the remaining portion of Annapolis Way (Route 1070) into the state secondary system."
+      },
+      {
+        "seconds": 1233,
+        "label": "Public comment time."
+      },
+      {
+        "seconds": 1914,
+        "label": "Public hearings, including consolidated land use cases."
+      },
+      {
+        "seconds": 2335,
+        "label": "County Executive time."
+      },
+      {
+        "seconds": 2597,
+        "label": "County Attorney time."
+      },
+      {
+        "seconds": 2688,
+        "label": "Presentations: constitutional officers’ Fiscal Year 2028 budgets (Sheriff’s Office, Clerk of the Circuit Court, Commonwealth’s Attorney)."
+      },
+      {
+        "seconds": 8680,
+        "label": "Supervisors' time."
+      },
+      {
+        "seconds": 8790,
+        "label": "Proposed directive: parks and recreation public broadband."
+      },
+      {
+        "seconds": 8973,
+        "label": "Proposed directive: first right of refusal for publicly supported housing."
+      },
+      {
+        "seconds": 9409,
+        "label": "Proposed directive: nighttime economy study."
+      },
+      {
+        "seconds": 9509,
+        "label": "Proposed directive: project labor agreement implementation."
+      },
+      {
+        "seconds": 12804,
+        "label": "Closed meeting."
+      },
+      {
+        "seconds": 12930,
+        "label": "Items following the closed meeting: board appointments, an opioid settlement agreement, and annual performance reviews."
+      },
+      {
+        "seconds": 13165,
+        "label": "Adjournment."
+      }
+    ]
   }
 ];
