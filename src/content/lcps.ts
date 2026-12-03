@@ -67,6 +67,19 @@ const BOARDDOCS_PUBLIC =
 /** School Board meetings + committees/closed/appeals — CY2025 + 2026 YTD (lean lazy-load). */
 export const LCPS_MEETINGS: LcpsMeeting[] = [
   {
+    id: "2026-12-01-1251797067",
+    vimeoId: "1251797067",
+    title: "4th Tuesday School Board Meeting",
+    dateLabel: "Dec 1, 2026",
+    duration: "5h 48m",
+    playerUrl: "https://player.vimeo.com/video/1251797067?rel=0",
+    boardDocsUrl: BOARDDOCS_PUBLIC,
+    lcpsTvUrl: LCPS_TV,
+    windowsUrl: "/files/find-the-moment/loudoun-lcps/1251797067.json",
+    windowCount: 0,
+    kind: "full_board",
+  },
+  {
     id: "2026-11-30-1251476454",
     vimeoId: "1251476454",
     title: "School Board Capital Budget Work Session",

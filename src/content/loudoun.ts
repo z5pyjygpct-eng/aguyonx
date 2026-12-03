@@ -117,6 +117,20 @@ export const LOUDOUN_BOS: BosMember[] = [
 /** Searchable BOS meeting index — Granicus archive + eScribe (post-migration). */
 export const LOUDOUN_MEETINGS: LoudounMeeting[] = [
   {
+    id: "escribe-8b5ccfc7",
+    provider: "escribe",
+    escribeId: "8b5ccfc7-6dea-46e8-9efe-deea43a204b0",
+    title: "Loudoun BOS Business Meeting",
+    dateLabel: "Dec 1, 2026",
+    duration: "8h 0m",
+    playerUrl:
+      "https://pub-loudoun.escribemeetings.com/VideoStream.aspx?MeetingId=8b5ccfc7-6dea-46e8-9efe-deea43a204b0",
+    videoUrl:
+      "https://video.isilive.ca/loudouncty/98-Board-of-Supervisors-Business-Meeting-2026-12-1-20-56.mp4",
+    windowsUrl: "/files/find-the-moment/loudoun-bos/escribe-8b5ccfc7.json",
+    windowCount: 749,
+  },
+  {
     id: "escribe-84e92081",
     provider: "escribe",
     escribeId: "84e92081-0b3f-47be-bd67-8c11aa49730c",

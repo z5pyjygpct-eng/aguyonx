@@ -126,6 +126,109 @@ const boarddocsMeeting = (id: string) =>
 
 const LOUDOUN_RECAPS_RAW: LoudounRecap[] = [
 
+  // --- 2026-12-03 morning: Dec 1 BOS Business Meeting (Whisper transcript; votes pending the county Action Report) ---
+  {
+    slug: "bos-2026-12-01-business",
+    shareEnabled: true,
+    shareContext: "Loudoun BOS, Dec 1, 2026",
+    meetingId: "escribe-8b5ccfc7",
+    title: "Board of Supervisors Business Meeting",
+    dateLabel: "Tuesday, Dec 1, 2026",
+    whenWhere: "Board Room, Government Center, Leesburg · video 8h 0m",
+    official: {
+      votesPosted: false,
+      checkedLabel: "Dec 3, 2026, 8:00 AM ET",
+      note: "The county has not posted the Action Report for this meeting yet. Votes and outcomes will be added only from the county Action Report or adopted minutes; nothing is taken from the video or transcript.",
+      links: [
+        { label: "Agenda (eScribe)", href: "https://pub-loudoun.escribemeetings.com/Meeting.aspx?Id=8b5ccfc7-6dea-46e8-9efe-deea43a204b0&Agenda=Agenda&lang=English" },
+        { label: "Meeting video (eScribe)", href: "https://pub-loudoun.escribemeetings.com/VideoStream.aspx?MeetingId=8b5ccfc7-6dea-46e8-9efe-deea43a204b0" },
+        { label: "County document folder for Board meetings", href: LASERFICHE_BOS },
+      ],
+    },
+    decisions: [],
+    context: [],
+    agenda: [
+      {
+        heading: "Ceremonial resolutions",
+        dek: "Item titles as published on the eScribe agenda. Outcomes will be added only from the county Action Report.",
+        items: [
+          { num: "7.a", title: "Resolution in Recognition of Loudoun County Public Library as the 2026 Virginia Library of the Year (Approval & Presentation)" },
+        ],
+      },
+      {
+        heading: "Information items",
+        dek: "Item titles as published on the eScribe agenda. Outcomes will be added only from the county Action Report.",
+        items: [
+          { num: "10.a", title: "Board of Supervisors 2024-2027 Strategic Initiatives" },
+        ],
+      },
+      {
+        heading: "Finance/Government Operations and Economic Development Committee reports",
+        dek: "Item titles as published on the eScribe agenda. Outcomes will be added only from the county Action Report.",
+        items: [
+          { num: "11.a", title: "Contract Renewal / Fire Apparatus, Ambulance, Heavy Duty Equipment and Light Duty Vehicle Maintenance and Repair Services" },
+          { num: "11.b", title: "Contract Renewal / On Call Land Surveying Services" },
+          { num: "11.c", title: "Design Endorsement: Dulles Adult Day Center" },
+          { num: "11.d", title: "Location and Design Endorsement - Goose Creek Stone Bridge Rehabilitation" },
+          { num: "11.e", title: "Location and Design Endorsement – Belmont Ridge Road Short/Mid-term Intersection Improvements" },
+          { num: "11.f", title: "Board of Equalization 2026 Annual Report" },
+          { num: "11.g", title: "Calendar Year 2027 Payment Standards and Utility Allowances for the Housing Choice Voucher Program" },
+          { num: "11.h", title: "Fiscal Year 2027 Mid-Year FTE Authority for the Department of Mental Health, Substance Abuse and Developmental Services" },
+          { num: "11.i", title: "Fiscal Year 2028 Budget Development: Capital Improvement Program Guidance" },
+          { num: "11.j", title: "Fiscal Year 2028 Budget Development: Budget Guidance" },
+        ],
+      },
+      {
+        heading: "Transportation and Land Use Committee reports",
+        dek: "Item titles as published on the eScribe agenda. Outcomes will be added only from the county Action Report.",
+        items: [
+          { num: "12.a", title: "Unmet Housing Needs Strategic Plan Evaluation" },
+        ],
+      },
+      {
+        heading: "Action items",
+        dek: "Item titles as published on the eScribe agenda. Outcomes will be added only from the county Action Report.",
+        items: [
+          { num: "14.a", title: "Appointments: Confirmations" },
+          { num: "14.b", title: "Appointments: Nominations" },
+          { num: "14.c.1", title: "Fiscal Year 2027 Budget Adjustments" },
+          { num: "14.c.2", title: "Secondary Road Additions" },
+          { num: "14.d", title: "Rotary Club Fountain Request on Courts Complex Grounds" },
+          { num: "14.e", title: "CPAM-2025-0001 and ZOAM-2025-0002, Data Center Standards and Locations Phase 2" },
+          { num: "14.f", title: "LEGI-2024-0059, NOVEC-Deimos Substation: CMPT-2024-0010" },
+        ],
+      },
+    ],
+    transcriptDownloads: {
+      pdfUrl: "/files/find-the-moment/loudoun-bos/transcripts/coraggio-transcript-loudoun-bos-2026-12-01-board-of-supervisors-business-meeting.pdf",
+      txtUrl: "/files/find-the-moment/loudoun-bos/transcripts/coraggio-transcript-loudoun-bos-2026-12-01-board-of-supervisors-business-meeting.txt",
+      pdfNote: "87 pages",
+    },
+    moments: [
+      { seconds: 493, label: "Meeting called to order." },
+      { seconds: 525, item: "2", label: "Words of inspiration and Pledge of Allegiance." },
+      { seconds: 840, item: "3", label: "Additions and deletions to the agenda." },
+      { seconds: 960, item: "4", label: "Consent agenda read." },
+      { seconds: 1140, item: "4", label: "Consent agenda motion and discussion." },
+      { seconds: 1320, item: "5", label: "Chair's organization updates and Voice for a Cause." },
+      { seconds: 2970, item: "12.a", label: "Unmet Housing Needs Strategic Plan Evaluation taken up." },
+      { seconds: 6210, item: "14.d", label: "Fountain request on the courts complex grounds taken up." },
+      { seconds: 7800, item: "8", label: "Public input session begins." },
+      { seconds: 10590, item: "15", label: "Board recesses into closed session." },
+      { seconds: 15750, item: "15", label: "Board returns from closed session." },
+      { seconds: 15830, item: "14.b", label: "Board appointment nominations." },
+      { seconds: 15900, item: "11.i", label: "Fiscal Year 2028 budget development: Capital Improvement Program guidance taken up." },
+      { seconds: 17320, item: "11.j", label: "Fiscal Year 2028 budget development: budget guidance taken up." },
+      { seconds: 22680, label: "Short recess." },
+      { seconds: 22950, item: "14.e", label: "Board returns; Data Center Standards and Locations Phase 2 (CPAM-2025-0001 and ZOAM-2025-0002) taken up." },
+      { seconds: 24000, item: "14.e", label: "Staff presentation on the proposed data center standards." },
+      { seconds: 26400, item: "9", label: "Board comments, regional updates and disclosures." },
+      { seconds: 26640, item: "15", label: "Board recesses into further closed sessions." },
+      { seconds: 28560, item: "15", label: "Board returns from closed session." },
+      { seconds: 28770, label: "Adjournment." },
+    ],
+  },
+
   // --- 2026-11-21 morning: Nov 17 BOS Business Meeting (Whisper transcript + Action Report memo dated Nov 19, eScribe DocumentId 2683) ---
   {
     slug: "bos-2026-11-17-business",
