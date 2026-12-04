@@ -1,0 +1,21 @@
+{
+  "windowsFile": "public/files/find-the-moment/loudoun-lcps/transcripts/2026-12-02-1251905694.json",
+  "outBase": "public/files/find-the-moment/loudoun-lcps/transcripts/coraggio-transcript-loudoun-lcps-2026-12-02-special-education-alliance-committee-seac-meeting",
+  "title": "Loudoun County School Board, Special Education Alliance Committee (SEAC) Meeting, Wednesday, December 2, 2026",
+  "shortTitle": "Special Education Alliance Committee (SEAC) Meeting \u00b7 Dec 2, 2026",
+  "date": "Wednesday, December 2, 2026",
+  "place": "Loudoun County Public Schools / School Board advisory committee meeting (see BoardDocs / LCPS-TV)",
+  "length": "2h 2m (video)",
+  "links": [
+    {
+      "label": "Official meeting video (Vimeo / LCPS-TV)",
+      "href": "https://player.vimeo.com/video/1251905694?rel=0"
+    },
+    {
+      "label": "BoardDocs (School Board)",
+      "href": "https://go.boarddocs.com/vsba/loudoun/Board.nsf/Public"
+    }
+  ],
+  "engine": "whisper.cpp, model large-v3-turbo",
+  "generated": "2026-12-03"
+}

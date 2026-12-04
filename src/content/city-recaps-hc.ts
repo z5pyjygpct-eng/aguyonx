@@ -65437,5 +65437,129 @@ export const HC_RECAPS: CityRecap[] = [
         "label": "Adjournment."
       }
     ]
+  },
+  {
+    "slug": "fxco-bos-4352",
+    "meetingId": "fxco-bos-4352",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Board of Supervisors Legislative Committee",
+    "dateLabel": "Tuesday, December 1, 2026",
+    "whenWhere": "Fairfax County Board of Supervisors meeting · video 1h 13m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 4, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from Fairfax County's adopted Board of Supervisors minutes / Board Summary. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (Fairfax County)",
+          "href": "https://video.fairfaxcounty.gov/player/clip/4352"
+        },
+        {
+          "label": "Board of Supervisors page (Fairfax County)",
+          "href": "https://www.fairfaxcounty.gov/boardofsupervisors/"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-01-fairfax-county-board-of-supervisors-legislative-committee.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-01-fairfax-county-board-of-supervisors-legislative-committee.txt",
+      "pdfNote": "20 pages"
+    },
+    "shareContext": "Fairfax BOS, Dec 1, 2026",
+    "moments": [
+      {
+        "seconds": 5,
+        "label": "Legislative Committee called to order."
+      },
+      {
+        "seconds": 25,
+        "label": "Presentation: National Association of Counties on the federal legislative landscape and what it means for local governments."
+      },
+      {
+        "seconds": 1656,
+        "label": "Draft state and federal legislative program: staff review of changes since the October 13 public hearing."
+      },
+      {
+        "seconds": 2040,
+        "label": "State legislative program: e-bike and e-moto safety and regulation."
+      },
+      {
+        "seconds": 2476,
+        "label": "State legislative program: autonomous (automated driving) vehicles work group."
+      },
+      {
+        "seconds": 2895,
+        "label": "Discussion: state school funding models."
+      },
+      {
+        "seconds": 4370,
+        "label": "Closing remarks; meeting concludes."
+      }
+    ]
+  },
+  {
+    "slug": "fxco-bos-4356",
+    "meetingId": "fxco-bos-4356",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Joint Budget w/ School Board Committee",
+    "dateLabel": "Tuesday, December 1, 2026",
+    "whenWhere": "Fairfax County Board of Supervisors meeting · video 1h 38m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 4, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from Fairfax County's adopted Board of Supervisors minutes / Board Summary. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (Fairfax County)",
+          "href": "https://video.fairfaxcounty.gov/player/clip/4356"
+        },
+        {
+          "label": "Board of Supervisors page (Fairfax County)",
+          "href": "https://www.fairfaxcounty.gov/boardofsupervisors/"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-01-fairfax-county-joint-budget-w-school-board-committee.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-01-fairfax-county-joint-budget-w-school-board-committee.txt",
+      "pdfNote": "27 pages"
+    },
+    "shareContext": "Fairfax BOS, Dec 1, 2026",
+    "moments": [
+      {
+        "seconds": 15,
+        "label": "Joint Budget Committee meeting of the Board of Supervisors and the School Board opens."
+      },
+      {
+        "seconds": 135,
+        "label": "Opening remarks from the School Board chair."
+      },
+      {
+        "seconds": 754,
+        "label": "Presentation: county revenue sources and real estate values."
+      },
+      {
+        "seconds": 1255,
+        "label": "Presentation: collective bargaining agreements."
+      },
+      {
+        "seconds": 1860,
+        "label": "Questions from members begin."
+      },
+      {
+        "seconds": 2520,
+        "label": "Discussion: school capital needs and the capital improvement program."
+      },
+      {
+        "seconds": 5885,
+        "label": "Adjournment."
+      }
+    ]
   }
 ];

@@ -10544,5 +10544,25 @@
     "duration": "3h 41m",
     "provider": "granicus-page",
     "playerUrl": "https://pwcgov.granicus.com/player/clip/3948?redirect=true"
+  },
+  {
+    "id": "fxco-bos-4352",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Board of Supervisors Legislative Committee",
+    "date": "2026-12-01",
+    "dateLabel": "Dec 1, 2026",
+    "duration": "1h 13m",
+    "provider": "granicus-page",
+    "playerUrl": "https://video.fairfaxcounty.gov/player/clip/4352?redirect=true"
+  },
+  {
+    "id": "fxco-bos-4356",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Joint Budget w/ School Board Committee",
+    "date": "2026-12-01",
+    "dateLabel": "Dec 1, 2026",
+    "duration": "1h 38m",
+    "provider": "granicus-page",
+    "playerUrl": "https://video.fairfaxcounty.gov/player/clip/4356?redirect=true"
   }
 ]

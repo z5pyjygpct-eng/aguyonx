@@ -10211,5 +10211,25 @@ export const HC_FTM_TRANSCRIPTS: FtmTranscript[] = [
     "engine": "whisper.cpp · large-v3-turbo",
     "generated": "2026-12-02",
     "sourceFile": "pwc-bos-3948.srt"
+  },
+  {
+    "meetingId": "fxco-bos-4352",
+    "venue": "fairfax-county-bos",
+    "url": "/files/find-the-moment/fairfax-county-bos/transcripts/fxco-bos-4352.json",
+    "windowCount": 163,
+    "wordCount": 11965,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-12-03",
+    "sourceFile": "fxco-bos-4352.srt"
+  },
+  {
+    "meetingId": "fxco-bos-4356",
+    "venue": "fairfax-county-bos",
+    "url": "/files/find-the-moment/fairfax-county-bos/transcripts/fxco-bos-4356.json",
+    "windowCount": 239,
+    "wordCount": 16558,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-12-03",
+    "sourceFile": "fxco-bos-4356.srt"
   }
 ];
