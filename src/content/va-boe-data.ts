@@ -2,6 +2,8 @@
 import type { VboeMeeting } from "./va-boe";
 
 export const VBOE_MEETINGS: VboeMeeting[] = [
+  { id: "vboe-XXAspKEWTfI", youtubeId: "XXAspKEWTfI", date: "2026-12-03", dateLabel: "Dec 3, 2026", title: "Business Meeting", duration: "2h 56m", durationS: 10616 },
+  { id: "vboe-rIIFit7qpWo", youtubeId: "rIIFit7qpWo", date: "2026-12-02", dateLabel: "Dec 2, 2026", title: "Work Session (Part 2)", duration: "5h 41m", durationS: 20512 },
   { id: "vboe-COnQGrgBtsw", youtubeId: "COnQGrgBtsw", date: "2026-10-29", dateLabel: "Oct 29, 2026", title: "Business Meeting", duration: "2h 14m", durationS: 8090 },
   { id: "vboe-P2m7OZiEvpA", youtubeId: "P2m7OZiEvpA", date: "2026-10-28", dateLabel: "Oct 28, 2026", title: "Work Session (Part 2)", duration: "5h 21m", durationS: 19298 },
   { id: "vboe-xkwuQo_1YiA", youtubeId: "xkwuQo_1YiA", date: "2026-09-24", dateLabel: "Sep 24, 2026", title: "Business Meeting", duration: "2h 27m", durationS: 8865 },
