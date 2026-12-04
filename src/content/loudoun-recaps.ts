@@ -107,6 +107,7 @@ const ACTION_OCT20 =
 const ACTION_NOV5 = doc(2446);
 const ACTION_NOV12 = doc(2599);
 const ACTION_NOV17 = doc(2683);
+const ACTION_DEC1 = doc(3125);
 const OCT20_AGENDA_HTML = `${ESCRIBE}/Meeting.aspx?Id=22e65f92-8862-46da-afba-f594bd09768a&Agenda=Agenda&lang=English`;
 const OCT14_AGENDA_HTML = `${ESCRIBE}/Meeting.aspx?Id=7960f118-c668-45ef-a975-2362de95de1c&Agenda=Agenda&lang=English`;
 const OCT6_AGENDA_HTML = `${ESCRIBE}/Meeting.aspx?Id=3a6eea40-36a8-49b2-9488-cedd456be4d9&Agenda=Agenda&lang=English`;
@@ -136,16 +137,228 @@ const LOUDOUN_RECAPS_RAW: LoudounRecap[] = [
     dateLabel: "Tuesday, Dec 1, 2026",
     whenWhere: "Board Room, Government Center, Leesburg · video 8h 0m",
     official: {
-      votesPosted: false,
-      checkedLabel: "Dec 3, 2026, 8:00 AM ET",
-      note: "The county has not posted the Action Report for this meeting yet. Votes and outcomes will be added only from the county Action Report or adopted minutes; nothing is taken from the video or transcript.",
+      votesPosted: true,
+      checkedLabel: "Dec 3, 2026, 8:45 PM ET",
+      note: "Votes and outcomes below are taken from the county Action Report (memo dated Dec 3, 2026).",
       links: [
         { label: "Agenda (eScribe)", href: "https://pub-loudoun.escribemeetings.com/Meeting.aspx?Id=8b5ccfc7-6dea-46e8-9efe-deea43a204b0&Agenda=Agenda&lang=English" },
+        { label: "Action Report (PDF)", href: ACTION_DEC1 },
         { label: "Meeting video (eScribe)", href: "https://pub-loudoun.escribemeetings.com/VideoStream.aspx?MeetingId=8b5ccfc7-6dea-46e8-9efe-deea43a204b0" },
         { label: "County document folder for Board meetings", href: LASERFICHE_BOS },
       ],
     },
-    decisions: [],
+    decisions: [
+      {
+        item: "3",
+        action:
+          "Chair Randall announced the removal of Item 14.f LEGI-2024-0059, NOVEC-Deimos Substation: CMPT-2024-0010 from the agenda (County Attorney Leo Rogers stated the item was removed and will be on the December 15, 2026, Board of Supervisors Business Meeting agenda based on an appeal submitted by the applicant), and the addition of Closed Session Item 15d, to consult with legal counsel and staff members (or consultants) pertaining to actual litigation over land use matters.",
+        tally: "No vote recorded on the announcements",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "4",
+        action:
+          "Consent agenda approved: 7a, 11a, 11b, 11c, 11d, 11e, 11f, 11g, 11h, 14a, and 14c. Supervisor Glass read an Alternate Motion for Item 11e into the record. Chair Randall recognized the Alternate Motion and noted that item 11e would remain on the consent agenda. The motion, as amended, included the Alternate Motion for Item 11e.",
+        tally: "6-0-3 (Supervisors Kershner, Letourneau, and Saines absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "7.a",
+        action:
+          "Resolution approved recognizing Loudoun County Public Library as the 2026 Virginia Library of the Year, provided as Attachment 1 to the December 1, 2026, Board of Supervisors Business Meeting Action Item. Consent item.",
+        tally: "6-0-3 (Supervisors Kershner, Letourneau and Saines absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "11.a",
+        action:
+          "Purchasing Agent authorized to renew the contract for Fire Apparatus, Ambulance, Heavy Duty Equipment and Light Duty Vehicle Maintenance and Repair Services with Transdev Fleet Services, Inc. for the period of January 1, 2027, through December 31, 2027, in the estimated amount of $5,500,000. Consent item.",
+        tally: "6-0-3 (Supervisors Kershner, Letourneau and Saines absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "11.b",
+        action:
+          "Purchasing Agent authorized to renew task order contracts for On Call Land Surveying Services to J2 Engineers, Inc. and Rice Associates, Inc. in the total estimated amount of $4,000,000 for the contract period of February 1, 2027, through January 31, 2028. Consent item.",
+        tally: "6-0-3 (Supervisors Kershner, Letourneau and Saines absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "11.c",
+        action:
+          "Proposed major design elements of the Dulles Adult Day Center project endorsed, as presented in the December 1, 2026, Board of Supervisors Business Meeting Action Item, and staff directed to proceed with the completion of the final design documents. Consent item.",
+        tally: "6-0-3 (Supervisors Kershner, Letourneau and Saines absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "11.d",
+        action:
+          "Recommended proposed location and major design elements of the Goose Creek Stone Bridge Rehabilitation project endorsed, and staff directed to include funding to complete this project in the FY 2028 Proposed Budget. Consent item.",
+        tally: "6-0-3 (Supervisors Kershner, Letourneau and Saines absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "11.e",
+        action:
+          "Proposed location and major design elements of the Belmont Ridge Road Short/Mid-term Intersection Improvements project endorsed, and staff directed to proceed with the final design and preparation of construction documents. Chair Randall further moved that the crosswalk at the south entrance of Briar Woods High School be constructed on the northern leg of that intersection. Consent item (including the Alternate Motion for Item 11e).",
+        tally: "6-0-3 (Supervisors Kershner, Letourneau and Saines absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "11.f",
+        action:
+          "Board of Equalization 2026 Annual Report endorsed, provided as Attachment 1 to the December 1, 2026, Board of Supervisors Business Meeting Action Item. Consent item.",
+        tally: "6-0-3 (Supervisors Kershner, Letourneau and Saines absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "11.g",
+        action:
+          "Proposed Calendar Year 2027 Payment Standards and Utility Allowances for the Housing Choice Voucher Program endorsed as shown in Attachments 3 and 5 to the December 1, 2026, Board of Supervisors Business Meeting Action Item, to become effective January 1, 2027. Consent item.",
+        tally: "6-0-3 (Supervisors Kershner, Letourneau and Saines absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "11.h",
+        action:
+          "Addition of 1.00 Full-Time Equivalent authority in the Department of Mental Health, Substance Abuse and Developmental Services authorized, and $150,000 of the Opioid Abatement Authority Individual Distribution Funds appropriated in the Opioid Abatement Settlement Fund. Consent item.",
+        tally: "6-0-3 (Supervisors Kershner, Letourneau and Saines absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "11.i",
+        action:
+          "Motion 1: Scope of work for the Expansion of the Safe Passages to Schools Program approved, and the Capital Improvement Program amended accordingly; the Prentice Drive-Loudoun County Parkway to Shellhorn and Lockridge West and Lockridge Road - Loudoun County Parkway to Prentice Drive (formerly Lockridge Road) projects cancelled, with necessary fiscal actions authorized and the Capital Improvement Program amended accordingly; and the County Administrator directed to include funding for the Town projects shown in Table 2 of the December 1, 2026, Action Item, as well as the Town of Hamilton's East Colonial Highway Pedestrian and Traffic Safety project, and the Town of Leesburg's Lee Avenue Sidewalk Missing Link (Dry Mill Road and White Oak) project in the Fiscal Year 2028 Proposed Capital Improvement Program.",
+        tally: "8-0-1 (Supervisor Kershner absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "11.i",
+        action:
+          "Motion 2: Fiscal Year 2027 Capital Improvement Program amended by directing staff to execute a budget adjustment to move $100,000 from the Scoping and Engineering account to the Route 15 / Hogback Mountain Road Roundabout project in the Capital Projects Fund.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "11.i",
+        action:
+          "Motion failed: Supervisor TeKrony moved that the Board of Supervisors direct the County Administrator to include funding for the Town of Middleburg CIP project - South Madison Street Safety and Connectivity Improvements for $1,500,000 in the Fiscal Year 2027 – Fiscal Year 2032 Amended Capital Improvement Program.",
+        tally: "FAILED 2-6-1 (Supervisors Briskman, Letourneau, Randall, Saines, Turner, and Umstattd opposed; Supervisor Kershner absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "11.j",
+        action:
+          "Main motion, as amended: County Administrator directed to prepare the Fiscal Year 2028 Proposed Budget based on a real property tax rate of $0.805, a Tax Year 2028 general personal property tax rate of $4.15; an 8 percent Local Tax Funding growth rate for the County Government and School Division's operating budget; with $4 million to establish a limited rent supplement program, an additional half-penny real property tax equivalent directed to the Housing Fund, with any remainder directed to decreasing the personal property tax rate for vehicles; marijuana tax rate set at 3.5 percent; the same personal property tax rate applied to Motor Homes as to vehicles, with the Tax Year 2027 personal property tax rate for Motor Homes established at $2.94; a new property classification established for battery powered landscaping equipment at $0.01 for Tax Year 2027; the Tax Year 2027 personal property tax rate for One Motor Vehicle of Disabled Veterans under 58.1-3506A19 established at $0.01; the County Administrator given flexibility to prepare the Fiscal Year 2028 Proposed Budget to consider funding some department priorities ahead of Board priorities; the 100 to 120 percent cost recovery requirement waived for the Department of Parks, Recreation, and Community Services' childcare programs, County After-School Activities programs, preschool programs, and summer camps programs in order to continue to provide 100 percent tuition waiver for qualifying children under the Childcare Assistance and Resources for Enrichment Support, for Fiscal Year 2028; the County Administrator directed to fund the Child Care Fee Reduction Program at $1,000,000 in the Fiscal Year 2028 Proposed Budget; and the County Administrator directed to include the Public Defender's budget request in the Fiscal Year 2028 Proposed Budget. Vice Chair Turner's Friendly Amendment, accepted by Supervisor Saines, further moved that the Invasive Plant Species Management Program not be included in the Fiscal Year 2028 Proposed Budget as a recurring line item but instead be funded for one year with $2 million to be allocated from the Fiscal Year 2026 end-of-year fund balance.",
+        tally: "6-2-1 (Supervisors Letourneau and TeKrony opposed; Supervisor Kershner absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "11.j",
+        action:
+          "Supervisor TeKrony moved a Substitute Motion to prepare the Fiscal Year 2028 Proposed Budget based on a real property tax rate of $0.805, a Tax Year 2028 general personal property tax rate of $4.50; an 8 percent Local Tax Funding growth rate for the County Government and School Division's operating budget; with $4 million to establish a limited rent supplement program, an additional half-penny real property tax equivalent directed to the Housing Fund, with any remainder directed as follows: 30 percent to a Strategic Land Acquisition Program focused on parkland, 30 percent to reduce the personal property tax rate for vehicles (estimated to result in a Tax Year 2028 rate of $2.46), and the remainder – at the County Administrator's discretion – to pay go funding for the Capital Improvement Program and increasing the Revenue Stabilization Fund; and further moved that the rate on the General Class of Personal Property be set at $4.50 for Tax Year 2028 and the rates on the other classes of personal property be set as shown in the chart in the Action Report. Supervisor Letourneau moved that the Board of Supervisors table the Substitute Motion to the budget process.",
+        tally: "Tabled 7-1-1 (Supervisor TeKrony opposed; Supervisor Kershner absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "12.a",
+        action:
+          "Unmet Housing Needs Strategic Plan Housing Targets amended, with the increase of the Preservation Housing Target to 2,000 units through 2040, and staff directed to modify performance metrics and tracking and re-prioritize remaining Key Actions as described in the December 1, 2026, Board of Supervisors Business Meeting Action item. The Board further retained the existing Unmet Housing Needs Strategic Plan definition of “attainable housing” as housing affordable to households earning up to 100 percent of Area Median Income, and directed staff to prioritize rental housing for households earning up to 70 percent of Area Median Income and purchase/ownership housing for households earning up to 100 percent of Area Median Income.",
+        tally: "7-0-2 (Supervisors Kershner and Saines absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "14.a",
+        action:
+          "Appointments confirmed, with terms expiring as noted: Agricultural District Advisory Committee — William Stewart, Tolga Baki, and Olga Harvey as at-large Representatives (nominated by Supervisor Kershner) (terms expire 12/31/2027); Board of Equalization — Robert Saltzman as an at-large Representative (nominated by Supervisor Saines) (term expires 11/30/2029); Disability Services Board — Cady Coe reappointed as an at-large Representative (nominated by Supervisor TeKrony) (term expires 1/15/2030); Economic Development Advisory Commission — Jahed Shamwell as an at-large Representative (nominated by Chair Randall) (term expires 12/31/2029), and David Beabout, Christian Laurenzano, Peter Lazarevich, and Andrew Magyar as at-large Representatives (nominated by Supervisor Saines) (terms expire 12/31/2029); Loudoun Water Board — Brent Campbell reappointed as an at-large Representative (nominated by Vice Chair Turner) (term expires 12/31/2030); Rural Economic Development Advisory Council — Ramon Vazquez as the Economic Development Advisory Commission Representative (nominated by the Economic Development Advisory Commission). Consent item.",
+        tally: "6-0-3 (Supervisors Kershner, Letourneau and Saines absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "14.b",
+        action:
+          "Nominations recorded: Advisory Plans Examiner Board — Louise Zwicker for reappointment as an at-large Citizen Representative (Supervisor Umstattd); Community Services Board — Jacqueline Melton and Anthony Totman as at-large Representatives (Supervisor Umstattd); Leesburg Executive Airport Commission — Thomas Saxon for reappointment as an at-large Representative (Supervisor Umstattd); Loudoun Water — Terrence Allen for reappointment as an at-large Representative (Chair Randall); Transit Advisory Board — Tim Cox as the Sterling District Representative (Supervisor Saines).",
+        tally: "No vote recorded",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "14.c",
+        action:
+          "Administrative Items Report of December 1, 2026, approved. 14.c.1 Fiscal Year 2027 Budget Adjustments: the Board approved the budget adjustments as set out in the December 1, 2026, Administrative Items Report, and increased the General Fund by $98,048. 14.c.2 Secondary Road Additions: the Board adopted the Resolution, Lenah Mill 6A & 6B, provided as Attachment 1, Lenah Mill Section 8, provided as Attachment 2, Lenah Mill Section 9A, provided as Attachment 3, and Lenah Mill Section 9B, provided as Attachment 4 to the December 1, 2026, Board of Supervisors Business Meeting Administrative Items Report. Consent item.",
+        tally: "6-0-3 (Supervisors Kershner, Letourneau and Saines absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "14.d",
+        action:
+          "Motion failed: Supervisor Umstattd moved that the Board of Supervisors direct staff to procure the necessary consultant services to further evaluate the feasibility of a fountain installation on the Loudoun County Courts Complex grounds and work with the Rotary Club of Leesburg to identify a suitable civic use fountain and revised location and design, and return to a future Board of Supervisors meeting with additional information.",
+        tally: "FAILED 1-7-1 (Supervisors Briskman, Glass, Letourneau, Randall, Saines, TeKrony, and Turner opposed; Supervisor Kershner absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "14.d",
+        action:
+          "Request from the Rotary Club of Leesburg to install the proposed D’Este fountain on the Loudoun County Courts Complex grounds declined, in accordance with the consultant recommendation in Attachment 5 of the December 1, 2026, Board of Supervisors Business Meeting Action Item.",
+        tally: "7-1-1 (Supervisor Umstattd opposed; Supervisor Kershner absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "14.e",
+        action:
+          "The Board, by consensus, scheduled a Committee of the Whole Work Session for December 16, 2026, at 5:00 p.m. to provide staff with input and guidance on amendments to the Loudoun County 2019 General Plan and Loudoun County Zoning Ordinance, and, by consensus, cancelled the December 16, 2026, Transportation and Land Use Committee meeting. Vice Chair Turner moved that the Board amend the Resolution of Intent to Amend, provided as Attachment 1 to the December 1, 2026, Board of Supervisors Business Meeting Action Item, incorporating the edits set out in the Action Report; Vice Chair Turner accepted Supervisor TeKrony's Friendly Amendment to remove “and enlarge” after diversify, from the fifth Whereas paragraph. The motion, as amended, is recorded in the Action Report as having passed 7-2: Supervisors Briskman and Kershner absent. The Action Report does not name any opposed members.",
+        tally: "7-2 (Supervisors Briskman and Kershner absent; Action Report does not name opposed members)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "14.f",
+        action:
+          "Item removed from the December 1, 2026, Board of Supervisors Business Meeting agenda. County Attorney Leo Rogers stated this item was removed and will be on the December 15, 2026, Board of Supervisors Business Meeting agenda based on an appeal submitted by the applicant.",
+        tally: "No vote (removed from the agenda)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "15",
+        action:
+          "Part 1: Board recessed the public meeting and entered into closed session pursuant to Section(s) 2.2-3711 (A)(7) of the Code of Virginia to consult with legal counsel and staff members (or consultants) pertaining to actual litigation over land use matters.",
+        tally: "8-0-1 (Supervisor Kershner absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "15",
+        action:
+          "Part 1 certification: Closed session adjourned, public meeting reconvened, minutes to reflect that no formal action was taken in the closed session, and the Resolution Certifying the Closed Session adopted and reflected in the minutes of this public meeting.",
+        tally: "8-0-1 via roll call vote (Supervisor Kershner absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "15",
+        action:
+          "Part 2: Board recessed the public meeting and entered into closed session pursuant to Section(s) 2.2-3711 (A)(3) of the Code of Virginia to consider the acquisition of a parcel(s) of property for public use in the Catoctin Election District; further, in the Sterling Election District; and further, in the Broad Run and Sterling Election Districts.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "15",
+        action:
+          "Part 2 certification: Closed session adjourned, public meeting reconvened, minutes to reflect that no formal action was taken in the closed session, and the Resolution Certifying the Closed Session adopted and reflected in the minutes of this public meeting.",
+        tally: "7-0-2 via roll call vote (Action Report does not name the two absences on this vote)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "15a",
+        action:
+          "Staff directed to prepare a resolution to initiate condemnation and “quick take” proceedings, as required pursuant to Virginia Code Section 15.2-1903 (B), for the purpose of approving the proposed public use and acquisition of property located in the Catoctin Election District for construction of Route 15 Widening – Phases I, IA, and II, Battlefield Parkway to Montresor Road, and to advertise the resolution for the January 13, 2027, Board of Supervisors Public Hearing.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+      {
+        item: "15c",
+        action:
+          "Staff directed to prepare a resolution to initiate condemnation and “quick take” proceedings, as required pursuant to Virginia Code Section 15.2-1903 (B), for the purpose of approving the proposed public use and acquisition of property located in the Broad Run and Sterling Election Districts for construction of intersection improvements at Waxpool Road and Loudoun County Parkway, and to advertise the resolution for the January 13, 2027, Board of Supervisors Public Hearing.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 1, 2026 Action Report", href: ACTION_DEC1 },
+      },
+    ],
     context: [],
     agenda: [
       {
