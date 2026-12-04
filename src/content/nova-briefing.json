@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,153 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-04",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Thursday, Dec 3) local stories from Loudoun Times-Mirror, Prince William Times, FFXnow and ARLnow, each verified live (HTTP 200, headline matched, Dec 3 ET publish date). 15 items, no verification failures. Gaps: Loudoun Now feed blocked (HTTP 429) and InsideNoVa blocked (HTTP 403), so not checked; Potomac Local News had no stories clearly about the four localities. Excluded: statewide/national items, other localities, daily roundups, press releases, op-eds, lifestyle and event items.",
+      "items": [
+        {
+          "id": "chandler-chapman-spar-over-notification-process-after-nightt-loudountimes-2026-12-03",
+          "county": "Loudoun",
+          "headline": "Chandler, Chapman spar over notification process after nighttime assault at Horizon Elementary",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/education/chandler-chapman-spar-over-notification-process-after-nighttime-assault-at-horizon-elementary/article_dd4e46f9-c376-4efe-b645-98ce243d7590.html",
+          "published": "2026-12-03",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "attempted-murder-suspect-remains-institutionalized-loudountimes-2026-12-03",
+          "county": "Loudoun",
+          "headline": "Attempted-murder suspect remains institutionalized",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/public_safety/crime_and_courts/attempted-murder-suspect-remains-institutionalized/article_b4242bea-98b8-4a99-b8a0-7aeb96e4d57c.html",
+          "published": "2026-12-03",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "with-nett-s-resignation-deadline-approaches-for-another-purc-loudountimes-2026-12-03",
+          "county": "Loudoun",
+          "headline": "With Nett's resignation, deadline approaches for another Purcellville special election",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/community/with-netts-resignation-deadline-approaches-for-another-purcellville-special-election/article_b49b9d65-a183-4cb8-a35b-d05134f28360.html",
+          "published": "2026-12-03",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "supervisors-issue-budget-guidance-tekrony-pushes-for-higher-loudountimes-2026-12-03",
+          "county": "Loudoun",
+          "headline": "Supervisors issue budget guidance, TeKrony pushes for higher data center tax rate",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/politics_and_government/budget_and_tax/supervisors-issue-budget-guidance-tekrony-pushes-for-higher-data-center-tax-rate/article_3574ce8a-2af6-4bdc-aa19-a68bdb40cf2e.html",
+          "published": "2026-12-03",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "supervisors-begin-reviewing-land-use-updates-for-data-center-loudountimes-2026-12-03",
+          "county": "Loudoun",
+          "headline": "Supervisors begin reviewing land use updates for data centers, substations, and onsite power",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/business_and_economy/supervisors-begin-reviewing-land-use-updates-for-data-centers-substations-and-onsite-power/article_2bc284b4-0662-44f9-8751-954fde7dd6af.html",
+          "published": "2026-12-03",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "breaking-edsall-road-substation-denied-by-fairfax-county-pla-ffxnow-2026-12-03",
+          "county": "Fairfax",
+          "headline": "BREAKING: Edsall Road substation denied by Fairfax County Planning Commission",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/03/breaking-edsall-road-substation-denied-by-fairfax-county-planning-commission/",
+          "published": "2026-12-03",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "community-members-mostly-urge-rejection-of-proposed-edsall-r-ffxnow-2026-12-03",
+          "county": "Fairfax",
+          "headline": "Community members mostly urge rejection of proposed Edsall Road substation",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/03/community-members-mostly-urge-rejection-of-proposed-edsall-road-substation/",
+          "published": "2026-12-03",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "more-aggressive-response-sought-as-invasive-plants-imperil-f-ffxnow-2026-12-03",
+          "county": "Fairfax",
+          "headline": "More aggressive response sought as invasive plants imperil Fairfax County’s trees",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/03/more-aggressive-response-sought-as-invasive-plants-imperil-fairfax-countys-trees/",
+          "published": "2026-12-03",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "police-alleged-thieves-hit-10-home-depots-in-fairfax-county-ffxnow-2026-12-03",
+          "county": "Fairfax",
+          "headline": "Police: Alleged thieves hit 10 Home Depots in Fairfax County area on one day",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/03/police-men-charged-with-stealing-from-reston-home-depot-hit-10-stores-in-one-day/",
+          "published": "2026-12-03",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-leaders-hope-for-course-correction-on-federal-housin-ffxnow-2026-12-03",
+          "county": "Fairfax",
+          "headline": "Fairfax leaders hope for ’course correction’ on federal housing policy from new Congress",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/03/fairfax-leaders-hope-for-course-correction-on-federal-housing-policy-from-new-congress/",
+          "published": "2026-12-03",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "developers-break-ground-on-new-midline-at-reston-station-apa-ffxnow-2026-12-03",
+          "county": "Fairfax",
+          "headline": "Developers break ground on new Midline at Reston Station apartment building",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/03/developers-break-ground-on-new-midline-at-reston-station-apartment-building/",
+          "published": "2026-12-03",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fcpd-herndon-man-accused-of-stabbing-assault-in-dispute-over-ffxnow-2026-12-03",
+          "county": "Fairfax",
+          "headline": "FCPD: Herndon man accused of stabbing, assault in dispute over unpaid bill",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/03/fcpd-herndon-man-accused-of-stabbing-assault-in-dispute-over-unpaid-bill/",
+          "published": "2026-12-03",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "employment-drops-but-wages-increase-year-over-year-in-arling-arlnow-2026-12-03",
+          "county": "Arlington",
+          "headline": "Employment drops but wages increase year-over-year in Arlington",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/03/employment-drops-but-wages-increase-year-over-year-in-arlington/",
+          "published": "2026-12-03",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "trial-begins-for-man-accused-of-murder-in-wrong-way-crash-ki-princewillia-2026-12-03",
+          "county": "Prince William",
+          "headline": "Trial begins for man accused of murder in wrong-way crash, killing his girlfriend, 5-year-old girl",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/localnews/trial-begins-for-man-accused-of-murder-in-wrong-way-crash-killing-his-girlfriend-5/article_2eda818e-e87f-4470-8aad-785f2c5a59b0.html",
+          "published": "2026-12-03",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-data-centers-prompt-visits-from-foreign-offic-princewillia-2026-12-03",
+          "county": "Prince William",
+          "headline": "Prince William data centers prompt visits from foreign officials",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/localnews/prince-william-data-centers-prompt-visits-from-foreign-officials/article_0e3b7560-55e7-4402-acb5-3b77132f1890.html",
+          "published": "2026-12-03",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": [
+        "Loudoun Now (HTTP 429)",
+        "InsideNoVa (HTTP 403)"
+      ]
+    },
     {
       "date": "2026-12-03",
       "status": "ok",
