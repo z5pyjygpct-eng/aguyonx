@@ -67,6 +67,20 @@ const BOARDDOCS_PUBLIC =
 /** School Board meetings + committees/closed/appeals — CY2025 + 2026 YTD (lean lazy-load). */
 export const LCPS_MEETINGS: LcpsMeeting[] = [
   {
+    id: "2026-12-03-1249488863",
+    vimeoId: "1249488863",
+    title: "Specialized Program & Centers Committee Meeting",
+    dateLabel: "Dec 3, 2026",
+    duration: "57m",
+    playerUrl: "https://player.vimeo.com/video/1249488863?rel=0",
+    boardDocsUrl: BOARDDOCS_PUBLIC,
+    lcpsTvUrl: LCPS_TV,
+    windowsUrl: "/files/find-the-moment/loudoun-lcps/1249488863.json",
+    windowCount: 0,
+    kind: "committee",
+    committeeName: "Specialized Program & Centers Committee Meeting",
+  },
+  {
     id: "2026-12-02-1251905694",
     vimeoId: "1251905694",
     title: "Special Education Alliance Committee (SEAC) Meeting",
