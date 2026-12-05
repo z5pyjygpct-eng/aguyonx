@@ -56,6 +56,16 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 export const NEWS: NewsItem[] = [
   {
+    id: "prosecutor-wants-4-6m-more-the-same-day-suspect-whose-charge-potomaclocal-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "Prosecutor wants $4.6M more — the same day suspect whose charges she dropped is busted in shooting, I-66 chase",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/04/prosecutor-wants-4-6m-more-the-same-day-suspect-whose-charges-she-dropped-is-busted-in-shooting-i-66-chase/",
+    people: [{ name: "Amy Ashworth", office: "Prince William Commonwealth's Attorney" }],
+    scope: "local",
+  },
+  {
     id: "third-bomb-threat-reported-at-potomac-falls-high-school-loudounnow-2026-12-04",
     date: "2026-12-04",
     filed: "2026-12-05",
