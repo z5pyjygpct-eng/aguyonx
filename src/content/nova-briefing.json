@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,204 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-05",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Friday, Dec 4) local stories from Loudoun Now, InsideNoVa, FFXnow, ARLnow and Potomac Local News, each verified (HTTP 200 and headline matched on a live page, Dec 4 ET publish date; Loudoun Now and InsideNoVa rate-limited a final re-check on 5 links that had already verified live). 21 items. Gaps: Loudoun Times-Mirror had no Dec 4 stories on its news page; Prince William Times had no Dec 4 local stories not already statewide. Excluded: statewide/national items (e.g., reproductive-rights amendment ruling), unclear-locality items, daily roundups, events, lifestyle and op-eds.",
+      "items": [
+        {
+          "id": "third-bomb-threat-reported-at-potomac-falls-high-school-loudounnow-2026-12-04",
+          "county": "Loudoun",
+          "headline": "Third Bomb Threat Reported at Potomac Falls High School",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/third-bomb-threat-reported-at-potomac-falls-high-school/article_2ebb5cc5-983c-4c9a-8229-7014ca1b2f2f.html",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "suspect-in-cascades-homicide-confessed-to-killing-court-docs-loudounnow-2026-12-04",
+          "county": "Loudoun",
+          "headline": "Suspect in Cascades Homicide Confessed to Killing, Court Docs Say",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/suspect-in-cascades-homicide-confessed-to-killing-court-docs-say/article_e2ae0941-fb7b-4f77-9005-c3d9c0c38295.html",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "new-details-on-park-view-high-school-assault-included-in-cou-loudounnow-2026-12-04",
+          "county": "Loudoun",
+          "headline": "New Details on Park View High School Assault Included in Court Filings",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/public_safety/new-details-on-park-view-high-school-assault-included-in-court-filings/article_b6f7159b-f0f9-48d2-8c5c-e4ee8d3a9e7d.html",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "sentencing-delayed-fraud-charges-dropped-for-sterling-man-co-loudounnow-2026-12-04",
+          "county": "Loudoun",
+          "headline": "Sentencing Delayed, Fraud Charges Dropped for Sterling Man Convicted of Murder, Arson",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/public_safety/sentencing-delayed-fraud-charges-dropped-for-sterling-man-convicted-of-murder-arson/article_a1b87aec-7faf-4d69-ad7c-14dd0d5ebdde.html",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "sports-gambling-poses-risks-for-teen-bettors-fairfax-county-ffxnow-2026-12-04",
+          "county": "Fairfax",
+          "headline": "Sports gambling poses risks for teen bettors, Fairfax County therapists say",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/04/sports-gambling-poses-risks-for-teen-bettors-fairfax-county-therapists-say/",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "new-clarity-s-vienna-restaurant-to-close-after-11-years-in-j-ffxnow-2026-12-04",
+          "county": "Fairfax",
+          "headline": "NEW: Clarity’s Vienna restaurant to close after 11 years in January",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/04/new-claritys-vienna-restaurant-to-close-after-11-years-in-january/",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-county-board-awaits-potential-state-legislation-on-e-ffxnow-2026-12-04",
+          "county": "Fairfax",
+          "headline": "Fairfax County board awaits potential state legislation on e-bikes",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/04/fairfax-county-board-awaits-potential-state-legislation-on-e-bikes/",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "vivian-watts-challenger-seeks-to-give-annandale-area-fresh-v-ffxnow-2026-12-04",
+          "county": "Fairfax",
+          "headline": "Vivian Watts challenger seeks to give Annandale area fresh voice in House of Delegates",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/04/vivian-watts-challenger-seeks-to-give-annandale-area-fresh-voice-in-house-of-delegates/",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fair-winds-brewing-company-temporarily-reopens-after-closure-ffxnow-2026-12-04",
+          "county": "Fairfax",
+          "headline": "Fair Winds Brewing Company temporarily reopens after closure",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/04/fair-winds-brewing-company-temporarily-reopens-after-closure/",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "arlington-county-board-member-revenue-commissioner-launch-re-arlnow-2026-12-04",
+          "county": "Arlington",
+          "headline": "Arlington County Board member, revenue commissioner launch reelection bids",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/04/arlington-county-board-member-revenue-commissioner-launch-reelection-bids/",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "shirlington-construction-wraps-up-adding-wider-sidewalks-and-arlnow-2026-12-04",
+          "county": "Arlington",
+          "headline": "Shirlington construction wraps up, adding wider sidewalks and more outdoor dining space",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/04/shirlington-construction-wraps-up-adding-wider-sidewalks-and-more-outdoor-dining-space/",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "russia-demands-release-of-tv-journalist-arrested-by-ice-in-a-arlnow-2026-12-04",
+          "county": "Arlington",
+          "headline": "Russia demands release of TV journalist arrested by ICE in Arlington",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/04/russia-demands-release-of-tv-journalist-arrested-by-ice-in-arlington/",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "new-apartment-building-making-progress-at-joyce-motors-site-arlnow-2026-12-04",
+          "county": "Arlington",
+          "headline": "New apartment building making progress at Joyce Motors site",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/04/new-apartment-building-making-progress-at-joyce-motors-site/",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "arlington-apartments-remain-no-5-priciest-in-the-nation-arlnow-2026-12-04",
+          "county": "Arlington",
+          "headline": "Arlington apartments remain No. 5 priciest in the nation",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/04/arlington-apartments-remain-no-5-priciest-in-the-nation/",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "police-blotter-3-men-arrested-in-june-armed-robbery-at-7-ele-potomaclocal-2026-12-04",
+          "county": "Prince William",
+          "headline": "Police Blotter: 3 Men Arrested in June Armed Robbery at 7-Eleven Near Manassas",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/12/04/police-blotter-3-men-arrested-in-june-armed-robbery-at-7-eleven-near-manassas/",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-supervisors-to-hear-winter-preparedness-and-p-potomaclocal-2026-12-04",
+          "county": "Prince William",
+          "headline": "Prince William supervisors to hear winter preparedness and public safety technology Dec. 8",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/12/04/prince-william-supervisors-to-hear-winter-preparedness-and-public-safety-technology-dec-8/",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fisher-to-retire-from-circuit-court-judgeship-loudounnow-2026-12-04",
+          "county": "Loudoun",
+          "headline": "Fisher to Retire from Circuit Court Judgeship",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/fisher-to-retire-from-circuit-court-judgeship/article_aabaf351-7687-4995-9972-464bed2eeeac.html",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "lcps-registrars-ask-board-to-raise-position-s-classification-loudounnow-2026-12-04",
+          "county": "Loudoun",
+          "headline": "LCPS Registrars Ask Board to Raise Position’s Classification",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/education/lcps-registrars-ask-board-to-raise-position-s-classification/article_2336b1ac-1da1-4dbd-a805-70d48c63caee.html",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-judge-considers-dismissing-manslaughter-case-insidenova-2026-12-04",
+          "county": "Prince William",
+          "headline": "Prince William judge considers dismissing manslaughter case involving crash that killed mother, 5-year-old daughter",
+          "outlet": "InsideNoVa",
+          "url": "https://www.insidenova.com/news/prince-william-judge-considers-dismissing-manslaughter-case-involving-crash-that-killed-mother-5-year-old-daughter-0d01d9af",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "supervisor-boddye-launches-reelection-campaign-for-occoquan-insidenova-2026-12-04",
+          "county": "Prince William",
+          "headline": "Supervisor Boddye launches reelection campaign for Occoquan District in Prince William County",
+          "outlet": "InsideNoVa",
+          "url": "https://www.insidenova.com/news/supervisor-kenny-boddye-launches-reelection-campaign-for-occoquan-district-seat-in-prince-william-county-b04ecd61",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-supervisors-approve-24-home-housing-developme-insidenova-2026-12-04",
+          "county": "Prince William",
+          "headline": "Prince William supervisors approve 24-home housing development along historic Civil War byway",
+          "outlet": "InsideNoVa",
+          "url": "https://www.insidenova.com/news/prince-william-supervisors-approve-gainesville-district-housing-development-along-historic-civil-war-sector-ef5fbc87",
+          "published": "2026-12-04",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": []
+    },
     {
       "date": "2026-12-04",
       "status": "ok",
