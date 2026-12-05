@@ -6367,6 +6367,19 @@
         "full_text_doc1": "SB874",
         "full_text_date1": "12/2/2026"
       }
+    },
+    "HB1537": {
+      "summary": "This bill would make it a Class 1 misdemeanor for any person who knowingly manufactures, sells, gives, distributes, or possesses with the intent to manufacture, sell, give, or distribute kratom, when intended for human consumption. It would define kratom as any part of the leaf of the plant Mitragyna speciosa or any extract thereof. It would also amend the existing provisions related to kratom in the Virginia Consumer Protection Act to prohibit selling or offering for sale any kratom product intended for human consumption. Under current law, the Act prohibits selling or offering for sale certain enumerated kratom products.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-05",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Manufacturing, selling, giving, distributing, or possessing with intent to manufacture, sell, give, or distribute kratom; Virginia Consumer Protection Act; penalties. Provides that any person who knowingly manufactures, sells, gives, distributes, or possesses with the intent to manufacture, sell, give, or distribute kratom, when intended for human consumption, is guilty of a Class 1 misdemeanor. The bill defines kratom as any part of the leaf of the plant Mitragyna speciosa or any extract thereof. The bill also amends the existing provisions related to kratom in the Virginia Consumer Protection Act to prohibit selling or offering for sale any kratom product intended for human consumption. Under current law, the Act prohibits selling or offering for sale certain enumerated kratom products.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1537/text/HB1537",
+        "full_text_doc1": "HB1537",
+        "full_text_date1": "12/4/2026"
+      }
     }
   }
 }
