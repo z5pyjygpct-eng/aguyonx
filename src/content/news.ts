@@ -56,6 +56,36 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 export const NEWS: NewsItem[] = [
   {
+    id: "virginia-tragedy-divorce-laws-the-push-for-change-after-dr-c-nbcwashington-2026-12-05",
+    date: "2026-12-05",
+    filed: "2026-12-06",
+    headline: "Virginia tragedy & divorce laws: The push for change after Dr. Cerina Fairfax's murder",
+    outlet: "NBC Washington",
+    url: "https://www.nbcwashington.com/investigations/virginia-tragedy-divorce-laws-the-push-for-change-after-dr-cerina-fairfaxs-murder/4192095/",
+    people: [{ name: "Karen Keys-Gamarra", office: "State Delegate" }],
+    scope: "statewide",
+  },
+  {
+    id: "december-2026-county-board-meeting-agenda-arlington-2026-12-05",
+    date: "2026-12-05",
+    filed: "2026-12-06",
+    headline: "December 2026 County Board Meeting Agenda Highlights",
+    outlet: "Arlington County",
+    url: "https://www.arlingtonva.us/About-Arlington/Newsroom/December-2026-County-Board-Meeting-Agenda-Highlights",
+    people: [],
+    scope: "local",
+  },
+  {
+    id: "gov-spanberger-sec-mullin-publicly-clash-over-virginias-immig-dcnewsnow-2026-12-05",
+    date: "2026-12-05",
+    filed: "2026-12-06",
+    headline: "Gov. Spanberger, Sec. Mullin publicly clash over Virginia’s immigration enforcement",
+    outlet: "DC News Now",
+    url: "https://www.dcnewsnow.com/news/politics/gov-spanberger-sec-mullin-publicly-clash-over-virginias-immigration-enforcement/",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+  {
     id: "sheriff-s-office-defends-handling-of-communication-with-lcps-loudounnow-2026-12-05",
     date: "2026-12-05",
     filed: "2026-12-06",
