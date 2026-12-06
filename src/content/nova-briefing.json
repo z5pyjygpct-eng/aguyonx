@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,68 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-06",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Saturday, Dec 5) local stories from Loudoun Now and InsideNoVa, each verified (HTTP 200, headline matched on a live page, Dec 5 ET publish date). 5 items. Gaps: FFXnow, ARLnow and Potomac Local News had no Dec 5 stories in their feeds or front pages; Loudoun Times-Mirror feed's newest story was Dec 4 and its news page was not reachable for a final check; Prince William Times had no Dec 5 local stories (only wire/lifestyle items and press releases); WTOP feed showed no Dec 5 items. Excluded: photo galleries, press releases, wire/national items, a Loudoun Now crash story published Dec 4 ET, and stories dated outside Dec 5. No Dec 5 stories dated in the News shelf.",
+      "items": [
+        {
+          "id": "sheriff-s-office-defends-handling-of-communication-with-lcps-loudounnow-2026-12-05",
+          "county": "Loudoun",
+          "headline": "Sheriff’s Office Defends Handling of Communication with LCPS After Shooting on School Grounds",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/sheriff-s-office-defends-handling-of-communication-with-lcps-after-shooting-on-school-grounds/article_aa17898a-3e26-49e6-8ccc-428c874508f8.html",
+          "published": "2026-12-05",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "douglass-elementary-businesses-evacuated-due-to-gas-leak-loudounnow-2026-12-05",
+          "county": "Loudoun",
+          "headline": "Douglass Elementary, Businesses Evacuated Due to Gas Leak",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/public_safety/douglass-elementary-businesses-evacuated-due-to-gas-leak/article_49847116-37a7-4410-8765-f2191f274c8b.html",
+          "published": "2026-12-05",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "purcellville-council-could-add-second-special-election-in-ma-loudounnow-2026-12-05",
+          "county": "Loudoun",
+          "headline": "Purcellville Council Could Add Second Special Election in March",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/purcellville-council-could-add-second-special-election-in-march/article_d796217b-52a1-4ecd-8112-4833690fbedb.html",
+          "published": "2026-12-05",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-taps-bartnik-to-lead-parks-and-recreation-dep-insidenova-2026-12-05",
+          "county": "Prince William",
+          "headline": "Prince William taps Bartnik to lead parks and recreation department",
+          "outlet": "InsideNoVa",
+          "url": "https://www.insidenova.com/news/prince-william-taps-bartnik-to-lead-parks-and-recreation-department-042e87c4",
+          "published": "2026-12-05",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "new-owner-lined-up-for-manassas-east-to-west-embroidery-as-e-insidenova-2026-12-05",
+          "county": "Prince William",
+          "headline": "New owner lined up for Manassas' East to West Embroidery as Evans heads into retirement",
+          "outlet": "InsideNoVa",
+          "url": "https://www.insidenova.com/news/new-owner-lined-up-for-manassas-east-to-west-embroidery-as-evans-heads-into-retirement-9eec5dc1",
+          "published": "2026-12-05",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": [
+        "FFXnow: no Dec 5 stories found",
+        "ARLnow: no Dec 5 stories found",
+        "Potomac Local News: no Dec 5 stories found",
+        "Loudoun Times-Mirror: no Dec 5 stories found (news page unreachable for final check)",
+        "Prince William Times: no Dec 5 local stories",
+        "Fairfax County: no verified Dec 5 stories",
+        "Arlington: no verified Dec 5 stories"
+      ]
+    },
     {
       "date": "2026-12-05",
       "status": "ok",
