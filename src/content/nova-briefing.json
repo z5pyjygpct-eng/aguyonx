@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,65 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-07",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Sunday, Dec 6) local stories from Loudoun Now, Prince William Times and Potomac Local News, each verified (HTTP 200, headline matched on live page, Dec 6 ET publish date). 5 items. Gaps: FFXnow and ARLnow feeds showed no stories after Dec 4 (no Dec 6 items found); InsideNoVa feed blocked (HTTP 403); Loudoun Times-Mirror feed had only a sports item for Dec 6; WTOP not checked. Excluded: press releases, wire/national/sports items. No Dec 6 stories dated in the News shelf.",
+      "items": [
+        {
+          "id": "crews-extinguish-sterling-park-house-fire-loudounnow-2026-12-06",
+          "county": "Loudoun",
+          "headline": "Crews Extinguish Sterling Park House Fire",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/public_safety/crews-extinguish-sterling-park-house-fire/article_435c9a74-32b7-49c1-b4a3-1d4aa13c706a.html",
+          "published": "2026-12-06",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "leesburg-celebrates-holidays-with-tree-lighting-ceremony-loudounnow-2026-12-06",
+          "county": "Loudoun",
+          "headline": "Leesburg Celebrates Holidays with Tree Lighting Ceremony",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/leesburg-celebrates-holidays-with-tree-lighting-ceremony/article_a32a0b82-d4e1-4390-aed0-c8853792f365.html",
+          "published": "2026-12-06",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "judge-weighs-tossing-murder-case-over-missing-police-video-pwt-2026-12-06",
+          "county": "Prince William",
+          "headline": "Judge weighs tossing murder case over missing police video",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/localnews/judge-weighs-tossing-murder-case-over-missing-police-video/article_6bc1600b-2f97-4f53-b629-4df5bfd2ae8c.html",
+          "published": "2026-12-06",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "school-board-picks-option-b-for-2027-28-calendar-in-5-1-vote-potomaclocal-2026-12-06",
+          "county": "Prince William",
+          "headline": "School Board picks Option B for 2027-28 calendar in 5-1 vote",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/12/06/school-board-picks-option-b-for-2027-28-calendar-in-5-1-vote/",
+          "published": "2026-12-06",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "greater-manassas-christmas-parade-marks-80-years-downtown-potomaclocal-2026-12-06",
+          "county": "Prince William",
+          "headline": "Greater Manassas Christmas Parade marks 80 years downtown",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/12/06/greater-manassas-christmas-parade-marks-80-years-downtown/",
+          "published": "2026-12-06",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": [
+        "FFXnow",
+        "ARLnow",
+        "InsideNoVa (403)",
+        "Loudoun Times-Mirror"
+      ]
+    },
     {
       "date": "2026-12-06",
       "status": "ok",
