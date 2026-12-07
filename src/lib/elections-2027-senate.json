@@ -1,7 +1,7 @@
 {
  "office": "senate",
  "election": "2027-11-02",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-07",
  "source_url": "https://www.elections.virginia.gov/casting-a-ballot/candidate-list/",
  "filings_checked": [
   {
@@ -705,6 +705,30 @@
       "raised $85,879 on 2026 reports",
       "current officeholder"
      ]
+    },
+    {
+     "name": "Bryan P Hamlet",
+     "incumbent": false,
+     "party": "R",
+     "party_label": "Republican",
+     "endorsement": null,
+     "party_source_url": "https://cfreports.elections.virginia.gov/Committee/Index/0c102857-1b3c-4c8c-b7f5-60dc0cc0f8c4",
+     "filing_kind": "registration",
+     "label": "Registered campaign committee, not yet on the ballot",
+     "committee_name": "Friends of Bryan Hamlet",
+     "committee_code": "CC-24-00544",
+     "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/0c102857-1b3c-4c8c-b7f5-60dc0cc0f8c4",
+     "filing_source_url": "https://cfreports.elections.virginia.gov/Committee/Index/0c102857-1b3c-4c8c-b7f5-60dc0cc0f8c4",
+     "statement_url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/0c102857-1b3c-4c8c-b7f5-60dc0cc0f8c4/pdf/cfreports",
+     "residence": "Cumberland County",
+     "office_sought_record": "Member, Senate Of Virginia",
+     "latest_report_filed": "7/14/2026",
+     "district_record": "State Senate - 10th District",
+     "filed_date": null,
+     "filed_date_source_url": null,
+     "activity": [
+      "Statement of Organization amended in 2026 naming 2027"
+     ]
     }
    ],
    "current_members": [
@@ -725,7 +749,7 @@
      "coverage": "part",
      "precincts": 1,
      "locality_precincts": 90,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     }
    ],
    "announced": [
@@ -825,7 +849,7 @@
      "coverage": "all",
      "precincts": 30,
      "locality_precincts": 30,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     }
    ]
   },
@@ -1015,7 +1039,7 @@
      "coverage": "part",
      "precincts": 47,
      "locality_precincts": 78,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     }
    ]
   },
@@ -1066,7 +1090,7 @@
      "coverage": "part",
      "precincts": 21,
      "locality_precincts": 90,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     }
    ]
   },
@@ -1117,7 +1141,7 @@
      "coverage": "part",
      "precincts": 13,
      "locality_precincts": 90,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     }
    ]
   },
@@ -1168,7 +1192,7 @@
      "coverage": "part",
      "precincts": 31,
      "locality_precincts": 78,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     }
    ],
    "announced": [
@@ -1232,7 +1256,7 @@
      "coverage": "part",
      "precincts": 56,
      "locality_precincts": 90,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     }
    ],
    "announced": [
@@ -1305,7 +1329,7 @@
      "statement_url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/5f4bb6e0-87a2-4072-bc93-8afb98947578/pdf/cfreports",
      "residence": "Suffolk City",
      "office_sought_record": "State Senate",
-     "latest_report_filed": "11/19/2026",
+     "latest_report_filed": "12/2/2026",
      "district_record": "17",
      "filed_date": null,
      "filed_date_source_url": null,
@@ -2068,7 +2092,7 @@
      "coverage": "part",
      "precincts": 43,
      "locality_precincts": 103,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     }
    ]
   },
@@ -2131,7 +2155,7 @@
      "coverage": "part",
      "precincts": 30,
      "locality_precincts": 103,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     },
     {
      "locality_id": "manassas",
@@ -2139,7 +2163,7 @@
      "coverage": "all",
      "precincts": 6,
      "locality_precincts": 6,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     }
    ]
   },
@@ -2158,7 +2182,7 @@
      "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/a83e0c52-fe37-4367-9ae8-c28322dfc112",
      "committee_name": "Friends of Russet Perry",
      "election_cycle": "11/2023",
-     "latest_report_filed": "2026-10-28",
+     "latest_report_filed": "2026-12-03",
      "do_not_use": false
     }
    },
@@ -2176,7 +2200,7 @@
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/a83e0c52-fe37-4367-9ae8-c28322dfc112",
       "committee_name": "Friends of Russet Perry",
       "election_cycle": "11/2023",
-      "latest_report_filed": "2026-10-28",
+      "latest_report_filed": "2026-12-03",
       "do_not_use": false
      }
     }
@@ -2190,7 +2214,7 @@
      "coverage": "part",
      "precincts": 55,
      "locality_precincts": 107,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     }
    ]
   },
@@ -2241,7 +2265,7 @@
      "coverage": "part",
      "precincts": 53,
      "locality_precincts": 107,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     }
    ]
   },
@@ -2292,7 +2316,7 @@
      "coverage": "part",
      "precincts": 20,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     },
     {
      "locality_id": "prince-william",
@@ -2300,7 +2324,7 @@
      "coverage": "part",
      "precincts": 31,
      "locality_precincts": 103,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     }
    ]
   },
@@ -2363,7 +2387,7 @@
      "coverage": "part",
      "precincts": 47,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     }
    ]
   },
@@ -2450,7 +2474,7 @@
      "coverage": "part",
      "precincts": 54,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     }
    ],
    "announced": [
@@ -2525,7 +2549,7 @@
      "coverage": "part",
      "precincts": 49,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     }
    ]
   },
@@ -2576,7 +2600,7 @@
      "coverage": "part",
      "precincts": 40,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     },
     {
      "locality_id": "fairfax-city",
@@ -2584,7 +2608,7 @@
      "coverage": "all",
      "precincts": 6,
      "locality_precincts": 6,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     }
    ]
   },
@@ -2598,14 +2622,7 @@
     "party": "D",
     "slug": "jennifer-b-boysko",
     "source_url": "https://apps.senate.virginia.gov/Senator/index.php",
-    "party_source_url": "https://apps.senate.virginia.gov/Senator/index.php",
-    "finance_committee": {
-     "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/04e7e9eb-a6e2-e811-94a7-984be103f032",
-     "committee_name": "Friends of Jennifer Boysko",
-     "election_cycle": "11/2023",
-     "latest_report_filed": "2026-11-21",
-     "do_not_use": false
-    }
+    "party_source_url": "https://apps.senate.virginia.gov/Senator/index.php"
    },
    "source_url": "https://www.elections.virginia.gov/media/boardpapers/calendar/Five_year_election_day_calendar-2026_2030.pdf",
    "filing_source_url": "https://www.elections.virginia.gov/casting-a-ballot/candidate-list/",
@@ -2616,14 +2633,7 @@
      "party": "D",
      "slug": "jennifer-b-boysko",
      "source_url": "https://apps.senate.virginia.gov/Senator/index.php",
-     "party_source_url": "https://apps.senate.virginia.gov/Senator/index.php",
-     "finance_committee": {
-      "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/04e7e9eb-a6e2-e811-94a7-984be103f032",
-      "committee_name": "Friends of Jennifer Boysko",
-      "election_cycle": "11/2023",
-      "latest_report_filed": "2026-11-21",
-      "do_not_use": false
-     }
+     "party_source_url": "https://apps.senate.virginia.gov/Senator/index.php"
     }
    ],
    "members_source_url": "https://apps.senate.virginia.gov/Senator/index.php",
@@ -2635,7 +2645,7 @@
      "coverage": "part",
      "precincts": 48,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     }
    ]
   },
@@ -2711,7 +2721,7 @@
      "coverage": "part",
      "precincts": 7,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv"
     }
    ]
   },
@@ -2758,7 +2768,7 @@
    "localities": []
   }
  ],
- "coverage_source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_Senate_2026_11_01_054109.csv",
+ "coverage_source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_Senate_2026_12_01_053204.csv",
  "coverage_source_label": "Virginia Department of Elections, registered voters by House and Senate district and precinct (current districts drawn by the Supreme Court of Virginia, Dec. 2021, first used 2023)",
  "coverage_page_url": "https://www.elections.virginia.gov/resultsreports/registration-statistics/2026-registration-statistics/",
  "districts_source_url": "https://www.vacourts.gov/static/courts/scv/districting/redistricting_final.pdf",

@@ -1,7 +1,7 @@
 {
  "office": "house",
  "election": "2027-11-02",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-07",
  "source_url": "https://www.elections.virginia.gov/casting-a-ballot/candidate-list/",
  "filings_checked": [
   {
@@ -263,7 +263,7 @@
      "coverage": "part",
      "precincts": 7,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -407,7 +407,7 @@
      "coverage": "part",
      "precincts": 25,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -494,7 +494,7 @@
      "coverage": "part",
      "precincts": 19,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -513,7 +513,7 @@
      "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/14e3beca-e495-4d1c-9a04-276b8837b333",
      "committee_name": "Friends of Irene Shin",
      "election_cycle": "11/2025",
-     "latest_report_filed": "2026-11-28",
+     "latest_report_filed": "2026-12-05",
      "do_not_use": false
     }
    },
@@ -531,7 +531,7 @@
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/14e3beca-e495-4d1c-9a04-276b8837b333",
       "committee_name": "Friends of Irene Shin",
       "election_cycle": "11/2025",
-      "latest_report_filed": "2026-11-28",
+      "latest_report_filed": "2026-12-05",
       "do_not_use": false
      }
     }
@@ -545,7 +545,7 @@
      "coverage": "part",
      "precincts": 15,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -596,7 +596,7 @@
      "coverage": "part",
      "precincts": 18,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -647,7 +647,7 @@
      "coverage": "part",
      "precincts": 23,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -723,7 +723,7 @@
      "coverage": "part",
      "precincts": 15,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     },
     {
      "locality_id": "fairfax-city",
@@ -731,7 +731,7 @@
      "coverage": "all",
      "precincts": 6,
      "locality_precincts": 6,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -794,7 +794,7 @@
      "coverage": "part",
      "precincts": 21,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -905,7 +905,7 @@
      "coverage": "part",
      "precincts": 16,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -998,7 +998,7 @@
      "coverage": "part",
      "precincts": 18,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ],
    "announced": [
@@ -1062,7 +1062,7 @@
      "coverage": "part",
      "precincts": 22,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1113,7 +1113,7 @@
      "coverage": "part",
      "precincts": 19,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1164,7 +1164,7 @@
      "coverage": "part",
      "precincts": 19,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1215,7 +1215,7 @@
      "coverage": "part",
      "precincts": 22,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1266,7 +1266,7 @@
      "coverage": "part",
      "precincts": 6,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     },
     {
      "locality_id": "prince-william",
@@ -1274,7 +1274,7 @@
      "coverage": "part",
      "precincts": 10,
      "locality_precincts": 103,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1294,7 +1294,7 @@
      "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/1d4263cf-43e3-4b1c-9943-df6c457ce5ec",
      "committee_name": "Sonia Vasquez Luna for Delegate",
      "election_cycle": "11/2026",
-     "latest_report_filed": "2026-11-28",
+     "latest_report_filed": "2026-12-04",
      "do_not_use": false
     }
    },
@@ -1313,7 +1313,7 @@
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/1d4263cf-43e3-4b1c-9943-df6c457ce5ec",
       "committee_name": "Sonia Vasquez Luna for Delegate",
       "election_cycle": "11/2026",
-      "latest_report_filed": "2026-11-28",
+      "latest_report_filed": "2026-12-04",
       "do_not_use": false
      }
     }
@@ -1327,7 +1327,7 @@
      "coverage": "part",
      "precincts": 5,
      "locality_precincts": 103,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     },
     {
      "locality_id": "manassas",
@@ -1335,7 +1335,7 @@
      "coverage": "all",
      "precincts": 6,
      "locality_precincts": 6,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1386,7 +1386,7 @@
      "coverage": "part",
      "precincts": 17,
      "locality_precincts": 103,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1473,7 +1473,7 @@
      "coverage": "part",
      "precincts": 18,
      "locality_precincts": 103,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1524,7 +1524,7 @@
      "coverage": "part",
      "precincts": 13,
      "locality_precincts": 103,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ],
    "announced": [
@@ -1600,7 +1600,7 @@
      "coverage": "part",
      "precincts": 19,
      "locality_precincts": 103,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1651,7 +1651,7 @@
      "coverage": "part",
      "precincts": 22,
      "locality_precincts": 103,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1702,7 +1702,7 @@
      "coverage": "part",
      "precincts": 18,
      "locality_precincts": 107,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1753,7 +1753,7 @@
      "coverage": "part",
      "precincts": 19,
      "locality_precincts": 107,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1804,7 +1804,7 @@
      "coverage": "part",
      "precincts": 24,
      "locality_precincts": 107,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1855,7 +1855,7 @@
      "coverage": "part",
      "precincts": 22,
      "locality_precincts": 107,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1942,7 +1942,7 @@
      "coverage": "part",
      "precincts": 24,
      "locality_precincts": 107,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -3643,7 +3643,7 @@
      "coverage": "part",
      "precincts": 9,
      "locality_precincts": 30,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -3706,7 +3706,7 @@
      "coverage": "part",
      "precincts": 21,
      "locality_precincts": 30,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -3836,7 +3836,7 @@
      "coverage": "part",
      "precincts": 16,
      "locality_precincts": 90,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -3887,7 +3887,7 @@
      "coverage": "part",
      "precincts": 24,
      "locality_precincts": 90,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -3999,7 +3999,7 @@
      "coverage": "part",
      "precincts": 10,
      "locality_precincts": 90,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -4034,7 +4034,7 @@
      "statement_url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/82f3a3cd-3a1f-e911-94e1-984be103f032/pdf/cfreports",
      "residence": "Hanover County",
      "office_sought_record": "Member, House Of Delegates",
-     "latest_report_filed": "11/19/2026",
+     "latest_report_filed": "12/3/2026",
      "district_record": "House Of Delegates - 60th District",
      "filed_date": null,
      "filed_date_source_url": null,
@@ -4984,7 +4984,7 @@
      "coverage": "part",
      "precincts": 7,
      "locality_precincts": 78,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -5035,7 +5035,7 @@
      "coverage": "part",
      "precincts": 19,
      "locality_precincts": 78,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -5098,7 +5098,7 @@
      "coverage": "part",
      "precincts": 16,
      "locality_precincts": 78,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ],
    "announced": [
@@ -5199,7 +5199,7 @@
      "coverage": "part",
      "precincts": 7,
      "locality_precincts": 78,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -5286,7 +5286,7 @@
      "coverage": "part",
      "precincts": 17,
      "locality_precincts": 78,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -5337,7 +5337,7 @@
      "coverage": "part",
      "precincts": 9,
      "locality_precincts": 78,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -5484,7 +5484,7 @@
      "coverage": "part",
      "precincts": 24,
      "locality_precincts": 90,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -5547,7 +5547,7 @@
      "coverage": "part",
      "precincts": 19,
      "locality_precincts": 90,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     },
     {
      "locality_id": "chesterfield",
@@ -5555,7 +5555,7 @@
      "coverage": "part",
      "precincts": 3,
      "locality_precincts": 78,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -6682,7 +6682,7 @@
    ]
   }
  ],
- "coverage_source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv",
+ "coverage_source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv",
  "coverage_source_label": "Virginia Department of Elections, registered voters by House and Senate district and precinct (current districts drawn by the Supreme Court of Virginia, Dec. 2021, first used 2023)",
  "coverage_page_url": "https://www.elections.virginia.gov/resultsreports/registration-statistics/2026-registration-statistics/",
  "districts_source_url": "https://www.vacourts.gov/static/courts/scv/districting/redistricting_final.pdf",
