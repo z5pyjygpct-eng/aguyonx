@@ -65561,5 +65561,115 @@ export const HC_RECAPS: CityRecap[] = [
         "label": "Adjournment."
       }
     ]
+  },
+  {
+    "slug": "fxco-sb-saBCruL2W_8",
+    "meetingId": "fxco-sb-saBCruL2W_8",
+    "venue": "fairfax-county-schools",
+    "title": "Fairfax County School Board Meeting",
+    "dateLabel": "Thursday, December 3, 2026",
+    "whenWhere": "Fairfax County School Board meeting · video 5h 41m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 8, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from the Fairfax County School Board's approved minutes (FCPS BoardDocs). Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (YouTube)",
+          "href": "https://www.youtube.com/watch?v=saBCruL2W_8"
+        },
+        {
+          "label": "School Board page (FCPS)",
+          "href": "https://www.fcps.edu/about-fcps/leadership/school-board"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-03-fairfax-county-school-board-meeting.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-03-fairfax-county-school-board-meeting.txt",
+      "pdfNote": "85 pages"
+    },
+    "shareContext": "FCPS, Dec 3, 2026",
+    "moments": [
+      {
+        "seconds": 30,
+        "label": "Regular meeting called to order; Pledge of Allegiance, moment of silence and national anthem."
+      },
+      {
+        "seconds": 172,
+        "label": "Agenda item 3.02: Announcements."
+      },
+      {
+        "seconds": 200,
+        "label": "Superintendent’s brief remarks (transportation field-trip figures)."
+      },
+      {
+        "seconds": 281,
+        "label": "Proclamation: Inclusive Schools Week (December 7–11, 2026)."
+      },
+      {
+        "seconds": 548,
+        "label": "Community participation (public speakers) begins."
+      },
+      {
+        "seconds": 2624,
+        "label": "Agenda item 5.01: Student representative matters."
+      },
+      {
+        "seconds": 2793,
+        "label": "Presentation: FY 2027 midyear budget review."
+      },
+      {
+        "seconds": 4049,
+        "label": "Agenda item 6.02: Advanced Academics — proposal to expand full-time AAP centers to Franklin, Hayfield, Holmes, Key and Whitman middle schools."
+      },
+      {
+        "seconds": 7031,
+        "label": "Agenda item 6.03: K–12 school start times project update."
+      },
+      {
+        "seconds": 8041,
+        "label": "Board questions and discussion on school start times."
+      },
+      {
+        "seconds": 10219,
+        "label": "Agenda item 6.04: Academic matters — Fairfax County Youth Survey."
+      },
+      {
+        "seconds": 12611,
+        "label": "Agenda item 6.05: Strategic plan update."
+      },
+      {
+        "seconds": 12987,
+        "label": "Action items begin: certification of closed meeting compliance (Code of Virginia § 2.2-3712(D))."
+      },
+      {
+        "seconds": 13203,
+        "label": "Motion on changes to middle and high school course offerings for the 2027–28 school year; board discussion."
+      },
+      {
+        "seconds": 16048,
+        "label": "Action item 7.04: Amendment to a sole source contract."
+      },
+      {
+        "seconds": 16686,
+        "label": "Agenda item 8.01: Human resources (EL-4) monitoring report."
+      },
+      {
+        "seconds": 20337,
+        "label": "Agenda item 9: Consent agenda."
+      },
+      {
+        "seconds": 20369,
+        "label": "Agenda items 10 and 11: New business and board committee reports."
+      },
+      {
+        "seconds": 20428,
+        "label": "Adjournment (board matters not taken up given the late hour)."
+      }
+    ]
   }
 ];
