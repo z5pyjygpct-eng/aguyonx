@@ -6380,6 +6380,45 @@
         "full_text_doc1": "HB1537",
         "full_text_date1": "12/4/2026"
       }
+    },
+    "HJ318": {
+      "summary": "This resolution would designate October, in 2027 and in each succeeding year, as Rett Syndrome Awareness Month in Virginia. The official LIS summary titles it Rett Syndrome Awareness Month. The official LIS summary does not add further detail beyond those points.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-08",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Rett Syndrome Awareness Month. Designates October, in 2027 and in each succeeding year, as Rett Syndrome Awareness Month in Virginia.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HJ318/text/HJ318",
+        "full_text_doc1": "HJ318",
+        "full_text_date1": "12/4/2026"
+      }
+    },
+    "HR487": {
+      "summary": "This resolution would celebrate the life of Raymond Faison, Jr. The official heading and the official LIS summary use the same wording. The official LIS summary does not add further detail beyond those points.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-08",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Celebrating the life of Raymond Faison, Jr.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HR487/text/HR487",
+        "full_text_doc1": "HR487",
+        "full_text_date1": "12/5/2026"
+      }
+    },
+    "HR488": {
+      "summary": "This resolution would commend Stafford Senior High School. The official heading and the official LIS summary use the same wording. The official LIS summary does not add further detail beyond those points.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-08",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Commending Stafford Senior High School.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HR488/text/HR488",
+        "full_text_doc1": "HR488",
+        "full_text_date1": "12/5/2026"
+      }
     }
   }
 }
