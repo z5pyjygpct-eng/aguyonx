@@ -111,6 +111,20 @@ export const CANDIDATES_2027: Candidate2027[] = [
     status: "declared",
   },
   {
+    id: "dalia-palchik",
+    name: "Dalia Palchik",
+    officeSought: "Fairfax Board of Supervisors Chair (Democratic primary)",
+    locality: "Fairfax County",
+    status: "declared",
+  },
+  {
+    id: "mark-keam",
+    name: "Mark Keam",
+    officeSought: "Fairfax Board of Supervisors Chair (Democratic primary)",
+    locality: "Fairfax County",
+    status: "declared",
+  },
+  {
     id: "bryan-graham",
     name: "Bryan Graham",
     officeSought: "Fairfax Providence District Supervisor",
@@ -164,6 +178,20 @@ export const CANDIDATES_2027: Candidate2027[] = [
     name: "May Nivar",
     officeSought: "House of Delegates, District 57 (reelection)",
     locality: "Henrico and Goochland",
+    status: "declared",
+  },
+  {
+    id: "atoosa-reaser",
+    name: "Atoosa Reaser",
+    officeSought: "House of Delegates, District 27 (reelection)",
+    locality: "Loudoun County",
+    status: "declared",
+  },
+  {
+    id: "russet-perry",
+    name: "Russet Perry",
+    officeSought: "Virginia Senate, District 31 (reelection)",
+    locality: "Loudoun and Fauquier",
     status: "declared",
   },
 ];
