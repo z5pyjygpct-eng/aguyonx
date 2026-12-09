@@ -1,7 +1,7 @@
 {
  "office": "house",
  "election": "2027-11-02",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-09",
  "source_url": "https://www.elections.virginia.gov/casting-a-ballot/candidate-list/",
  "filings_checked": [
   {
@@ -4034,7 +4034,7 @@
      "statement_url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/82f3a3cd-3a1f-e911-94e1-984be103f032/pdf/cfreports",
      "residence": "Hanover County",
      "office_sought_record": "Member, House Of Delegates",
-     "latest_report_filed": "12/3/2026",
+     "latest_report_filed": "12/7/2026",
      "district_record": "House Of Delegates - 60th District",
      "filed_date": null,
      "filed_date_source_url": null,
@@ -4408,32 +4408,7 @@
    },
    "source_url": "https://www.elections.virginia.gov/media/boardpapers/calendar/Five_year_election_day_calendar-2026_2030.pdf",
    "filing_source_url": "https://www.elections.virginia.gov/casting-a-ballot/candidate-list/",
-   "candidates": [
-    {
-     "name": "Sean Carlo Steinway",
-     "incumbent": false,
-     "party": "R",
-     "party_label": "Republican",
-     "endorsement": null,
-     "party_source_url": "https://cfreports.elections.virginia.gov/Committee/Index/0b174d9c-1294-49ec-8322-988b224a4ebd",
-     "filing_kind": "registration",
-     "label": "Registered campaign committee, not yet on the ballot",
-     "committee_name": "Friends of Sean Steinway",
-     "committee_code": "CC-25-00019",
-     "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/0b174d9c-1294-49ec-8322-988b224a4ebd",
-     "filing_source_url": "https://cfreports.elections.virginia.gov/Committee/Index/0b174d9c-1294-49ec-8322-988b224a4ebd",
-     "statement_url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/0b174d9c-1294-49ec-8322-988b224a4ebd/pdf/cfreports",
-     "residence": "Stafford County",
-     "office_sought_record": "Member, House Of Delegates",
-     "latest_report_filed": "7/15/2026",
-     "district_record": "House Of Delegates - 65th District",
-     "filed_date": null,
-     "filed_date_source_url": null,
-     "activity": [
-      "raised $2 on 2026 reports"
-     ]
-    }
-   ],
+   "candidates": [],
    "current_members": [
     {
      "name": "Joshua G. Cole",
@@ -6482,7 +6457,7 @@
      "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/083d219d-8905-48b1-9e5e-161b0bc2f367",
      "committee_name": "Friends of Andrew Rice",
      "election_cycle": "3/2026",
-     "latest_report_filed": "2026-07-01",
+     "latest_report_filed": "2026-12-07",
      "do_not_use": false
     }
    },
@@ -6500,7 +6475,7 @@
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/083d219d-8905-48b1-9e5e-161b0bc2f367",
       "committee_name": "Friends of Andrew Rice",
       "election_cycle": "3/2026",
-      "latest_report_filed": "2026-07-01",
+      "latest_report_filed": "2026-12-07",
       "do_not_use": false
      }
     }

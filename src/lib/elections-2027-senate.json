@@ -1,7 +1,7 @@
 {
  "office": "senate",
  "election": "2027-11-02",
- "as_of": "2026-12-07",
+ "as_of": "2026-12-09",
  "source_url": "https://www.elections.virginia.gov/casting-a-ballot/candidate-list/",
  "filings_checked": [
   {
@@ -2182,7 +2182,7 @@
      "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/a83e0c52-fe37-4367-9ae8-c28322dfc112",
      "committee_name": "Friends of Russet Perry",
      "election_cycle": "11/2023",
-     "latest_report_filed": "2026-12-03",
+     "latest_report_filed": "2026-12-08",
      "do_not_use": false
     }
    },
@@ -2200,7 +2200,7 @@
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/a83e0c52-fe37-4367-9ae8-c28322dfc112",
       "committee_name": "Friends of Russet Perry",
       "election_cycle": "11/2023",
-      "latest_report_filed": "2026-12-03",
+      "latest_report_filed": "2026-12-08",
       "do_not_use": false
      }
     }
