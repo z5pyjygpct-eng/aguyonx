@@ -73,7 +73,7 @@ export function ListV4Page({ kicker, title, dek, rows, groupLabel, groups, page,
                     <span className="font-semibold">{r.headline}</span>
                     {r.sub ? <span className="mt-0.5 block text-xs text-night-muted">{r.sub}</span> : null}
                   </span>
-                  <span className="text-[13px] whitespace-nowrap text-on-dark-muted">{r.outlet} · {fmtIso(r.date)} <ExternalLink className="inline size-3 text-gold" /></span>
+                  <span className="min-w-0 flex-1 text-[13px] text-on-dark-muted sm:flex-none sm:whitespace-nowrap">{r.outlet} <span className="whitespace-nowrap">· {fmtIso(r.date)} <ExternalLink className="inline size-3 text-gold" /></span></span>
                 </a>
                 <a href={newsXIntentUrl(r.headline, r.url)} target="_blank" rel="noopener noreferrer" aria-label={`Share on X: ${r.headline}`} title="Share on X" className="flex size-9 shrink-0 items-center justify-center rounded-md border border-navy-line font-bold text-on-dark-muted hover:border-gold hover:text-gold">𝕏</a>
               </li>

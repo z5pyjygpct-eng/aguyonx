@@ -54,7 +54,4298 @@ export function peopleSearchText(people: NewsPerson[]): string {
 }
 
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
-export const NEWS: NewsItem[] = [
+const NEWS_A: NewsItem[] = [
+  {
+    id: "supervisors-set-to-allocate-162m-in-budget-surplus-loudounnow-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Supervisors Set to Allocate $162M in Budget Surplus",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/supervisors-set-to-allocate-162m-in-budget-surplus/article_7a1e6e33-f343-43c1-a81f-e80bd413ede1.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "another-fight-reported-at-potomac-falls-high-school-loudounnow-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Another Fight Reported at Potomac Falls High School",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/public_safety/another-fight-reported-at-potomac-falls-high-school/article_ad5bbd65-7a4f-4126-9303-85cbd0e71551.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "school-board-reviews-6-9m-lease-for-community-resource-hub-loudounnow-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "School Board Reviews $6.9M Lease for Community Resource Hub",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/school-board-reviews-6-9m-lease-for-community-resource-hub/article_4192f788-5757-471b-9c9e-add8752dd9f5.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "school-board-s-finance-committee-supports-38-9m-contract-for-loudounnow-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "School Board’s Finance Committee Supports $38.9M Contract for Transition Academy",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/education/school-board-s-finance-committee-supports-38-9m-contract-for-transition-academy/article_c8a52a84-00e2-43f2-a30c-0486ccce5ecf.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "school-board-prepares-for-evergreen-mills-road-widening-proj-loudounnow-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "School Board Prepares for Evergreen Mills Road Widening Project",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/education/school-board-prepares-for-evergreen-mills-road-widening-project/article_5d24529f-7f75-46c3-8b2d-43c87b0bb19a.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "suspected-dui-driver-charged-in-2-crashes-loudounnow-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Suspected DUI Driver Charged in 2 Crashes",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/suspected-dui-driver-charged-in-2-crashes/article_9b1e7b37-4448-40aa-a496-c96a1a73867e.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "jury-awards-4-6-million-to-ex-lpcs-teacher-for-malicious-pro-ltm-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Jury awards $4.6 million to ex-LPCS teacher for malicious prosecution by Loudoun deputy, sheriff",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/education/jury-awards-4-6-million-to-ex-lpcs-teacher-for-malicious-prosecution-by-loudoun-deputy/article_89c0b6d6-e47d-4884-9914-ef1de3bdfd24.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "arlington-may-seek-2-4m-for-new-bus-route-from-shirlington-t-arlnow-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Arlington may seek $2.4M for new bus route from Shirlington to Crystal City",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/08/arlington-may-seek-2-4m-for-new-bus-route-from-shirlington-to-crystal-city/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "unemployed-arlington-residents-up-35-from-end-of-biden-presi-arlnow-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Unemployed Arlington residents up 35% from end of Biden presidency",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/08/unemployed-arlington-residents-up-35-from-end-of-biden-presidency/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "three-proposed-specimen-trees-may-get-protections-in-arlingt-arlnow-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Three proposed ‘specimen trees’ may get protections in Arlington",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/08/three-proposed-specimen-trees-may-get-protections-in-arlington/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "getting-towed-in-arlington-could-cost-up-to-270-under-propos-patch-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Getting Towed In Arlington Could Cost Up To $270 Under Proposed Fee Increase",
+    outlet: "Patch",
+    url: "https://patch.com/virginia/arlington-va/arlington-county-board-consider-raising-base-towing-fee-160-210",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "man-bit-officer-during-columbia-pike-arrest-arlington-police-patch-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Man Bit Officer During Columbia Pike Arrest, Arlington Police Say",
+    outlet: "Patch",
+    url: "https://patch.com/virginia/arlington-va/arlington-man-accused-biting-officer-during-columbia-pike-arrest",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "breaking-jeff-mckay-won-t-run-for-reelection-to-fairfax-boar-ffxnow-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "BREAKING: Jeff McKay won’t run for reelection to Fairfax Board of Supervisors",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/08/breaking-jeff-mckay-wont-run-for-reelection-to-board-of-supervisors/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "providence-district-leader-dalia-palchik-to-campaign-for-fai-ffxnow-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Providence District leader Dalia Palchik to campaign for Fairfax County board chair",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/08/providence-district-leader-dalia-palchik-to-campaign-for-fairfax-county-board-chair/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "former-del-mark-keam-joins-race-to-succeed-jeff-mckay-as-fai-patch-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Former Del. Mark Keam Joins Race To Succeed Jeff McKay As Fairfax County Chairman",
+    outlet: "Patch",
+    url: "https://patch.com/virginia/vienna/mark-keam-announces-campaign-fairfax-county-board-chairman",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "fairfax-county-names-john-lieb-acting-police-chief-ahead-of-patch-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Fairfax County Names John Lieb Acting Police Chief Ahead Of Davis’ Retirement",
+    outlet: "Patch",
+    url: "https://patch.com/virginia/fairfaxcity/john-lieb-named-acting-fairfax-county-police-chief",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "police-fcps-music-teacher-arrested-after-soliciting-detectiv-ffxnow-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Police: FCPS music teacher arrested after soliciting detective posing as minor",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/08/police-fcps-music-teacher-arrested-after-soliciting-detective-posing-as-minor/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "fairfax-co-may-delay-jenga-puzzle-like-changes-to-school-sta-wtop-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Fairfax Co. may delay ‘Jenga puzzle’-like changes to school start times after new survey results",
+    outlet: "WTOP",
+    url: "https://wtop.com/virginia/2026/12/fairfax-co-may-delay-jenga-puzzle-like-changes-to-school-start-times-after-new-survey-results/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "apartment-rents-rise-in-some-parts-of-fairfax-county-but-sta-ffxnow-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Apartment rents rise in some parts of Fairfax County, but stay below 2025 peak",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/08/apartment-rents-rise-in-some-parts-of-fairfax-county-but-stay-below-2025-peak/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "prince-william-schools-replace-drug-prevention-program-as-su-potomaclocal-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Prince William schools replace drug prevention program as substance infractions rise",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/08/prince-william-schools-replace-drug-prevention-program-as-substance-infractions-rise/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "prince-william-to-begin-photo-speed-enforcement-in-two-road-potomaclocal-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Prince William to begin photo speed enforcement in two road construction zones",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/08/prince-william-to-begin-photo-speed-enforcement-in-two-road-construction-zones/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "manassas-council-approves-center-street-rezoning-3-1-over-ca-potomaclocal-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Manassas council approves Center Street rezoning 3-1 over calls to wait for new council",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/08/manassas-council-approves-center-street-rezoning-3-1-over-calls-to-wait/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "suspect-at-large-after-robbery-reported-in-manassas-insidenova-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Suspect at large after robbery reported in Manassas",
+    outlet: "InsideNoVa",
+    url: "https://www.insidenova.com/news/suspect-at-large-after-robbery-reported-in-manassas-904412ab",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "updated-missing-11-year-old-girl-found-safe-pwt-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "UPDATED: Missing 11-year-old girl found safe",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/updated-missing-11-year-old-girl-found-safe/article_1793382f-431f-4836-b1fe-8b7cc27752f0.html",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "governor-executive-order-small-businesses-cut-red-tape-gov-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Governor Spanberger Announces Executive Order to Expand Support for Small Businesses, Cut Red Tape",
+    outlet: "Office of the Governor (press release)",
+    url: "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1130801-en.html",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+  {
+    id: "governor-spanberger-appoints-amanda-baxter-to-lead-vdot-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Governor Spanberger appoints Amanda Baxter to lead VDOT",
+    outlet: "Virginia Department of Transportation (press release)",
+    url: "https://www.vdot.virginia.gov/news-events/news/statewide/governor-spanberger-appoints-amanda-baxter-to-lead-vdot.php",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+  {
+    id: "virginia-bill-fungi-task-force-state-mycologist-virginiamercury-2026-12-08",
+    date: "2026-12-08",
+    headline: "Virginia bill would create fungi task force and hire a state mycologist",
+    outlet: "Virginia Mercury",
+    url: "https://virginiamercury.com/2026/12/08/virginia-bill-would-create-fungi-task-force-and-hire-a-state-mycologist/",
+    people: [{ name: "Charlie Schmidt", office: "State Delegate" }],
+    scope: "statewide",
+    locations: ["house"],
+  },
+  {
+    id: "virginia-revokes-two-way-concealed-carry-agreements-14-states-rtd-2026-12-05",
+    date: "2026-12-05",
+    filed: "2026-12-08",
+    headline: "Virginia revokes two-way concealed carry agreements with 14 states",
+    outlet: "Richmond Times-Dispatch",
+    url: "https://richmond.com/news/state-regional/government-politics/article_6179d467-445a-4ce1-b8d4-f3bf8f6d36eb.html",
+    people: [{ name: "Jay Jones", office: "Attorney General" }],
+    scope: "statewide",
+  },
+  {
+    id: "state-report-defers-recommendation-on-creating-separate-cour-loudounnow-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "State Report Defers Recommendation on Creating Separate Court District in Loudoun",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/state-report-defers-recommendation-on-creating-separate-court-district-in-loudoun/article_6f541439-7ca2-4123-8ac8-589994884539.html",
+    people: [{ name: "David Reid", office: "State Delegate" }],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+  {
+    id: "prince-william-planning-commission-to-rehear-novec-diamond-hi-potomaclocal-2026-12-08",
+    date: "2026-12-08",
+    headline: "Prince William Planning Commission to rehear NOVEC Diamond Hill substation, take up Del Webb age-restricted rezoning",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/08/prince-william-planning-commission-to-rehear-novec-diamond-hill-substation-take-up-del-webb-age-restricted-rezoning/",
+    people: [],
+    scope: "local",
+  },
+  {
+    id: "mckay-questions-where-dollars-will-come-from-for-sustained-me-ffxnow-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "McKay questions where dollars will come from for sustained Metro funding",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/07/mckay-questions-where-dollars-will-come-from-for-sustained-metro-funding/",
+    people: [{ name: "Jeff McKay", office: "Fairfax official" }, { name: "Scott Surovell", office: "State Senator" }],
+    scope: "local",
+  },
+  {
+    id: "compromise-aviation-safety-bill-aimed-at-preventing-another-d-arlnow-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Compromise aviation safety bill aimed at preventing another DCA midair collision nears a vote",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/07/compromise-aviation-safety-bill-aimed-at-preventing-another-dca-midair-collision-nears-a-vote/",
+    people: [{ name: "Don Beyer", office: "U.S. Representative" }],
+    scope: "local",
+  },
+  {
+    id: "former-deia-chief-sets-focus-on-student-staff-needs-in-school-loudounnow-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Former DEIA Chief Sets Focus on Student, Staff Needs in School Board Run",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/education/former-deia-chief-sets-focus-on-student-staff-needs-in-school-board-run/article_7ff1c588-8440-4895-a919-18cd6fd503b7.html",
+    people: [],
+    scope: "local",
+  },
+  {
+    id: "shot-fired-into-car-in-ashburn-loudounnow-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Shot Fired Into Car in Ashburn",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/public_safety/shot-fired-into-car-in-ashburn/article_25700dcb-1b1b-4100-9db3-1fd08170f411.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "deputies-respond-to-fight-at-potomac-falls-high-school-loudounnow-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Deputies Respond to Fight at Potomac Falls High School",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/education/deputies-respond-to-fight-at-potomac-falls-high-school/article_90dca4a6-37a3-47c8-a615-0fb9ad243a31.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "fisher-to-retire-next-year-after-8-years-as-circuit-judge-ltm-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Fisher to retire next year after 8 years as circuit judge",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/politics_and_government/levels_of_government/county/fisher-to-retire-next-year-after-8-years-as-circuit-judge/article_742ceb26-b210-4cb5-845d-add6a8639265.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "nighttime-homeless-shelter-open-in-leesburg-for-the-winter-ltm-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Nighttime homeless shelter open in Leesburg for the winter",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/community/nighttime-homeless-shelter-open-in-leesburg-for-the-winter/article_22267ee0-b4bc-428f-a3c0-ff2e82ad791e.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "acpd-man-tried-to-flee-from-officers-after-bar-fight-in-clar-arlnow-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "ACPD: Man tried to flee from officers after bar fight in Clarendon",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/07/acpd-man-fled-police-after-fight-at-clarendon-bar/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "acfd-warns-of-scammers-pretending-to-be-fire-marshals-and-in-arlnow-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "ACFD warns of scammers pretending to be fire marshals and inspectors",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/07/acfd-warns-of-scammers-pretending-to-be-fire-marshals-and-inspectors/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "acpd-gets-its-first-police-dog-trained-to-find-hidden-electr-arlnow-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "ACPD gets its first police dog trained to find hidden electronics",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/07/acpd-gets-its-first-police-dog-trained-to-find-hidden-electronics/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "power-outage-hits-over-3-000-people-near-pentagon-city-arlnow-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Power outage hits over 3,000 people near Pentagon City",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/07/power-outage-hits-over-3000-people-in-national-landing/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "arlington-leaders-willing-to-go-on-ballot-measure-to-raise-s-arlnow-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Arlington leaders ‘willing to go’ on ballot measure to raise sales tax",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/07/arlington-leaders-willing-to-go-on-ballot-measure-to-raise-sales-tax/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "arlington-democrats-set-the-stage-for-school-board-caucus-in-arlnow-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Arlington Democrats set the stage for School Board caucus in the spring",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/07/arlington-democrats-set-the-stage-for-school-board-caucus-in-the-spring/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "teen-driver-slams-into-house-along-washington-blvd-early-sun-arlnow-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Teen driver slams into house along Washington Blvd early Sunday",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/07/teen-driver-slams-into-house-along-washington-blvd/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "employment-across-fairfax-dropped-in-mid-2026-year-over-year-ffxnow-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Employment across Fairfax dropped in mid-2026 year-over-year, but wages rose",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/07/employment-across-fairfax-dropped-in-mid-2026-year-over-year-but-wages-rose/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "just-in-agreement-would-allow-some-housing-preserve-reston-n-ffxnow-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "JUST IN: Agreement would allow some housing, preserve Reston National Golf Course",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/07/developing-agreement-would-allow-some-housing-preserve-reston-national-golf-course/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "man-sentenced-for-killing-of-woodlawn-man-during-vehicle-bre-ffxnow-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Man sentenced for killing of Woodlawn man during vehicle break-in gone wrong",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/07/man-sentenced-for-killing-of-woodlawn-man-during-vehicle-break-in-gone-wrong/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "tysons-ai-wealth-management-firm-plans-hiring-push-with-va-s-ffxnow-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Tysons AI wealth management firm plans hiring push with Va. support",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/07/tysons-ai-wealth-management-firm-plans-hiring-push-with-va-support/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "range-finance-bringing-1-8m-investment-306-jobs-to-fairfax-c-insidenova-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Range Finance bringing $1.8M investment, 306 jobs to Fairfax County",
+    outlet: "InsideNoVa",
+    url: "https://www.insidenova.com/news/range-finance-bringing-18m-investment-306-jobs-to-fairfax-county-a46f8ef0",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "manassas-school-board-to-weigh-396-605-lease-for-osbourn-hig-potomaclocal-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Manassas school board to weigh $396,605 lease for Osbourn High screening lanes, strategic plan update",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/07/manassas-school-board-to-weigh-396605-lease-for-osbourn-high-screening-lanes-strategic-plan-update/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "prince-william-supervisors-to-get-winter-storm-plan-drone-as-potomaclocal-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Prince William supervisors to get winter storm plan, drone-as-first-responder and license plate reader updates at work session",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/07/prince-william-supervisors-to-get-winter-storm-plan-drone-as-first-responder-and-license-plate-reader-updates-at-work-session/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "haymarket-council-to-swear-in-new-members-hear-compensation-potomaclocal-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Haymarket Council to swear in new members, hear compensation study results and a stormwater grant update",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/07/haymarket-council-to-swear-in-new-members-hear-compensation-study-results-and-a-stormwater-grant-update/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "fall-food-drive-collects-more-than-18-000-pounds-for-manassa-potomaclocal-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Fall food drive collects more than 18,000 pounds for Manassas hunger center",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/07/fall-food-drive-collects-more-than-18000-pounds-for-manassas-hunger-center/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "judge-declares-mistrial-for-man-accused-of-murder-in-fatal-c-pwt-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Judge declares mistrial for man accused of murder in fatal crash",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/judge-declares-mistrial-for-man-accused-of-murder-in-fatal-crash/article_8c5af587-f255-4f15-a339-61268f077ad3.html",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "mistrial-declared-in-dumfries-double-murder-case-new-proceed-insidenova-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Mistrial declared in Dumfries double-murder case; new proceedings eyed for April",
+    outlet: "InsideNoVa",
+    url: "https://www.insidenova.com/news/latest-mustafa-aljazairi-double-murder-trial-poised-for-potential-mistrial-at-1-pm-as-jury-dismissed-for-the-day-913cf0d8",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "substance-infractions-on-the-rise-in-prince-william-county-s-insidenova-2026-12-07",
+    date: "2026-12-07",
+    filed: "2026-12-08",
+    headline: "Substance infractions on the rise in Prince William County schools",
+    outlet: "InsideNoVa",
+    url: "https://www.insidenova.com/news/drug-infractions-on-the-rise-in-prince-william-county-schools-7be8ba23",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "governor-flood-preparedness-200-million-gov-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-07",
+    headline: "Governor Spanberger Announces $200 Million Available for Flood Preparedness",
+    outlet: "Office of the Governor (press release)",
+    url: "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1130308-en.html",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "governor-statement-court-upholding-reproductive-freedom-amendment-gov-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-07",
+    headline: "Governor Spanberger Statement on Court Upholding Virginia’s Reproductive Freedom Amendment",
+    outlet: "Office of the Governor (press release)",
+    url: "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1130759-en.html",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "governor-statement-court-blocking-trump-arch-gov-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-07",
+    headline: "Governor Spanberger Statement on Court Blocking the Construction of President Trump’s Arch",
+    outlet: "Office of the Governor (press release)",
+    url: "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1130749-en.html",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "governor-virginia-economic-summit-gov-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-07",
+    headline: "Governor Spanberger Highlights Focus on Growing the Commonwealth’s Economy at Virginia Economic Summit",
+    outlet: "Office of the Governor (press release)",
+    url: "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1130778-en.html",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "oag-3171-statement-reproductive-freedom-amendment-injunction-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-07",
+    headline: "Attorney General Jones Shares Statement Following Judge’s Decision Denying Injunction of Reproductive Freedom Amendment",
+    outlet: "Office of the Attorney General (press release)",
+    url: "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3171-attorney-general-jones-shares-statement-following-judges-decision-denying-injunction-of-reproductive-freedom-amendment",
+    people: [{ name: "Jay Jones", office: "Attorney General" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "oag-3169-statement-court-order-blocking-trump-arch-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-07",
+    headline: "Attorney General Jay Jones Issues Statement on Federal Court Order Blocking Construction of Trump’s Proposed Arch",
+    outlet: "Office of the Attorney General (press release)",
+    url: "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3169-attorney-general-jay-jones-issues-statement-on-federal-court-order-blocking-construction-of-trumps-proposed-arch",
+    people: [{ name: "Jay Jones", office: "Attorney General" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "spanberger-admin-responds-measles-outbreak-virginiascope-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-07",
+    headline: "‘A public health failure’; Spanberger admin responds to measles outbreak",
+    outlet: "Virginia Scope",
+    url: "https://www.virginiascope.com/a-public-health-failure-spanberger-admin-responds-to-measles-outbreak/",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "mike-jones-reintroduces-red-onion-prison-transfer-bill-virginiascope-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-07",
+    headline: "Sen. Mike Jones reintroduces vetoed bill to block Red Onion prison transfers",
+    outlet: "Virginia Scope",
+    url: "https://www.virginiascope.com/sen-mike-jones-reintroduces-vetoed-bill-to-block-red-onion-prison-transfers/",
+    people: [{ name: "Mike Jones", office: "State Senator" }, { name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "virginia-to-audit-all-131-school-districts-for-compliance-wi-insidenova-2026-12-06",
+    date: "2026-12-06",
+    filed: "2026-12-07",
+    headline: "Virginia to audit all 131 school districts for compliance with child abuse registry checks",
+    outlet: "InsideNoVa",
+    url: "https://www.insidenova.com/news/virginia-to-audit-all-131-school-districts-for-compliance-with-child-abuse-registry-checks-cefec796",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "va-general-assembly-embraces-flexible-approach-for-ai-regulat-virginiamercury-2026-12-07",
+    date: "2026-12-07",
+    headline: "Va. General Assembly embraces flexible approach for AI regulation",
+    outlet: "Virginia Mercury",
+    url: "https://virginiamercury.com/2026/12/07/virginia-lawmakers-embrace-flexible-approach-for-ai-regulation/",
+    people: [{ name: "Stella Pekarsky", office: "State Senator" }, { name: "Bonita Anthony", office: "State Delegate" }],
+    scope: "statewide",
+    locations: ["house", "senate"],
+  },
+
+  {
+    id: "435-affordable-apartments-proposed-near-innovation-center-met-patch-2026-12-07",
+    date: "2026-12-07",
+    headline: "435 Affordable Apartments Proposed Near Innovation Center Metro In Herndon Area",
+    outlet: "Patch",
+    url: "https://patch.com/virginia/herndon/435-affordable-apartments-8-5m-tax-exemptions-head-fairfax-county-board",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "vinson-hall-retirement-community-expansion-could-add-senior-h-patch-2026-12-07",
+    date: "2026-12-07",
+    headline: "Vinson Hall Retirement Community Expansion Could Add Senior Housing In McLean",
+    outlet: "Patch",
+    url: "https://patch.com/virginia/mclean/vinson-hall-retirement-community-expansion-heads-fairfax-county-board",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "concerns-raised-over-data-center-tax-revenue-to-counties-if-a-wjla-2026-12-06",
+    date: "2026-12-06",
+    filed: "2026-12-07",
+    headline: "Concerns raised over data center tax revenue to counties if AI bubble bursts",
+    outlet: "WJLA",
+    url: "https://wjla.com/news/local/northern-virginia-data-centers-tax-revenue-ai-bubble-prince-william-county-deshundra-jefferson-stafford-loudoun-caroline-bruckner-decommissioning-redevelopment",
+    people: [{ name: "Deshundra Jefferson", office: "Prince William official" }],
+    scope: "local",
+    locations: ["loudoun", "prince-william"],
+  },
+
+  {
+    id: "crews-extinguish-sterling-park-house-fire-loudounnow-2026-12-06",
+    date: "2026-12-06",
+    filed: "2026-12-07",
+    headline: "Crews Extinguish Sterling Park House Fire",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/public_safety/crews-extinguish-sterling-park-house-fire/article_435c9a74-32b7-49c1-b4a3-1d4aa13c706a.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "leesburg-celebrates-holidays-with-tree-lighting-ceremony-loudounnow-2026-12-06",
+    date: "2026-12-06",
+    filed: "2026-12-07",
+    headline: "Leesburg Celebrates Holidays with Tree Lighting Ceremony",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/leesburg-celebrates-holidays-with-tree-lighting-ceremony/article_a32a0b82-d4e1-4390-aed0-c8853792f365.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "judge-weighs-tossing-murder-case-over-missing-police-video-pwt-2026-12-06",
+    date: "2026-12-06",
+    filed: "2026-12-07",
+    headline: "Judge weighs tossing murder case over missing police video",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/judge-weighs-tossing-murder-case-over-missing-police-video/article_6bc1600b-2f97-4f53-b629-4df5bfd2ae8c.html",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "school-board-picks-option-b-for-2027-28-calendar-in-5-1-vote-potomaclocal-2026-12-06",
+    date: "2026-12-06",
+    filed: "2026-12-07",
+    headline: "School Board picks Option B for 2027-28 calendar in 5-1 vote",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/06/school-board-picks-option-b-for-2027-28-calendar-in-5-1-vote/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "greater-manassas-christmas-parade-marks-80-years-downtown-potomaclocal-2026-12-06",
+    date: "2026-12-06",
+    filed: "2026-12-07",
+    headline: "Greater Manassas Christmas Parade marks 80 years downtown",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/06/greater-manassas-christmas-parade-marks-80-years-downtown/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "virginia-tragedy-divorce-laws-the-push-for-change-after-dr-c-nbcwashington-2026-12-05",
+    date: "2026-12-05",
+    filed: "2026-12-06",
+    headline: "Virginia tragedy & divorce laws: The push for change after Dr. Cerina Fairfax's murder",
+    outlet: "NBC Washington",
+    url: "https://www.nbcwashington.com/investigations/virginia-tragedy-divorce-laws-the-push-for-change-after-dr-cerina-fairfaxs-murder/4192095/",
+    people: [{ name: "Karen Keys-Gamarra", office: "State Delegate" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "december-2026-county-board-meeting-agenda-arlington-2026-12-05",
+    date: "2026-12-05",
+    filed: "2026-12-06",
+    headline: "December 2026 County Board Meeting Agenda Highlights",
+    outlet: "Arlington County",
+    url: "https://www.arlingtonva.us/About-Arlington/Newsroom/December-2026-County-Board-Meeting-Agenda-Highlights",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "gov-spanberger-sec-mullin-publicly-clash-over-virginias-immig-dcnewsnow-2026-12-05",
+    date: "2026-12-05",
+    filed: "2026-12-06",
+    headline: "Gov. Spanberger, Sec. Mullin publicly clash over Virginia’s immigration enforcement",
+    outlet: "DC News Now",
+    url: "https://www.dcnewsnow.com/news/politics/gov-spanberger-sec-mullin-publicly-clash-over-virginias-immigration-enforcement/",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "sheriff-s-office-defends-handling-of-communication-with-lcps-loudounnow-2026-12-05",
+    date: "2026-12-05",
+    filed: "2026-12-06",
+    headline: "Sheriff’s Office Defends Handling of Communication with LCPS After Shooting on School Grounds",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/sheriff-s-office-defends-handling-of-communication-with-lcps-after-shooting-on-school-grounds/article_aa17898a-3e26-49e6-8ccc-428c874508f8.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "douglass-elementary-businesses-evacuated-due-to-gas-leak-loudounnow-2026-12-05",
+    date: "2026-12-05",
+    filed: "2026-12-06",
+    headline: "Douglass Elementary, Businesses Evacuated Due to Gas Leak",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/public_safety/douglass-elementary-businesses-evacuated-due-to-gas-leak/article_49847116-37a7-4410-8765-f2191f274c8b.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "purcellville-council-could-add-second-special-election-in-ma-loudounnow-2026-12-05",
+    date: "2026-12-05",
+    filed: "2026-12-06",
+    headline: "Purcellville Council Could Add Second Special Election in March",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/purcellville-council-could-add-second-special-election-in-march/article_d796217b-52a1-4ecd-8112-4833690fbedb.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "prince-william-taps-bartnik-to-lead-parks-and-recreation-dep-insidenova-2026-12-05",
+    date: "2026-12-05",
+    filed: "2026-12-06",
+    headline: "Prince William taps Bartnik to lead parks and recreation department",
+    outlet: "InsideNoVa",
+    url: "https://www.insidenova.com/news/prince-william-taps-bartnik-to-lead-parks-and-recreation-department-042e87c4",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "new-owner-lined-up-for-manassas-east-to-west-embroidery-as-e-insidenova-2026-12-05",
+    date: "2026-12-05",
+    filed: "2026-12-06",
+    headline: "New owner lined up for Manassas' East to West Embroidery as Evans heads into retirement",
+    outlet: "InsideNoVa",
+    url: "https://www.insidenova.com/news/new-owner-lined-up-for-manassas-east-to-west-embroidery-as-evans-heads-into-retirement-9eec5dc1",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "prosecutor-wants-4-6m-more-the-same-day-suspect-whose-charge-potomaclocal-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "Prosecutor wants $4.6M more — the same day suspect whose charges she dropped is busted in shooting, I-66 chase",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/04/prosecutor-wants-4-6m-more-the-same-day-suspect-whose-charges-she-dropped-is-busted-in-shooting-i-66-chase/",
+    people: [{ name: "Amy Ashworth", office: "Prince William Commonwealth's Attorney" }],
+    scope: "local",
+  },
+
+  {
+    id: "third-bomb-threat-reported-at-potomac-falls-high-school-loudounnow-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "Third Bomb Threat Reported at Potomac Falls High School",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/third-bomb-threat-reported-at-potomac-falls-high-school/article_2ebb5cc5-983c-4c9a-8229-7014ca1b2f2f.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "suspect-in-cascades-homicide-confessed-to-killing-court-docs-loudounnow-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "Suspect in Cascades Homicide Confessed to Killing, Court Docs Say",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/suspect-in-cascades-homicide-confessed-to-killing-court-docs-say/article_e2ae0941-fb7b-4f77-9005-c3d9c0c38295.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "new-details-on-park-view-high-school-assault-included-in-cou-loudounnow-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "New Details on Park View High School Assault Included in Court Filings",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/public_safety/new-details-on-park-view-high-school-assault-included-in-court-filings/article_b6f7159b-f0f9-48d2-8c5c-e4ee8d3a9e7d.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "sentencing-delayed-fraud-charges-dropped-for-sterling-man-co-loudounnow-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "Sentencing Delayed, Fraud Charges Dropped for Sterling Man Convicted of Murder, Arson",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/public_safety/sentencing-delayed-fraud-charges-dropped-for-sterling-man-convicted-of-murder-arson/article_a1b87aec-7faf-4d69-ad7c-14dd0d5ebdde.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "sports-gambling-poses-risks-for-teen-bettors-fairfax-county-ffxnow-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "Sports gambling poses risks for teen bettors, Fairfax County therapists say",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/04/sports-gambling-poses-risks-for-teen-bettors-fairfax-county-therapists-say/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "new-clarity-s-vienna-restaurant-to-close-after-11-years-in-j-ffxnow-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "NEW: Clarity’s Vienna restaurant to close after 11 years in January",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/04/new-claritys-vienna-restaurant-to-close-after-11-years-in-january/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "fairfax-county-board-awaits-potential-state-legislation-on-e-ffxnow-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "Fairfax County board awaits potential state legislation on e-bikes",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/04/fairfax-county-board-awaits-potential-state-legislation-on-e-bikes/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "vivian-watts-challenger-seeks-to-give-annandale-area-fresh-v-ffxnow-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "Vivian Watts challenger seeks to give Annandale area fresh voice in House of Delegates",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/04/vivian-watts-challenger-seeks-to-give-annandale-area-fresh-voice-in-house-of-delegates/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "fair-winds-brewing-company-temporarily-reopens-after-closure-ffxnow-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "Fair Winds Brewing Company temporarily reopens after closure",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/04/fair-winds-brewing-company-temporarily-reopens-after-closure/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "arlington-county-board-member-revenue-commissioner-launch-re-arlnow-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "Arlington County Board member, revenue commissioner launch reelection bids",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/04/arlington-county-board-member-revenue-commissioner-launch-reelection-bids/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "shirlington-construction-wraps-up-adding-wider-sidewalks-and-arlnow-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "Shirlington construction wraps up, adding wider sidewalks and more outdoor dining space",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/04/shirlington-construction-wraps-up-adding-wider-sidewalks-and-more-outdoor-dining-space/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "russia-demands-release-of-tv-journalist-arrested-by-ice-in-a-arlnow-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "Russia demands release of TV journalist arrested by ICE in Arlington",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/04/russia-demands-release-of-tv-journalist-arrested-by-ice-in-arlington/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "new-apartment-building-making-progress-at-joyce-motors-site-arlnow-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "New apartment building making progress at Joyce Motors site",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/04/new-apartment-building-making-progress-at-joyce-motors-site/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "arlington-apartments-remain-no-5-priciest-in-the-nation-arlnow-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "Arlington apartments remain No. 5 priciest in the nation",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/04/arlington-apartments-remain-no-5-priciest-in-the-nation/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "police-blotter-3-men-arrested-in-june-armed-robbery-at-7-ele-potomaclocal-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "Police Blotter: 3 Men Arrested in June Armed Robbery at 7-Eleven Near Manassas",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/04/police-blotter-3-men-arrested-in-june-armed-robbery-at-7-eleven-near-manassas/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "prince-william-supervisors-to-hear-winter-preparedness-and-p-potomaclocal-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "Prince William supervisors to hear winter preparedness and public safety technology Dec. 8",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/04/prince-william-supervisors-to-hear-winter-preparedness-and-public-safety-technology-dec-8/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "fisher-to-retire-from-circuit-court-judgeship-loudounnow-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "Fisher to Retire from Circuit Court Judgeship",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/fisher-to-retire-from-circuit-court-judgeship/article_aabaf351-7687-4995-9972-464bed2eeeac.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "lcps-registrars-ask-board-to-raise-position-s-classification-loudounnow-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "LCPS Registrars Ask Board to Raise Position’s Classification",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/education/lcps-registrars-ask-board-to-raise-position-s-classification/article_2336b1ac-1da1-4dbd-a805-70d48c63caee.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "prince-william-judge-considers-dismissing-manslaughter-case-insidenova-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "Prince William judge considers dismissing manslaughter case involving crash that killed mother, 5-year-old daughter",
+    outlet: "InsideNoVa",
+    url: "https://www.insidenova.com/news/prince-william-judge-considers-dismissing-manslaughter-case-involving-crash-that-killed-mother-5-year-old-daughter-0d01d9af",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "supervisor-boddye-launches-reelection-campaign-for-occoquan-insidenova-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "Supervisor Boddye launches reelection campaign for Occoquan District in Prince William County",
+    outlet: "InsideNoVa",
+    url: "https://www.insidenova.com/news/supervisor-kenny-boddye-launches-reelection-campaign-for-occoquan-district-seat-in-prince-william-county-b04ecd61",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "prince-william-supervisors-approve-24-home-housing-developme-insidenova-2026-12-04",
+    date: "2026-12-04",
+    filed: "2026-12-05",
+    headline: "Prince William supervisors approve 24-home housing development along historic Civil War byway",
+    outlet: "InsideNoVa",
+    url: "https://www.insidenova.com/news/prince-william-supervisors-approve-gainesville-district-housing-development-along-historic-civil-war-sector-ef5fbc87",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "candidates-announce-2027-bids-for-state-senate-house-and-pr-potomaclocal-2026-12-04",
+    date: "2026-12-04",
+    headline: "Candidates announce 2027 bids for state Senate, House and Prince William supervisor seats",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/04/candidates-announce-2027-bids-for-state-senate-house-and-prince-william-supervisor-seats/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william", "senate"],
+  },
+
+  {
+    id: "second-federal-judge-blocks-trumps-proposed-arch-apnews-2026-12-04",
+    date: "2026-12-04",
+    headline: "Second federal judge blocks Trump’s proposed arch, adding another barrier to the contentious project",
+    outlet: "AP News",
+    url: "https://apnews.com/article/trump-arch-lawsuit-washington-judge-b73eed213761e2a0d1eebf7b19f70d4c",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "prince-william-county-school-board-adopts-2027-28-calendar-insidenova-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "Prince William County School Board adopts 2027-28 calendar",
+    outlet: "InsideNoVa",
+    url: "https://www.insidenova.com/news/prince-william-school-board-adopts-2027-28-calendar-3c4f0975",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "mejia-launches-democratic-bid-for-woodbridge-district-superv-insidenova-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "Mejia launches Democratic bid for Woodbridge District supervisor",
+    outlet: "InsideNoVa",
+    url: "https://www.insidenova.com/news/mejia-launches-democratic-bid-for-woodbridge-district-supervisors-a422ad97",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "oag-3168-legislation-public-safety-consumers-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "Attorney General Jones Announces Legislation to Strengthen Public Safety and Protect Virginia Consumers",
+    outlet: "Office of the Attorney General (press release)",
+    url: "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3168-attorney-general-jones-announces-legislation-to-strengthen-public-safety-and-protect-virginia-consumers",
+    people: [{ name: "Jay Jones", office: "Attorney General" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "lawmakers-healthcare-workers-plot-next-steps-maternal-health-vamercury-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-04",
+    headline: "Lawmakers, healthcare workers plot next steps to improve maternal health in Virginia",
+    outlet: "Virginia Mercury",
+    url: "https://virginiamercury.com/2026/12/02/lawmakers-and-healthcare-workers-address-next-steps-for-improving-maternal-health-in-virginia/",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "supervisors-finalize-fy28-budget-planning-focus-on-housing-loudounnow-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "Supervisors Finalize FY28 Budget Planning, Focus on Housing Support",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/supervisors-finalize-fy28-budget-planning-focus-on-housing-support/article_407b1f4b-7964-4109-9fe6-d8fbd12102d2.html",
+    people: [{ name: "Phyllis Randall", office: "Loudoun Chair" }],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "data-centers-e-bikes-bills-top-legislative-concerns-pre-session-loudounnow-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "Data Centers, E-Bikes Bills Top Legislative Concerns in Pre-Session Dinner",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/data-centers-e-bikes-bills-top-legislative-concerns-in-pre-session-dinner/article_a89fd7f7-9710-48e6-b988-c3e59d318d6c.html",
+    people: [{ name: "David Reid", office: "State Delegate" }],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "ruzic-leaves-public-defender-joins-leesburg-law-firm-loudounnow-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "Ruzic Leaves Public Defender, Joins Leesburg Law Firm",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/politics/ruzic-leaves-public-defender-joins-leesburg-law-firm/article_4ac548ad-0cd6-43e3-a823-0049e66fc653.html",
+    people: [{ name: "Ryan Ruzic", office: "Loudoun Commonwealth's Attorney candidate" }],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "chandler-chapman-spar-over-notification-process-after-nightt-loudountimes-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "Chandler, Chapman spar over notification process after nighttime assault at Horizon Elementary",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/education/chandler-chapman-spar-over-notification-process-after-nighttime-assault-at-horizon-elementary/article_dd4e46f9-c376-4efe-b645-98ce243d7590.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "attempted-murder-suspect-remains-institutionalized-loudountimes-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "Attempted-murder suspect remains institutionalized",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/public_safety/crime_and_courts/attempted-murder-suspect-remains-institutionalized/article_b4242bea-98b8-4a99-b8a0-7aeb96e4d57c.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "with-nett-s-resignation-deadline-approaches-for-another-purc-loudountimes-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "With Nett's resignation, deadline approaches for another Purcellville special election",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/community/with-netts-resignation-deadline-approaches-for-another-purcellville-special-election/article_b49b9d65-a183-4cb8-a35b-d05134f28360.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "supervisors-issue-budget-guidance-tekrony-pushes-for-higher-loudountimes-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "Supervisors issue budget guidance, TeKrony pushes for higher data center tax rate",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/politics_and_government/budget_and_tax/supervisors-issue-budget-guidance-tekrony-pushes-for-higher-data-center-tax-rate/article_3574ce8a-2af6-4bdc-aa19-a68bdb40cf2e.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "supervisors-begin-reviewing-land-use-updates-for-data-center-loudountimes-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "Supervisors begin reviewing land use updates for data centers, substations, and onsite power",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/business_and_economy/supervisors-begin-reviewing-land-use-updates-for-data-centers-substations-and-onsite-power/article_2bc284b4-0662-44f9-8751-954fde7dd6af.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "breaking-edsall-road-substation-denied-by-fairfax-county-pla-ffxnow-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "BREAKING: Edsall Road substation denied by Fairfax County Planning Commission",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/03/breaking-edsall-road-substation-denied-by-fairfax-county-planning-commission/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "community-members-mostly-urge-rejection-of-proposed-edsall-r-ffxnow-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "Community members mostly urge rejection of proposed Edsall Road substation",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/03/community-members-mostly-urge-rejection-of-proposed-edsall-road-substation/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "more-aggressive-response-sought-as-invasive-plants-imperil-f-ffxnow-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "More aggressive response sought as invasive plants imperil Fairfax County’s trees",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/03/more-aggressive-response-sought-as-invasive-plants-imperil-fairfax-countys-trees/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "police-alleged-thieves-hit-10-home-depots-in-fairfax-county-ffxnow-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "Police: Alleged thieves hit 10 Home Depots in Fairfax County area on one day",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/03/police-men-charged-with-stealing-from-reston-home-depot-hit-10-stores-in-one-day/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "fairfax-leaders-hope-for-course-correction-on-federal-housin-ffxnow-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "Fairfax leaders hope for ’course correction’ on federal housing policy from new Congress",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/03/fairfax-leaders-hope-for-course-correction-on-federal-housing-policy-from-new-congress/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "developers-break-ground-on-new-midline-at-reston-station-apa-ffxnow-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "Developers break ground on new Midline at Reston Station apartment building",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/03/developers-break-ground-on-new-midline-at-reston-station-apartment-building/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "fcpd-herndon-man-accused-of-stabbing-assault-in-dispute-over-ffxnow-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "FCPD: Herndon man accused of stabbing, assault in dispute over unpaid bill",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/03/fcpd-herndon-man-accused-of-stabbing-assault-in-dispute-over-unpaid-bill/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "employment-drops-but-wages-increase-year-over-year-in-arling-arlnow-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "Employment drops but wages increase year-over-year in Arlington",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/03/employment-drops-but-wages-increase-year-over-year-in-arlington/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "trial-begins-for-man-accused-of-murder-in-wrong-way-crash-ki-princewillia-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "Trial begins for man accused of murder in wrong-way crash, killing his girlfriend, 5-year-old girl",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/trial-begins-for-man-accused-of-murder-in-wrong-way-crash-killing-his-girlfriend-5/article_2eda818e-e87f-4470-8aad-785f2c5a59b0.html",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "prince-william-data-centers-prompt-visits-from-foreign-offic-princewillia-2026-12-03",
+    date: "2026-12-03",
+    filed: "2026-12-04",
+    headline: "Prince William data centers prompt visits from foreign officials",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/prince-william-data-centers-prompt-visits-from-foreign-officials/article_0e3b7560-55e7-4402-acb5-3b77132f1890.html",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "proposed-power-substation-data-center-fairfax-county-faces-opposition-fox5dc-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Proposed power substation for data center in Fairfax County faces opposition",
+    outlet: "FOX 5 DC",
+    url: "https://www.fox5dc.com/news/proposed-power-substation-data-center-fairfax-county-faces-opposition",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "state-regulators-weigh-dominion-nextera-deal-fairfaxconnection-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "State Regulators Weigh Dominion-NextEra Deal",
+    outlet: "Fairfax Connection",
+    url: "https://www.fairfaxconnection.com/news/2026/dec/02/state-regulators-weigh-dominion-nextera-deal/",
+    people: [{ name: "Walter Alcorn", office: "Fairfax official" }],
+    scope: "local",
+  },
+
+  {
+    id: "local-school-divisions-do-not-say-whether-they-checked-current-employees-potomaclocal-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Local school divisions do not say whether they checked current employees after Albemarle screening failure",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/02/local-school-divisions-do-not-say-whether-they-checked-current-employees-after-albemarle-screening-failure/",
+    people: [],
+    scope: "local",
+    locations: ["albemarle"],
+  },
+
+  {
+    id: "after-rggi-spanberger-200-million-flood-preparedness-vamercury-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-03",
+    headline: "After rejoining RGGI, Spanberger announces $200 million for flood preparedness grants, loans",
+    outlet: "Virginia Mercury",
+    url: "https://virginiamercury.com/2026/12/01/after-returning-the-rggi-spanberger-announces-200-million-for-flood-preparedness-grants-loans/",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "governor-farm-and-forest-prosperity-plan-gov-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-03",
+    headline: "Governor Spanberger Releases Virginia’s First-Ever Farm and Forest Prosperity Plan",
+    outlet: "Office of the Governor (press release)",
+    url: "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1130311-en.html",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "governor-maternal-health-forum-gov-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-03",
+    headline: "Governor Spanberger Hosts Virginia Maternal Health Forum",
+    outlet: "Office of the Governor (press release)",
+    url: "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1130316-en.html",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "oag-3166-legislation-protect-fundamental-rights-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-03",
+    headline: "Attorney General Jones Announces Legislation to Protect Virginians’ Fundamental Rights",
+    outlet: "Office of the Attorney General (press release)",
+    url: "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3166-attorney-general-jones-announces-legislation-to-protect-virginians-fundamental-rights",
+    people: [{ name: "Jay Jones", office: "Attorney General" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "oag-3167-legislation-protect-consumers-safe-online-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-03",
+    headline: "Attorney General Jones Announces Legislation to Protect Consumers and Keep Virginians Safe Online",
+    outlet: "Office of the Attorney General (press release)",
+    url: "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3167-attorney-general-jones-announces-legislation-to-protect-consumers-and-keep-virginians-safe-online",
+    people: [{ name: "Jay Jones", office: "Attorney General" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "barring-ice-from-school-property-repurposing-schools-among-p-loudounnow-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Barring ICE From School Property, Repurposing Schools Among Proposed Topics for School Board-Supervisor Discussions",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/barring-ice-from-school-property-repurposing-schools-among-proposed-topics-for-school-board-supervisor-discussions/article_ae907f2a-c3b7-4e72-a52f-87c086e36cd8.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "elementary-school-dean-honored-for-life-saving-action-loudounnow-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Elementary School Dean Honored for Life-Saving Action",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/education/elementary-school-dean-honored-for-life-saving-action/article_b79e0c83-8a9d-4012-bf1f-2d6052b91621.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "school-board-eyes-2-options-for-eastern-loudoun-elementary-s-loudounnow-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "School Board Eyes 2 Options for Eastern Loudoun Elementary School Attendance Zones",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/education/school-board-eyes-2-options-for-eastern-loudoun-elementary-school-attendance-zones/article_a77d813e-bd87-4b59-9a7a-e9cf8bfb40dc.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "plea-agreement-reached-in-case-against-purcellville-vice-may-loudounnow-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Plea Agreement Reached in Case Against Purcellville Vice Mayor",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/plea-agreement-reached-in-case-against-purcellville-vice-mayor/article_7f2a79bf-f21f-48ed-a7a9-842180469aa5.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "updated-babysitter-arrested-for-abducting-child-loudounnow-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Updated: Babysitter Arrested for Abducting Child",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/public_safety/updated-babysitter-arrested-for-abducting-child/article_d9187146-99b6-4d06-a1da-44e822a7fceb.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "school-board-approves-14-6m-fund-balance-request-loudounnow-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "School Board Approves $14.6M Fund Balance Request",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/school-board-approves-14-6m-fund-balance-request/article_211b72ba-87b7-43ed-81f4-0143a0a6b4d6.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "supervisors-get-first-look-at-proposed-data-center-regulatio-loudounnow-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Supervisors Get First Look at Proposed Data Center Regulations",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/supervisors-get-first-look-at-proposed-data-center-regulations/article_9d9904ed-dd80-4011-932b-11db8b2eae22.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "alert-it-s-official-publix-grocery-store-is-coming-to-dumfri-pwt-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "ALERT: It’s official: Publix grocery store is coming to Dumfries",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/alert-it-s-official-publix-grocery-store-is-coming-to-dumfries/article_9e0ef0fb-c641-4f56-9a19-378a73a91aa0.html",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "mom-daughter-found-dead-in-mid-county-home-remembered-as-ded-pwt-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Mom, daughter found dead in mid-county home remembered as dedicated, conscientious",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/mom-daughter-found-dead-in-mid-county-home-remembered-as-dedicated-conscientious/article_ea4c86d4-2354-4445-8d43-4ad6581bdf0f.html",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "nett-accepts-plea-deal-resigns-from-purcellville-town-counci-ltm-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Nett accepts plea deal, resigns from Purcellville Town Council",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/nett-accepts-plea-deal-resigns-from-purcellville-town-council/article_5864bb8c-c5a5-4653-a4c6-67528f135136.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "cummings-hayes-mattia-will-run-for-leesburg-district-supervi-ltm-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Cummings, Hayes, Mattia will run for Leesburg District supervisor seat",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/politics_and_government/elections/cummings-hayes-mattia-will-run-for-leesburg-district-supervisor-seat/article_ace06f5f-0498-4c6e-90ba-3887b08bf75d.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "baby-safe-after-alleged-kidnapping-in-sterling-ltm-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Baby safe after alleged kidnapping in Sterling",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/public_safety/crime_and_courts/baby-safe-after-alleged-kidnapping-in-sterling/article_50f1ceba-eb1c-4f1b-bb70-ca008501bb12.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "sentencing-delayed-in-lowes-island-deadly-arson-ltm-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Sentencing delayed in Lowes Island deadly arson",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/public_safety/crime_and_courts/sentencing-delayed-in-lowes-island-deadly-arson/article_38372c3c-1ea1-4f72-9cbd-bbce67d32aab.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "as-enrollment-declines-lcps-employees-will-get-the-first-cra-ltm-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "As enrollment declines, LCPS employees will get the first crack at job openings",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/education/as-enrollment-declines-lcps-employees-will-get-the-first-crack-at-job-openings/article_5619d793-0335-479d-9996-52d41d1fe53f.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "new-details-emerge-on-student-on-student-assault-at-park-vie-ltm-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "New details emerge on student-on-student assault at Park View High School",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/education/new-details-emerge-on-student-on-student-assault-at-park-view-high-school/article_b7a147e5-a999-440b-9593-8fcbfc75aee4.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "integration-station-supporters-enter-final-push-to-save-spec-arlnow-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Integration Station supporters enter final push to save special ed pre-K program",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/02/integration-station-supporters-enter-final-push-to-save-special-ed-pre-k-program/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "new-historic-markers-more-greenery-coming-soon-to-weta-s-hq-arlnow-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "New historic markers, more greenery coming soon to WETA’s HQ in Shirlington",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/02/new-historic-markers-more-greenery-coming-soon-to-wetas-hq-in-shirlington/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "arlington-treasurer-expects-another-challenging-year-for-tax-arlnow-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Arlington treasurer expects ‘another challenging year’ for tax delinquency",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/02/arlington-treasurer-expects-another-challenging-year-for-tax-delinquency/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "fairfax-city-may-eliminate-some-cue-bus-stops-to-create-more-ffxnow-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Fairfax City may eliminate some CUE Bus stops to create more direct, frequent routes | FFXnow",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/02/fairfax-citys-cue-bus-may-eliminate-some-stops-to-create-more-direct-frequent-routes/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-city"],
+  },
+
+  {
+    id: "fairfax-county-police-officer-convicted-of-domestic-assault-ffxnow-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Fairfax County police officer convicted of domestic assault | FFXnow",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/02/former-mclean-district-station-officer-convicted-of-domestic-assault/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "man-charged-with-robbing-73-year-old-woman-in-reston-neighbo-ffxnow-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Man charged with robbing 73-year-old woman in Reston neighborhood | FFXnow",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/02/man-charged-with-robbing-73-year-old-woman-in-reston-neighborhood/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "projecting-214m-funding-gap-fairfax-county-braces-for-anothe-ffxnow-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Projecting $214M funding gap, Fairfax County braces for another tough budget season | FFXnow",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/02/projecting-214m-funding-gap-fairfax-county-braces-for-another-tough-budget-season/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "manassas-park-ends-city-manager-carl-cole-s-contract-potomaclocal-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Manassas Park ends City Manager Carl Cole’s contract",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/02/manassas-park-ends-city-manager-carl-cole-contract/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "publix-is-coming-to-dumfries-and-it-could-cost-taxpayers-1-6-potomaclocal-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Publix is coming to Dumfries — and it could cost taxpayers $1.6M over 10 years",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/02/dumfries-approves-incentives-publix-coming/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "bartnik-named-prince-william-parks-and-recreation-director-potomaclocal-2026-12-02",
+    date: "2026-12-02",
+    filed: "2026-12-03",
+    headline: "Bartnik named Prince William parks and recreation director",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/02/bartnik-named-prince-william-parks-and-recreation-director/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "ag-jones-seeks-new-powers-investigate-discrimination-voting-rights-vamercury-2026-12-02",
+    date: "2026-12-02",
+    headline: "AG Jones seeks new powers to investigate discrimination, voting rights violations",
+    outlet: "Virginia Mercury",
+    url: "https://virginiamercury.com/2026/12/02/ag-jones-seeks-new-powers-to-investigate-discrimination-voting-rights-violations/",
+    people: [
+      { name: "Jay Jones", office: "Attorney General" },
+      { name: "Rae Cousins", office: "State Delegate" },
+      { name: "Lashrecse Aird", office: "State Senator" },
+      { name: "Destiny LeVere Bolling", office: "State Delegate" },
+      { name: "Aaron Rouse", office: "State Senator" },
+      { name: "Adele McClure", office: "State Delegate" },
+    ],
+    scope: "statewide",
+  },
+
+  {
+    id: "companies-sue-loudoun-county-344-million-data-center-substation-wjla-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Companies sue Loudoun County for $344 million over data center, substation denials",
+    outlet: "WJLA",
+    url: "https://wjla.com/news/local/data-center-loudoun-county-lawsuit-substation-pause-board-of-supervisors-damages-ox-quantum-park-virginia-moratorium-land-use-taxes-complaints-public-technology",
+    people: [
+      { name: "Kristen Umstattd", office: "Loudoun Supervisor" },
+      { name: "Caleb Kershner", office: "Loudoun Supervisor" },
+      { name: "Sylvia Glass", office: "Loudoun Supervisor" },
+    ],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "amazon-donates-100k-to-support-lef-fueled-program-loudounnow-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Amazon Donates $100K to Support LEF Fueled Program",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/amazon-donates-100k-to-support-lef-fueled-program/article_0d0a5bda-0ecc-4ccb-8904-37d1fb8e4236.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "ex-lcps-dei-chief-announces-school-board-run-loudounnow-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Ex-LCPS DEI Chief Announces School Board Run",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/ex-lcps-dei-chief-announces-school-board-run/article_25c8b436-3be4-444e-9b76-25263bf45af2.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "loudoun-s-cricket-community-presses-for-more-field-access-loudounnow-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Loudoun’s Cricket Community Presses for More Field Access",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/loudoun-s-cricket-community-presses-for-more-field-access/article_051cac17-8f76-47ee-a80a-451d8fc9b050.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "loudoun-commonwealth-s-attorney-s-license-suspended-briefly-loudounnow-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Loudoun Commonwealth’s Attorney’s License Suspended Briefly",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/loudoun/loudoun-commonwealth-s-attorney-s-license-suspended-briefly/article_31a00390-4851-4235-8178-7192db2be37c.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "updated-mullin-condemns-loudoun-decision-to-end-jail-agreeme-loudounnow-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Updated: Mullin Condemns Loudoun Decision to End Jail Agreement with ICE",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/public_safety/updated-mullin-condemns-loudoun-decision-to-end-jail-agreement-with-ice/article_1bc0a9dd-3d54-4fa9-aa0d-372f68806267.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "reid-announces-bid-for-reelection-loudounnow-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Reid Announces Bid for Reelection",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/reid-announces-bid-for-reelection/article_6d1e649d-d0a2-4ace-84b2-13842e925e88.html",
+    people: [
+      { name: "David A. Reid", office: "State Delegate" },
+    ],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "amazon-donates-100k-to-help-feed-lcps-students-ltm-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Amazon donates $100K to help feed LCPS students",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/business_and_economy/amazon-donates-100k-to-help-feed-lcps-students/article_a9c1d860-9db0-4d87-9f87-cd25a6e90862.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "landowners-sue-loudoun-county-for-344-million-over-data-cent-ltm-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Landowners sue Loudoun County for $344 million over data center, substation denials",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/business_and_economy/real_estate_and_development/landowners-sue-loudoun-county-for-344-million-over-data-center-substation-denials/article_6141d987-5565-4f0b-82d2-579952f44b66.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "bus-replacements-security-upgrades-included-in-84m-lcps-capi-ltm-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Bus replacements, security upgrades included in $84M LCPS capital budget",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/education/bus-replacements-security-upgrades-included-in-84m-lcps-capital-budget/article_f8f8f5da-8316-4bbe-89e3-50e24aa180f9.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "willowsford-murder-suspect-says-he-accidentally-shot-his-wif-ltm-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Willowsford murder suspect says he accidentally shot his wife",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/public_safety/crime_and_courts/willowsford-murder-suspect-says-he-accidentally-shot-his-wife/article_3b3777ac-27f9-4ed3-acbf-a0313b8c00ab.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "trump-says-he-wants-to-clean-up-fairfax-county-evoking-d-c-t-ffxnow-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Trump says he wants to ‘clean up’ Fairfax County, evoking D.C. takeover",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/01/trump-says-he-wants-to-clean-up-fairfax-county-evoking-d-c-takeover/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "democratic-political-consultant-challenges-for-mount-vernon-ffxnow-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Democratic political consultant challenges for Mount Vernon District supervisor",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/01/democratic-political-consultant-challenges-for-mount-vernon-district-supervisor/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "fairfax-county-staff-seek-to-give-homeowners-more-flexibilit-ffxnow-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Fairfax County staff seek to give homeowners more flexibility for front-yard structures",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/01/fairfax-county-staff-seek-to-give-homeowners-more-flexibility-for-front-yard-structures/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "home-remodeler-seeks-to-build-office-on-site-of-idylwood-hou-ffxnow-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Home remodeler seeks to build office on site of Idylwood house fire",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/01/home-remodeler-seeks-to-build-office-on-site-of-idylwood-house-fire/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "i-66-reopens-in-centreville-after-police-chase-vehicle-tied-ffxnow-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "I-66 reopens in Centreville after police chase vehicle tied to shooting",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/01/i-66-partially-closed-in-centreville-after-police-chase-vehicle-tied-to-shooting/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "award-winning-lorton-brewery-will-unexpectedly-close-its-doo-ffxnow-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Award-winning Lorton brewery will unexpectedly close its doors today",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/01/award-winning-lorton-brewery-will-unexpectedly-close-its-doors-today/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "school-board-to-vote-wednesday-on-immigration-status-protect-potomaclocal-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "School Board to vote Wednesday on immigration-status protections, pick 2027-28 calendar",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/01/school-board-to-vote-wednesday-on-immigration-status-protections-pick-2027-28-calendar/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "dumfries-council-to-hold-zoning-map-hearing-vote-on-incentiv-potomaclocal-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Dumfries council to hold zoning map hearing, vote on incentives for planned national grocer",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/01/dumfries-council-to-hold-zoning-map-hearing-vote-on-incentives-for-planned-national-grocer/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "occoquan-council-to-set-january-hearings-on-comprehensive-pl-potomaclocal-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Occoquan council to set January hearings on comprehensive plan, zoning rewrite and short-term rentals",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/01/occoquan-council-to-set-january-hearings-on-comprehensive-plan-zoning-rewrite-and-short-term-rentals/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "police-blotter-lorton-man-held-without-bond-after-shopliftin-potomaclocal-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Police Blotter: Lorton man held without bond after shoplifting arrest turns into assault on Potomac Mills officer",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/12/01/police-blotter-2026-12-01/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "acpd-teen-arrested-with-two-guns-in-fairlington-carjacker-cr-arlnow-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "ACPD: Teen arrested with two guns in Fairlington, carjacker crashed through gate during chase",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/01/acpd-teen-arrested-with-two-guns-in-fairlington-carjacker-crashed-through-gate-during-chase/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "patrick-henry-drive-blocked-after-teens-in-tesla-slam-into-p-arlnow-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Patrick Henry Drive blocked after teens in Tesla slam into parked vehicles",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/01/patrick-henry-drive-closed-after-teens-in-tesla-slam-into-parked-cars/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "safety-changes-coming-soon-to-intersection-of-doom-in-rossly-arlnow-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Safety changes coming soon to ‘Intersection of Doom’ in Rosslyn",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/01/safety-changes-coming-soon-to-intersection-of-doom-in-rosslyn/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "some-arlington-restaurants-wary-of-virginia-s-new-digital-id-arlnow-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Some Arlington restaurants wary of Virginia’s new digital IDs",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/01/some-arlington-restaurants-wary-of-virginias-new-digital-ids/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "graduation-and-attendance-rates-improve-at-arlington-communi-arlnow-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-02",
+    headline: "Graduation and attendance rates improve at Arlington Community High School",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/01/graduation-and-attendance-rates-improve-at-arlington-community-high-school/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "governor-spanberger-announces-agenda-to-support-small-businesses-governor-2026-11-30",
+    date: "2026-11-30",
+    filed: "2026-12-01",
+    headline: "Governor Spanberger Announces Agenda to Support Small Businesses, Entrepreneurs",
+    outlet: "Office of the Governor (press release)",
+    url: "https://www.governor.virginia.gov/newsroom/news-releases/2026/november-releases/name-1130269-en.html",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "virginia-small-business-plan-would-help-rural-communities-hire-vamercury-2026-12-01",
+    date: "2026-12-01",
+    filed: "2026-12-01",
+    headline: "Virginia small business plan would help rural communities hire economic development staff",
+    outlet: "Virginia Mercury",
+    url: "https://virginiamercury.com/2026/12/01/virginia-small-business-plan-would-help-rural-communities-hire-economic-development-staff/",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "spanberger-unveils-small-business-legislative-agenda-in-blacksburg-wsls-2026-11-30",
+    date: "2026-11-30",
+    filed: "2026-12-01",
+    headline: "Spanberger unveils small business legislative agenda in Blacksburg",
+    outlet: "WSLS",
+    url: "https://www.wsls.com/news/local/2026/11/30/spanberger-small-business/",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "attorney-general-jones-announces-2027-legislative-agenda-oag-2026-11-30",
+    date: "2026-11-30",
+    filed: "2026-12-01",
+    headline: "Attorney General Jones Announces 2027 Legislative Agenda Focused on Combating Costs and Protecting Virginians’ Fundamental Rights",
+    outlet: "Office of the Attorney General (press release)",
+    url: "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3165-attorney-general-jones-announces-2027-legislative-agenda-focused-on-combating-costs-and-protecting-virginians-fundamental-rights",
+    people: [{ name: "Jay Jones", office: "Attorney General" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "gop-lawmakers-data-center-energy-tax-revenue-ratepayers-vamercury-2026-12-01",
+    date: "2026-12-01",
+    headline: "GOP lawmakers want to give data center energy consumption tax revenue to residential ratepayers",
+    outlet: "Virginia Mercury",
+    url: "https://virginiamercury.com/2026/12/01/republican-lawmakers-want-to-give-revenue-from-data-center-energy-consumption-tax-back-to-residential-ratepayers/",
+    people: [
+      { name: "Mitchell Cornett", office: "State Delegate" },
+      { name: "David Suetterlein", office: "State Senator" },
+    ],
+    scope: "statewide",
+    locations: ["house", "senate"],
+  },
+
+  {
+    id: "loudoun-county-sued-over-rejected-data-center-substation-patch-2026-11-30",
+    date: "2026-11-30",
+    filed: "2026-12-01",
+    headline: "Loudoun County Sued Over Rejected Data Center, Substation Applications: Reports",
+    outlet: "Ashburn, VA Patch",
+    url: "https://patch.com/virginia/ashburn/loudoun-county-sued-over-rejected-data-center-substation-applications-reports",
+    people: [{ name: "Phyllis Randall", office: "Loudoun Chair" }],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "hearing-scheduled-ahead-of-trial-for-purcellville-mayor-loudounnow-2026-11-30",
+    date: "2026-11-30",
+    headline: "Hearing Scheduled Ahead of Trial for Purcellville Mayor",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/hearing-scheduled-ahead-of-trial-for-purcellville-mayor/article_2b688353-ecee-4053-87ac-66077fb217be.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "novec-appeals-deimos-substation-denial-loudounnow-2026-11-30",
+    date: "2026-11-30",
+    headline: "NOVEC Appeals Deimos Substation Denial",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/novec-appeals-deimos-substation-denial/article_c036dba7-6018-4b79-9e39-00b022877c0e.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "cascades-mob-assault-shooting-under-investigation-loudounnow-2026-11-30",
+    date: "2026-11-30",
+    headline: "Cascades Mob Assault, Shooting Under Investigation",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/public_safety/cascades-mob-assault-shooting-under-investigation/article_2f164cab-0bac-418c-b199-30e2012f8442.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "trial-delayed-for-girlfriend-of-man-convicted-in-fatal-lowe-loudounnow-2026-11-30",
+    date: "2026-11-30",
+    headline: "Trial Delayed for Girlfriend of Man Convicted in Fatal Lowe’s Island Fire",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/public_safety/trial-delayed-for-girlfriend-of-man-convicted-in-fatal-lowe-s-island-fire/article_828a0ce9-8ff6-43f8-892d-385dd208929d.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "commonwealth-s-attorney-s-law-license-briefly-suspended-due-ltm-2026-11-30",
+    date: "2026-11-30",
+    headline: "Commonwealth's attorney's law license briefly suspended due to missing paperwork",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/public_safety/crime_and_courts/commonwealths-attorneys-law-license-briefly-suspended-due-to-missing-paperwork/article_3092a5d6-c52d-4942-99c1-134648b0c92b.html",
+    people: [
+      { name: "Robert D. Anderson", office: "Loudoun official" },
+    ],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "loudoun-invasive-removal-alliance-hires-first-executive-dire-ltm-2026-11-30",
+    date: "2026-11-30",
+    headline: "Loudoun Invasive Removal Alliance hires first executive director",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/business_and_economy/loudoun-invasive-removal-alliance-hires-first-executive-director/article_67721223-063b-426f-930c-2102be7d28dd.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "a-boy-was-beaten-and-a-shot-fired-during-nighttime-assault-a-ltm-2026-11-30",
+    date: "2026-11-30",
+    headline: "A boy was beaten and a shot fired during nighttime assault at Horizon Elementary on Nov. 12",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/education/a-boy-was-beaten-and-a-shot-fired-during-nighttime-assault-at-horizon-elementary-on/article_7fdcef79-098e-4336-9b45-dc1bdcc60fd9.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "fairfax-leaders-bat-down-idea-of-zoning-regulations-for-home-ffxnow-2026-11-30",
+    date: "2026-11-30",
+    headline: "Fairfax leaders bat down idea of zoning regulations for home pickleball courts",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/30/fairfax-leaders-bat-down-idea-of-zoning-regulations-for-home-pickleball-courts/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "former-langley-high-school-teacher-re-arrested-on-stalking-c-ffxnow-2026-11-30",
+    date: "2026-11-30",
+    headline: "Former Langley High School teacher re-arrested on stalking charge",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/30/former-langley-high-school-teacher-re-arrested-on-stalking-charge/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "school-board-vice-chair-launches-campaign-for-hunter-mill-di-ffxnow-2026-11-30",
+    date: "2026-11-30",
+    headline: "School board vice chair launches campaign for Hunter Mill District seat",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/30/school-board-vice-chair-launches-campaign-for-hunter-mill-district-seat/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "just-in-fairfax-county-police-chief-kevin-davis-to-retire-in-ffxnow-2026-11-30",
+    date: "2026-11-30",
+    headline: "JUST IN: Fairfax County Police Chief Kevin Davis to retire in January",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/30/just-in-fairfax-county-police-chief-kevin-davis-to-retire-in-january/",
+    people: [
+      { name: "Kevin Davis", office: "Fairfax official" },
+    ],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "fairfax-county-exploding-cost-of-tax-relief-for-disabled-vet-ffxnow-2026-11-30",
+    date: "2026-11-30",
+    headline: "Fairfax County: ‘Exploding’ cost of tax relief for disabled veterans straining local budgets",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/30/exploding-cost-of-tax-relief-for-disabled-veterans-poses-challenge-for-fairfax-budget/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "zoning-issue-holding-up-centreville-high-school-renovation-r-ffxnow-2026-11-30",
+    date: "2026-11-30",
+    headline: "Zoning issue holding up Centreville High School renovation resolved",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/30/resolution-found-for-zoning-issue-holding-up-centreville-high-school-renovation/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "driver-charged-after-teen-killed-in-mount-vernon-police-purs-ffxnow-2026-11-30",
+    date: "2026-11-30",
+    headline: "Driver charged after teen killed in Mount Vernon police pursuit, crash",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/30/driver-charged-after-teen-killed-in-mount-vernon-police-pursuit-crash/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "prince-william-chair-deshundra-jefferson-announces-bid-for-s-potomaclocal-2026-11-30",
+    date: "2026-11-30",
+    headline: "Prince William Chair Deshundra Jefferson announces bid for second term",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/30/prince-william-chair-deshundra-jefferson-announces-bid-for-second-term/",
+    people: [
+      { name: "Deshundra Jefferson", office: "Prince William official" },
+    ],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "police-blotter-woodbridge-man-held-without-bond-after-gunsho-potomaclocal-2026-11-30",
+    date: "2026-11-30",
+    headline: "Police Blotter: Woodbridge man held without bond after gunshot in Richmond Highway fight",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/30/police-blotter-2026-11-30/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "dumfries-small-area-plans-head-to-dec-1-public-hearing-potomaclocal-2026-11-30",
+    date: "2026-11-30",
+    headline: "Dumfries small area plans head to Dec. 1 public hearing",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/30/dumfries-small-area-plans-head-to-dec-1-public-hearing/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "county-chair-deshundra-jefferson-announces-her-bid-for-reele-pwt-2026-11-30",
+    date: "2026-11-30",
+    headline: "County Chair Deshundra Jefferson announces her bid for reelection",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/county-chair-deshundra-jefferson-announces-her-bid-for-reelection/article_7ca0d507-ac92-4b4b-83c0-c89c2d0c1fb5.html",
+    people: [
+      { name: "Deshundra Jefferson", office: "Prince William official" },
+    ],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "over-100-aps-employees-flagged-for-incomplete-background-che-arlnow-2026-11-30",
+    date: "2026-11-30",
+    headline: "Over 100 APS employees flagged for incomplete background checks",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/30/over-100-aps-employees-flagged-for-incomplete-background-checks/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "breaking-pedestrian-seriously-injured-s-glebe-road-closed-ne-arlnow-2026-11-30",
+    date: "2026-11-30",
+    headline: "BREAKING: Pedestrian seriously injured, S. Glebe Road closed near Columbia Pike",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/30/breaking-pedestrian-seriously-injured-s-glebe-road-closed-near-columbia-pike/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "arlington-chamber-of-commerce-opposes-push-to-grant-local-go-arlnow-2026-11-30",
+    date: "2026-11-30",
+    headline: "Arlington Chamber of Commerce opposes push to grant local governments more power",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/30/arlington-chamber-of-commerce-opposes-push-to-grant-local-governments-more-power/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "arlington-aging-and-disabilities-services-getting-new-brand-arlnow-2026-11-30",
+    date: "2026-11-30",
+    headline: "Arlington aging and disabilities services getting new ‘brand,’ sharper priorities",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/30/arlington-seeks-new-brand-for-aging-and-disabilities-services/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "man-carjacked-on-s-joyce-street-in-pentagon-city-arlnow-2026-11-30",
+    date: "2026-11-30",
+    headline: "Man carjacked on S. Joyce Street in Pentagon City",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/30/man-carjacked-on-s-joyce-street-near-pentagon-city/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "prince-william-county-asks-residents-to-report-thanksgiving-storm-damage-potomaclocal-2026-11-30",
+    date: "2026-11-30",
+    headline: "Prince William County asks residents to report Thanksgiving storm damage",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/30/prince-william-county-asks-residents-to-report-thanksgiving-storm-damage/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "kaine-sees-two-paths-to-restoring-aca-subsidies-medicaid-cuts-vamercury-2026-11-30",
+    date: "2026-11-30",
+    headline: "Kaine sees two paths to restoring ACA subsidies, Medicaid cuts",
+    outlet: "Virginia Mercury",
+    url: "https://virginiamercury.com/2026/11/30/kaine-sees-two-paths-to-restoring-aca-subsidies-medicaid-cuts/",
+    people: [
+      { name: "Tim Kaine", office: "U.S. Senator" },
+      { name: "Barbara Favola", office: "State Senator" },
+    ],
+    scope: "statewide",
+  },
+
+  {
+    id: "leesburg-police-investigating-reported-gunfire-loudounnow-2026-11-29",
+    date: "2026-11-29",
+    filed: "2026-11-30",
+    headline: "Leesburg Police Investigating Reported Gunfire",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/public_safety/leesburg-police-investigating-reported-gunfire/article_e4a8b484-1862-4b42-b735-f8340bfd4ba7.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "prince-william-county-schools-open-11-more-school-food-pantries-pwt-2026-11-29",
+    date: "2026-11-29",
+    filed: "2026-11-30",
+    headline: "Prince William County schools open 11 more school food pantries",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/prince-william-county-schools-open-11-more-school-food-pantries/article_7b66c730-9b55-48d0-bc98-bfa5ab34641d.html",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "new-love-sign-debuts-at-the-neabsco-creek-boardwalk-pwt-2026-11-29",
+    date: "2026-11-29",
+    filed: "2026-11-30",
+    headline: "New ‘LOVE’ sign debuts at the Neabsco Creek boardwalk",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/new-love-sign-debuts-at-the-neabsco-creek-boardwalk/article_287b4750-5a66-4d0a-9145-f23fc5c8e615.html",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "fairfax-county-schools-face-shortfall-of-nearly-200m-ednewsva-2026-11-28",
+    date: "2026-11-28",
+    filed: "2026-11-29",
+    headline: "Fairfax County Schools Face Shortfall of Nearly $200M",
+    outlet: "EdNews Virginia (opinion)",
+    url: "https://ednewsva.org/fairfax-county-schools-face-shortfall-of-nearly-200m/",
+    people: [],
+    scope: "local",
+    advocacy: true,
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "2-companies-file-suits-over-loudoun-data-center-substation-d-loudounnow-2026-11-28",
+    date: "2026-11-28",
+    filed: "2026-11-29",
+    headline: "2 Companies File Suits Over Loudoun Data Center, Substation Denials",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/2-companies-file-suits-over-loudoun-data-center-substation-denials/article_7ec5fa53-c6c1-4842-849b-60f4cf3c944f.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "today-s-small-business-saturday-is-the-last-for-kerbobble-to-pwt-2026-11-28",
+    date: "2026-11-28",
+    filed: "2026-11-29",
+    headline: "Today's ‘Small Business Saturday’ is the last for Kerbobble Toys",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/todays-small-business-saturday-is-the-last-for-kerbobble-toys/article_03349cff-5206-4aee-99c8-c3f0fdc7ab14.html",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "kerbobble-toys-in-manassas-to-close-sunday-after-building-is-potomaclocal-2026-11-28",
+    date: "2026-11-28",
+    filed: "2026-11-29",
+    headline: "Kerbobble Toys in Manassas to close Sunday after building is sold",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/28/kerbobble-toys-in-manassas-to-close-sunday-after-building-is-sold/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "kim-short-joins-democratic-race-for-potomac-district-supervi-potomaclocal-2026-11-28",
+    date: "2026-11-28",
+    filed: "2026-11-29",
+    headline: "Kim Short joins Democratic race for Potomac District supervisor",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/28/kim-short-joins-democratic-race-for-potomac-district-supervisor/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "new-driver-dies-in-barcroft-crash-after-apparent-medical-eme-arlnow-2026-11-28",
+    date: "2026-11-28",
+    filed: "2026-11-29",
+    headline: "NEW: Driver dies in Barcroft crash after apparent medical emergency, police say",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/28/new-driver-dies-in-barcroft-crash-after-apparent-medical-emergency-police-say/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "electric-shock-gloves-used-at-loudoun-jail-loudountimes-2026-11-27",
+    date: "2026-11-27",
+    filed: "2026-11-28",
+    headline: "Electric shock gloves used at Loudoun jail",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/politics_and_government/levels_of_government/county/electric-shock-gloves-used-at-loudoun-jail/article_6408d091-7340-4fbc-a8d3-9a425c1d4b5b.html",
+    people: [{ name: "Phyllis Randall", office: "Loudoun Chair" }],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "short-joins-democratic-race-for-potomac-district-supervisor-insidenova-2026-11-27",
+    date: "2026-11-27",
+    filed: "2026-11-28",
+    headline: "Short joins Democratic race for Potomac District supervisor in Prince William County",
+    outlet: "InsideNoVa",
+    url: "https://www.insidenova.com/news/kim-short-joins-race-for-potomac-district-supervisor-in-prince-william-county-e135eeb7/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "governor-spanberger-declares-state-of-emergency-coastal-storm-governor-2026-11-27",
+    date: "2026-11-27",
+    filed: "2026-11-28",
+    headline: "Governor Spanberger Declares State of Emergency for Severe Coastal Storm",
+    outlet: "Office of the Governor (press release)",
+    url: "https://www.governor.virginia.gov/newsroom/news-releases/2026/november-releases/name-1130229-en.html",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "lcps-eyes-later-night-sport-lights-at-loudoun-valley-hs-loudounnow-2026-11-27",
+    date: "2026-11-27",
+    headline: "LCPS Eyes Later Night Sport Lights at Loudoun Valley HS",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/lcps-eyes-later-night-sport-lights-at-loudoun-valley-hs/article_68bf4e89-9b3b-4694-aa51-ddbee482fbb4.html",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "some-leesburg-residents-hit-for-back-taxes-after-billing-sna-loudounnow-2026-11-27",
+    date: "2026-11-27",
+    headline: "Some Leesburg Residents Hit for Back Taxes after Billing Snafu",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/leesburg/some-leesburg-residents-hit-for-back-taxes-after-billing-snafu/article_d6cc0710-5477-4f39-8f93-692f39c8ad6d.html",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "two-loudoun-villages-are-en-route-to-the-national-register-w-loudountimes-2026-11-27",
+    date: "2026-11-27",
+    headline: "Two Loudoun villages are en route to the National Register. What does that mean?",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/community/two-loudoun-villages-are-en-route-to-the-national-register-what-does-that-mean/article_18f0713f-c5d4-438d-9c4b-f88729f21dc3.html",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "fairfax-county-board-considers-tweaking-income-asset-limits-ffxnow-2026-11-27",
+    date: "2026-11-27",
+    headline: "Fairfax County board considers tweaking income, asset limits for tax relief program",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/27/fairfax-county-board-considers-tweaking-income-asset-limits-for-tax-relief-program/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "dominion-valley-fire-damages-2-townhomes-displacing-7-reside-pwtimes-2026-11-27",
+    date: "2026-11-27",
+    headline: "Dominion Valley fire damages 2 townhomes, displacing 7 residents",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/dominion-valley-fire-damages-2-townhomes-displacing-7-residents/article_3ff68463-0a6b-4127-a780-b7c229a24b60.html",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "police-looking-for-missing-endangered-13-year-old-woodbridge-pwtimes-2026-11-27",
+    date: "2026-11-27",
+    headline: "Police looking for missing, endangered 13-year-old Woodbridge girl",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/police-looking-for-missing-endangered-13-year-old-woodbridge-girl/article_d00ecb40-fa3e-4dec-80e7-c3b103ddd9f7.html",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "flight-schools-warn-west-side-space-crunch-could-cost-manass-potomaclocal-2026-11-27",
+    date: "2026-11-27",
+    headline: "Flight schools warn west-side space crunch could cost Manassas airport tower staffing",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/27/flight-schools-warn-west-side-space-crunch-could-cost-manassas-airport-tower-staffing/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "outage-knocks-out-power-to-more-than-2-600-in-rosslyn-area-f-arlnow-2026-11-27",
+    date: "2026-11-27",
+    headline: "Outage knocks out power to more than 2,600 in Rosslyn area Friday night",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/27/outage-knocks-out-power-to-more-than-2600-in-rosslyn-area-friday-night/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "just-in-police-investigating-shooting-in-douglas-park-arlnow-2026-11-27",
+    date: "2026-11-27",
+    headline: "JUST IN: Police investigating shooting in Douglas Park",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/27/just-in-police-investigating-shooting-in-douglas-park/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "culpepper-garden-changes-dining-service-to-cut-costs-diversi-arlnow-2026-11-27",
+    date: "2026-11-27",
+    headline: "Culpepper Garden changes dining service to cut costs, diversify options",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/27/culpepper-garden-changes-dining-service-to-cut-costs-diversify-options/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "aapi-voting-trends-in-swing-states-likely-shared-in-virginia-wvtf-2026-11-27",
+    date: "2026-11-27",
+    headline: "AAPI voting trends in swing states likely shared in Virginia",
+    outlet: "WVTF",
+    url: "https://www.wvtf.org/news/2026-11-27/aapi-voting-trends-in-swing-states-likely-shared-in-virginia",
+    people: [
+      { name: "Kathy Tran", office: "State Delegate" },
+      { name: "May Nivar", office: "State Delegate" },
+    ],
+    scope: "statewide",
+  },
+
+  {
+    id: "governor-spanberger-first-gentleman-welcome-pamunkey-matt-governor-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-27",
+    headline: "Governor Spanberger, First Gentleman Welcome Pamunkey, Mattaponi Tribes for 349th Tax Tribute Ceremony",
+    outlet: "Office of the Governor (press release)",
+    url: "https://www.governor.virginia.gov/newsroom/news-releases/2026/november-releases/name-1130207-en.html",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "candidates-enter-board-of-supervisors-races-fairfaxtimes-2026-11-27",
+    date: "2026-11-27",
+    headline: "Candidates enter Board of Supervisors races",
+    outlet: "Fairfax County Times",
+    url: "https://www.fairfaxtimes.com/articles/candidates-enter-board-of-supervisors-races/article_6aa5befc-d9fd-42b9-901f-c6ca55f319f8.html",
+    people: [{ name: "Jeff McKay", office: "Fairfax official" }],
+    scope: "local",
+  },
+
+  {
+    id: "muhammed-abdullateef-joins-democratic-race-for-brentsville-s-potomaclocal-2026-11-26",
+    date: "2026-11-26",
+    filed: "2026-11-27",
+    headline: "Muhammed Abdullateef joins Democratic race for Brentsville supervisor",
+    outlet: "Potomac Local",
+    url: "https://www.potomaclocal.com/2026/11/26/muhammed-abdullateef-joins-democratic-race-for-brentsville-supervisor/",
+    people: [{ name: "Muhammed Abdullateef", office: "Prince William official" }],
+    scope: "local",
+  },
+
+  {
+    id: "900-push-through-rain-to-finish-ashburn-farm-s-turkey-trot-r-loudounnow-2026-11-26",
+    date: "2026-11-26",
+    filed: "2026-11-27",
+    headline: "900 Push Through Rain to Finish Ashburn Farm’s Turkey Trot Races",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/900-push-through-rain-to-finish-ashburn-farm-s-turkey-trot-races/article_6c91fd45-0e24-48e0-982f-dfa3f22e7a7a.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "leesburg-gets-38k-to-replace-trees-damaged-by-fiber-optic-pr-loudounnow-2026-11-26",
+    date: "2026-11-26",
+    filed: "2026-11-27",
+    headline: "Leesburg Gets $38K to Replace Trees Damaged by Fiber-optic Project",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/leesburg-gets-38k-to-replace-trees-damaged-by-fiber-optic-project/article_19b1bc4b-1302-4edd-a835-a1fd24924337.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "thanksgiving-storm-dumps-inches-of-rain-fells-trees-loudounnow-2026-11-26",
+    date: "2026-11-26",
+    filed: "2026-11-27",
+    headline: "Thanksgiving Storm Dumps Inches of Rain, Fells Trees",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/thanksgiving-storm-dumps-inches-of-rain-fells-trees/article_e46a3085-66bc-4c4a-96d0-c2059bfdda1a.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "thanksgiving-storm-knocks-out-trees-thousands-without-power-ffxnow-2026-11-26",
+    date: "2026-11-26",
+    filed: "2026-11-27",
+    headline: "Thanksgiving storm knocks out trees, thousands without power in Fairfax",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/26/thanksgiving-storm-knocks-out-trees-thousands-without-power-in-fairfax/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "tree-falls-onto-car-on-gw-parkway-as-thanksgiving-storm-knoc-arlnow-2026-11-26",
+    date: "2026-11-26",
+    filed: "2026-11-27",
+    headline: "Tree falls onto car on GW Parkway as Thanksgiving storm knocks out power in parts of Arlington",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/26/tree-falls-onto-car-on-gw-parkway-as-thanksgiving-storm-knocks-out-power-in-parts-of-arlington/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "manassas-school-board-member-sara-brescia-files-for-recount-potomaclocal-2026-11-26",
+    date: "2026-11-26",
+    filed: "2026-11-27",
+    headline: "Manassas School Board member Sara Brescia files for recount",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/26/manassas-school-board-member-sara-brescia-files-for-recount/",
+    people: [],
+    scope: "local",
+    locations: ["manassas"],
+  },
+
+  {
+    id: "judge-to-decide-dec-4-virginias-reproductive-rights-amendment-vamercury-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Judge to decide Dec. 4 if Virginia’s reproductive rights constitutional amendment will stand",
+    outlet: "Virginia Mercury",
+    url: "https://virginiamercury.com/2026/11/25/judge-to-decide-dec-4-if-virginias-reproductive-rights-constitutional-amendment-will-stand/",
+    people: [],
+    scope: "statewide",
+  },
+
+  {
+    id: "loudoun-jail-will-no-longer-hold-inmates-for-ice-ltm-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Loudoun jail will no longer hold inmates for ICE",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/public_safety/loudoun-jail-will-no-longer-hold-inmates-for-ice/article_6c767d18-f6ea-4755-bec9-318f373bd634.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "vre-faces-15-million-fy28-gap-subsidy-hike-or-cuts-potomaclocal-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "VRE faces $15 million FY28 gap as board weighs subsidy hike or cuts",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/25/vre-faces-15-million-fy28-gap-board-weighs-subsidy-hike-or-cuts/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "abdullateef-democratic-candidacy-brentsville-district-supervisor-insidenova-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Abdullateef announces Democratic candidacy for Brentsville District supervisor in Prince William",
+    outlet: "InsideNoVa",
+    url: "https://www.insidenova.com/news/muhammed-abdullateef-announces-democratic-candidacy-for-brentsville-district-supervisor-in-newly-crowded-field-d4b2f243",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "governor-spanberger-announces-action-to-protect-medicaid-coverage-governor-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Governor Spanberger Announces Action to Protect Medicaid Coverage for Virginians",
+    outlet: "Office of the Governor (press release)",
+    url: "https://www.governor.virginia.gov/newsroom/news-releases/2026/november-releases/name-1130208-en.html",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "governor-announces-move-protect-virginians-losing-healthcare-coverage-wdbj7-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Governor announces move to protect Virginians from losing healthcare coverage",
+    outlet: "WDBJ7",
+    url: "https://www.wdbj7.com/2026/11/25/governor-announces-move-protect-virginians-losing-healthcare-coverage/",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "spanberger-joins-volunteers-at-the-giving-heart-to-prepare-t-wric-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Spanberger joins volunteers at The Giving Heart to prepare Thanksgiving meals",
+    outlet: "WRIC ABC 8News",
+    url: "https://www.wric.com/news/local-news/richmond/spanberger-volunteers-giving-heart-prepare-thanksgiving-meals/",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "loudoun-sheriff-s-office-to-end-jail-agreement-with-ice-loudounnow-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Loudoun Sheriff’s Office to End Jail Agreement With ICE",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/loudoun-sheriff-s-office-to-end-jail-agreement-with-ice/article_1b8fce45-4e81-4f2c-a60c-a326c70645c4.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "loudoun-county-launches-data-center-dashboard-loudounnow-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Loudoun County Launches Data Center Dashboard",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/loudoun-county-launches-data-center-dashboard/article_29a2b633-7cdf-4a8d-8c4d-10b815066397.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "case-against-man-accused-in-fatal-july-4-shooting-moves-to-g-loudounnow-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Case Against Man Accused in Fatal July 4 Shooting Moves to Grand Jury",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/case-against-man-accused-in-fatal-july-4-shooting-moves-to-grand-jury/article_9fe373fc-1323-42e7-9a46-f449b6a4b851.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "loudoun-s-leaders-continue-work-on-cannabis-regulations-loudounnow-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Loudoun’s Leaders Continue Work on Cannabis Regulations",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/loudoun-s-leaders-continue-work-on-cannabis-regulations/article_b9df5795-3430-4a59-bf43-8e4b75c733a0.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "as-drought-conditions-return-purcellville-urges-conservation-loudounnow-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "As Drought Conditions Return, Purcellville Urges Conservation",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/as-drought-conditions-return-purcellville-urges-conservation/article_e0642955-3bad-47f0-b9dc-5615f3c634ac.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "investigation-continues-into-rt-7-crash-near-bluemont-loudounnow-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Investigation Continues into Rt. 7 Crash Near Bluemont",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/public_safety/investigation-continues-into-rt-7-crash-near-bluemont/article_19e80004-81ff-49dc-9bc7-00c1cba8426d.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "judge-sides-with-nett-on-subpoenas-ahead-of-dec-7-trial-ltm-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Judge sides with Nett on subpoenas ahead of Dec. 7 trial",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/judge-sides-with-nett-on-subpoenas-ahead-of-dec-7-trial/article_d8b39175-82e5-46ff-b3d3-7cbbdaf3b6a8.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "wind-flood-advisories-issued-for-fairfax-ahead-of-thanksgivi-ffxnow-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Wind, flood advisories issued for Fairfax ahead of Thanksgiving storm",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/25/wind-advisory-issued-for-fairfax-ahead-of-potential-thanksgiving-storm/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "fairfax-leaders-hope-looser-alu-rules-will-help-with-afforda-ffxnow-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Fairfax leaders hope looser ALU rules will help with affordable housing ‘crisis’",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/25/fairfax-leaders-hope-looser-alu-rules-will-help-with-affordable-housing-crisis/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "driver-killed-in-crash-on-capital-beltway-near-gw-parkway-ffxnow-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Driver killed in crash on Capital Beltway near GW Parkway",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/25/driver-killed-in-crash-on-capital-beltway-near-gw-parkway/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "mantua-community-leader-running-for-va-senate-supports-endin-ffxnow-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Mantua community leader running for Va. Senate supports ending data center tax break",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/25/mantua-community-leader-running-for-va-senate-supports-ending-data-center-tax-break/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "townhome-fire-in-dumfries-displaces-six-smoke-alarms-alerted-potomaclocal-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Townhome fire in Dumfries displaces six; smoke alarms alerted family",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/25/dumfries-townhome-fire-la-mauricie-loop-displaces-six/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "townhome-fire-in-haymarket-spreads-to-neighboring-home-displ-potomaclocal-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Townhome fire in Haymarket spreads to neighboring home, displaces seven",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/25/haymarket-townhome-fire-wheelwright-way-displaces-seven/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "police-blotter-prince-william-police-seek-missing-endangered-potomaclocal-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Police Blotter: Prince William police seek missing endangered adult last seen in Dumfries",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/25/police-blotter-2026-11-25/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "most-dumfries-residents-who-responded-to-a-survey-on-flock-c-potomaclocal-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Most Dumfries residents who responded to a survey on Flock cameras said they do not want them",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/25/dumfries-flock-camera-survey-75-percent-of-responding-residents-opposed/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "planning-commission-backs-167-home-destination-place-on-occo-potomaclocal-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Planning Commission backs 167-home Destination Place on Occoquan River",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/25/planning-commission-backs-destination-place-occoquan-river-woodbridge/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "manassas-weighs-second-straight-25-water-rate-increase-potomaclocal-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Manassas weighs second straight 25% water rate increase",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/25/manassas-weighs-second-straight-25-percent-water-rate-increase/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "prince-william-county-employees-ratify-first-union-contract-potomaclocal-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Prince William County employees ratify first union contract",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/25/prince-william-county-employees-ratify-first-union-contract/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "breaking-mother-teen-daughter-found-dead-in-manassas-home-no-pwt-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "BREAKING: Mother, teen daughter found dead in Manassas home, no 'initial' signs of foul play",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/breaking-mother-teen-daughter-found-dead-in-manassas-home-no-initial-signs-of-foul-play/article_b96b85f5-1df3-4f3c-8721-cb5208706199.html",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "manassas-school-board-member-asks-for-a-recount-after-losing-pwt-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Manassas School Board member asks for a recount after losing by 31 votes",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/manassas-school-board-member-asks-for-a-recount-after-losing-by-31-votes/article_48d46e43-4730-4c9d-b63e-1336fc983358.html",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "just-in-arlington-turkey-trot-canceled-as-thanksgiving-storm-arlnow-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "JUST IN: Arlington Turkey Trot canceled as Thanksgiving storm moves in",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/25/just-in-arlington-turkey-trot-canceled-as-thanksgiving-storm-moves-in/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "weather-alert-wind-advisory-issued-as-thanksgiving-storm-cou-arlnow-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "WEATHER ALERT: Wind Advisory issued as Thanksgiving storm could bring 55 mph gusts to Arlington",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/25/weather-alert-wind-advisory-issued-as-thanksgiving-storm-could-bring-55-mph-gusts-to-arlington/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "questions-linger-at-aps-after-incomplete-background-checks-e-arlnow-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Questions linger at APS after incomplete background checks elsewhere in Virginia",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/25/questions-linger-at-aps-after-incomplete-background-checks-elsewhere-in-virginia/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "new-pickleball-data-challenges-complaints-about-number-of-co-arlnow-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "New pickleball data challenges complaints about number of courts in Arlington",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/25/new-pickleball-data-challenges-complaints-about-number-of-courts-in-arlington/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "review-board-considers-increased-focus-on-promoting-arlingto-arlnow-2026-11-25",
+    date: "2026-11-25",
+    filed: "2026-11-26",
+    headline: "Review board considers increased focus on promoting Arlington’s history",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/25/review-board-considers-increased-focus-on-promoting-arlingtons-history/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "dominion-nextera-merger-hearings-wrap-up-scc-vamercury-2026-11-25",
+    date: "2026-11-25",
+    headline: "Dominion-NextEra merger hearings wrap up at the SCC, decision expected by Jan. 11",
+    outlet: "Virginia Mercury",
+    url: "https://virginiamercury.com/2026/11/25/dominion-nextera-merger-hearings-wrap-up-at-the-scc-decision-expected-by-jan-11/",
+    people: [],
+    scope: "statewide",
+  },
+
+  {
+    id: "federal-court-upholds-ice-restrictions-virginia-del-lopez-arlnow-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "Federal court upholds ICE restrictions in Virginia backed by Del. Lopez",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/24/federal-court-upholds-ice-restrictions-in-virginia-backed-by-del-lopez/",
+    people: [{ name: "Alfonso Lopez", office: "State Delegate" }],
+    scope: "statewide",
+    locations: ["house"],
+  },
+
+  {
+    id: "dulles-toll-road-vehicle-counts-revenue-lag-projections-ffxnow-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "Dulles Toll Road vehicle counts, revenue continue to lag projections",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/24/dulles-toll-road-vehicle-counts-revenue-continue-to-lag-projections/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "vre-board-approves-january-service-cuts-last-trains-potomaclocal-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "VRE board approves January service cuts on last trains",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/24/vre-board-approves-january-service-cuts-on-last-trains/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "bennett-school-preservation-doubt-judicial-center-renderings-insidenova-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "Bennett School preservation remains in doubt in Manassas; county releases renderings of new judicial center",
+    outlet: "InsideNoVa",
+    url: "https://www.insidenova.com/news/bennett-school-future-remains-in-doubt-as-judicial-expansion-beckons-projected-by-2031-7d4738ed",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "jones-media-clips-x-accountable-release-oag-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "MEDIA CLIPS: Attorney General Jay Jones Holds X Accountable for Child Exploitation and Non-Consensual Images",
+    outlet: "Office of the Attorney General (press release)",
+    url: "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3164-media-clips-attorney-general-jay-jones-holds-x-accountable-for-child-exploitation-and-non-consensual-images",
+    people: [{ name: "Jay Jones", office: "Attorney General" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "spanberger-231m-affordable-housing-wdbj7-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "Governor announces $231M to bolster affordable housing and lower costs",
+    outlet: "WDBJ7",
+    url: "https://www.wdbj7.com/2026/11/24/governor-announces-231m-bolster-affordable-housing-lower-costs/",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "jones-fourth-circuit-287g-statement-release-oag-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-25",
+    headline: "Attorney General Jones Statement on Fourth Circuit's Decision Regarding Virginia's 287(g) Law",
+    outlet: "Office of the Attorney General (press release)",
+    url: "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3163-attorney-general-jones-statement-on-fourth-circuits-decision-regarding-virginias-287-g-law",
+    people: [{ name: "Jay Jones", office: "Attorney General" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "cascades-homicide-suspect-identified-charged-with-second-deg-loudounnow-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "Cascades Homicide Suspect Identified, Charged with Second Degree Murder",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/cascades-homicide-suspect-identified-charged-with-second-degree-murder/article_dbaf8e24-a574-4204-a89a-84575e770d0f.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "2-arrested-in-leesburg-for-impersonating-federal-agents-loudounnow-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "2 Arrested in Leesburg For Impersonating Federal Agents",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/2-arrested-in-leesburg-for-impersonating-federal-agents/article_c6d6f0cf-7f49-46d5-ac5d-b10245926056.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "cummings-announces-run-for-leesburg-district-supervisor-seat-loudounnow-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "Cummings Announces Run for Leesburg District Supervisor Seat",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/cummings-announces-run-for-leesburg-district-supervisor-seat/article_d4eaf816-3c28-455a-8619-bc1031579921.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "mattia-announces-run-for-leesburg-district-supervisor-seat-loudounnow-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "Mattia Announces Run for Leesburg District Supervisor Seat",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/mattia-announces-run-for-leesburg-district-supervisor-seat/article_338e56b8-76d1-414e-928c-bdf4f8925ebd.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "south-riding-man-charged-in-friend-s-death-said-shooting-was-ltm-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "South Riding man charged in friend's death said shooting was an accident",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/public_safety/crime_and_courts/south-riding-man-charged-in-friends-death-said-shooting-was-an-accident/article_8eeb79d5-02e9-4af0-91ff-3fe490198fc0.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "just-in-unfounded-bomb-threats-at-multiple-fairfax-schools-u-ffxnow-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "JUST IN: Unfounded bomb threats at multiple Fairfax schools under investigation",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/24/just-in-unfounded-bomb-threats-at-multiple-fairfax-schools-under-investigation/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "transformative-plan-to-redevelop-south-side-of-wiehle-metro-ffxnow-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "‘Transformative’ plan to redevelop south side of Wiehle Metro station finds support",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/24/redevelopment-plan-for-south-side-of-wiehle-metro-station-wins-praise/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "vienna-officials-welcome-colombian-cafe-beauty-spa-and-more-ffxnow-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "Vienna officials welcome Colombian cafe, beauty spa and more to town",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/24/vienna-officials-welcome-colombian-cafe-beauty-spa-and-more-to-town/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "how-thanksgiving-2026-will-affect-transit-trash-and-more-in-ffxnow-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "How Thanksgiving 2026 will affect transit, trash and more in Fairfax County",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/24/how-thanksgiving-2026-will-affect-transit-trash-and-more-in-fairfax-county/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+
+  {
+    id: "updated-catharpin-house-fire-leaves-1-dead-4-injured-includi-pwt-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "UPDATED: Catharpin house fire leaves 1 dead, 4 injured, including 3 firefighters",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/updated-catharpin-house-fire-leaves-1-dead-4-injured-including-3-firefighters/article_71386785-ab47-4981-b339-f9c1e2d1a543.html",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "prince-william-county-employees-ratify-first-union-contract-pwt-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "Prince William County employees ratify first union contract",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/prince-william-county-employees-ratify-first-union-contract/article_3c0d595e-6c0c-4147-bf9d-c8146cc5a3f4.html",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "destination-place-new-townhomes-on-the-occoquan-river-advanc-pwt-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "‘Destination Place,’ new townhomes on the Occoquan River, advances",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/destination-place-new-townhomes-on-the-occoquan-river-advances/article_b653d621-3ce4-4f08-9fb4-257d36a31a98.html",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "vre-pitches-weekend-service-52-trains-by-2030-to-manassas-co-potomaclocal-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "VRE pitches weekend service, 52 trains by 2030 to Manassas council",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/24/vre-pitches-weekend-service-52-trains-by-2030-to-manassas-council/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "some-prince-william-co-leaders-want-stricter-noise-rules-to-wtop-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "Some Prince William Co. leaders want stricter noise rules to address data center concerns",
+    outlet: "WTOP",
+    url: "https://wtop.com/virginia/2026/11/some-prince-william-co-leaders-want-stricter-noise-rules-to-address-data-center-concerns/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "three-men-arrested-after-police-find-guns-drugs-in-car-parke-arlnow-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "Three men arrested after police find guns, drugs in car parked in Crystal City",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/24/three-men-arrested-after-police-find-guns-drugs-in-car-parked-in-crystal-city/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "panel-emphasizes-preservation-over-redevelopment-at-apartmen-arlnow-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "Panel emphasizes preservation over redevelopment at apartment complex near Ballston",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/24/panel-emphasizes-preservation-over-redevelopment-at-apartment-complex-near-ballston/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "thanksgiving-brings-pause-in-trash-pickup-closures-to-county-arlnow-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "Thanksgiving brings pause in trash pickup, closures to county offices in Arlington",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/24/thanksgiving-brings-pause-in-trash-pickup-closures-to-county-offices-in-arlington/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "thanksgiving-eve-events-arlington-turkey-trot-bring-road-clo-arlnow-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-25",
+    headline: "‘Thanksgiving Eve’ events, Arlington Turkey Trot bring road closures this week",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/24/thanksgiving-eve-events-arlington-turkey-trot-bring-road-closures-this-week/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "planning-commission-votes-against-permit-novec-deimos-substation-ltm-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "Loudoun County Planning Commission votes against permit for NOVEC-Deimos substation",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/business_and_economy/real_estate_and_development/planning-commission-votes-against-permit-for-novec-deimos-substation/article_7af90c2e-510f-417f-ae01-858f51fc560b.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "three-new-data-centers-manassas-tech-park-ii-western-prince-william-insidenova-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "Three new data centers, part of 'Manassas Tech Park II,' pitched for western Prince William",
+    outlet: "InsideNoVa",
+    url: "https://www.insidenova.com/news/three-new-data-centers-dubbed-manassas-tech-park-ii-pitched-for-western-prince-william-near-manassas-4cc64b85",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "faster-e-bikes-motorized-vehicles-banned-wod-trail-ffxnow-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "Faster e-bikes, some motorized vehicles officially banned from W&OD Trail",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/23/faster-e-bikes-some-motorized-vehicles-officially-banned-from-wod-trail/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "whro-spanberger-budget-amendments-meeting-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "Spanberger, officials meet ahead of 2027 budget amendments",
+    outlet: "WHRO / Radio IQ",
+    url: "https://www.whro.org/2026-11-23/spanberger-officials-meet-ahead-of-2027-budget-amendments",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "cavalierdaily-spanberger-moving-virginia-forward-agenda-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "Spanberger releases Moving Virginia Forward agenda, tackling issues of affordability and AI",
+    outlet: "The Cavalier Daily",
+    url: "https://www.cavalierdaily.com/article/2026/11/spanberger-releases-moving-virginia-forward-agenda-tackling-issues-of-affordability-and-ai",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "potomaclocal-pwc-supervisors-potomac-lofts-rezonings-2026-11-24",
+    date: "2026-11-24",
+    filed: "2026-11-24",
+    headline: "Supervisors approve Potomac Lofts condos and other rezonings",
+    outlet: "Potomac Local News",
+    url: "https://www.potomaclocal.com/2026/11/24/supervisors-approve-potomac-lofts-condos-and-other-rezonings/",
+    people: [{ name: "Kenny Boddye", office: "Prince William official" }, { name: "Andrea Bailey", office: "Prince William official" }, { name: "Victor Angry", office: "Prince William official" }],
+    scope: "local",
+  },
+
+  {
+    id: "virginiascope-cole-announces-senate-run-sd27-2026-11-18",
+    date: "2026-11-18",
+    filed: "2026-11-24",
+    headline: "Del. Josh Cole announces run for state Senate",
+    outlet: "Virginia Scope",
+    url: "https://www.virginiascope.com/del-josh-cole-announces-run-for-state-senate/",
+    people: [{ name: "Josh Cole", office: "State Delegate" }],
+    scope: "statewide",
+    locations: ["house", "senate"],
+  },
+
+  {
+    id: "henrico-citizen-nivar-reelection-hd57-2026-11-17",
+    date: "2026-11-17",
+    filed: "2026-11-24",
+    headline: "Nivar launches 2027 re-election campaign in House District 57",
+    outlet: "The Henrico Citizen",
+    url: "https://www.henricocitizen.com/nivar-launches-2027-re-election-campaign-in-house-district-57/",
+    people: [{ name: "May Nivar", office: "State Delegate" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "man-accused-of-punching-officer-who-tried-to-break-up-claren-arlnow-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "Man accused of punching officer who tried to break up Clarendon fight",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/23/man-accused-of-punching-officer-who-tried-to-break-up-clarendon-fight/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "acfd-warrants-served-cleanup-required-after-illegal-dumping-arlnow-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "ACFD: Warrants served, cleanup required after illegal dumping in Clarendon",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/23/acfd-warrants-served-cleanup-required-after-dumping-incident-in-clarendon/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "latest-design-for-dca-pedestrian-bridge-includes-more-protec-arlnow-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "Latest design for DCA pedestrian bridge includes more protection from sun and rain",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/23/latest-design-for-dca-pedestrian-bridge-includes-more-protection-from-sun-and-rain/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "man-accused-of-leaving-dead-body-in-fairfax-city-parking-lot-ffxnow-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "Man accused of leaving dead body in Fairfax City parking lot",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/23/man-accused-of-leaving-dead-body-in-fairfax-city-parking-lot/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-city"],
+  },
+
+  {
+    id: "fairfax-city-explores-granting-naming-rights-for-park-facili-ffxnow-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "Fairfax City explores granting naming rights for park facilities, amenities",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/23/fairfax-city-explores-naming-rights-for-park-facilities-amenities/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-city"],
+  },
+
+  {
+    id: "carvana-might-open-showroom-dealership-in-springfield-ffxnow-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "Carvana might open showroom, dealership in Springfield",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/23/carvana-may-open-showroom-dealership-in-springfield/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "former-fairfax-democrats-chair-to-campaign-for-providence-di-ffxnow-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "Former Fairfax Democrats chair to campaign for Providence District supervisor",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/23/former-fairfax-democrats-chair-to-campaign-for-providence-district-supervisor/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "watch-two-arrested-after-33-000-fine-wine-heist-in-lorton-wtop-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "WATCH: Two arrested after $33,000 fine wine heist in Lorton",
+    outlet: "WTOP",
+    url: "https://wtop.com/virginia/2026/11/watch-two-arrested-after-33000-fine-wine-heist-in-lorton/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "fairfax-co-orchestra-director-named-finalist-for-2027-grammy-wtop-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "Fairfax Co. orchestra director named finalist for 2027 Grammy Music Educator Award",
+    outlet: "WTOP",
+    url: "https://wtop.com/virginia/2026/11/fairfax-co-orchestra-director-named-finalist-for-grammy-music-educator-award/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "deputies-identify-man-who-was-shot-killed-in-sterling-1-arre-wtop-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "Deputies identify man who was shot, killed in Sterling; 1 arrested",
+    outlet: "WTOP",
+    url: "https://wtop.com/virginia/2026/11/1-killed-in-shooting-in-cascades-area-of-loudoun-county/",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "husband-charged-in-wife-s-aldie-death-changes-legal-course-wtop-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "Husband charged in wife’s Aldie death changes legal course",
+    outlet: "WTOP",
+    url: "https://wtop.com/virginia/2026/11/husband-charged-in-wifes-aldie-death-changes-legal-course/",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "police-blotter-17-year-old-shot-at-apartments-near-manassas-potomaclocal-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "Police Blotter: 17-year-old shot at apartments near Manassas",
+    outlet: "Potomac Local",
+    url: "https://www.potomaclocal.com/2026/11/23/police-blotter-2026-11-23/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "manassas-park-city-offices-closed-nov-25-27-for-thanksgiving-potomaclocal-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "Manassas Park city offices closed Nov. 25-27 for Thanksgiving",
+    outlet: "Potomac Local",
+    url: "https://www.potomaclocal.com/2026/11/23/manassas-park-city-offices-closed-thanksgiving-nov-25-27/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "new-costello-park-playground-opens-nov-23-in-manassas-park-potomaclocal-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "New Costello Park playground opens Nov. 23 in Manassas Park",
+    outlet: "Potomac Local",
+    url: "https://www.potomaclocal.com/2026/11/23/manassas-park-costello-park-new-playground-opens-nov-23/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "prince-william-county-offices-closed-nov-26-27-for-thanksgiv-potomaclocal-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-24",
+    headline: "Prince William County offices closed Nov. 26-27 for Thanksgiving",
+    outlet: "Potomac Local",
+    url: "https://www.potomaclocal.com/2026/11/23/prince-william-county-offices-closed-thanksgiving-nov-26-27/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "whro-spanberger-zoning-inventory-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-23",
+    headline: "Gov. Spanberger wants an inventory of what zoning across Virginia leads to affordable housing",
+    outlet: "WHRO / Radio IQ",
+    url: "https://www.whro.org/2026-11-23/gov-spanberger-wants-an-inventory-of-what-zoning-across-virginia-leads-to-affordable-housing",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "jones-sues-spacex-xai-grok-release-oag-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-23",
+    headline: "Attorneys General Jones and Rayfield File Suit Against SpaceX, Parent Company of X, xAI, and Grok, Over Creation and Promotion of Child Exploitation and Non-Consensual Images on Platform",
+    outlet: "Office of the Attorney General (press release)",
+    url: "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+    people: [{ name: "Jay Jones", office: "Attorney General" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "jones-congress-immigration-hearings-release-oag-2026-11-20",
+    date: "2026-11-20",
+    filed: "2026-11-23",
+    headline: "Attorney General Jones Encourages New Congressional Majorities to Hold Hearings on Immigration Enforcement Abuses",
+    outlet: "Office of the Attorney General (press release)",
+    url: "https://www.oag.state.va.us/media-center/news-releases/3161-attorney-general-jones-encourages-new-congressional-majorities-to-hold-hearings-on-immigration-enforcement-abuses",
+    people: [{ name: "Jay Jones", office: "Attorney General" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "spanberger-woodbridge-housing-icymi-release-gov-2026-11-19",
+    date: "2026-11-19",
+    filed: "2026-11-23",
+    headline: "ICYMI: In Woodbridge, Governor Spanberger Outlines Plan to Make Housing More Affordable in Virginia",
+    outlet: "Office of the Governor (press release)",
+    url: "https://www.governor.virginia.gov/newsroom/news-releases/2026/november-releases/name-1129939-en.html",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+
+  {
+    id: "loudoun-board-formally-adopts-data-center-pause-release-loudoun-2026-11-18",
+    date: "2026-11-18",
+    filed: "2026-11-23",
+    headline: "Loudoun Board Formally Adopts Data Center Pause",
+    outlet: "Loudoun County Government (press release)",
+    url: "https://www.loudoun.gov/DocumentCenter/View/223074/Release---Loudoun-Board-Formally-Adopts-Data-Center-Pause",
+    people: [{ name: "Juli Briskman", office: "Loudoun Supervisor" }],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "randall-fourth-term-priorities-purcellvillenews-2026-11-17",
+    date: "2026-11-17",
+    filed: "2026-11-23",
+    headline: "Randall Announces Bid for Fourth Term, Lays Out Priorities as Loudoun County Chair",
+    outlet: "Purcellville News",
+    url: "https://purcellvillenews.com/randall-announces-bid-for-fourth-term-lays-out-priorities-as-loudoun-county-chair/",
+    people: [{ name: "Phyllis Randall", office: "Loudoun Chair" }, { name: "Juli Briskman", office: "Loudoun Supervisor" }],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "mason-supervisor-jimenez-reelection-annandaletoday-2026-11-20",
+    date: "2026-11-20",
+    filed: "2026-11-23",
+    headline: "Mason Supervisor Jimenez is running for reelection",
+    outlet: "Annandale Today",
+    url: "https://annandaletoday.com/mason-supervisor-jimenez-is-running-for-reelection/",
+    people: [{ name: "Andres Jimenez", office: "Fairfax official" }],
+    scope: "local",
+  },
+
+  {
+    id: "va-school-health-committee-nurse-every-school-virginiamercury-2026-11-23",
+    date: "2026-11-23",
+    filed: "2026-11-23",
+    headline: "Va. school health committee OKs plan to require a nurse in every school; funding concerns linger",
+    outlet: "Virginia Mercury",
+    url: "https://virginiamercury.com/2026/11/23/va-school-health-committee-oks-plan-to-require-a-nurse-in-every-school-funding-concerns-lingering/",
+    people: [
+      { name: "Barbara Favola", office: "State Senator" },
+      { name: "Stella Pekarsky", office: "State Senator" },
+      { name: "Mike Cherry", office: "State Delegate" },
+    ],
+    scope: "statewide",
+  },
+
+  {
+    id: "fairfax-county-staff-recommends-approval-edsall-substation-annandaletoday-2026-11-22",
+    date: "2026-11-22",
+    filed: "2026-11-23",
+    headline: "Fairfax County staff recommends approval of the Edsall Substation",
+    outlet: "Annandale Today",
+    url: "https://annandaletoday.com/fairfax-county-staff-recommends-approval-of-the-edsall-substation/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "manassas-housing-advisory-board-permanent-potomaclocal-2026-11-22",
+    date: "2026-11-22",
+    filed: "2026-11-23",
+    headline: "Manassas City Council moves to make Housing Advisory Board permanent",
+    outlet: "Potomac Local",
+    url: "https://www.potomaclocal.com/2026/11/22/manassas-moves-to-make-housing-advisory-board-permanent/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "atf-employee-playing-cop-mclean-wtop-2026-11-22",
+    date: "2026-11-22",
+    filed: "2026-11-23",
+    headline: "ATF employee accused of playing cop, pulling over drivers in McLean",
+    outlet: "WTOP",
+    url: "https://wtop.com/virginia/2026/11/atf-employee-accused-of-playing-cop-pulling-over-drivers-in-mclean/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "lucas-indictment-virginia-legislators-pilotonline-2026-11-21",
+    date: "2026-11-21",
+    filed: "2026-11-22",
+    headline: "Lucas’ indictment references talks with Virginia legislators; here’s what some said about the allegations",
+    outlet: "The Virginian-Pilot",
+    url: "https://www.pilotonline.com/2026/11/21/lucas-indictment-virginia-legislators/",
+    people: [
+      { name: "L. Louise Lucas", office: "State Senator" },
+      { name: "Scott Surovell", office: "State Senator" },
+    ],
+    scope: "statewide",
+    locations: ["senate"],
+  },
+
+  {
+    id: "lcps-launches-violence-prevention-initiative-ltm-2026-11-21",
+    date: "2026-11-21",
+    filed: "2026-11-22",
+    headline: "LCPS launches violence prevention initiative",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/education/lcps-launches-violence-prevention-initiative/article_22b03f17-8ec6-457e-be50-76eee9704172.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "crews-extinguish-commercial-fire-in-sterling-loudounnow-2026-11-21",
+    date: "2026-11-21",
+    filed: "2026-11-22",
+    headline: "Crews Extinguish Commercial Fire in Sterling",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/public_safety/crews-extinguish-commercial-fire-in-sterling/article_8624c42c-2b92-4729-a5b4-2d738ccaeb90.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "lcps-launches-initiative-to-address-youth-violence-brl-2026-11-21",
+    date: "2026-11-21",
+    filed: "2026-11-22",
+    headline: "LCPS Launches Initiative to Address Youth Violence and Student Safety",
+    outlet: "Blue Ridge Leader",
+    url: "https://blueridgeleader.com/lcps-launches-initiative-to-address-youth-violence-and-student-safety/",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "17-year-old-charged-with-malicious-wounding-after-brl-2026-11-21",
+    date: "2026-11-21",
+    filed: "2026-11-22",
+    headline: "17-Year-Old Charged with Malicious Wounding After Fight at Park View High School",
+    outlet: "Blue Ridge Leader",
+    url: "https://blueridgeleader.com/17-year-old-charged-with-malicious-wounding-after-fight-at-park-view-high-school/",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+
+  {
+    id: "local-water-regulator-won-t-press-micron-on-foreve-pwt-2026-11-21",
+    date: "2026-11-21",
+    filed: "2026-11-22",
+    headline: "Local water regulator won’t press Micron on ‘forever chemicals’",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/local-water-regulator-won-t-press-micron-on-forever-chemicals/article_4a206713-c1eb-46ce-a1aa-5e0e034b31c1.html",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "judge-blocks-memorial-circle-arch-in-arlington-cou-arlnow-2026-11-21",
+    date: "2026-11-21",
+    filed: "2026-11-22",
+    headline: "Judge blocks Memorial Circle arch in Arlington County’s lawsuit, with no end date set",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/21/judge-blocks-memorial-circle-arch-in-arlington-countys-lawsuit-with-no-end-date-set/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "new-gunfire-damages-building-car-in-green-valley-arlnow-2026-11-21",
+    date: "2026-11-21",
+    filed: "2026-11-22",
+    headline: "NEW: Gunfire damages building, car in Green Valley",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/21/new-gunfire-damages-building-car-in-green-valley/",
+    people: [],
+    scope: "local",
+    locations: ["arlington"],
+  },
+
+  {
+    id: "fairfax-supervisor-seeks-second-term-104-mph-wjla-2026-11-20",
+    date: "2026-11-20",
+    filed: "2026-11-21",
+    headline: "Fairfax County supervisor seeks second term months after 104 mph traffic stop",
+    outlet: "WJLA",
+    url: "https://wjla.com/news/local/andres-jimenez-fairfax-county-mason-district-reelection-board-supervisors-virginia-politics-reckless-driving-speeding-104-mph-school-bus-video-virginia-state-police",
+    people: [{ name: "Andres Jimenez", office: "Fairfax official" }],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+
+  {
+    id: "trump-arch-blocked-judge-arlington-traffic-nbcwashington-2026-11-20",
+    date: "2026-11-20",
+    filed: "2026-11-21",
+    headline: "Trump arch project blocked by judge citing Arlington traffic concerns",
+    outlet: "NBC Washington",
+    url: "https://www.nbcwashington.com/news/local/trump-arch-project-blocked-by-judge-citing-arlington-traffic-concerns/4186117/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "november-2026-arlington-county-board-wrap-up-arlingtonva-2026-11-20",
+    date: "2026-11-20",
+    filed: "2026-11-21",
+    headline: "November 2026 Arlington County Board Wrap-Up",
+    outlet: "Arlington County",
+    url: "https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2026/November-2026-Arlington-County-Board-Wrap-Up",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "unconscionable-prince-william-noise-ordinance-2027-insidenova-2026-11-20",
+    date: "2026-11-20",
+    filed: "2026-11-21",
+    headline: "'Unconscionable': Prince William County pushes noise ordinance debate into 2027",
+    outlet: "InsideNoVa",
+    url: "https://www.insidenova.com/news/unconscionable-prince-william-supervisors-put-foot-down-on-noise-ordinance-issues-more-to-come-by-february-4e94942f",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+
+  {
+    id: "potential-gas-leaks-at-swanson-middle-school-have-arlnow-2026-11-20",
+    date: "2026-11-20",
+    filed: "2026-11-21",
+    headline: "Potential gas leaks at Swanson Middle School have led to repeated evacuations",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/11/20/potential-gas-leaks-at-swanson-middle-school-have-led-to-repeated-evacuations/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "man-who-shot-new-owner-of-his-family-s-mount-verno-ffxnow-2026-11-20",
+    date: "2026-11-20",
+    filed: "2026-11-21",
+    headline: "Man who shot new owner of his family’s Mount Vernon home will go to prison",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/20/man-who-shot-new-owner-of-his-familys-mount-vernon-home-will-go-to-prison/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "fairfax-s-newly-retired-health-director-lauded-for-ffxnow-2026-11-20",
+    date: "2026-11-20",
+    filed: "2026-11-21",
+    headline: "Fairfax’s newly retired health director lauded for career of life-saving service",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/20/fairfax-countys-newly-retired-health-director-lauded-for-career-of-life-saving-service/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "now-police-search-underway-after-reported-robbery-ffxnow-2026-11-20",
+    date: "2026-11-20",
+    filed: "2026-11-21",
+    headline: "NOW: Police search underway after reported robbery in Scotts Run area of Tysons",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/20/now-police-search-underway-after-robbery-in-scotts-run-area-of-tysons/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "man-pleads-guilty-in-girlfriend-s-stabbing-death-o-ffxnow-2026-11-20",
+    date: "2026-11-20",
+    filed: "2026-11-21",
+    headline: "Man pleads guilty in girlfriend’s stabbing death outside her Annandale workplace",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/11/20/man-pleads-guilty-in-girlfriends-stabbing-death-outside-her-annandale-workplace/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "how-fairfax-nurses-are-ensuring-kids-fighting-canc-wtop-2026-11-20",
+    date: "2026-11-20",
+    filed: "2026-11-21",
+    headline: "How Fairfax nurses are ensuring kids fighting cancer don’t go hungry",
+    outlet: "WTOP",
+    url: "https://wtop.com/virginia/2026/11/how-fairfax-nurses-are-ensuring-kids-fighting-cancer-dont-go-hungry/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "back-in-the-u-s-manassas-cops-nab-deported-suspect-potomaclocal-2026-11-20",
+    date: "2026-11-20",
+    filed: "2026-11-21",
+    headline: "Back in the U.S.: Manassas cops nab deported suspect on aggravated sexual battery charge",
+    outlet: "Potomac Local",
+    url: "https://www.potomaclocal.com/2026/11/20/manassas-police-arrest-freddy-ramos-guerra-aggravated-sexual-battery/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "police-blotter-d-c-man-arrested-in-2022-woodbridge-potomaclocal-2026-11-20",
+    date: "2026-11-20",
+    filed: "2026-11-21",
+    headline: "Police Blotter: D.C. man arrested in 2022 Woodbridge felony eluding case",
+    outlet: "Potomac Local",
+    url: "https://www.potomaclocal.com/2026/11/20/police-blotter-2026-11-20/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "three-crashes-in-one-week-at-devlin-road-and-jenne-potomaclocal-2026-11-20",
+    date: "2026-11-20",
+    filed: "2026-11-21",
+    headline: "Three crashes in one week at Devlin Road and Jennell Drive in Bristow work zone",
+    outlet: "Potomac Local",
+    url: "https://www.potomaclocal.com/2026/11/20/three-crashes-one-week-devlin-road-jennell-drive-bristow/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "potomac-avenue-paving-in-quantico-sends-traffic-to-potomaclocal-2026-11-20",
+    date: "2026-11-20",
+    filed: "2026-11-21",
+    headline: "Potomac Avenue paving in Quantico sends traffic to Broadway Street gate",
+    outlet: "Potomac Local",
+    url: "https://www.potomaclocal.com/2026/11/20/quantico-potomac-avenue-paving-broadway-street-gate/",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "loudoun-s-state-legislative-program-takes-shape-ltm-2026-11-20",
+    date: "2026-11-20",
+    filed: "2026-11-21",
+    headline: "Loudoun’s state legislative program takes shape",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/politics_and_government/levels_of_government/county/loudoun-s-state-legislative-program-takes-shape/article_4daceeaa-cf10-4034-a91f-45d494cdbbc1.html",
+    people: [],
+    scope: "local",
+  },
+
+  {
+    id: "county-confronts-another-increase-in-youth-overdos-ltm-2026-11-20",
+    date: "2026-11-20",
+    filed: "2026-11-21",
+    headline: "County confronts another increase in youth overdoses",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/education/county-confronts-another-increase-in-youth-overdoses/article_e63a714d-5c5e-4b27-b5e4-c5a079be44db.html",
+    people: [],
+    scope: "local",
+  },
+
   {
     id: "supervisors-make-it-easier-create-accessory-living-unit-annandaletoday-2026-11-19",
     date: "2026-11-19",
@@ -65,6 +4356,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "revised-i-495-southside-express-lanes-air-quality-ffxnow-2026-11-19",
     date: "2026-11-19",
@@ -75,6 +4367,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "round-hill-joins-push-enact-cannabis-sales-rules-loudounnow-2026-11-19",
     date: "2026-11-19",
@@ -85,6 +4378,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "spence-announces-school-safety-initiative-loudounnow-2026-11-19",
     date: "2026-11-19",
@@ -95,6 +4389,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "rural-advocacy-groups-oppose-data-centers-energy-vamercury-2026-11-19",
     date: "2026-11-19",
@@ -105,6 +4400,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "jones-weekly-roundup-acima-oag-2026-11-20",
     date: "2026-11-20",
@@ -114,6 +4410,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "jones-voter-protection-section-fox-2026-11-18",
     date: "2026-11-18",
@@ -123,6 +4420,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }, { name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-midterm-results-13newsnow-2026-11-04",
     date: "2026-11-04",
@@ -133,6 +4431,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }, { name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "loudoun-launches-data-center-dashboard-including-m-ltm-2026-11-19",
     date: "2026-11-19",
@@ -144,6 +4443,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "chamber-forum-touts-data-center-industry-benefits-loudounnow-2026-11-19",
     date: "2026-11-19",
@@ -155,6 +4455,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "randall-announces-bid-for-fourth-term-as-loudoun-c-blueridgeleader-2026-11-19",
     date: "2026-11-19",
@@ -166,6 +4467,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "spanberger-unveils-housing-cost-bills-in-woodbridg-potomaclocal-2026-11-19",
     date: "2026-11-19",
@@ -177,6 +4479,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "police-blotter-woodbridge-man-held-without-bond-af-potomaclocal-2026-11-19",
     date: "2026-11-19",
@@ -188,6 +4491,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "fairfax-city-planning-commission-deadlocks-on-mixe-ffxnow-2026-11-19",
     date: "2026-11-19",
@@ -199,6 +4503,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "fairfax-county-wants-to-figure-out-why-approved-ho-ffxnow-2026-11-19",
     date: "2026-11-19",
@@ -210,6 +4515,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "older-idylwood-apartments-acquired-with-commitment-ffxnow-2026-11-19",
     date: "2026-11-19",
@@ -221,6 +4527,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "fairfax-city-moves-forward-with-potential-retail-t-ffxnow-2026-11-19",
     date: "2026-11-19",
@@ -232,6 +4539,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "county-board-oks-senior-living-project-at-current-ffxnow-2026-11-19",
     date: "2026-11-19",
@@ -243,6 +4551,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "arlington-lawmaker-carries-housing-legislation-for-arlnow-2026-11-19",
     date: "2026-11-19",
@@ -254,6 +4563,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "authorities-investigate-possible-dumping-incident-arlnow-2026-11-19",
     date: "2026-11-19",
@@ -265,6 +4575,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "water-tower-near-dominion-hills-approved-to-be-tor-arlnow-2026-11-19",
     date: "2026-11-19",
@@ -276,6 +4587,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "new-report-on-history-of-arlington-s-governance-te-arlnow-2026-11-19",
     date: "2026-11-19",
@@ -287,6 +4599,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "jones-fcc-robocalls-wric-2026-11-19",
     date: "2026-11-19",
@@ -296,6 +4609,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "jones-opt-tax-comment-letter-oag-2026-11-17",
     date: "2026-11-17",
@@ -306,6 +4620,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "miyares-special-prosecutor-lucas-spanberger-wjla-2026-11-17",
     date: "2026-11-17",
@@ -316,6 +4631,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }, { name: "Jay Jones", office: "Attorney General" }, { name: "Louise Lucas", office: "State Senator" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-lawmakers-affordable-housing-proposals-vamercury-2026-11-18",
     date: "2026-11-18",
@@ -326,6 +4642,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "supervisors-take-step-stronger-limits-data-center-noise-pwtimes-2026-11-18",
     date: "2026-11-18",
@@ -336,6 +4653,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "juvenile-arrested-in-fight-at-park-view-hs-loudounnow-2026-11-18",
     date: "2026-11-18",
@@ -345,6 +4663,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-schools-businesses-partner-for-job-for-loudounnow-2026-11-18",
     date: "2026-11-18",
@@ -354,6 +4673,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "man-convicted-in-loudoun-firefighter-s-death-a-loudounnow-2026-11-18",
     date: "2026-11-18",
@@ -363,6 +4683,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "ex-propane-tech-seeks-to-overturn-conviction-i-ltm-2026-11-18",
     date: "2026-11-18",
@@ -372,6 +4693,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "after-years-of-residents-pleas-loudoun-pauses-blueridgeld-2026-11-18",
     date: "2026-11-18",
@@ -381,6 +4703,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-county-executive-bryan-hill-to-step-do-ffxnow-2026-11-18",
     date: "2026-11-18",
@@ -390,6 +4713,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "former-mckay-staffer-seeks-to-oust-fairfax-cou-ffxnow-2026-11-18",
     date: "2026-11-18",
@@ -399,6 +4723,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-leaders-seek-to-expand-speed-cameras-e-ffxnow-2026-11-18",
     date: "2026-11-18",
@@ -408,6 +4733,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "mixed-use-redevelopment-approved-for-reston-s-ffxnow-2026-11-18",
     date: "2026-11-18",
@@ -417,6 +4743,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fcps-adds-more-schools-to-solar-program-amid-c-ffxnow-2026-11-18",
     date: "2026-11-18",
@@ -426,6 +4753,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "updated-11-year-old-boy-reported-missing-in-re-ffxnow-2026-11-18",
     date: "2026-11-18",
@@ -435,6 +4763,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "how-fairfax-co-students-are-learning-about-the-wtop-2026-11-18",
     date: "2026-11-18",
@@ -444,6 +4773,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "manassas-school-board-sends-new-member-account-potomac-2026-11-18",
     date: "2026-11-18",
@@ -453,6 +4783,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "manassas-park-budget-administrator-reports-exp-potomac-2026-11-18",
     date: "2026-11-18",
@@ -462,6 +4793,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "supervisors-direct-staff-to-add-octave-band-li-potomac-2026-11-18",
     date: "2026-11-18",
@@ -471,6 +4803,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "police-blotter-swastika-written-in-colgan-high-potomac-2026-11-18",
     date: "2026-11-18",
@@ -480,6 +4813,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "occoquan-adopts-public-forum-policy-for-holida-potomac-2026-11-18",
     date: "2026-11-18",
@@ -489,6 +4823,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "judge-extends-order-blocking-memorial-circle-a-arlnow-2026-11-18",
     date: "2026-11-18",
@@ -498,6 +4833,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "expanded-transitway-supports-faster-bus-rides-arlnow-2026-11-18",
     date: "2026-11-18",
@@ -507,6 +4843,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "county-board-awards-500k-in-digital-equity-gra-arlnow-2026-11-18",
     date: "2026-11-18",
@@ -516,6 +4853,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "county-board-defers-vote-on-towing-fees-will-c-arlnow-2026-11-18",
     date: "2026-11-18",
@@ -525,6 +4863,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "record-number-of-arlington-schools-recognized-arlnow-2026-11-18",
     date: "2026-11-18",
@@ -534,6 +4873,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-county-executive-bryan-hill-to-step-down-wjla-2026-11-17",
     date: "2026-11-17",
@@ -545,6 +4885,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax-county"],
   },
+
   {
     id: "board-approves-new-restrictions-alpr-fairfaxcounty-2026-11-17",
     date: "2026-11-17",
@@ -555,6 +4896,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "state-legislation-limit-dillon-rule-ffxnow-2026-11-17",
     date: "2026-11-17",
@@ -565,6 +4907,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "dominion-nextera-merger-opening-arguments-vamercury-2026-11-18",
     date: "2026-11-18",
@@ -574,6 +4917,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "after-lucas-pleads-not-guilty-locke-warns-agains-mercury-2026-11-17",
     date: "2026-11-17",
@@ -587,6 +4931,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "democrats-hope-to-make-big-gains-in-the-general-as-cardinal-2026-11-18",
     date: "2026-11-18",
@@ -596,6 +4941,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "breaking-melanie-meren-to-take-on-mckay-for-fa-ffxnow-2026-11-17",
     date: "2026-11-17",
@@ -605,6 +4951,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "just-in-fairfax-county-board-votes-to-reform-n-ffxnow-2026-11-17",
     date: "2026-11-17",
@@ -614,6 +4961,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "lake-anne-students-honor-ruby-bridges-historic-ffxnow-2026-11-17",
     date: "2026-11-17",
@@ -623,6 +4971,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "use-of-curb-lanes-in-seven-corners-preferred-f-ffxnow-2026-11-17",
     date: "2026-11-17",
@@ -632,6 +4981,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "target-overhauls-merrifield-store-expanding-fo-ffxnow-2026-11-17",
     date: "2026-11-17",
@@ -641,6 +4991,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fcps-bans-operation-of-electric-bikes-and-scoo-ffxnow-2026-11-17",
     date: "2026-11-17",
@@ -650,6 +5001,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-county-must-protect-lake-accotink-whil-annandaletod-2026-11-17",
     date: "2026-11-17",
@@ -659,6 +5011,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-co-teen-who-spent-months-hospitalized-wtop-2026-11-17",
     date: "2026-11-17",
@@ -668,6 +5021,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "just-in-bicyclist-struck-in-east-falls-church-arlnow-2026-11-17",
     date: "2026-11-17",
@@ -677,6 +5031,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "time-served-slow-court-processes-led-to-releas-arlnow-2026-11-17",
     date: "2026-11-17",
@@ -686,6 +5041,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-wants-congress-to-reimburse-costs-of-arlnow-2026-11-17",
     date: "2026-11-17",
@@ -695,6 +5051,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "z-burger-closes-crystal-city-location-in-anoth-arlnow-2026-11-17",
     date: "2026-11-17",
@@ -704,6 +5061,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "civic-federation-seeks-more-local-authority-ov-arlnow-2026-11-17",
     date: "2026-11-17",
@@ -713,6 +5071,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "aps-students-will-have-off-if-arlington-holds-arlnow-2026-11-17",
     date: "2026-11-17",
@@ -722,6 +5081,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "county-supervisors-quietly-redirect-50-million-pwt-2026-11-17",
     date: "2026-11-17",
@@ -731,6 +5091,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "police-blotter-pwc-police-seek-missing-endange-potomac-2026-11-17",
     date: "2026-11-17",
@@ -740,6 +5101,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "prince-william-parks-teen-and-parent-survey-op-potomac-2026-11-17",
     date: "2026-11-17",
@@ -749,6 +5111,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-supervisors-approve-12-month-data-cent-loudounnow-2026-11-17",
     date: "2026-11-17",
@@ -758,6 +5121,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "foia-files-officials-decline-requests-for-reco-loudounnow-2026-11-17",
     date: "2026-11-17",
@@ -767,6 +5131,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "after-election-purcellville-residents-say-remo-loudounnow-2026-11-17",
     date: "2026-11-17",
@@ -776,6 +5141,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "supervisors-to-require-union-agreements-for-co-loudounnow-2026-11-17",
     date: "2026-11-17",
@@ -785,6 +5151,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "randall-launches-reelection-campaign-for-count-loudounnow-2026-11-17",
     date: "2026-11-17",
@@ -794,6 +5161,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "randall-officially-launches-reelection-campaig-ltm-2026-11-17",
     date: "2026-11-17",
@@ -803,6 +5171,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "from-protecting-her-home-to-seeking-a-seat-at-blueridgeld-2026-11-17",
     date: "2026-11-17",
@@ -812,6 +5181,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-freedom-center-museum-at-union-street-ltm-2026-11-17",
     date: "2026-11-17",
@@ -821,6 +5191,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "virginia-lawmakers-weigh-using-marijuana-taxes-to-f-mercury-2026-11-17",
     date: "2026-11-17",
@@ -830,6 +5201,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "more-questions-than-answers-historic-bennett-schoo-insidenova-2026-11-16",
     date: "2026-11-16",
@@ -840,6 +5212,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-expands-digital-equity-work-through-seco-arlington-2026-11-16",
     date: "2026-11-16",
@@ -850,6 +5223,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "va-sen-louise-lucas-pushes-to-sanction-blanche-patel-mercury-2026-11-17",
     date: "2026-11-17",
@@ -860,6 +5234,7 @@ export const NEWS: NewsItem[] = [
     scope: "statewide",
     locations: ["senate"],
   },
+
   {
     id: "fairfax-school-board-directs-superintendent-to-let-ffxnow-2026-11-16",
     date: "2026-11-16",
@@ -871,6 +5246,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "ex-cia-officer-seeks-democratic-nod-for-sully-dist-ffxnow-2026-11-16",
     date: "2026-11-16",
@@ -882,6 +5258,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "fcps-to-survey-community-on-possible-school-start--ffxnow-2026-11-16",
     date: "2026-11-16",
@@ -893,6 +5270,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "fcps-explores-options-to-boost-enrollment-at-lewis-ffxnow-2026-11-16",
     date: "2026-11-16",
@@ -904,6 +5282,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "fcpd-officer-charged-with-shoplifting-from-staffor-ffxnow-2026-11-16",
     date: "2026-11-16",
@@ -915,6 +5294,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "fcpd-speed-alcohol-likely-factors-in-fatal-little--ffxnow-2026-11-16",
     date: "2026-11-16",
@@ -926,6 +5306,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "ready-to-trot-herndon-s-turkey-trot-5k-returns-thi-ffxnow-2026-11-16",
     date: "2026-11-16",
@@ -937,6 +5318,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "a-community-ceremony-remembers-road-traffic-victim-annandaletod-2026-11-16",
     date: "2026-11-16",
@@ -948,6 +5330,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "breaking-bicyclist-struck-critically-injured-in-ea-arlnow-2026-11-16",
     date: "2026-11-16",
@@ -959,6 +5342,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "three-arlington-football-teams-fall-in-first-round-arlnow-2026-11-16",
     date: "2026-11-16",
@@ -970,6 +5354,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "protesters-challenge-county-leaders-over-officer-i-arlnow-2026-11-16",
     date: "2026-11-16",
@@ -981,6 +5366,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "proposed-radar-survey-could-improve-understanding--arlnow-2026-11-16",
     date: "2026-11-16",
@@ -992,6 +5378,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "three-notch-d-restaurant-and-bar-opening-this-fall-arlnow-2026-11-16",
     date: "2026-11-16",
@@ -1003,6 +5390,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "melting-pot-closing-in-ballston-area-after-26-year-arlnow-2026-11-16",
     date: "2026-11-16",
@@ -1014,6 +5402,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "aps-to-consider-bus-safety-snow-accumulation-in-de-arlnow-2026-11-16",
     date: "2026-11-16",
@@ -1025,6 +5414,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "arlington-pediatric-center-expands-services-reloca-arlnow-2026-11-16",
     date: "2026-11-16",
@@ -1036,6 +5426,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "teachers-cite-workload-integrity-concerns-as-divis-potomaclocal-2026-11-16",
     date: "2026-11-16",
@@ -1047,6 +5438,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "ross-snare-announces-bid-for-brentsville-district--potomaclocal-2026-11-16",
     date: "2026-11-16",
@@ -1058,6 +5450,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "police-blotter-two-charged-in-sudley-manor-drive-s-potomaclocal-2026-11-16",
     date: "2026-11-16",
@@ -1069,6 +5462,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "woman-alleges-dead-cat-without-eyeballs-found-in-m-pwt-2026-11-16",
     date: "2026-11-16",
@@ -1080,6 +5474,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "hu-announces-run-for-sterling-district-supervisor-loudounnow-2026-11-16",
     date: "2026-11-16",
@@ -1091,6 +5486,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "student-seriously-injured-in-fight-at-park-view-hi-loudounnow-2026-11-16",
     date: "2026-11-16",
@@ -1102,6 +5498,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "water-canning-business-prevails-in-zoning-dispute-ltm-2026-11-16",
     date: "2026-11-16",
@@ -1113,6 +5510,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "serious-leesburg-crash-remains-under-investigation-loudounnow-2026-11-16",
     date: "2026-11-16",
@@ -1124,6 +5522,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "man-accused-of-pulling-knife-on-kids-after-breakin-loudounnow-2026-11-16",
     date: "2026-11-16",
@@ -1135,6 +5534,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "virginia-democrats-2026-roadmap-2027-majorities-wvtf-2026-11-15",
     date: "2026-11-15",
@@ -1149,6 +5549,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "john-burgess-owner-of-iconic-dragon-song-passes-aw-potomaclocal-2026-11-15",
     date: "2026-11-15",
@@ -1160,6 +5561,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "southern-serenity-jewelry-opens-on-battle-street-i-potomaclocal-2026-11-15",
     date: "2026-11-15",
@@ -1171,6 +5573,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "himalayan-spice-grill-replaces-raaga-in-bailey-s-c-annandaletod-2026-11-15",
     date: "2026-11-15",
@@ -1182,6 +5585,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "man-killed-in-crash-on-little-river-turnpike-annandaletod-2026-11-15",
     date: "2026-11-15",
@@ -1193,6 +5597,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "spanberger-reverses-virginia-school-vouchers-wapo-2026-11-13",
     date: "2026-11-13",
@@ -1205,6 +5610,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "mason-supervisor-andres-jimenez-thanks-donors-annandaletod-2026-11-14",
     date: "2026-11-14",
@@ -1216,6 +5622,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "fairfax-co-police-add-3-interactive-dashboards-to-wtop-2026-11-14",
     date: "2026-11-14",
@@ -1227,6 +5634,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "driver-dies-after-single-vehicle-crash-on-lee-high-potomaclocal-2026-11-14",
     date: "2026-11-14",
@@ -1238,6 +5646,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "no-decision-sro-agreement-school-board-sheriff-loudounnow-2026-11-13",
     date: "2026-11-13",
@@ -1251,6 +5660,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "middleburg-utility-cash-crunch-salamander-rate-dispute-loudounnow-2026-11-13",
     date: "2026-11-13",
@@ -1261,6 +5671,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "five-va-members-congress-deny-dominion-nextera-merger-vamercury-2026-11-13",
     date: "2026-11-13",
@@ -1277,6 +5688,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "virginia-394-million-ahead-revenue-forecast-october-vamercury-2026-11-13",
     date: "2026-11-13",
@@ -1289,6 +5701,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "virginia-legislators-new-top-tax-bracket-wmra-2026-11-13",
     date: "2026-11-13",
@@ -1302,6 +5715,7 @@ export const NEWS: NewsItem[] = [
     scope: "statewide",
     locations: ["senate"],
   },
+
   {
     id: "woodson-band-director-arrested-on-sexual-abuse-cha-annandaletod-2026-11-13",
     date: "2026-11-13",
@@ -1313,6 +5727,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "breaking-woodson-hs-band-director-arrested-for-all-ffxnow-2026-11-13",
     date: "2026-11-13",
@@ -1324,6 +5739,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "where-to-find-holiday-markets-and-pop-ups-in-fairf-ffxnow-2026-11-13",
     date: "2026-11-13",
@@ -1335,6 +5751,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "developer-prepares-idylwood-church-site-for-future-ffxnow-2026-11-13",
     date: "2026-11-13",
@@ -1346,6 +5763,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "after-olympic-troubles-fairfax-county-s-ilia-malin-ffxnow-2026-11-13",
     date: "2026-11-13",
@@ -1357,6 +5775,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "herndon-to-take-control-of-public-tv-station-after-ffxnow-2026-11-13",
     date: "2026-11-13",
@@ -1368,6 +5787,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "mount-vernon-hs-teacher-named-a-finalist-for-2027-ffxnow-2026-11-13",
     date: "2026-11-13",
@@ -1379,6 +5799,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "mclean-party-with-teens-drinking-fireworks-leads-t-ffxnow-2026-11-13",
     date: "2026-11-13",
@@ -1390,6 +5811,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "green-valley-celebrates-generations-of-families-wh-arlnow-2026-11-13",
     date: "2026-11-13",
@@ -1401,6 +5823,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "community-foundation-celebrates-legacy-of-its-late-arlnow-2026-11-13",
     date: "2026-11-13",
@@ -1412,6 +5835,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "w-l-student-s-1981-photo-project-captured-a-commun-arlnow-2026-11-13",
     date: "2026-11-13",
@@ -1423,6 +5847,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "new-apartment-building-breaks-ground-at-former-bal-arlnow-2026-11-13",
     date: "2026-11-13",
@@ -1434,6 +5859,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "man-sentenced-for-pentagon-city-bathroom-attack-ch-arlnow-2026-11-13",
     date: "2026-11-13",
@@ -1445,6 +5871,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "stumbling-stone-organizers-seek-living-descendants-arlnow-2026-11-13",
     date: "2026-11-13",
@@ -1456,6 +5883,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "name-that-plow-contest-returns-for-another-winter-arlnow-2026-11-13",
     date: "2026-11-13",
@@ -1467,6 +5895,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "noise-ordinance-development-hearings-on-prince-wil-potomaclocal-2026-11-13",
     date: "2026-11-13",
@@ -1478,6 +5907,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "a-little-fashion-a-few-tacos-and-two-new-reasons-t-blueridgelea-2026-11-13",
     date: "2026-11-13",
@@ -1489,6 +5919,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "new-chapter-of-elegance-and-connection-comes-to-mi-blueridgelea-2026-11-13",
     date: "2026-11-13",
@@ -1500,6 +5931,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "va-crime-panel-recommends-tougher-penalties-for-licens-vamercury-2026-11-13",
     date: "2026-11-13",
@@ -1510,6 +5942,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Scott Surovell", office: "State Senator" }],
     scope: "statewide",
   },
+
   {
     id: "two-new-plans-proposed-for-eastern-loudoun-elementary-sch-loudounnow-2026-11-12",
     date: "2026-11-12",
@@ -1521,6 +5954,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "sixth-meeting-of-western-loudoun-rural-uses-and-standards-loudoungov-2026-11-12",
     date: "2026-11-12",
@@ -1532,6 +5966,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "spanberger-lucas-indictment-absent-agenda-12onyourside-2026-11-10",
     date: "2026-11-10",
@@ -1543,6 +5978,7 @@ export const NEWS: NewsItem[] = [
     scope: "statewide",
     locations: ["senate"],
   },
+
   {
     id: "willett-announces-2027-reelection-henrico-citizen-2026-11-12",
     date: "2026-11-12",
@@ -1553,6 +5989,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Rodney Willett", office: "State Delegate" }],
     scope: "statewide",
   },
+
   {
     id: "vanvalkenburg-reelection-affordability-dogwood-2026-11-10",
     date: "2026-11-10",
@@ -1563,6 +6000,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Schuyler VanValkenburg", office: "State Senator" }],
     scope: "statewide",
   },
+
   {
     id: "pope-adams-seeks-reelection-82nd-district-aol-2026-11-04",
     date: "2026-11-04",
@@ -1573,6 +6011,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Kimberly Pope Adams", office: "State Delegate" }],
     scope: "statewide",
   },
+
   {
     id: "police-scanners-are-going-silent-across-the-d-c-area-co-arlnow-2026-11-12",
     date: "2026-11-12",
@@ -1584,6 +6023,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "great-arlington-bakeoff-bringing-free-samples-from-loca-arlnow-2026-11-12",
     date: "2026-11-12",
@@ -1595,6 +6035,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "holiday-events-in-arlington-tree-lightings-markets-a-wi-arlnow-2026-11-12",
     date: "2026-11-12",
@@ -1606,6 +6047,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "arlington-home-listings-up-22-in-sluggish-october-marke-arlnow-2026-11-12",
     date: "2026-11-12",
@@ -1617,6 +6059,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "arlington-gop-seeks-to-regroup-after-crushing-defeats-f-arlnow-2026-11-12",
     date: "2026-11-12",
@@ -1628,6 +6071,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "three-arlington-teams-advance-to-football-playoffs-this-arlnow-2026-11-12",
     date: "2026-11-12",
@@ -1639,6 +6083,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "south-lakes-students-offer-2027-calendar-to-raise-funds-ffxnow-2026-11-12",
     date: "2026-11-12",
@@ -1650,6 +6095,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "fairfax-county-regional-homes-markets-brace-for-quiet-e-ffxnow-2026-11-12",
     date: "2026-11-12",
@@ -1661,6 +6107,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "tech-company-relocates-within-herndon-area-to-state-of-ffxnow-2026-11-12",
     date: "2026-11-12",
@@ -1672,6 +6119,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "rising-fuel-energy-and-staffing-costs-leave-fcps-starin-ffxnow-2026-11-12",
     date: "2026-11-12",
@@ -1683,6 +6131,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "tysons-targeted-for-potential-mixed-use-development-wit-ffxnow-2026-11-12",
     date: "2026-11-12",
@@ -1694,6 +6143,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "teen-dies-days-after-being-struck-by-driver-near-chanti-ffxnow-2026-11-12",
     date: "2026-11-12",
@@ -1705,6 +6155,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "weekly-crime-report-nov-5-11-annandaletod-2026-11-12",
     date: "2026-11-12",
@@ -1716,6 +6167,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "manassas-artist-sobia-sami-opens-second-solo-exhibition-potomaclocal-2026-11-12",
     date: "2026-11-12",
@@ -1727,6 +6179,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "new-management-takes-over-purcellville-east-apartments-blueridgelea-2026-11-12",
     date: "2026-11-12",
@@ -1738,6 +6191,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "spanberger-va-democrats-medical-debt-data-center-agenda-12onyourside-2026-11-11",
     date: "2026-11-11",
@@ -1748,6 +6202,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "briskman-turns-up-heat-loudoun-chair-loudounnow-2026-11-10",
     date: "2026-11-10",
@@ -1759,6 +6214,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "supervisors-advance-budget-planning-housing-push-loudounnow-2026-11-11",
     date: "2026-11-11",
@@ -1770,6 +6226,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "sizemore-heizer-announces-reelection-patch-2026-11-10",
     date: "2026-11-10",
@@ -1781,6 +6238,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax-county"],
   },
+
   {
     id: "environmental-groups-rally-statewide-data-center-moratorium-vamercury-2026-11-12",
     date: "2026-11-12",
@@ -1792,6 +6250,7 @@ export const NEWS: NewsItem[] = [
     scope: "statewide",
     locations: ["hanover"],
   },
+
   {
     id: "fcps-launches-budget-work-declining-enrollment-utility-fuel-wtop-2026-11-11",
     date: "2026-11-11",
@@ -1803,6 +6262,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax-county"],
   },
+
   {
     id: "fairfax-school-board-weighs-new-2027-start-time-wtop-2026-11-11",
     date: "2026-11-11",
@@ -1814,6 +6274,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax-county"],
   },
+
   {
     id: "annandale-spa-for-sale-annandaletod-2026-11-11",
     date: "2026-11-11",
@@ -1824,6 +6285,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "the-community-studio-brings-art-activities-to-annandale-annandaletod-2026-11-11",
     date: "2026-11-11",
@@ -1834,6 +6296,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "how-fairfax-co-s-plastic-bag-tax-helped-community-get-c-wtop-2026-11-11",
     date: "2026-11-11",
@@ -1844,6 +6307,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "developing-body-found-in-woods-along-spout-run-parkway-arlnow-2026-11-11",
     date: "2026-11-11",
@@ -1854,6 +6318,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "briskman-puts-residents-and-data-centers-in-focus-blueridgelea-2026-11-11",
     date: "2026-11-11",
@@ -1864,6 +6329,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "after-an-outpouring-of-support-purcellville-east-reside-loudountimes-2026-11-11",
     date: "2026-11-11",
@@ -1874,6 +6340,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "willard-middle-school-choir-selected-to-perform-at-stat-loudountimes-2026-11-11",
     date: "2026-11-11",
@@ -1884,6 +6351,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "lcps-hires-new-spokesperson-loudountimes-2026-11-11",
     date: "2026-11-11",
@@ -1894,6 +6362,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-supervisors-staff-begin-fy28-budget-talks-loudountimes-2026-11-11",
     date: "2026-11-11",
@@ -1904,6 +6373,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "purcellville-town-council-hires-acting-town-manager-fir-loudountimes-2026-11-11",
     date: "2026-11-11",
@@ -1914,6 +6384,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "a-day-to-reflect-and-remember-veterans-day-tributes-hel-loudountimes-2026-11-11",
     date: "2026-11-11",
@@ -1924,6 +6395,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "suspect-in-1-7-million-gold-bars-scam-indicted-loudountimes-2026-11-11",
     date: "2026-11-11",
@@ -1934,6 +6406,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "annual-use-of-lcps-ombuds-rises-loudountimes-2026-11-11",
     date: "2026-11-11",
@@ -1944,6 +6417,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "tigers-advance-to-vhsl-class-6-field-hockey-championshi-loudountimes-2026-11-11",
     date: "2026-11-11",
@@ -1954,6 +6428,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-football-teams-qualify-for-vhsl-playoffs-loudountimes-2026-11-11",
     date: "2026-11-11",
@@ -1964,6 +6439,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "print-briar-woods-wins-4th-consecutive-cheer-championsh-loudountimes-2026-11-11",
     date: "2026-11-11",
@@ -1974,6 +6450,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "manassas-chorale-heads-to-carnegie-hall-for-america-s-2-potomaclocal-2026-11-11",
     date: "2026-11-11",
@@ -1984,6 +6461,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "spanberger-ga-leaders-legislative-priorities-release-gov-2026-11-10",
     date: "2026-11-10",
@@ -1994,6 +6472,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "democrats-united-behind-2027-agenda-vascope-2026-11-10",
     date: "2026-11-10",
@@ -2007,6 +6486,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "briskman-criticizes-by-right-data-center-broadlands-loudountimes-2026-11-10",
     date: "2026-11-10",
@@ -2018,6 +6498,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "spanberger-va-democrats-pitch-2027-agenda-vamercury-2026-11-11",
     date: "2026-11-11",
@@ -2028,6 +6509,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "data-center-tax-break-returns-22-cents-potomaclocal-2026-11-10",
     date: "2026-11-10",
@@ -2038,6 +6520,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "purcellville-council-fires-fraser-hays-acting-loudounnow-2026-11-10",
     date: "2026-11-10",
@@ -2049,6 +6532,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "fairfax-county-public-library-launches-online-portal-for-ffxnow-2026-11-10",
     date: "2026-11-10",
@@ -2060,6 +6544,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "plastic-bag-tax-funds-700-recycling-bins-for-hybla-valle-ffxnow-2026-11-10",
     date: "2026-11-10",
@@ -2071,6 +6556,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "veterans-day-to-close-fairfax-county-government-but-not-ffxnow-2026-11-10",
     date: "2026-11-10",
@@ -2082,6 +6568,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "pilates-chain-opens-tysons-studio-kicking-off-va-expansi-ffxnow-2026-11-10",
     date: "2026-11-10",
@@ -2093,6 +6580,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "popular-reston-holiday-parade-s-2026-return-will-bring-n-ffxnow-2026-11-10",
     date: "2026-11-10",
@@ -2104,6 +6592,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "assistance-available-for-small-fairfax-county-businesses-ffxnow-2026-11-10",
     date: "2026-11-10",
@@ -2115,6 +6604,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "pedestrian-struck-on-leesburg-pike-in-seven-corners-annandaletoday-2026-11-10",
     date: "2026-11-10",
@@ -2126,6 +6616,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "dominion-responds-to-concerns-about-a-monopole-at-the-li-annandaletoday-2026-11-10",
     date: "2026-11-10",
@@ -2137,6 +6628,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "former-teacher-at-st-michael-sentenced-for-sexual-abuse-annandaletoday-2026-11-10",
     date: "2026-11-10",
@@ -2148,6 +6640,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "fcps-recommends-keeping-bren-mar-park-es-students-at-edi-annandaletoday-2026-11-10",
     date: "2026-11-10",
@@ -2159,6 +6652,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "residents-urged-to-come-out-in-force-for-the-hearing-on-annandaletoday-2026-11-10",
     date: "2026-11-10",
@@ -2170,6 +6664,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "kennedy-relatives-ask-judge-to-block-memorial-circle-arc-arlnow-2026-11-10",
     date: "2026-11-10",
@@ -2180,6 +6675,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "at-100-arlington-wwii-veteran-recalls-surviving-the-bomb-arlnow-2026-11-10",
     date: "2026-11-10",
@@ -2190,6 +6686,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "wera-96-7-returns-to-full-power-broadcasting-in-arlingto-arlnow-2026-11-10",
     date: "2026-11-10",
@@ -2200,6 +6697,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "acpd-bystanders-restrain-man-accused-of-slashing-two-peo-arlnow-2026-11-10",
     date: "2026-11-10",
@@ -2210,6 +6708,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "open-house-happening-at-columbia-pike-artist-studios-thi-arlnow-2026-11-10",
     date: "2026-11-10",
@@ -2220,6 +6719,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "county-board-member-disappointed-by-single-family-home-p-arlnow-2026-11-10",
     date: "2026-11-10",
@@ -2230,6 +6730,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "hearings-on-arlington-s-updated-transportation-plan-expe-arlnow-2026-11-10",
     date: "2026-11-10",
@@ -2240,6 +6741,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-county-hypothermia-prevention-shelter-opens-nove-blueridgeleader-2026-11-10",
     date: "2026-11-10",
@@ -2251,6 +6753,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "residents-encouraged-to-take-recycling-pledge-for-americ-blueridgeleader-2026-11-10",
     date: "2026-11-10",
@@ -2262,6 +6765,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "loudoun-voters-decide-congressional-and-town-elections-blueridgeleader-2026-11-10",
     date: "2026-11-10",
@@ -2273,6 +6777,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "prince-william-parks-list-veterans-day-hours-for-nov-11-potomaclocal-2026-11-10",
     date: "2026-11-10",
@@ -2283,6 +6788,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "dumfries-police-sergeants-finish-command-excellence-scho-potomaclocal-2026-11-10",
     date: "2026-11-10",
@@ -2293,6 +6799,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "stacy-keach-2012-manassas-christmas-parade-grand-marshal-potomaclocal-2026-11-10",
     date: "2026-11-10",
@@ -2303,6 +6810,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "demolition-underway-at-occoquan-s-411-mill-street-drydoc-potomaclocal-2026-11-10",
     date: "2026-11-10",
@@ -2313,6 +6821,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "spanberger-constitution-woman-governor-vamercury-2026-11-10",
     date: "2026-11-10",
@@ -2323,6 +6832,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "jones-census-rule-change-vamercury-2026-11-09",
     date: "2026-11-09",
@@ -2333,6 +6843,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-corrections-council-appointments-release-gov-2026-11-06",
     date: "2026-11-06",
@@ -2343,6 +6854,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-virginia-derby-release-gov-2026-11-05",
     date: "2026-11-05",
@@ -2353,6 +6865,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "local-state-leaders-still-debating-who-should-pay-for-futu-ffxnow-2026-11-09",
     date: "2026-11-09",
@@ -2363,6 +6876,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "concourse-e-opens-at-dulles-airport-with-further-expansion-p-loudountimes-2026-11-09",
     date: "2026-11-09",
@@ -2373,6 +6887,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "chapman-chandler-spar-after-lcso-proposes-new-sro-agreement-loudounnow-2026-11-09",
     date: "2026-11-09",
@@ -2384,6 +6899,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "displacement-of-purcellville-apartments-residents-to-continu-loudounnow-2026-11-09",
     date: "2026-11-09",
@@ -2395,6 +6911,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "driver-critically-hurt-in-lovettsville-crash-loudounnow-2026-11-09",
     date: "2026-11-09",
@@ -2406,6 +6923,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "south-riding-woman-seeks-answers-after-deputy-fatally-shoots-loudounnow-2026-11-09",
     date: "2026-11-09",
@@ -2417,6 +6935,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "middleburg-celebrates-service-with-additional-veterans-banne-loudounnow-2026-11-09",
     date: "2026-11-09",
@@ -2428,6 +6947,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "what-s-happening-in-your-neighborhood-sheriff-s-office-relea-loudounnow-2026-11-09",
     date: "2026-11-09",
@@ -2439,6 +6959,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "potential-bump-in-metrobus-fares-raises-concerns-for-county-arlnow-2026-11-09",
     date: "2026-11-09",
@@ -2450,6 +6971,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "arlington-parents-group-wants-polling-places-moved-out-of-sc-arlnow-2026-11-09",
     date: "2026-11-09",
@@ -2461,6 +6983,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "deer-sharpshooting-returns-next-month-in-several-arlington-p-arlnow-2026-11-09",
     date: "2026-11-09",
@@ -2472,6 +6995,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "acpd-driver-strikes-police-car-almost-runs-over-medics-while-arlnow-2026-11-09",
     date: "2026-11-09",
@@ -2483,6 +7007,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "pedestrian-panel-wants-no-more-blockades-of-ice-in-crosswalk-arlnow-2026-11-09",
     date: "2026-11-09",
@@ -2494,6 +7019,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "fairfax-planning-commissioners-back-looser-accessory-dwellin-ffxnow-2026-11-09",
     date: "2026-11-09",
@@ -2505,6 +7031,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "fcpd-man-charged-with-drunk-driving-after-crashing-into-dwi-ffxnow-2026-11-09",
     date: "2026-11-09",
@@ -2516,6 +7043,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "residential-redevelopment-of-longstanding-wolf-trap-nursery-ffxnow-2026-11-09",
     date: "2026-11-09",
@@ -2527,6 +7055,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "reston-s-walker-nature-center-upgrades-wildlife-viewing-equi-ffxnow-2026-11-09",
     date: "2026-11-09",
@@ -2538,6 +7067,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "new-wildfire-to-close-tysons-galleria-restaurant-in-early-20-ffxnow-2026-11-09",
     date: "2026-11-09",
@@ -2549,6 +7079,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "manassas-and-manassas-park-backed-democrats-and-the-abortion-potomaclocal-2026-11-09",
     date: "2026-11-09",
@@ -2560,6 +7091,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "police-blotter-13-year-old-robbed-of-shoes-near-manassas-woo-potomaclocal-2026-11-09",
     date: "2026-11-09",
@@ -2571,6 +7103,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "manassas-city-public-schools-no-school-wednesday-nov-11-for-potomaclocal-2026-11-09",
     date: "2026-11-09",
@@ -2582,6 +7115,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "prince-william-residents-to-take-part-in-national-veterans-d-potomaclocal-2026-11-09",
     date: "2026-11-09",
@@ -2593,6 +7127,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "jones-spanberger-arch-tro-statements-oag-2026-11-06",
     date: "2026-11-06",
@@ -2603,6 +7138,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }, { name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "jones-law-enforcement-grants-win-oag-2026-11-06",
     date: "2026-11-06",
@@ -2613,6 +7149,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-opportunity-zones-release-gov-2026-11-06",
     date: "2026-11-06",
@@ -2623,6 +7160,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-women-in-agriculture-release-gov-2026-11-06",
     date: "2026-11-06",
@@ -2633,6 +7171,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-steam-h-essay-contest-release-gov-2026-11-08",
     date: "2026-11-08",
@@ -2643,6 +7182,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "virginia-localities-rethink-license-plate-readers-vamercury-2026-11-09",
     date: "2026-11-09",
@@ -2653,6 +7193,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "firefighters-respond-to-house-fire-loudounnow-2026-11-08",
     date: "2026-11-08",
@@ -2664,6 +7205,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "marine-corps-museum-marks-its-20th-anniversary-pwt-2026-11-08",
     date: "2026-11-08",
@@ -2675,6 +7217,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "photos-northern-virginia-veterans-parade-pwt-2026-11-08",
     date: "2026-11-08",
@@ -2686,6 +7229,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "naresh-bhatt-expected-back-on-stand-wtop-2026-11-08",
     date: "2026-11-08",
@@ -2697,6 +7241,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "virginia-man-facing-charges-north-arlington-shootings-wtop-2026-11-08",
     date: "2026-11-08",
@@ -2708,6 +7253,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "man-arrested-after-gunfire-arlnow-2026-11-07",
     date: "2026-11-07",
@@ -2719,6 +7265,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "their-face-just-lights-wtop-2026-11-07",
     date: "2026-11-07",
@@ -2730,6 +7277,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "before-his-stunning-claims-pwt-2026-11-07",
     date: "2026-11-07",
@@ -2741,6 +7289,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "advanced-corrective-chiropractic-named-loudounnow-2026-11-07",
     date: "2026-11-07",
@@ -2752,6 +7301,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "digest-supervisors-approve-pay-raises-ltm-2026-11-06",
     date: "2026-11-06",
@@ -2763,6 +7313,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "november-2026-county-board-meeting-agenda-arlington-2026-11-06",
     date: "2026-11-06",
@@ -2773,6 +7324,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "all-three-major-credit-agencies-reaffirm-pwcva-2026-11-06",
     date: "2026-11-06",
@@ -2784,6 +7336,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "judge-blocks-work-on-trumps-arch-arlnow-2026-11-06",
     date: "2026-11-06",
@@ -2794,6 +7347,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-democrats-celebrate-wins-in-congress-arlnow-2026-11-06",
     date: "2026-11-06",
@@ -2805,6 +7359,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "beyer-slams-trumps-pick-of-stephen-arlnow-2026-11-06",
     date: "2026-11-06",
@@ -2816,6 +7371,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "construction-starting-soon-on-upgraded-fields-arlnow-2026-11-06",
     date: "2026-11-06",
@@ -2827,6 +7383,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "annandale-man-indicted-on-federal-illegal-patch-2026-11-06",
     date: "2026-11-06",
@@ -2838,6 +7395,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "county-tasks-visit-fairfax-with-leading-ffxnow-2026-11-06",
     date: "2026-11-06",
@@ -2849,6 +7407,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "fcdot-adds-16-more-pedestrian-safety-ffxnow-2026-11-06",
     date: "2026-11-06",
@@ -2860,6 +7419,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "fcdot-to-proceed-with-sidewalk-project-annandale-2026-11-06",
     date: "2026-11-06",
@@ -2871,6 +7431,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "fairfax-county-arrest-leads-to-federal-patch-2026-11-06",
     date: "2026-11-06",
@@ -2882,6 +7443,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "fairfax-county-voters-ok-bond-funding-ffxnow-2026-11-06",
     date: "2026-11-06",
@@ -2893,6 +7455,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "former-annandale-catholic-school-substitute-teacher-patch-2026-11-06",
     date: "2026-11-06",
@@ -2904,6 +7467,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "gdit-says-only-20-of-565-patch-2026-11-06",
     date: "2026-11-06",
@@ -2915,6 +7479,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "basement-fire-displaces-family-of-five-potomaclocal-2026-11-06",
     date: "2026-11-06",
@@ -2926,6 +7491,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "police-blotter-indecent-exposure-reported-in-potomaclocal-2026-11-06",
     date: "2026-11-06",
@@ -2937,6 +7503,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "prosecutor-calls-naresh-bhatt-a-liar-pwt-2026-11-06",
     date: "2026-11-06",
@@ -2948,6 +7515,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "after-months-of-delay-golden-substation-loudounnow-2026-11-06",
     date: "2026-11-06",
@@ -2959,6 +7527,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "concrete-waste-illegally-dumped-into-leesburg-patch-2026-11-06",
     date: "2026-11-06",
@@ -2970,6 +7539,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "lcps-auditor-cites-concerns-with-school-loudounnow-2026-11-06",
     date: "2026-11-06",
@@ -2981,6 +7551,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "lcso-seeks-witnesses-after-crash-leaves-loudounnow-2026-11-06",
     date: "2026-11-06",
@@ -2992,6 +7563,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "loudoun-fbi-agent-admits-to-stealing-patch-2026-11-06",
     date: "2026-11-06",
@@ -3003,6 +7575,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "man-arrested-after-leesburg-stabbing-loudounnow-2026-11-06",
     date: "2026-11-06",
@@ -3014,6 +7587,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "person-detained-after-jumping-fence-at-loudounnow-2026-11-06",
     date: "2026-11-06",
@@ -3025,6 +7599,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "supervisors-approve-plan-to-phase-in-loudounnow-2026-11-06",
     date: "2026-11-06",
@@ -3036,6 +7611,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "lucas-senate-investigation-expulsion-vamercury-2026-11-06",
     date: "2026-11-06",
@@ -3046,6 +7622,7 @@ export const NEWS: NewsItem[] = [
     scope: "statewide",
     locations: ["senate"],
   },
+
   {
     id: "scc-hearing-dominion-nextera-higher-bills-vamercury-2026-11-06",
     date: "2026-11-06",
@@ -3056,6 +7633,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "jones-kids-online-safety-act-oag-2026-11-05",
     date: "2026-11-05",
@@ -3066,6 +7644,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "jones-weekly-roundup-actions-oag-2026-11-05",
     date: "2026-11-05",
@@ -3076,6 +7655,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "ap-declares-taylor-mcguire-winners-wvtf-2026-11-05",
     date: "2026-11-05",
@@ -3089,6 +7669,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "congressional-districts-shifted-left-vascope-2026-11-05",
     date: "2026-11-05",
@@ -3104,6 +7685,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "county-towns-cannabis-ordinances-loudounnow-2026-11-05",
     date: "2026-11-05",
@@ -3114,6 +7696,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "protesters-rally-against-trumps-arch-arlnow-2026-11-05",
     date: "2026-11-05",
@@ -3124,6 +7707,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "breaking-police-investigating-shooting-in-arlington-arlnow-2026-11-05",
     date: "2026-11-05",
@@ -3135,6 +7719,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "experts-question-tactics-lack-of-mental-arlnow-2026-11-05",
     date: "2026-11-05",
@@ -3146,6 +7731,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "arlington-man-sentenced-for-rape-abduction-arlnow-2026-11-05",
     date: "2026-11-05",
@@ -3157,6 +7743,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "acpd-teens-arrested-in-knifepoint-shoe-arlnow-2026-11-05",
     date: "2026-11-05",
@@ -3168,6 +7755,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "complaints-about-e-bikes-e-motos-arlnow-2026-11-05",
     date: "2026-11-05",
@@ -3179,6 +7767,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "county-seeks-input-on-five-crash-arlnow-2026-11-05",
     date: "2026-11-05",
@@ -3190,6 +7779,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["arlington"],
   },
+
   {
     id: "cell-tower-proposed-for-grounds-of-ffxnow-2026-11-05",
     date: "2026-11-05",
@@ -3201,6 +7791,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "lake-braddock-teachers-walk-in-to-ffxnow-2026-11-05",
     date: "2026-11-05",
@@ -3212,6 +7803,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "residential-redevelopment-of-obsolete-woodland-park-ffxnow-2026-11-05",
     date: "2026-11-05",
@@ -3223,6 +7815,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "fcpd-chantilly-man-charged-with-committing-ffxnow-2026-11-05",
     date: "2026-11-05",
@@ -3234,6 +7827,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "four-suspects-in-1m-fire-at-ffxnow-2026-11-05",
     date: "2026-11-05",
@@ -3245,6 +7839,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "transit-union-more-supportive-of-n-ffxnow-2026-11-05",
     date: "2026-11-05",
@@ -3256,6 +7851,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "planning-commission-approves-affordable-housing-for-annandale-2026-11-05",
     date: "2026-11-05",
@@ -3267,6 +7863,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "planning-commission-calls-for-more-flexibility-annandale-2026-11-05",
     date: "2026-11-05",
@@ -3278,6 +7875,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["fairfax"],
   },
+
   {
     id: "police-blotter-gar-field-high-coach-potomaclocal-2026-11-05",
     date: "2026-11-05",
@@ -3289,6 +7887,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "manassas-park-residents-urged-to-use-potomaclocal-2026-11-05",
     date: "2026-11-05",
@@ -3300,6 +7899,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "naresh-bhatt-alleges-wife-mamta-died-potomaclocal-2026-11-05",
     date: "2026-11-05",
@@ -3311,6 +7911,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "updated-bhatt-admits-he-dismembered-his-pwt-2026-11-05",
     date: "2026-11-05",
@@ -3322,6 +7923,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "quantico-commissary-named-best-of-defense-potomaclocal-2026-11-05",
     date: "2026-11-05",
@@ -3333,6 +7935,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["prince-william"],
   },
+
   {
     id: "county-planning-attainable-housing-at-revamped-ltm-2026-11-05",
     date: "2026-11-05",
@@ -3344,6 +7947,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "community-groups-team-up-to-beautify-ltm-2026-11-05",
     date: "2026-11-05",
@@ -3355,6 +7959,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "leesburg-garden-club-plants-trees-at-ltm-2026-11-05",
     date: "2026-11-05",
@@ -3366,6 +7971,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "thats-my-sisters-salon-opens-in-loudounnow-2026-11-05",
     date: "2026-11-05",
@@ -3377,6 +7983,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "suspect-wanted-for-kidnapping-arrested-at-loudounnow-2026-11-05",
     date: "2026-11-05",
@@ -3398,6 +8005,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Tom Perriello", office: "U.S. House candidate (VA-05)" }],
     scope: "statewide",
   },
+
   {
     id: "mcguire-wins-fending-off-perriello-vascope-2026-11-04",
     date: "2026-11-04",
@@ -3408,6 +8016,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Tom Perriello", office: "U.S. House candidate (VA-05)" }],
     scope: "statewide",
   },
+
   {
     id: "jones-election-results-statement-oag-2026-11-04",
     date: "2026-11-04",
@@ -3418,6 +8027,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "jones-census-2030-changes-oag-2026-11-04",
     date: "2026-11-04",
@@ -3428,6 +8038,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-four-house-flips-vamercury-2026-11-04",
     date: "2026-11-04",
@@ -3443,6 +8054,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "spanberger-election-press-call-vascope-2026-11-04",
     date: "2026-11-04",
@@ -3453,6 +8065,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "taylor-talks-win-vascope-2026-11-04",
     date: "2026-11-04",
@@ -3463,6 +8076,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Shannon Taylor", office: "U.S. House candidate (VA-01)" }],
     scope: "statewide",
   },
+
   {
     id: "taylor-declares-victory-wvtf-2026-11-04",
     date: "2026-11-04",
@@ -3473,6 +8087,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Shannon Taylor", office: "U.S. House candidate (VA-01)" }],
     scope: "statewide",
   },
+
   {
     id: "blue-wave-fails-cd5-perriello-wvtf-2026-11-04",
     date: "2026-11-04",
@@ -3483,6 +8098,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Tom Perriello", office: "U.S. House candidate (VA-05)" }],
     scope: "statewide",
   },
+
   {
     id: "va-delegation-powerful-positions-wvtf-2026-11-04",
     date: "2026-11-04",
@@ -3496,6 +8112,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "subramanyam-reelected-ltm-2026-11-04",
     date: "2026-11-04",
@@ -3506,6 +8123,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Suhas Subramanyam", office: "U.S. Representative" }],
     scope: "local",
   },
+
   {
     id: "falls-church-warner-beyer-arlnow-2026-11-04",
     date: "2026-11-04",
@@ -3519,6 +8137,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "democrats-cruise-blue-wave-annandale-2026-11-04",
     date: "2026-11-04",
@@ -3535,6 +8154,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "warner-subramanyam-reelected-loudounnow-2026-11-03",
     date: "2026-11-03",
@@ -3549,6 +8169,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "loudoun-supervisors-vote-board-salaries-30-loudounnow-2026-11-04",
     date: "2026-11-04",
@@ -3560,6 +8181,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "nextera-dominion-merger-hearings-begin-vamercury-2026-11-05",
     date: "2026-11-05",
@@ -3570,6 +8192,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "virginia-voters-split-1-sales-tax-schools-vamercury-2026-11-05",
     date: "2026-11-05",
@@ -3580,6 +8203,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "historic-tsunami-of-democratic-arlnow-2026-11-04",
     date: "2026-11-04",
@@ -3590,6 +8214,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-leaders-want-a-arlnow-2026-11-04",
     date: "2026-11-04",
@@ -3600,6 +8225,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "police-stepping-up-traffic-arlnow-2026-11-04",
     date: "2026-11-04",
@@ -3610,6 +8236,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "former-langston-blvd-hair-arlnow-2026-11-04",
     date: "2026-11-04",
@@ -3620,6 +8247,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "from-food-truck-to-arlnow-2026-11-04",
     date: "2026-11-04",
@@ -3630,6 +8258,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "sushi2go-rebranding-as-wasab-arlnow-2026-11-04",
     date: "2026-11-04",
@@ -3640,6 +8269,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "breaking-teen-critically-injured-ffxnow-2026-11-04",
     date: "2026-11-04",
@@ -3650,6 +8280,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-county-election-turnout-ffxnow-2026-11-04",
     date: "2026-11-04",
@@ -3660,6 +8291,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-city-elects-democraticendorsed-ffxnow-2026-11-04",
     date: "2026-11-04",
@@ -3670,6 +8302,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "newcomers-nearly-sweep-herndon-ffxnow-2026-11-04",
     date: "2026-11-04",
@@ -3680,6 +8313,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "chantilly-man-accused-of-ffxnow-2026-11-04",
     date: "2026-11-04",
@@ -3690,6 +8324,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-county-proposes-new-ffxnow-2026-11-04",
     date: "2026-11-04",
@@ -3700,6 +8335,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "townhouses-approved-for-the-ffxnow-2026-11-04",
     date: "2026-11-04",
@@ -3710,6 +8346,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "pedestrian-safety-advocates-call-ffxnow-2026-11-04",
     date: "2026-11-04",
@@ -3720,6 +8357,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "purcellville-voters-pick-new-loudounnow-2026-11-04",
     date: "2026-11-04",
@@ -3730,6 +8368,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "linn-elected-as-hamilton-loudounnow-2026-11-04",
     date: "2026-11-04",
@@ -3740,6 +8379,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "hornbaker-cites-power-lines-loudounnow-2026-11-04",
     date: "2026-11-04",
@@ -3750,6 +8390,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "subramanyam-looks-to-second-loudounnow-2026-11-04",
     date: "2026-11-04",
@@ -3760,6 +8401,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "lcps-healthworks-celebrate-mobile-loudounnow-2026-11-04",
     date: "2026-11-04",
@@ -3770,6 +8412,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "faith-giving-circle-would-ltm-2026-11-04",
     date: "2026-11-04",
@@ -3780,6 +8423,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "read-the-room-initiative-ltm-2026-11-04",
     date: "2026-11-04",
@@ -3790,6 +8434,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "judge-halts-order-calling-pwt-2026-11-04",
     date: "2026-11-04",
@@ -3800,6 +8445,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "brescia-says-manassas-school-potomaclocal-2026-11-04",
     date: "2026-11-04",
@@ -3810,6 +8456,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "police-blotter-man-robbed-potomaclocal-2026-11-04",
     date: "2026-11-04",
@@ -3820,6 +8467,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "spanberger-election-day-release-gov-2026-11-03",
     date: "2026-11-03",
@@ -3830,6 +8478,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "warner-luria-taylor-wins-confirmed-vamercury-2026-11-03",
     date: "2026-11-03",
@@ -3844,6 +8493,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "spanberger-open-enrollment-release-gov-2026-11-02",
     date: "2026-11-02",
@@ -3854,6 +8504,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "warner-wins-fourth-term-luria-vamercury-2026-11-03",
     date: "2026-11-03",
@@ -3867,6 +8518,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "warner-beyer-election-night-rally-alxnow-2026-11-03",
     date: "2026-11-03",
@@ -3880,6 +8532,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "warner-election-eve-rally-alxnow-2026-11-03",
     date: "2026-11-03",
@@ -3894,6 +8547,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "warner-last-term-wvtf-2026-11-03",
     date: "2026-11-03",
@@ -3904,6 +8558,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mark Warner", office: "U.S. Senator" }],
     scope: "statewide",
   },
+
   {
     id: "warner-fourth-term-potomaclocal-2026-11-04",
     date: "2026-11-04",
@@ -3913,6 +8568,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mark Warner", office: "U.S. Senator" }],
     scope: "statewide",
   },
+
   {
     id: "taylor-wins-va01-vascope-2026-11-04",
     date: "2026-11-04",
@@ -3922,6 +8578,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Shannon Taylor", office: "U.S. House candidate (VA-01)" }],
     scope: "statewide",
   },
+
   {
     id: "luria-wins-va02-vascope-2026-11-04",
     date: "2026-11-04",
@@ -3931,6 +8588,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Elaine Luria", office: "U.S. Representative" }],
     scope: "statewide",
   },
+
   {
     id: "vindman-wins-va07-vpm-2026-11-03",
     date: "2026-11-03",
@@ -3941,6 +8599,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Eugene Vindman", office: "U.S. Representative" }],
     scope: "statewide",
   },
+
   {
     id: "mcclellan-wins-va04-vpm-2026-11-03",
     date: "2026-11-03",
@@ -3951,6 +8610,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jennifer McClellan", office: "U.S. Representative" }],
     scope: "statewide",
   },
+
   {
     id: "cline-defeats-macy-va06-wvtf-2026-11-03",
     date: "2026-11-03",
@@ -3961,6 +8621,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Beth Macy", office: "U.S. House candidate (VA-06)" }],
     scope: "statewide",
   },
+
   {
     id: "reproductive-freedom-amendment-democratic-wave-wtop-2026-11-03",
     date: "2026-11-03",
@@ -3975,6 +8636,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "blue-wave-8-things-cardinal-2026-11-04",
     date: "2026-11-04",
@@ -3987,6 +8649,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "vasquez-luna-wins-hd20-special-pwtimes-2026-11-03",
     date: "2026-11-03",
@@ -3997,6 +8660,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Sonia Vasquez Luna", office: "State Delegate" }],
     scope: "local",
   },
+
   {
     id: "manassas-voters-unseat-sole-republican-potomaclocal-2026-11-04",
     date: "2026-11-04",
@@ -4007,6 +8671,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "derrick-wood-reelected-dumfries-mayor-potomaclocal-2026-11-04",
     date: "2026-11-04",
@@ -4017,6 +8682,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "newcomers-moreau-manassas-park-council-potomaclocal-2026-11-04",
     date: "2026-11-04",
@@ -4027,6 +8693,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "stevens-still-dove-manassas-school-board-potomaclocal-2026-11-04",
     date: "2026-11-04",
@@ -4037,6 +8704,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "developing-arlington-democrats-cruise-arlnow-2026-11-03",
     date: "2026-11-03",
@@ -4047,6 +8715,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "election-day-begins-smoothly-arlnow-2026-11-03",
     date: "2026-11-03",
@@ -4057,6 +8726,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "clarendon-presbyterian-seeks-offers-arlnow-2026-11-03",
     date: "2026-11-03",
@@ -4067,6 +8737,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "competing-factors-could-outpace-arlnow-2026-11-03",
     date: "2026-11-03",
@@ -4077,6 +8748,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "bonsai-sushi-closes-in-arlnow-2026-11-03",
     date: "2026-11-03",
@@ -4087,6 +8759,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "new-japanesestyle-cafe-opening-arlnow-2026-11-03",
     date: "2026-11-03",
@@ -4097,6 +8770,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "breaking-va-constitutional-amendments-ffxnow-2026-11-03",
     date: "2026-11-03",
@@ -4107,6 +8781,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-county-reports-steady-ffxnow-2026-11-03",
     date: "2026-11-03",
@@ -4117,6 +8792,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "county-seeks-funding-to-ffxnow-2026-11-03",
     date: "2026-11-03",
@@ -4127,6 +8803,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "conviction-upheld-for-man-ffxnow-2026-11-03",
     date: "2026-11-03",
@@ -4137,6 +8814,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "courthouse-plaza-redevelopment-heads-ffxnow-2026-11-03",
     date: "2026-11-03",
@@ -4147,6 +8825,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "mclean-art-gallery-welcomes-ffxnow-2026-11-03",
     date: "2026-11-03",
@@ -4157,6 +8836,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "nandos-periperi-chicken-to-ffxnow-2026-11-03",
     date: "2026-11-03",
@@ -4167,6 +8847,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "the-fairfax-womens-soccer-annandaletoday-2026-11-03",
     date: "2026-11-03",
@@ -4177,6 +8858,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "sumbramanyan-reelected-to-congress-ltm-2026-11-03",
     date: "2026-11-03",
@@ -4187,6 +8869,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "rayner-ousts-bertaut-in-ltm-2026-11-03",
     date: "2026-11-03",
@@ -4197,6 +8880,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-voters-approve-up-ltm-2026-11-03",
     date: "2026-11-03",
@@ -4207,6 +8891,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "from-the-economy-to-ltm-2026-11-03",
     date: "2026-11-03",
@@ -4217,6 +8902,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "busing-healthcare-mobile-health-ltm-2026-11-03",
     date: "2026-11-03",
@@ -4227,6 +8913,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "county-continues-assistance-to-blueridgeleader-2026-11-03",
     date: "2026-11-03",
@@ -4237,6 +8924,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "middleburg-lifts-mandatory-water-blueridgeleader-2026-11-03",
     date: "2026-11-03",
@@ -4247,6 +8935,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "subramanyam-launches-federal-investigation-blueridgeleader-2026-11-03",
     date: "2026-11-03",
@@ -4257,6 +8946,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "vindman-and-subramanyam-hold-potomaclocal-2026-11-03",
     date: "2026-11-03",
@@ -4267,6 +8957,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "police-blotter-16yearold-charged-potomaclocal-2026-11-03",
     date: "2026-11-03",
@@ -4277,6 +8968,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "jones-encourages-virginians-to-vote-oag-2026-11-03",
     date: "2026-11-03",
@@ -4286,6 +8978,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "subramanyam-va10-race-wjla-2026-11-03",
     date: "2026-11-03",
@@ -4296,6 +8989,7 @@ export const NEWS: NewsItem[] = [
     scope: "statewide",
     locations: ["loudoun"],
   },
+
   {
     id: "warner-vindman-canvass-canceled-potomaclocal-2026-11-02",
     date: "2026-11-02",
@@ -4309,6 +9003,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "taylor-wittman-closing-messages-vascope-2026-11-02",
     date: "2026-11-02",
@@ -4319,6 +9014,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Shannon Taylor", office: "U.S. House candidate (VA-01)" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-same-sex-marriage-last-push-wvtf-2026-11-02",
     date: "2026-11-02",
@@ -4329,6 +9025,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-newport-news-economic-strain-13newsnow-2026-11-02",
     date: "2026-11-02",
@@ -4339,6 +9036,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "taylor-corruption-ads-midterms-vpm-2026-11-02",
     date: "2026-11-02",
@@ -4349,6 +9047,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Shannon Taylor", office: "U.S. House candidate (VA-01)" }],
     scope: "statewide",
   },
+
   {
     id: "perriello-aluminum-tariffs-beer-wset-2026-10-31",
     date: "2026-10-31",
@@ -4359,6 +9058,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Tom Perriello", office: "U.S. House candidate (VA-05)" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-cabinet-photo-musk-wjla-2026-10-30",
     date: "2026-10-30",
@@ -4369,6 +9069,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "federal-election-monitors-virginia-pilotonline-2026-11-02",
     date: "2026-11-02",
@@ -4379,6 +9080,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "purcellville-displaced-residents-subramanyam-loudounnow-2026-11-02",
     date: "2026-11-02",
@@ -4389,6 +9091,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Suhas Subramanyam", office: "U.S. Representative" }],
     scope: "local",
   },
+
   {
     id: "election-referendums-amendments-taxes-vpm-2026-11-02",
     date: "2026-11-02",
@@ -4399,6 +9102,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "whos-on-the-ballot-prince-william-insidenova-2026-11-02",
     date: "2026-11-02",
@@ -4409,6 +9113,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "more-work-needed-to-arlnow-2026-11-02",
     date: "2026-11-02",
@@ -4419,6 +9124,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "brawl-caught-on-video-arlnow-2026-11-02",
     date: "2026-11-02",
@@ -4429,6 +9135,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "repeat-offender-gets-12month-arlnow-2026-11-02",
     date: "2026-11-02",
@@ -4439,6 +9146,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "election-day-in-arlington-arlnow-2026-11-02",
     date: "2026-11-02",
@@ -4449,6 +9157,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-apartment-rents-rise-arlnow-2026-11-02",
     date: "2026-11-02",
@@ -4459,6 +9168,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-county-sees-massive-ffxnow-2026-11-02",
     date: "2026-11-02",
@@ -4469,6 +9179,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "herndon-town-council-candidate-ffxnow-2026-11-02",
     date: "2026-11-02",
@@ -4479,6 +9190,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "new-fcps-policies-governing-ffxnow-2026-11-02",
     date: "2026-11-02",
@@ -4489,6 +9201,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "tysons-apartment-rents-increase-ffxnow-2026-11-02",
     date: "2026-11-02",
@@ -4499,6 +9212,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "murder-trial-set-for-ffxnow-2026-11-02",
     date: "2026-11-02",
@@ -4509,6 +9223,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fcpd-driver-dies-after-ffxnow-2026-11-02",
     date: "2026-11-02",
@@ -4519,6 +9234,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "open-house-thursday-for-loudountimesmirror-2026-11-02",
     date: "2026-11-02",
@@ -4529,6 +9245,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "feds-will-take-over-loudountimesmirror-2026-11-02",
     date: "2026-11-02",
@@ -4539,6 +9256,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "town-man-charged-over-loudountimesmirror-2026-11-02",
     date: "2026-11-02",
@@ -4549,6 +9267,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "what-to-know-about-loudountimesmirror-2026-11-02",
     date: "2026-11-02",
@@ -4559,6 +9278,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-man-sentenced-for-loudoungov-2026-11-02",
     date: "2026-11-02",
@@ -4569,6 +9289,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "broadlands-boardwalk-park-to-loudoungov-2026-11-02",
     date: "2026-11-02",
@@ -4579,6 +9300,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "election-day-notice-2026-loudoungov-2026-11-02",
     date: "2026-11-02",
@@ -4589,6 +9311,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "applications-are-open-for-loudoungov-2026-11-02",
     date: "2026-11-02",
@@ -4599,6 +9322,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-county-sheriffs-office-loudoungov-2026-11-02",
     date: "2026-11-02",
@@ -4609,6 +9333,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "lcso-arrests-man-following-loudoungov-2026-11-02",
     date: "2026-11-02",
@@ -4619,6 +9344,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "congressman-probes-inspection-records-patch-2026-11-02",
     date: "2026-11-02",
@@ -4631,6 +9357,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "police-blotter-teen-stabbed-potomaclocal-2026-11-02",
     date: "2026-11-02",
@@ -4641,6 +9368,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "prince-william-county-says-potomaclocal-2026-11-02",
     date: "2026-11-02",
@@ -4653,6 +9381,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "prince-william-expands-warehouse-potomaclocal-2026-11-02",
     date: "2026-11-02",
@@ -4663,6 +9392,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "warner-beyer-medicare-for-all-vamercury-2026-11-02",
     date: "2026-11-02",
@@ -4675,6 +9405,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "perriello-va05-turnout-gap-cardinal-2026-11-02",
     date: "2026-11-02",
@@ -4684,6 +9415,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Tom Perriello", office: "U.S. House candidate (VA-05)" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-marriage-equality-rally-wtvr-2026-11-01",
     date: "2026-11-01",
@@ -4694,6 +9426,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-newport-news-amendment-3-rally-13newsnow-2026-11-01",
     date: "2026-11-01",
@@ -4704,6 +9437,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-marketplace-open-enrollment-2027-vpm-2026-11-01",
     date: "2026-11-01",
@@ -4714,6 +9448,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "luria-jeffries-va02-rally-dailysignal-2026-11-01",
     date: "2026-11-01",
@@ -4724,6 +9459,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Elaine Luria", office: "U.S. Representative" }],
     scope: "statewide",
   },
+
   {
     id: "taylor-va01-tightest-race-pwtimes-2026-11-01",
     date: "2026-11-01",
@@ -4734,6 +9470,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Shannon Taylor", office: "U.S. House candidate (VA-01)" }],
     scope: "statewide",
   },
+
   {
     id: "aoc-vindman-dumfries-rally-pwtimes-2026-10-31",
     date: "2026-10-31",
@@ -4744,6 +9481,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Eugene Vindman", office: "U.S. Representative" }],
     scope: "local",
   },
+
   {
     id: "taylor-end-tariffs-iran-war-vascope-2026-10-30",
     date: "2026-10-30",
@@ -4754,6 +9492,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Shannon Taylor", office: "U.S. House candidate (VA-01)" }],
     scope: "statewide",
   },
+
   {
     id: "jones-briefs-law-enforcement-election-rtd-2026-10-30",
     date: "2026-10-30",
@@ -4764,6 +9503,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-court-ruling-serious-illness-coverage-governor-2026-10-30",
     date: "2026-10-30",
@@ -4777,6 +9517,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "spanberger-ms-now-healthcare-costs-governor-2026-10-30",
     date: "2026-10-30",
@@ -4787,6 +9528,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "jones-medicaid-work-requirements-ruling-oag-2026-10-30",
     date: "2026-10-30",
@@ -4797,6 +9539,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-k12-funding-formula-virginiamercury-2026-11-02",
     date: "2026-11-02",
@@ -4806,6 +9549,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "biscuit-rigsby-rights-restoration-wtvr-2026-11-01",
     date: "2026-11-01",
@@ -4816,6 +9560,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Tom Garrett", office: "State Delegate" }, { name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "lcso-realtime-ops-center-drones-loudounnow-2026-11-01",
     date: "2026-11-01",
@@ -4827,6 +9572,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "boo-halloween-at-the-annandaletoday-2026-11-01",
     date: "2026-11-01",
@@ -4837,6 +9583,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "justice-high-school-ptsa-annandaletoday-2026-11-01",
     date: "2026-11-01",
@@ -4847,6 +9594,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "virginia-dc-sue-over-arch-arlnow-2026-10-31",
     date: "2026-10-31",
@@ -4857,6 +9605,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "local",
   },
+
   {
     id: "bank-of-america-coming-annandaletoday-2026-10-31",
     date: "2026-10-31",
@@ -4867,6 +9616,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "launch-loudoun-offers-free-blueridgeleader-2026-10-31",
     date: "2026-10-31",
@@ -4877,6 +9627,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "prcs-wins-four-statewide-blueridgeleader-2026-10-31",
     date: "2026-10-31",
@@ -4887,6 +9638,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "leesburg-town-attorney-chris-blueridgeleader-2026-10-31",
     date: "2026-10-31",
@@ -4897,6 +9649,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "warner-kaine-stump-in-loudounnow-2026-10-31",
     date: "2026-10-31",
@@ -4907,6 +9660,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mark Warner", office: "U.S. Senator" }, { name: "Tim Kaine", office: "U.S. Senator" }],
     scope: "local",
   },
+
   {
     id: "subramanyam-calls-for-investigation-loudountimesmirror-2026-10-31",
     date: "2026-10-31",
@@ -4917,6 +9671,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Suhas Subramanyam", office: "U.S. Representative" }],
     scope: "local",
   },
+
   {
     id: "montclair-home-turns-front-potomaclocal-2026-10-31",
     date: "2026-10-31",
@@ -4927,6 +9682,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "man-dies-after-bmw-potomaclocal-2026-10-31",
     date: "2026-10-31",
@@ -4937,6 +9693,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "ballot-measure-voting-rights-virginiamercury-2026-10-30",
     date: "2026-10-30",
@@ -4946,6 +9703,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "secretary-of-education-achievement-needle-virginiamercury-2026-10-30",
     date: "2026-10-30",
@@ -4955,6 +9713,9 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+];
+
+const NEWS_B: NewsItem[] = [
   {
     id: "former-wl-substitute-teacher-arlnow-2026-10-30",
     date: "2026-10-30",
@@ -4965,6 +9726,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "lgbtq-panels-new-chair-arlnow-2026-10-30",
     date: "2026-10-30",
@@ -4975,6 +9737,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "popup-art-festival-on-arlnow-2026-10-30",
     date: "2026-10-30",
@@ -4985,6 +9748,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "breaking-man-hit-by-arlnow-2026-10-30",
     date: "2026-10-30",
@@ -4995,6 +9759,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "county-board-tangles-with-arlnow-2026-10-30",
     date: "2026-10-30",
@@ -5005,6 +9770,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "democratic-leaders-aim-to-arlnow-2026-10-30",
     date: "2026-10-30",
@@ -5015,6 +9781,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "neighborhood-reps-oppose-rule-annandaletoday-2026-10-30",
     date: "2026-10-30",
@@ -5025,6 +9792,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "police-seek-bank-jugging-annandaletoday-2026-10-30",
     date: "2026-10-30",
@@ -5035,6 +9803,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "tj-students-send-soccer-annandaletoday-2026-10-30",
     date: "2026-10-30",
@@ -5045,6 +9814,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "womens-soccer-association-saluted-ffxnow-2026-10-30",
     date: "2026-10-30",
@@ -5055,6 +9825,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "herndon-vice-mayor-says-ffxnow-2026-10-30",
     date: "2026-10-30",
@@ -5065,6 +9836,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "falafel-chain-opens-larger-ffxnow-2026-10-30",
     date: "2026-10-30",
@@ -5075,6 +9847,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "suspect-in-fatal-stabbing-ffxnow-2026-10-30",
     date: "2026-10-30",
@@ -5085,6 +9858,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "critics-of-license-plate-ffxnow-2026-10-30",
     date: "2026-10-30",
@@ -5095,6 +9869,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "he-advocated-for-more-wtop-2026-10-30",
     date: "2026-10-30",
@@ -5105,6 +9880,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "gainesville-residents-call-for-potomaclocal-2026-10-30",
     date: "2026-10-30",
@@ -5115,6 +9891,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "gainesville-man-pleads-guilty-potomaclocal-2026-10-30",
     date: "2026-10-30",
@@ -5125,6 +9902,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "admissibility-of-mamta-kafle-potomaclocal-2026-10-30",
     date: "2026-10-30",
@@ -5135,6 +9913,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "prince-william-co-turf-wtop-2026-10-30",
     date: "2026-10-30",
@@ -5145,6 +9924,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "community-demands-safety-upgrades-loudounnow-2026-10-30",
     date: "2026-10-30",
@@ -5155,6 +9935,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "spence-responds-to-concerns-loudounnow-2026-10-30",
     date: "2026-10-30",
@@ -5165,6 +9946,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-law-enforcement-fully-loudounnow-2026-10-30",
     date: "2026-10-30",
@@ -5175,6 +9957,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "mother-charged-with-homicide-loudounnow-2026-10-30",
     date: "2026-10-30",
@@ -5185,6 +9968,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "tension-increases-in-loudouns-loudounnow-2026-10-30",
     date: "2026-10-30",
@@ -5195,6 +9979,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "middleburgs-mandatory-water-restrictions-loudounnow-2026-10-30",
     date: "2026-10-30",
@@ -5205,6 +9990,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "school-administrators-present-construction-plan-loudounnow-2026-10-29",
     date: "2026-10-29",
@@ -5215,6 +10001,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "energy-leaders-creative-solutions-loudounnow-2026-10-29",
     date: "2026-10-29",
@@ -5225,6 +10012,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "hd20-special-election-candidates-princewilliamtimes-2026-10-29",
     date: "2026-10-29",
@@ -5235,6 +10023,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "lucas-mcdonnell-precedent-defense-wvtf-2026-10-30",
     date: "2026-10-30",
@@ -5245,6 +10034,7 @@ export const NEWS: NewsItem[] = [
     scope: "statewide",
     locations: ["senate"],
   },
+
   {
     id: "spanberger-nbc-nightly-backup-generators-data-centers-governor-2026-10-29",
     date: "2026-10-29",
@@ -5255,6 +10045,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "jones-gm-data-privacy-settlement-oag-2026-10-29",
     date: "2026-10-29",
@@ -5265,6 +10056,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "macy-dopesick-campaign-trail-cline-va06-vamercury-2026-10-29",
     date: "2026-10-29",
@@ -5274,6 +10066,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Beth Macy", office: "U.S. House candidate (VA-06)" }],
     scope: "statewide",
   },
+
   {
     id: "lucas-indictment-retail-cannabis-questions-cardinal-2026-10-29",
     date: "2026-10-29",
@@ -5283,6 +10076,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "L. Louise Lucas", office: "State Senator" }],
     scope: "statewide",
   },
+
   {
     id: "removal-of-flock-cameras-arlnow-2026-10-29",
     date: "2026-10-29",
@@ -5293,6 +10087,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "assault-in-park-near-arlnow-2026-10-29",
     date: "2026-10-29",
@@ -5303,6 +10098,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "number-of-jobless-arlington-arlnow-2026-10-29",
     date: "2026-10-29",
@@ -5313,6 +10109,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-gop-enters-final-arlnow-2026-10-29",
     date: "2026-10-29",
@@ -5323,6 +10120,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "herndon-seeks-main-street-ffxnow-2026-10-29",
     date: "2026-10-29",
@@ -5333,6 +10131,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-countys-jobless-rate-ffxnow-2026-10-29",
     date: "2026-10-29",
@@ -5343,6 +10142,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "exinova-physical-therapist-faces-ffxnow-2026-10-29",
     date: "2026-10-29",
@@ -5353,6 +10153,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-circuit-court-offers-ffxnow-2026-10-29",
     date: "2026-10-29",
@@ -5363,6 +10164,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "aerospace-defense-company-picks-ffxnow-2026-10-29",
     date: "2026-10-29",
@@ -5373,6 +10175,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "virginia-man-runs-200-ffxnow-2026-10-29",
     date: "2026-10-29",
@@ -5383,6 +10186,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "dominion-wants-to-construct-annandaletoday-2026-10-29",
     date: "2026-10-29",
@@ -5393,6 +10197,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "board-approves-rezoning-for-annandaletoday-2026-10-29",
     date: "2026-10-29",
@@ -5403,6 +10208,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "nearly-60-residents-displaced-loudountimesmirror-2026-10-29",
     date: "2026-10-29",
@@ -5413,6 +10219,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "lcps-predicts-10-enrollment-loudountimesmirror-2026-10-29",
     date: "2026-10-29",
@@ -5423,6 +10230,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "leesburg-man-gets-8-loudountimesmirror-2026-10-29",
     date: "2026-10-29",
@@ -5433,6 +10241,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "man-charged-with-sexually-loudountimesmirror-2026-10-29",
     date: "2026-10-29",
@@ -5443,6 +10252,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "business-community-gathers-for-loudountimesmirror-2026-10-29",
     date: "2026-10-29",
@@ -5453,6 +10263,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "option-of-school-closures-wtop-2026-10-29",
     date: "2026-10-29",
@@ -5463,6 +10274,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-county-is-next-potomaclocal-2026-10-29",
     date: "2026-10-29",
@@ -5473,6 +10285,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "bicyclist-killed-in-st-loudounnow-2026-10-29",
     date: "2026-10-29",
@@ -5483,6 +10296,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "registrar-says-federal-monitors-princewilliamtimes-2026-10-29",
     date: "2026-10-29",
@@ -5493,6 +10307,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "banking-records-tesla-sale-wtop-2026-10-29",
     date: "2026-10-29",
@@ -5503,6 +10318,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "manassas-park-police-seek-potomaclocal-2026-10-29",
     date: "2026-10-29",
@@ -5513,6 +10329,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "parent-student-press-school-potomaclocal-2026-10-29",
     date: "2026-10-29",
@@ -5523,6 +10340,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "jones-scotus-revoked-vanity-plate-potomaclocal-2026-10-28",
     date: "2026-10-28",
@@ -5533,6 +10351,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-flag-order-janet-howell-governor-2026-10-27",
     date: "2026-10-27",
@@ -5544,6 +10363,7 @@ export const NEWS: NewsItem[] = [
     scope: "statewide",
     locations: ["senate"],
   },
+
   {
     id: "dominion-asks-scc-recoup-rggi-costs-virginiamercury-2026-10-29",
     date: "2026-10-29",
@@ -5553,6 +10373,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "lcps-freezes-hiring-considers-school-closures-wjla-2026-10-28",
     date: "2026-10-28",
@@ -5564,6 +10385,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "arguments-flare-over-missing-middle-arlnow-2026-10-28",
     date: "2026-10-28",
@@ -5574,6 +10396,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "new-ambassador-program-would-expand-arlnow-2026-10-28",
     date: "2026-10-28",
@@ -5584,6 +10407,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "misuse-of-emotos-ebikes-spotlighted-arlnow-2026-10-28",
     date: "2026-10-28",
@@ -5594,6 +10418,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "judge-finds-metro-hair-toucher-wusa9-2026-10-28",
     date: "2026-10-28",
@@ -5604,6 +10429,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "man-charged-with-killing-exgirlfriend-ffxnow-2026-10-28",
     date: "2026-10-28",
@@ -5615,6 +10441,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-leaders-seek-collaboration-with-ffxnow-2026-10-28",
     date: "2026-10-28",
@@ -5625,6 +10452,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "four-accused-of-burglaries-targeting-ffxnow-2026-10-28",
     date: "2026-10-28",
@@ -5635,6 +10463,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fourtime-herndon-town-council-candidate-ffxnow-2026-10-28",
     date: "2026-10-28",
@@ -5645,6 +10474,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "residents-start-moving-into-new-ffxnow-2026-10-28",
     date: "2026-10-28",
@@ -5655,6 +10485,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "just-in-two-injured-in-ffxnow-2026-10-28",
     date: "2026-10-28",
@@ -5665,6 +10496,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "randall-announces-agreement-with-amazon-brl-2026-10-28",
     date: "2026-10-28",
@@ -5675,6 +10507,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "supervisors-table-data-center-audit-brl-2026-10-28",
     date: "2026-10-28",
@@ -5685,6 +10518,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "perrys-electionseason-financial-warning-omits-brl-2026-10-28",
     date: "2026-10-28",
@@ -5695,6 +10529,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "nighttime-rt-7-ramp-closures-brl-2026-10-28",
     date: "2026-10-28",
@@ -5705,6 +10540,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "bradford-prepares-defense-in-murder-loudounnow-2026-10-28",
     date: "2026-10-28",
@@ -5715,6 +10551,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "brambleton-birchwood-residents-speak-out-loudounnow-2026-10-28",
     date: "2026-10-28",
@@ -5725,6 +10562,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-leaders-cut-the-ribbon-loudounnow-2026-10-28",
     date: "2026-10-28",
@@ -5735,6 +10573,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "prince-william-pastor-sues-to-potomaclocal-2026-10-28",
     date: "2026-10-28",
@@ -5745,6 +10584,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "church-party-goes-bang-chief-potomaclocal-2026-10-28",
     date: "2026-10-28",
@@ -5755,6 +10595,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "manassas-council-deadlocks-twice-on-potomaclocal-2026-10-28",
     date: "2026-10-28",
@@ -5766,6 +10607,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "aoc-and-vindman-to-headline-potomaclocal-2026-10-28",
     date: "2026-10-28",
@@ -5776,6 +10618,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "eight-sentenced-for-firearm-drug-wtop-2026-10-28",
     date: "2026-10-28",
@@ -5786,6 +10629,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "texts-internet-searches-offer-insight-wtop-2026-10-28",
     date: "2026-10-28",
@@ -5797,6 +10641,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "family-seeks-information-after-gainesville-insidenova-2026-10-28",
     date: "2026-10-28",
@@ -5807,6 +10652,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "prince-william-county-opens-inclusive-insidenova-2026-10-28",
     date: "2026-10-28",
@@ -5817,6 +10663,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "jones-corporate-transparency-act-lawsuit-oag-2026-10-27",
     date: "2026-10-27",
@@ -5827,6 +10674,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-auria-east-coast-hq-fairfax-governor-2026-10-27",
     date: "2026-10-27",
@@ -5837,6 +10685,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-52m-helene-recovery-rural-governor-2026-10-27",
     date: "2026-10-27",
@@ -5847,6 +10696,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "senate-race-mizusawa-warner-last-term-wvtf-2026-10-27",
     date: "2026-10-27",
@@ -5857,6 +10707,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mark Warner", office: "U.S. Senator" }],
     scope: "statewide",
   },
+
   {
     id: "5th-district-in-play-tv-buys-perriello-cardinal-2026-10-27",
     date: "2026-10-27",
@@ -5867,6 +10718,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Tom Perriello", office: "U.S. House candidate (VA-05)" }],
     scope: "statewide",
   },
+
   {
     id: "perriello-pledges-end-war-tariff-authority-dailysignal-2026-10-27",
     date: "2026-10-27",
@@ -5877,6 +10729,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Tom Perriello", office: "U.S. House candidate (VA-05)" }],
     scope: "statewide",
   },
+
   {
     id: "dem-internal-poll-va01-taylor-vascope-2026-10-27",
     date: "2026-10-27",
@@ -5890,6 +10743,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "reproductive-rights-amendment-nov-13-hearing-virginiamercury-2026-10-28",
     date: "2026-10-28",
@@ -5899,6 +10753,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "footage-of-columbia-pike-police-arlnow-2026-10-27",
     date: "2026-10-27",
@@ -5909,6 +10764,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "three-men-sentenced-for-arson-arlnow-2026-10-27",
     date: "2026-10-27",
@@ -5919,6 +10775,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "demolition-gets-underway-at-ballstonarea-arlnow-2026-10-27",
     date: "2026-10-27",
@@ -5929,6 +10786,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "new-waymo-mapping-vehicles-spotted-arlnow-2026-10-27",
     date: "2026-10-27",
@@ -5939,6 +10797,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-could-set-higher-bar-arlnow-2026-10-27",
     date: "2026-10-27",
@@ -5949,6 +10808,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "herndon-man-charged-with-shooting-ffxnow-2026-10-27",
     date: "2026-10-27",
@@ -5959,6 +10819,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-county-school-board-starts-ffxnow-2026-10-27",
     date: "2026-10-27",
@@ -5970,6 +10831,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "falls-church-man-pleads-guilty-ffxnow-2026-10-27",
     date: "2026-10-27",
@@ -5980,6 +10842,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "park-bond-funds-could-be-annandaletoday-2026-10-27",
     date: "2026-10-27",
@@ -5990,6 +10853,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "mount-vernon-house-fire-that-wusa9-2026-10-27",
     date: "2026-10-27",
@@ -6001,6 +10865,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "person-hospitalized-after-getting-stuck-wusa9-2026-10-27",
     date: "2026-10-27",
@@ -6012,6 +10877,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "lcps-institutes-strategic-hiring-pause-loudounnow-2026-10-27",
     date: "2026-10-27",
@@ -6022,6 +10888,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "school-board-digs-into-enrollment-loudounnow-2026-10-27",
     date: "2026-10-27",
@@ -6032,6 +10899,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "parties-file-supreme-court-appeal-loudounnow-2026-10-27",
     date: "2026-10-27",
@@ -6042,6 +10910,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "2-kids-struck-by-car-loudounnow-2026-10-27",
     date: "2026-10-27",
@@ -6052,6 +10921,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "mother-arrested-following-drowning-death-loudoungov-2026-10-27",
     date: "2026-10-27",
@@ -6062,6 +10932,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "board-adopts-2027-legislative-agenda-potomaclocal-2026-10-27",
     date: "2026-10-27",
@@ -6072,6 +10943,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "manassas-council-names-ralph-smith-potomaclocal-2026-10-27",
     date: "2026-10-27",
@@ -6082,6 +10954,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "man-accused-of-damaging-iwo-potomaclocal-2026-10-27",
     date: "2026-10-27",
@@ -6092,6 +10965,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "police-blotter-motorcycle-operator-killed-potomaclocal-2026-10-27",
     date: "2026-10-27",
@@ -6102,6 +10976,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "hairbrush-dna-saw-evidence-highlighted-wtop-2026-10-27",
     date: "2026-10-27",
@@ -6112,6 +10987,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "prince-william-county-student-in-wusa9-2026-10-27",
     date: "2026-10-27",
@@ -6122,6 +10998,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "alert-witnesses-spot-3yearold-toddler-wusa9-2026-10-27",
     date: "2026-10-27",
@@ -6132,6 +11009,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "prince-william-supervisors-approve-200k-insidenova-2026-10-27",
     date: "2026-10-27",
@@ -6143,6 +11021,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "prince-william-school-board-finalizes-insidenova-2026-10-27",
     date: "2026-10-27",
@@ -6153,6 +11032,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "lucas-torian-tensions-data-center-tax-wvtf-2026-10-26",
     date: "2026-10-26",
@@ -6167,6 +11047,7 @@ export const NEWS: NewsItem[] = [
     scope: "statewide",
     locations: ["senate"],
   },
+
   {
     id: "lucas-pushes-torian-committee-meetings-vascope-2026-10-26",
     date: "2026-10-26",
@@ -6180,6 +11061,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "lucas-maintains-innocence-wric-2026-10-26",
     date: "2026-10-26",
@@ -6191,6 +11073,7 @@ export const NEWS: NewsItem[] = [
     scope: "statewide",
     locations: ["senate"],
   },
+
   {
     id: "one-on-one-mark-warner-wric-2026-10-26",
     date: "2026-10-26",
@@ -6201,6 +11084,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mark Warner", office: "U.S. Senator" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-executive-order-ai-cyber-wric-2026-10-26",
     date: "2026-10-26",
@@ -6211,6 +11095,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "jay-jones-armed-federal-agents-polling-dailysignal-2026-10-26",
     date: "2026-10-26",
@@ -6221,6 +11106,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "doge-cuts-midterm-elections-wtop-2026-10-27",
     date: "2026-10-27",
@@ -6234,6 +11120,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "spanberger-governors-public-health-alliance-governor-2026-10-23",
     date: "2026-10-23",
@@ -6244,6 +11131,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "lawmakers-approve-plan-k12-funding-formula-virginiamercury-2026-10-27",
     date: "2026-10-27",
@@ -6254,6 +11142,7 @@ export const NEWS: NewsItem[] = [
     scope: "statewide",
     locations: ["senate"],
   },
+
   {
     id: "manassas-new-interim-mayor-ralph-smith-pwtimes-2026-10-26",
     date: "2026-10-26",
@@ -6264,6 +11153,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "school-bond-boosters-seek-broadbased-arlnow-2026-10-26",
     date: "2026-10-26",
@@ -6274,6 +11164,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "man-who-fled-to-europe-arlnow-2026-10-26",
     date: "2026-10-26",
@@ -6284,6 +11175,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "officials-higher-fees-for-charging-arlnow-2026-10-26",
     date: "2026-10-26",
@@ -6294,6 +11186,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "pickleball-players-press-for-a-arlnow-2026-10-26",
     date: "2026-10-26",
@@ -6304,6 +11197,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "developer-to-share-latest-plan-ffxnow-2026-10-26",
     date: "2026-10-26",
@@ -6314,6 +11208,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "planned-senior-living-complex-on-ffxnow-2026-10-26",
     date: "2026-10-26",
@@ -6324,6 +11219,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "pedestrian-critically-injured-in-crash-ffxnow-2026-10-26",
     date: "2026-10-26",
@@ -6334,6 +11230,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "reston-association-approves-new-budget-ffxnow-2026-10-26",
     date: "2026-10-26",
@@ -6344,6 +11241,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "vienna-reopens-case-for-traffic-ffxnow-2026-10-26",
     date: "2026-10-26",
@@ -6354,6 +11252,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fcpd-wraps-up-road-shark-ffxnow-2026-10-26",
     date: "2026-10-26",
@@ -6364,6 +11263,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "doge-victim-launches-campaign-for-annandaletoday-2026-10-26",
     date: "2026-10-26",
@@ -6374,6 +11274,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "John Michael Forrest", office: "State Delegate candidate" }],
     scope: "local",
   },
+
   {
     id: "2-men-injured-in-fairfax-fox5-2026-10-26",
     date: "2026-10-26",
@@ -6384,6 +11285,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "man-convicted-in-nonfatal-northern-fox5-2026-10-26",
     date: "2026-10-26",
@@ -6394,6 +11296,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-man-gets-10-12-ltm-2026-10-26",
     date: "2026-10-26",
@@ -6404,6 +11307,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "sterling-man-accused-of-shooting-ltm-2026-10-26",
     date: "2026-10-26",
@@ -6414,6 +11318,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "photos-naacp-gop-chapters-rally-ltm-2026-10-26",
     date: "2026-10-26",
@@ -6424,6 +11329,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-library-system-named-virginia-ltm-2026-10-26",
     date: "2026-10-26",
@@ -6434,6 +11340,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "six-things-to-know-about-loudoungov-2026-10-26",
     date: "2026-10-26",
@@ -6444,6 +11351,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-offers-free-behavioral-health-loudoungov-2026-10-26",
     date: "2026-10-26",
@@ -6454,6 +11362,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "as-school-budget-talks-begin-loudounnow-2026-10-26",
     date: "2026-10-26",
@@ -6464,6 +11373,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-updates-data-center-regulations-loudounnow-2026-10-26",
     date: "2026-10-26",
@@ -6474,6 +11384,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "manassas-park-art-teacher-arrested-potomaclocal-2026-10-26",
     date: "2026-10-26",
@@ -6484,6 +11395,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "prosecutors-highlight-saw-evidence-on-wtop-2026-10-26",
     date: "2026-10-26",
@@ -6495,6 +11407,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "police-blotter-man-arrested-after-potomaclocal-2026-10-26",
     date: "2026-10-26",
@@ -6505,6 +11418,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "macy-mounts-challenge-cline-reporters-notebook-cardinal-2026-10-26",
     date: "2026-10-26",
@@ -6514,6 +11428,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Beth Macy", office: "U.S. Representative" }],
     scope: "statewide",
   },
+
   {
     id: "democratic-challengers-republican-town-halls-cardinal-2026-10-26",
     date: "2026-10-26",
@@ -6523,6 +11438,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Beth Macy", office: "U.S. Representative" }],
     scope: "statewide",
   },
+
   {
     id: "nextera-head-defends-merger-spanberger-scc-wvtf-2026-10-23",
     date: "2026-10-23",
@@ -6533,6 +11449,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "pope-schapiro-implications-lucas-indictment-wvtf-2026-10-23",
     date: "2026-10-23",
@@ -6543,6 +11460,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "L. Louise Lucas", office: "State Senator" }],
     scope: "statewide",
   },
+
   {
     id: "best-public-servant-jefferson-pwtimes-2026-10-22",
     date: "2026-10-22",
@@ -6553,6 +11471,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Deshundra Jefferson", office: "Prince William official" }],
     scope: "local",
   },
+
   {
     id: "license-plate-reader-data-fresh-scrutiny-virginiamercury-2026-10-26",
     date: "2026-10-26",
@@ -6562,6 +11481,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Scott Surovell", office: "State Senator" }],
     scope: "statewide",
   },
+
   {
     id: "photos-expanded-early-voting-underway-ltm-2026-10-25",
     date: "2026-10-25",
@@ -6572,6 +11492,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "amazon-formally-withdraws-data-center-ltm-2026-10-25",
     date: "2026-10-25",
@@ -6582,6 +11503,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "lovettsville-town-council-votes-not-ltm-2026-10-25",
     date: "2026-10-25",
@@ -6592,6 +11514,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "kaine-randall-tour-countys-new-ltm-2026-10-25",
     date: "2026-10-25",
@@ -6605,6 +11528,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "parties-begin-final-voter-push-loudounnow-2026-10-25",
     date: "2026-10-25",
@@ -6615,6 +11539,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "annandale-parade-celebrates-bolivian-and-annandaletoday-2026-10-25",
     date: "2026-10-25",
@@ -6625,6 +11550,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "2-dead-1-injured-in-pwt-2026-10-25",
     date: "2026-10-25",
@@ -6635,6 +11561,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "manassas-airport-outlines-landingfee-waivers-potomaclocal-2026-10-25",
     date: "2026-10-25",
@@ -6645,6 +11572,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "dale-city-holiday-market-set-potomaclocal-2026-10-25",
     date: "2026-10-25",
@@ -6655,6 +11583,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "school-board-resumes-talks-law-enforcement-loudounnow-2026-10-24",
     date: "2026-10-24",
@@ -6665,6 +11594,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "october-2026-arlington-county-board-wrap-up-arlingtonva-2026-10-24",
     date: "2026-10-24",
@@ -6675,6 +11605,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "early-voting-available-at-more-locations-annandaletoday-2026-10-24",
     date: "2026-10-24",
@@ -6685,6 +11616,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "smoke-alarms-alert-hamilton-family-to-loudoungov-2026-10-24",
     date: "2026-10-24",
@@ -6695,6 +11627,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "manassas-police-say-gunshots-near-church-potomaclocal-2026-10-24",
     date: "2026-10-24",
@@ -6705,6 +11638,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-raises-its-ev-charging-fees-wtop-2026-10-24",
     date: "2026-10-24",
@@ -6715,6 +11649,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "marine-corps-marathon-brings-litany-of-wtop-2026-10-24",
     date: "2026-10-24",
@@ -6725,6 +11660,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "how-playing-wordle-each-week-is-wtop-2026-10-24",
     date: "2026-10-24",
@@ -6736,6 +11672,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "man-arrested-after-knifepoint-sexual-assault-insidenova-2026-10-24",
     date: "2026-10-24",
@@ -6746,6 +11683,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "spanberger-executive-directive-6-cyber-ai-governor-2026-10-23",
     date: "2026-10-23",
@@ -6756,6 +11694,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "arlington-board-statement-video-release-arlingtonva-2026-10-23",
     date: "2026-10-23",
@@ -6766,6 +11705,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "man-arrested-after-sterling-shooting-loudounnow-2026-10-23",
     date: "2026-10-23",
@@ -6776,6 +11716,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "judge-grants-special-prosecutors-intervention-in-loudounnow-2026-10-23",
     date: "2026-10-23",
@@ -6786,6 +11727,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Ben Nett", office: "Loudoun official" }],
     scope: "local",
   },
+
   {
     id: "school-board-appears-unlikely-to-adopt-loudounnow-2026-10-23",
     date: "2026-10-23",
@@ -6796,6 +11738,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "feds-charge-alleged-drug-dealer-in-loudounnow-2026-10-23",
     date: "2026-10-23",
@@ -6806,6 +11749,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "school-board-members-in-the-dark-ltm-2026-10-23",
     date: "2026-10-23",
@@ -6816,6 +11760,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "voices-of-reason-loudoun-emergency-dispatchers-ltm-2026-10-23",
     date: "2026-10-23",
@@ -6826,6 +11771,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "county-clarifies-who-proposed-sale-of-brl-2026-10-23",
     date: "2026-10-23",
@@ -6836,6 +11782,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-county-to-require-additional-documentation-loudoungov-2026-10-23",
     date: "2026-10-23",
@@ -6846,6 +11793,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "community-development-block-grant-process-underway-loudoungov-2026-10-23",
     date: "2026-10-23",
@@ -6856,6 +11804,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-county-firefighters-kick-off-heroes-loudoungov-2026-10-23",
     date: "2026-10-23",
@@ -6866,6 +11815,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "seven-story-apartment-building-in-fairfax-ffxnow-2026-10-23",
     date: "2026-10-23",
@@ -6876,6 +11826,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "planning-commission-backs-addition-of-nearly-ffxnow-2026-10-23",
     date: "2026-10-23",
@@ -6886,6 +11837,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "reston-condo-neighborhood-cheers-addition-of-ffxnow-2026-10-23",
     date: "2026-10-23",
@@ -6896,6 +11848,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Walter Alcorn", office: "Fairfax official" }],
     scope: "local",
   },
+
   {
     id: "nearly-month-long-closure-of-sidewalk-ffxnow-2026-10-23",
     date: "2026-10-23",
@@ -6906,6 +11859,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "va-transportation-head-pledges-more-cooperative-ffxnow-2026-10-23",
     date: "2026-10-23",
@@ -6916,6 +11870,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "burglars-strike-lambros-goldsmith-in-annandale-annandaletoday-2026-10-23",
     date: "2026-10-23",
@@ -6926,6 +11881,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fcdot-proposes-restriping-projects-annandaletoday-2026-10-23",
     date: "2026-10-23",
@@ -6936,6 +11892,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "just-in-acpd-releases-footage-of-arlnow-2026-10-23",
     date: "2026-10-23",
@@ -6946,6 +11903,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "stop-sign-cameras-could-come-to-arlnow-2026-10-23",
     date: "2026-10-23",
@@ -6956,6 +11914,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "optimist-club-celebrates-work-of-arlingtons-arlnow-2026-10-23",
     date: "2026-10-23",
@@ -6966,6 +11925,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-leaders-oppose-proposal-to-merge-arlnow-2026-10-23",
     date: "2026-10-23",
@@ -6976,6 +11936,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-parties-advocacy-groups-split-on-arlnow-2026-10-23",
     date: "2026-10-23",
@@ -6986,6 +11947,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "aps-students-could-lose-a-day-arlnow-2026-10-23",
     date: "2026-10-23",
@@ -6996,6 +11958,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "citing-urgent-need-dominion-energy-sues-wtop-2026-10-23",
     date: "2026-10-23",
@@ -7006,6 +11969,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "jury-shown-video-of-bhatt-heaving-pwt-2026-10-23",
     date: "2026-10-23",
@@ -7016,6 +11980,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "lucas-indictment-10-things-cardinal-2026-10-23",
     date: "2026-10-23",
@@ -7026,6 +11991,7 @@ export const NEWS: NewsItem[] = [
     scope: "statewide",
     locations: ["senate"],
   },
+
   {
     id: "va-house-races-redistricting-wtop-2026-10-23",
     date: "2026-10-23",
@@ -7035,6 +12001,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Eugene Vindman", office: "U.S. Representative" }, { name: "Don Beyer", office: "U.S. Representative" }, { name: "Suhas Subramanyam", office: "U.S. Representative" }, { name: "James Walkinshaw", office: "U.S. Representative" }],
     scope: "statewide",
   },
+
   {
     id: "renters-mold-bill-price-vamercury-2026-10-23",
     date: "2026-10-23",
@@ -7045,6 +12012,7 @@ export const NEWS: NewsItem[] = [
     scope: "statewide",
     locations: ["house"],
   },
+
   {
     id: "lucas-six-others-indicted-cannabis-corruption-vamercury-2026-10-22",
     date: "2026-10-22",
@@ -7056,6 +12024,7 @@ export const NEWS: NewsItem[] = [
     scope: "statewide",
     locations: ["senate"],
   },
+
   {
     id: "lucas-prosecutors-political-power-marijuana-vascope-2026-10-22",
     date: "2026-10-22",
@@ -7067,6 +12036,7 @@ export const NEWS: NewsItem[] = [
     scope: "statewide",
     locations: ["senate"],
   },
+
   {
     id: "surovell-full-support-lucas-ffxnow-2026-10-22",
     date: "2026-10-22",
@@ -7077,6 +12047,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Scott Surovell", office: "State Senator" }, { name: "L. Louise Lucas", office: "State Senator" }, { name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "fairfax-supervisors-flock-concerns-annandale-2026-10-22",
     date: "2026-10-22",
@@ -7087,6 +12058,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jeff McKay", office: "Fairfax official" }, { name: "James Bierman", office: "Fairfax official" }, { name: "Rodney Lusk", office: "Fairfax official" }, { name: "Walter Alcorn", office: "Fairfax official" }, { name: "Andres Jimenez", office: "Fairfax official" }, { name: "Rachna Sizemore Heizer", office: "Fairfax official" }],
     scope: "local",
   },
+
   {
     id: "amazon-preliminary-agreement-gwu-campus-loudoungov-2026-10-22",
     date: "2026-10-22",
@@ -7098,6 +12070,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "amazon-explains-shift-data-centers-briskman-wtop-2026-10-22",
     date: "2026-10-22",
@@ -7109,6 +12082,7 @@ export const NEWS: NewsItem[] = [
     scope: "local",
     locations: ["loudoun"],
   },
+
   {
     id: "jones-immigration-arrests-litigation-oag-2026-10-22",
     date: "2026-10-22",
@@ -7118,6 +12092,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "elections-chief-ready-midterms-vamercury-2026-10-22",
     date: "2026-10-22",
@@ -7127,6 +12102,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }, { name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "building-code-reforms-mcclure-vanvalkenburg-vamercury-2026-10-22",
     date: "2026-10-22",
@@ -7136,6 +12112,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Adele McClure", office: "State Delegate" }, { name: "Schuyler VanValkenburg", office: "State Senator" }],
     scope: "statewide",
   },
+
   {
     id: "warner-trump-envoy-putin-cardinal-2026-10-22",
     date: "2026-10-22",
@@ -7145,6 +12122,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mark Warner", office: "U.S. Senator" }, { name: "Tim Kaine", office: "U.S. Senator" }],
     scope: "statewide",
   },
+
   {
     id: "vindman-7th-district-history-wvtf-2026-10-22",
     date: "2026-10-22",
@@ -7154,6 +12132,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Eugene Vindman", office: "U.S. Representative" }],
     scope: "statewide",
   },
+
   {
     id: "pwc-surplus-data-centers-stewart-angry-pwtimes-2026-10-22",
     date: "2026-10-22",
@@ -7163,6 +12142,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "George Stewart", office: "Prince William official" }, { name: "Victor Angry", office: "Prince William official" }],
     scope: "local",
   },
+
   {
     id: "loudoun-supervisors-eye-higher-goals-for-attainable-loudounnow-2026-10-22",
     date: "2026-10-22",
@@ -7173,6 +12153,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "lovettsville-council-doesn-t-renew-town-manager-loudounnow-2026-10-22",
     date: "2026-10-22",
@@ -7183,6 +12164,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "trial-for-purcellville-vice-mayor-pushed-to-loudounnow-2026-10-22",
     date: "2026-10-22",
@@ -7193,6 +12175,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Ben Nett", office: "Loudoun official" }],
     scope: "local",
   },
+
   {
     id: "kaine-tours-loudoun-s-crisis-receiving-center-loudounnow-2026-10-22",
     date: "2026-10-22",
@@ -7203,6 +12186,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Tim Kaine", office: "U.S. Senator" }],
     scope: "local",
   },
+
   {
     id: "national-park-service-status-expected-to-boost-loudounnow-2026-10-22",
     date: "2026-10-22",
@@ -7213,6 +12197,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "dmv-records-raise-questions-about-police-searches-brl-2026-10-22",
     date: "2026-10-22",
@@ -7223,6 +12208,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "robin-linn-brings-a-creative-vision-to-brl-2026-10-22",
     date: "2026-10-22",
@@ -7233,6 +12219,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "digest-rent-assistance-water-treatment-loans-land-ltm-2026-10-22",
     date: "2026-10-22",
@@ -7243,6 +12230,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "burk-begins-term-as-virginia-municipal-league-ltm-2026-10-22",
     date: "2026-10-22",
@@ -7253,6 +12241,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Kelly Burk", office: "Loudoun official" }],
     scope: "local",
   },
+
   {
     id: "an-important-part-of-the-property-s-ltm-2026-10-22",
     date: "2026-10-22",
@@ -7263,6 +12252,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "prcs-earns-national-reaccreditation-in-parks-and-loudoungov-2026-10-22",
     date: "2026-10-22",
@@ -7273,6 +12263,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "city-centre-west-mixed-use-plan-may-ffxnow-2026-10-22",
     date: "2026-10-22",
@@ -7283,6 +12274,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "local-leaders-wary-of-state-legislature-s-ffxnow-2026-10-22",
     date: "2026-10-22",
@@ -7293,6 +12285,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fcdot-proposes-new-bike-lanes-crosswalks-for-ffxnow-2026-10-22",
     date: "2026-10-22",
@@ -7303,6 +12296,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "man-injured-vehicles-damaged-in-green-valley-arlnow-2026-10-22",
     date: "2026-10-22",
@@ -7313,6 +12307,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "just-in-gunfire-damages-cars-home-on-arlnow-2026-10-22",
     date: "2026-10-22",
@@ -7323,6 +12318,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "proposed-sidewalk-near-courthouse-sparks-debate-over-arlnow-2026-10-22",
     date: "2026-10-22",
@@ -7333,6 +12329,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "man-convicted-of-break-in-unimaginable-sexual-arlnow-2026-10-22",
     date: "2026-10-22",
@@ -7343,6 +12340,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "naacp-celebrates-a-transformative-year-with-top-arlnow-2026-10-22",
     date: "2026-10-22",
@@ -7353,6 +12351,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "stafford-man-takes-sledgehammer-to-iwo-jima-insidenova-2026-10-22",
     date: "2026-10-22",
@@ -7363,6 +12362,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fox-sources-say-iwo-jima-statue-suspect-potomaclocal-2026-10-22",
     date: "2026-10-22",
@@ -7373,6 +12373,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "ring-leader-in-red-carpet-inn-drug-insidenova-2026-10-22",
     date: "2026-10-22",
@@ -7383,6 +12384,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "police-blotter-handgun-brandished-at-dumfries-construction-potomaclocal-2026-10-22",
     date: "2026-10-22",
@@ -7393,6 +12395,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "demolition-underway-at-411-mill-street-drydock-potomaclocal-2026-10-22",
     date: "2026-10-22",
@@ -7403,6 +12406,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "spanberger-health-insurance-savings-gov-2026-10-21",
     date: "2026-10-21",
@@ -7413,6 +12417,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-rate-hike-freeze-dominion-merger-potomaclocal-2026-10-21",
     date: "2026-10-21",
@@ -7423,6 +12428,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "dominion-rate-freeze-bill-spanberger-vascope-2026-10-21",
     date: "2026-10-21",
@@ -7433,6 +12439,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "arlington-ca-backs-board-polling-suit-arlingtonva-2026-10-21",
     date: "2026-10-21",
@@ -7443,6 +12450,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Parisa Dehghani-Tafti", office: "Arlington Commonwealth's Attorney" }],
     scope: "local",
   },
+
   {
     id: "anderson-bulletin-registrars-doj-monitors-potomaclocal-2026-10-21",
     date: "2026-10-21",
@@ -7453,6 +12461,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "suspicious-letters-leesburg-mail-center-fox5dc-2026-10-21",
     date: "2026-10-21",
@@ -7463,6 +12472,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Suhas Subramanyam", office: "U.S. Representative" }],
     scope: "local",
   },
+
   {
     id: "vantage-eyes-earlier-removal-of-gas-loudounnow-2026-10-21",
     date: "2026-10-21",
@@ -7473,6 +12483,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "county-supervisors-to-consider-rent-subsidies-loudounnow-2026-10-21",
     date: "2026-10-21",
@@ -7483,6 +12494,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "connections-underway-for-western-loudoun-broadband-loudounnow-2026-10-21",
     date: "2026-10-21",
@@ -7493,6 +12505,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "man-accused-of-murdering-wife-confirms-loudounnow-2026-10-21",
     date: "2026-10-21",
@@ -7503,6 +12516,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "round-hill-fire-displaces-4-ltm-2026-10-21",
     date: "2026-10-21",
@@ -7513,6 +12527,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "public-invited-to-provide-comment-on-loudoungov-2026-10-21",
     date: "2026-10-21",
@@ -7524,6 +12539,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "opportunities-to-serve-loudoun-seeks-applicants-loudoungov-2026-10-21",
     date: "2026-10-21",
@@ -7534,6 +12550,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-to-hold-virtual-public-meeting-loudoungov-2026-10-21",
     date: "2026-10-21",
@@ -7544,6 +12561,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-city-meetings-go-offline-as-ffxnow-2026-10-21",
     date: "2026-10-21",
@@ -7554,6 +12572,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "flock-camera-debate-has-fairfax-leaders-ffxnow-2026-10-21",
     date: "2026-10-21",
@@ -7564,6 +12583,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fcpd-seeks-publics-help-to-find-ffxnow-2026-10-21",
     date: "2026-10-21",
@@ -7574,6 +12594,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "improvements-planned-for-minnie-peyton-community-annandaletoday-2026-10-21",
     date: "2026-10-21",
@@ -7584,6 +12605,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "gofundme-campaign-set-up-to-help-annandaletoday-2026-10-21",
     date: "2026-10-21",
@@ -7594,6 +12616,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-sues-trump-administration-over-fears-arlnow-2026-10-21",
     date: "2026-10-21",
@@ -7604,6 +12627,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "acpd-finalizing-release-of-police-shooting-arlnow-2026-10-21",
     date: "2026-10-21",
@@ -7614,6 +12638,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "police-recruitment-improving-in-arlington-amid-arlnow-2026-10-21",
     date: "2026-10-21",
@@ -7624,6 +12649,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "crystal-city-wine-shop-closing-next-arlnow-2026-10-21",
     date: "2026-10-21",
@@ -7634,6 +12660,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "naresh-bhatt-trial-surveillance-footage-shows-insidenova-2026-10-21",
     date: "2026-10-21",
@@ -7644,6 +12671,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "washington-manassas-airport-breaks-ground-on-insidenova-2026-10-21",
     date: "2026-10-21",
@@ -7654,6 +12682,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "police-blotter-manassas-man-charged-with-potomaclocal-2026-10-21",
     date: "2026-10-21",
@@ -7664,6 +12693,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "supervisors-signal-intent-to-revisit-data-potomaclocal-2026-10-21",
     date: "2026-10-21",
@@ -7675,6 +12705,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "chair-deshundra-jefferson-on-reimagining-prince-potomaclocal-2026-10-21",
     date: "2026-10-21",
@@ -7686,6 +12717,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "dumfries-town-council-hears-q1-finances-potomaclocal-2026-10-21",
     date: "2026-10-21",
@@ -7697,6 +12729,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "quantico-opens-national-testing-center-for-potomaclocal-2026-10-21",
     date: "2026-10-21",
@@ -7707,6 +12740,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "babysitter-describes-anxious-naresh-bhatt-in-potomaclocal-2026-10-21",
     date: "2026-10-21",
@@ -7717,6 +12751,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "glen-pine-challenges-mcpike-hd5-alxnow-2026-10-20",
     date: "2026-10-20",
@@ -7730,6 +12765,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "dominion-nextera-merger-turbulence-spanberger-jones-hashmi-vamercury-2026-10-20",
     date: "2026-10-20",
@@ -7744,6 +12780,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "jones-nextera-dominion-merger-statement-oag-3141-2026-10-20",
     date: "2026-10-20",
@@ -7754,6 +12791,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-virginia-united-coalition-gov-2026-10-20",
     date: "2026-10-20",
@@ -7764,6 +12802,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "vindman-ollivant-immigration-prices-data-centers-pwtimes-2026-10-20",
     date: "2026-10-20",
@@ -7774,6 +12813,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Eugene Vindman", office: "U.S. Representative" }],
     scope: "local",
   },
+
   {
     id: "arlington-board-sues-armed-agents-polling-places-arlingtonva-2026-10-20",
     date: "2026-10-20",
@@ -7784,6 +12824,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Matt de Ferranti", office: "Arlington official" }],
     scope: "local",
   },
+
   {
     id: "fairfax-sanctuary-judiciary-report-2026-10-20",
     date: "2026-10-20",
@@ -7797,6 +12838,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "child-care-affordability-gap-locke-sewell-vamercury-2026-10-20",
     date: "2026-10-20",
@@ -7810,6 +12852,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "five-things-5th-district-perriello-cardinal-2026-10-20",
     date: "2026-10-20",
@@ -7819,6 +12862,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Tom Perriello", office: "U.S. House candidate (VA-05)" }],
     scope: "statewide",
   },
+
   {
     id: "amazon-donates-25-acres-of-gwu-campus-loudounnow-2026-10-20",
     date: "2026-10-20",
@@ -7829,6 +12873,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "grand-jury-approves-more-charges-in-south-loudounnow-2026-10-20",
     date: "2026-10-20",
@@ -7839,6 +12884,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "purcellville-ends-talks-with-county-over-library-loudounnow-2026-10-20",
     date: "2026-10-20",
@@ -7849,6 +12895,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "data-center-pause-removed-from-tonight-s-loudounnow-2026-10-20",
     date: "2026-10-20",
@@ -7859,6 +12906,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "residents-briefed-on-latest-western-loudoun-rec-loudounnow-2026-10-20",
     date: "2026-10-20",
@@ -7869,6 +12917,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "nett-says-he-rejected-plea-deal-offer-ltm-2026-10-20",
     date: "2026-10-20",
@@ -7879,6 +12928,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Ben Nett", office: "Loudoun official" }],
     scope: "local",
   },
+
   {
     id: "public-information-meeting-on-reconfiguring-cascades-library-loudoungov-2026-10-20",
     date: "2026-10-20",
@@ -7889,6 +12939,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "sterling-man-struck-killed-by-car-in-loudounnow-2026-10-20",
     date: "2026-10-20",
@@ -7899,6 +12950,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fcps-rolls-out-online-app-built-by-ffxnow-2026-10-20",
     date: "2026-10-20",
@@ -7909,6 +12961,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fcdot-recommends-changes-to-make-route-29-ffxnow-2026-10-20",
     date: "2026-10-20",
@@ -7919,6 +12972,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "county-issues-call-for-future-businesses-to-ffxnow-2026-10-20",
     date: "2026-10-20",
@@ -7929,6 +12983,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-school-board-refines-policy-limiting-kindergarten-ffxnow-2026-10-20",
     date: "2026-10-20",
@@ -7939,6 +12994,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "planning-commission-lauds-work-on-complex-lake-ffxnow-2026-10-20",
     date: "2026-10-20",
@@ -7949,6 +13005,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-county-to-review-use-of-flock-potomaclocal-2026-10-20",
     date: "2026-10-20",
@@ -7959,6 +13016,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "police-seek-restaurant-burglars-annandaletoday-2026-10-20",
     date: "2026-10-20",
@@ -7969,6 +13027,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "panel-silver-tsunami-requires-updated-policies-services-arlnow-2026-10-20",
     date: "2026-10-20",
@@ -7979,6 +13038,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "suspect-denied-bond-for-alleged-stabbing-of-arlnow-2026-10-20",
     date: "2026-10-20",
@@ -7989,6 +13049,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "marine-corps-marathon-returns-this-weekend-bringing-arlnow-2026-10-20",
     date: "2026-10-20",
@@ -7999,6 +13060,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "microtransit-program-expands-into-south-arlington-reduces-arlnow-2026-10-20",
     date: "2026-10-20",
@@ -8009,6 +13071,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-police-chief-emphasizes-support-for-automated-arlnow-2026-10-20",
     date: "2026-10-20",
@@ -8019,6 +13082,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "mother-charged-after-boy-brings-large-hunting-insidenova-2026-10-20",
     date: "2026-10-20",
@@ -8029,6 +13093,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "lake-ridge-private-school-teacher-charged-with-insidenova-2026-10-20",
     date: "2026-10-20",
@@ -8039,6 +13104,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "exclusive-high-level-prince-william-county-employee-insidenova-2026-10-20",
     date: "2026-10-20",
@@ -8049,6 +13115,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "manassas-puts-more-money-into-christmas-events-potomaclocal-2026-10-20",
     date: "2026-10-20",
@@ -8059,6 +13126,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "bhatt-roommate-recounts-missed-call-and-encounter-potomaclocal-2026-10-20",
     date: "2026-10-20",
@@ -8069,6 +13137,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "spanberger-scc-staff-no-dominion-nextera-merger-wvtf-2026-10-19",
     date: "2026-10-19",
@@ -8079,6 +13148,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "buttigieg-rallies-taylor-luria-perriello-vascope-2026-10-19",
     date: "2026-10-19",
@@ -8093,6 +13163,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "data-center-moratorium-overseas-perry-cardinal-2026-10-19",
     date: "2026-10-19",
@@ -8106,6 +13177,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "alexandria-no-kings-rally-mcpike-alxnow-2026-10-19",
     date: "2026-10-19",
@@ -8116,6 +13188,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Kirk McPike", office: "State Delegate" }],
     scope: "local",
   },
+
   {
     id: "spanberger-general-fund-revenues-8-percent-governor-2026-10-16",
     date: "2026-10-16",
@@ -8126,6 +13199,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "special-session-court-of-appeals-called-off-vamercury-2026-10-19",
     date: "2026-10-19",
@@ -8139,6 +13213,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "deputy-involved-shooting-purcellville-loudounnow-2026-10-19",
     date: "2026-10-19",
@@ -8149,6 +13224,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "suspicious-letter-subramanyam-leesburg-office-loudounnow-2026-10-19",
     date: "2026-10-19",
@@ -8159,6 +13235,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Suhas Subramanyam", office: "U.S. Representative" }],
     scope: "local",
   },
+
   {
     id: "edwards-ferry-road-armed-robbery-loudounnow-2026-10-19",
     date: "2026-10-19",
@@ -8169,6 +13246,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "equinix-sterling-ms-literacy-loudounnow-2026-10-19",
     date: "2026-10-19",
@@ -8179,6 +13257,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "south-riding-man-pleads-guilty-ltm-2026-10-19",
     date: "2026-10-19",
@@ -8189,6 +13268,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "man-fires-gun-altercation-leesburg-ltm-2026-10-19",
     date: "2026-10-19",
@@ -8199,6 +13279,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-12-month-data-center-pause-wtop-2026-10-19",
     date: "2026-10-19",
@@ -8209,6 +13290,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "abandoned-school-reston-fire-ffxnow-2026-10-19",
     date: "2026-10-19",
@@ -8219,6 +13301,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-center-corridor-redevelopment-ffxnow-2026-10-19",
     date: "2026-10-19",
@@ -8229,6 +13312,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "teen-ebike-crash-mclean-hs-ffxnow-2026-10-19",
     date: "2026-10-19",
@@ -8239,6 +13323,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "columbia-pike-shooting-footage-arlnow-2026-10-19",
     date: "2026-10-19",
@@ -8249,6 +13334,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mark Schwartz", office: "Arlington official" }],
     scope: "local",
   },
+
   {
     id: "arlington-mental-health-court-felony-arlnow-2026-10-19",
     date: "2026-10-19",
@@ -8259,6 +13345,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-tow-fee-210-arlnow-2026-10-19",
     date: "2026-10-19",
@@ -8269,6 +13356,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-affordable-housing-panel-arlnow-2026-10-19",
     date: "2026-10-19",
@@ -8279,6 +13367,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "vindman-subramanyam-suspicious-letters-insidenova-2026-10-19",
     date: "2026-10-19",
@@ -8289,6 +13378,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Eugene Vindman", office: "U.S. Representative" }, { name: "Suhas Subramanyam", office: "U.S. Representative" }],
     scope: "local",
   },
+
   {
     id: "manassas-board-member-scores-myth-potomaclocal-2026-10-19",
     date: "2026-10-19",
@@ -8299,6 +13389,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "manassas-airport-tower-contract-potomaclocal-2026-10-19",
     date: "2026-10-19",
@@ -8309,6 +13400,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "manassas-2200-early-ballots-potomaclocal-2026-10-19",
     date: "2026-10-19",
@@ -8319,6 +13411,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "virginia-gateway-new-restaurants-pwt-2026-10-19",
     date: "2026-10-19",
@@ -8329,6 +13422,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "data-centers-ai-midterm-issue-vamercury-2026-10-19",
     date: "2026-10-19",
@@ -8341,6 +13435,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "perriello-cash-advantage-mcguire-cardinal-2026-10-17",
     date: "2026-10-17",
@@ -8351,6 +13446,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Tom Perriello", office: "U.S. House candidate (VA-05)" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-data-center-energy-tax-25m-wvtf-2026-10-16",
     date: "2026-10-16",
@@ -8361,6 +13457,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-dyed-diesel-directive-wdbj-2026-10-16",
     date: "2026-10-16",
@@ -8371,6 +13468,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "data-center-moratorium-bills-perry-roem-shin-vamercury-2026-10-16",
     date: "2026-10-16",
@@ -8386,6 +13484,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "beyer-east-potomac-golf-closure-arlnow-2026-10-18",
     date: "2026-10-18",
@@ -8396,6 +13495,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Don Beyer", office: "U.S. Representative" }],
     scope: "local",
   },
+
   {
     id: "bicyclist-struck-route-50-middleburg-loudounnow-2026-10-18",
     date: "2026-10-18",
@@ -8405,6 +13505,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "man-struck-killed-route-28-chantilly-wtop-2026-10-18",
     date: "2026-10-18",
@@ -8414,6 +13515,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "two-seriously-injured-house-fire-annandaletoday-2026-10-18",
     date: "2026-10-18",
@@ -8423,6 +13525,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "pedestrian-struck-route-7-skyline-annandaletoday-2026-10-18",
     date: "2026-10-18",
@@ -8432,6 +13535,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "pedestrian-seriously-injured-rosslyn-arlnow-2026-10-18",
     date: "2026-10-18",
@@ -8441,6 +13545,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-expanded-early-voting-oct18-loudoungov-2026-10-14",
     date: "2026-10-14",
@@ -8451,6 +13556,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "leesburg-plaza-shooting-loudounnow-2026-10-17",
     date: "2026-10-17",
@@ -8460,6 +13566,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "leesburg-rally-data-center-moratorium-ltm-2026-10-17",
     date: "2026-10-17",
@@ -8469,6 +13576,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "school-board-ne-loudoun-attendance-zones-ltm-2026-10-17",
     date: "2026-10-17",
@@ -8478,6 +13586,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "sugarland-run-man-convicted-sodomy-ltm-2026-10-17",
     date: "2026-10-17",
@@ -8487,6 +13596,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "rabid-cat-gainesville-insidenova-2026-10-17",
     date: "2026-10-17",
@@ -8496,6 +13606,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "no-kings-marches-arlington-memorial-bridge-arlnow-2026-10-16",
     date: "2026-10-16",
@@ -8505,6 +13616,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "over-400-volunteers-celebrated-arlington-awards-arlnow-2026-10-16",
     date: "2026-10-16",
@@ -8514,6 +13626,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "accidental-shooting-arlington-office-building-fox5-2026-10-16",
     date: "2026-10-16",
@@ -8523,6 +13636,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "off-duty-fcpd-officer-charged-domestic-assault-ffxnow-2026-10-16",
     date: "2026-10-16",
@@ -8532,6 +13646,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fcps-lawsuit-federal-funding-freeze-revived-ffxnow-2026-10-16",
     date: "2026-10-16",
@@ -8541,6 +13656,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "revisions-approved-metrowest-apartment-retail-ffxnow-2026-10-16",
     date: "2026-10-16",
@@ -8550,6 +13666,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-county-pilot-20-mph-speed-limits-ffxnow-2026-10-16",
     date: "2026-10-16",
@@ -8559,6 +13676,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "man-drives-12-hours-cia-headquarters-bomb-scare-patch-2026-10-16",
     date: "2026-10-16",
@@ -8568,6 +13686,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "perrys-proposed-data-center-moratorium-mixed-loudounnow-2026-10-16",
     date: "2026-10-16",
@@ -8577,6 +13696,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "commonwealths-attorney-seeks-6-positions-cyber-loudounnow-2026-10-16",
     date: "2026-10-16",
@@ -8586,6 +13706,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "middleburg-bank-robbery-suspect-pleads-guilty-loudounnow-2026-10-16",
     date: "2026-10-16",
@@ -8595,6 +13716,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "school-division-third-annual-workforce-summit-loudounnow-2026-10-16",
     date: "2026-10-16",
@@ -8604,6 +13726,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "chantilly-man-convicted-solicitation-sex-sting-ltm-2026-10-16",
     date: "2026-10-16",
@@ -8613,6 +13736,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "nett-may-access-grand-jury-testimony-ltm-2026-10-16",
     date: "2026-10-16",
@@ -8622,6 +13746,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-school-board-oks-student-transfer-policy-wtop-2026-10-16",
     date: "2026-10-16",
@@ -8631,6 +13756,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "flock-cameras-loudoun-county-board-study-wtop-2026-10-16",
     date: "2026-10-16",
@@ -8640,6 +13766,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "manassas-cancels-first-friday-rest-2026-potomaclocal-2026-10-16",
     date: "2026-10-16",
@@ -8650,6 +13777,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "dumfries-councilman-flock-meeting-potomaclocal-2026-10-16",
     date: "2026-10-16",
@@ -8659,6 +13787,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "police-blotter-dumfries-walmart-robbery-potomaclocal-2026-10-16",
     date: "2026-10-16",
@@ -8668,6 +13797,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "manassas-boy-sledding-accident-dies-potomaclocal-2026-10-16",
     date: "2026-10-16",
@@ -8677,6 +13807,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "two-occoquan-elementary-employees-charged-insidenova-2026-10-16",
     date: "2026-10-16",
@@ -8687,6 +13818,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "pack-knives-fruit-naresh-bhatt-trial-insidenova-2026-10-16",
     date: "2026-10-16",
@@ -8697,6 +13829,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "luminas-257-new-townhomes-haymarket-advance-pwt-2026-10-16",
     date: "2026-10-16",
@@ -8706,6 +13839,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "spanberger-energy-plan-dazzles-disappoints-vamercury-2026-10-16",
     date: "2026-10-16",
@@ -8715,6 +13849,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-rural-prosperity-summit-gov-2026-10-15",
     date: "2026-10-15",
@@ -8726,6 +13861,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-buffalo-mountain-conservation-gov-2026-10-15",
     date: "2026-10-15",
@@ -8740,6 +13876,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "jones-character-ai-bankruptcy-notice-oag-2026-10-15",
     date: "2026-10-15",
@@ -8750,6 +13887,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-linton-virginia-tech-statement-gov-2026-10-14",
     date: "2026-10-14",
@@ -8760,6 +13898,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-tourism-marketing-grants-gov-2026-10-14",
     date: "2026-10-14",
@@ -8771,6 +13910,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "dumfries-accepts-7m-route-1-trash-potomaclocal-2026-10-16",
     date: "2026-10-16",
@@ -8780,6 +13920,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "equality-arlington-va8-candidate-grades-patch-2026-10-15",
     date: "2026-10-15",
@@ -8790,6 +13931,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "leesburg-town-council-mayor-qa-ltm-2026-10-16",
     date: "2026-10-16",
@@ -8799,6 +13941,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "missing-middle-arguments-head-virginia-supreme-arlnow-2026-10-15",
     date: "2026-10-15",
@@ -8808,6 +13951,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "acpd-suspects-stabbed-employee-threw-rocks-arlnow-2026-10-15",
     date: "2026-10-15",
@@ -8817,6 +13961,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "e-care-disposal-event-returns-arlington-arlnow-2026-10-15",
     date: "2026-10-15",
@@ -8826,6 +13971,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "big-clock-pentagon-city-broken-frozen-arlnow-2026-10-15",
     date: "2026-10-15",
@@ -8835,6 +13981,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "county-seeks-feedback-oakton-community-park-ffxnow-2026-10-15",
     date: "2026-10-15",
@@ -8844,6 +13991,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "volunteer-fire-departments-fairfax-brace-ffxnow-2026-10-15",
     date: "2026-10-15",
@@ -8853,6 +14001,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "olympic-medalists-join-fcps-water-safety-ffxnow-2026-10-15",
     date: "2026-10-15",
@@ -8862,6 +14011,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fcpd-herndon-man-charged-sell-drugs-gun-ffxnow-2026-10-15",
     date: "2026-10-15",
@@ -8871,6 +14021,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "county-targets-empty-land-innovation-center-ffxnow-2026-10-15",
     date: "2026-10-15",
@@ -8880,6 +14031,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "washington-post-plans-layoffs-springfield-ffxnow-2026-10-15",
     date: "2026-10-15",
@@ -8889,6 +14041,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "from-police-cameras-school-funding-fairfax-patch-2026-10-15",
     date: "2026-10-15",
@@ -8898,6 +14051,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loaded-firearms-waistband-herndon-teen-fox5-2026-10-15",
     date: "2026-10-15",
@@ -8907,6 +14061,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-supervisors-advance-30-compensation-loudounnow-2026-10-15",
     date: "2026-10-15",
@@ -8916,6 +14071,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "school-board-discusses-return-showing-public-speakers-loudounnow-2026-10-15",
     date: "2026-10-15",
@@ -8925,6 +14081,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "school-board-approves-resource-hub-proposal-loudounnow-2026-10-15",
     date: "2026-10-15",
@@ -8934,6 +14091,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "school-board-first-look-eastern-loudoun-boundaries-loudounnow-2026-10-15",
     date: "2026-10-15",
@@ -8943,6 +14101,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "body-found-abandoned-sterling-home-loudounnow-2026-10-15",
     date: "2026-10-15",
@@ -8952,6 +14111,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "judge-allows-modified-subpoenas-purcellville-loudounnow-2026-10-15",
     date: "2026-10-15",
@@ -8961,6 +14121,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "friends-blue-ridge-mountains-honor-tekrony-loudounnow-2026-10-15",
     date: "2026-10-15",
@@ -8970,6 +14131,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "kevin-ash-plans-condo-project-middleburg-ltm-2026-10-15",
     date: "2026-10-15",
@@ -8979,6 +14141,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "dumfries-holds-town-hall-paused-flock-potomaclocal-2026-10-15",
     date: "2026-10-15",
@@ -8988,6 +14151,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "district-hemp-closes-manassas-store-potomaclocal-2026-10-15",
     date: "2026-10-15",
@@ -8997,6 +14161,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "police-blotter-ice-arrests-woodbridge-crash-potomaclocal-2026-10-15",
     date: "2026-10-15",
@@ -9006,6 +14171,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "woodbridge-woman-83-killed-dale-boulevard-insidenova-2026-10-15",
     date: "2026-10-15",
@@ -9015,6 +14181,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "investigator-describes-blood-evidence-bhatt-pwt-2026-10-15",
     date: "2026-10-15",
@@ -9037,6 +14204,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "warner-final-term-mizusawa-vamercury-2026-10-14",
     date: "2026-10-14",
@@ -9047,6 +14215,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mark Warner", office: "U.S. Senator" }],
     scope: "statewide",
   },
+
   {
     id: "luria-leads-kiggans-cnu-poll-vamercury-2026-10-14",
     date: "2026-10-14",
@@ -9057,6 +14226,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Elaine Luria", office: "U.S. Representative" }],
     scope: "statewide",
   },
+
   {
     id: "local-democrats-healthcare-midterms-ltm-2026-10-14",
     date: "2026-10-14",
@@ -9067,6 +14237,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Suhas Subramanyam", office: "U.S. Representative" }],
     scope: "local",
   },
+
   {
     id: "perry-statewide-data-center-moratorium-bill-loudounnow-2026-10-13",
     date: "2026-10-13",
@@ -9077,6 +14248,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Russet Perry", office: "State Senator" }],
     scope: "statewide",
   },
+
   {
     id: "srinivasan-singh-martinez-brambleton-town-hall-loudounnow-2026-10-13",
     date: "2026-10-13",
@@ -9091,6 +14263,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "jones-voter-protection-unit-vamercury-2026-10-13",
     date: "2026-10-13",
@@ -9101,6 +14274,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "hayes-ai-regulation-2027-session-wvtf-2026-10-13",
     date: "2026-10-13",
@@ -9111,6 +14285,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Cliff Hayes", office: "State Delegate" }],
     scope: "statewide",
   },
+
   {
     id: "loudoun-supervisor-salary-hearing-preview-ltm-2026-10-13",
     date: "2026-10-13",
@@ -9121,6 +14296,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Juli Briskman", office: "Loudoun Supervisor" }],
     scope: "local",
   },
+
   {
     id: "spanberger-mc-dean-caroline-expansion-gov-2026-10-13",
     date: "2026-10-13",
@@ -9132,6 +14308,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-aaa-bond-rating-affirmed-gov-2026-10-13",
     date: "2026-10-13",
@@ -9218,6 +14395,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "federal-scorecard-lists-11-aps-schools-arlnow-2026-10-14",
     date: "2026-10-14",
@@ -9229,6 +14407,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-county-increases-number-speed-cameras-wjla-2026-10-14",
     date: "2026-10-14",
@@ -9240,6 +14419,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlingtons-fight-over-building-6-homes-patch-2026-10-14",
     date: "2026-10-14",
@@ -9251,6 +14431,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "all-41-arlington-county-flock-cameras-patch-2026-10-14",
     date: "2026-10-14",
@@ -9262,6 +14443,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "2-detained-man-stabbed-arlingtons-ballston-wjla-2026-10-14",
     date: "2026-10-14",
@@ -9273,6 +14455,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "memo-details-lasting-toll-reagan-national-potomaclocal-2026-10-14",
     date: "2026-10-14",
@@ -9284,6 +14467,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-county-prepares-tax-marijuana-when-ffxnow-2026-10-14",
     date: "2026-10-14",
@@ -9295,6 +14479,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "county-seeks-more-leeway-address-cost-ffxnow-2026-10-14",
     date: "2026-10-14",
@@ -9306,6 +14491,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "kelvin-garcia-pledges-doer-if-reelected-ffxnow-2026-10-14",
     date: "2026-10-14",
@@ -9317,6 +14503,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-county-restaurants-burdened-long-inconsistent-ffxnow-2026-10-14",
     date: "2026-10-14",
@@ -9328,6 +14515,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-county-public-schools-enrollment-declines-nbcwashington-2026-10-14",
     date: "2026-10-14",
@@ -9339,6 +14527,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-county-aims-close-child-care-wjla-2026-10-14",
     date: "2026-10-14",
@@ -9350,6 +14539,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "ice-arrests-man-falls-church-who-wjla-2026-10-14",
     date: "2026-10-14",
@@ -9361,6 +14551,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "supervisors-eye-69m-contract-awards-increases-loudounnow-2026-10-14",
     date: "2026-10-14",
@@ -9372,6 +14563,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "supervisors-finance-committee-recommends-partial-approval-loudounnow-2026-10-14",
     date: "2026-10-14",
@@ -9383,6 +14575,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "school-board-approves-changes-special-permissions-loudounnow-2026-10-14",
     date: "2026-10-14",
@@ -9394,6 +14587,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "school-board-requests-24m-contingency-funds-loudounnow-2026-10-14",
     date: "2026-10-14",
@@ -9405,6 +14599,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "dean-sworn-into-purcellville-council-special-loudounnow-2026-10-14",
     date: "2026-10-14",
@@ -9416,6 +14611,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudouns-sol-pass-rates-exceed-state-ltm-2026-10-14",
     date: "2026-10-14",
@@ -9427,6 +14623,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "spence-defends-school-board-bedford-lawmaker-ltm-2026-10-14",
     date: "2026-10-14",
@@ -9438,6 +14635,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "purcellville-council-considers-town-manger-requirements-loudounnow-2026-10-14",
     date: "2026-10-14",
@@ -9449,6 +14647,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "haymarket-town-council-adopts-fy202627-budget-potomaclocal-2026-10-14",
     date: "2026-10-14",
@@ -9460,6 +14659,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "witnesses-describe-bluestar-blood-evidence-bhatts-potomaclocal-2026-10-14",
     date: "2026-10-14",
@@ -9471,6 +14671,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "dumfries-clears-last-local-permits-old-potomaclocal-2026-10-14",
     date: "2026-10-14",
@@ -9482,6 +14683,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "prince-william-county-launches-youth-firesetting-insidenova-2026-10-14",
     date: "2026-10-14",
@@ -9504,6 +14706,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Suhas Subramanyam", office: "U.S. Representative" }],
     scope: "local",
   },
+
   {
     id: "10-things-election-so-far-cardinal-2026-10-13",
     date: "2026-10-13",
@@ -9517,6 +14720,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "randall-water-line-offsets-broad-run-farms-loudounnow-2026-10-12",
     date: "2026-10-12",
@@ -9530,6 +14734,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "loudoun-residents-dominion-merger-scc-hearing-loudounnow-2026-10-12",
     date: "2026-10-12",
@@ -9547,6 +14752,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "spanberger-trump-medicaid-trans-youth-wvtf-2026-10-12",
     date: "2026-10-12",
@@ -9561,6 +14767,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "jones-celebrates-virginia-triad-chapters-oag-2026-10-09",
     date: "2026-10-09",
@@ -9861,6 +15068,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }, { name: "Rip Sullivan", office: "State Delegate" }],
     scope: "statewide",
   },
+
   {
     id: "rasoul-licensed-lawyer-cardinal-2026-10-12",
     date: "2026-10-12",
@@ -9871,6 +15079,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Sam Rasoul", office: "State Delegate" }],
     scope: "statewide",
   },
+
   {
     id: "vindman-7th-district-race-vamercury-2026-10-12",
     date: "2026-10-12",
@@ -9905,6 +15114,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Walter Alcorn", office: "Fairfax official" }],
     scope: "local",
   },
+
   {
     id: "reston-association-board-resignation-ffxnow-2026-10-10",
     date: "2026-10-10",
@@ -9927,6 +15137,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-roadless-rule-national-forests-gov-2026-10-09",
     date: "2026-10-09",
@@ -9938,6 +15149,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-henrico-schools-visit-gov-2026-10-09",
     date: "2026-10-09",
@@ -9949,6 +15161,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-walashek-norfolk-expansion-gov-2026-10-09",
     date: "2026-10-09",
@@ -9960,6 +15173,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "warner-election-threats-declassification-wvtf-2026-10-09",
     date: "2026-10-09",
@@ -9971,6 +15185,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mark Warner", office: "U.S. Senator" }],
     scope: "statewide",
   },
+
   {
     id: "warner-subramanyam-candidates-data-centers-ltm-2026-10-09",
     date: "2026-10-09",
@@ -9982,6 +15197,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mark Warner", office: "U.S. Senator" }, { name: "Suhas Subramanyam", office: "U.S. Representative" }],
     scope: "local",
   },
+
   {
     id: "fairfax-2027-ga-priorities-mckay-ffxnow-2026-10-09",
     date: "2026-10-09",
@@ -9993,6 +15209,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jeff McKay", office: "Fairfax official" }],
     scope: "local",
   },
+
   {
     id: "chantilly-fuel-cell-data-center-ffxnow-2026-10-09",
     date: "2026-10-09",
@@ -10003,6 +15220,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Dalia Palchik", office: "Fairfax official" }],
     scope: "local",
   },
+
   {
     id: "chandler-spence-school-funding-request-loudounnow-2026-10-09",
     date: "2026-10-09",
@@ -10029,6 +15247,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mark Warner", office: "U.S. Senator" }],
     scope: "statewide",
   },
+
   {
     id: "jones-hispanic-heritage-celebration-oag-2026-10-08",
     date: "2026-10-08",
@@ -10044,6 +15263,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "spanberger-energy-plan-transmission-costs-cardinal-2026-10-08",
     date: "2026-10-08",
@@ -10073,6 +15293,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "spanberger-rggi-home-energy-efficiency-wdbj-2026-10-08",
     date: "2026-10-08",
@@ -10082,6 +15303,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-nursing-scholarships-vamercury-2026-10-08",
     date: "2026-10-08",
@@ -10091,6 +15313,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-emergency-preparedness-summit-wsls-2026-10-08",
     date: "2026-10-08",
@@ -10100,6 +15323,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-school-accountability-distinguished-vamercury-2026-10-07",
     date: "2026-10-07",
@@ -10111,6 +15335,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-main-street-grants-wsls-2026-10-07",
     date: "2026-10-07",
@@ -10121,6 +15346,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "jones-head-start-standards-oag-2026-10-07",
     date: "2026-10-07",
@@ -10132,6 +15358,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "warner-vindman-beyer-no-debates-dailysignal-2026-10-07",
     date: "2026-10-07",
@@ -10146,6 +15373,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "walkinshaw-va11-candidate-survey-vpm-2026-10-07",
     date: "2026-10-07",
@@ -10156,6 +15384,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "James Walkinshaw", office: "U.S. Representative" }],
     scope: "local",
   },
+
   {
     id: "warner-airport-workers-health-care-wjla-2026-10-07",
     date: "2026-10-07",
@@ -10166,6 +15395,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mark Warner", office: "U.S. Senator" }],
     scope: "local",
   },
+
   {
     id: "spanberger-parole-board-rapist-parole-wjla-2026-10-07",
     date: "2026-10-07",
@@ -10176,6 +15406,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "mike-jones-alpr-flock-limits-wvtf-2026-10-07",
     date: "2026-10-07",
@@ -10186,6 +15417,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mike Jones", office: "State Senator" }],
     scope: "statewide",
   },
+
   {
     id: "reid-e-bike-legislation-loudoun-wjla-2026-10-07",
     date: "2026-10-07",
@@ -10196,6 +15428,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "David Reid", office: "State Delegate" }],
     scope: "local",
   },
+
   {
     id: "palchik-merrifield-gatehouse-homes-ffxnow-2026-10-07",
     date: "2026-10-07",
@@ -10217,6 +15450,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "amazon-gwu-data-centers-need-board-approval-loudountimes-2026-10-07",
     date: "2026-10-07",
@@ -10227,6 +15461,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "centreville-library-site-to-housing-authority-ffxnow-2026-10-07",
     date: "2026-10-07",
@@ -10237,6 +15472,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "reproductive-rights-amendment-canvass-arlington-arlnow-2026-10-07",
     date: "2026-10-07",
@@ -10247,6 +15483,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "hashmi-opposes-dominion-nextera-merger-vamercury-2026-10-07",
     date: "2026-10-07",
@@ -10259,6 +15496,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "taylor-va1-anti-corruption-message-wtop-ap-2026-10-07",
     date: "2026-10-07",
@@ -10269,6 +15507,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Shannon Taylor", office: "U.S. House candidate (VA-01)" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-fuel-tax-holiday-special-session-vamercury-2026-10-06",
     date: "2026-10-06",
@@ -10279,6 +15518,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-23m-cdbg-grants-gov-2026-10-06",
     date: "2026-10-06",
@@ -10290,6 +15530,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "jones-rtd-column-election-day-oag-2026-10-06",
     date: "2026-10-06",
@@ -10300,6 +15541,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "reid-lcps-2027-legislative-priorities-loudounnow-2026-10-06",
     date: "2026-10-06",
@@ -10310,6 +15552,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "David Reid", office: "State Delegate" }],
     scope: "local",
   },
+
   {
     id: "bierman-dranesville-boat-trailer-parking-ffxnow-2026-10-06",
     date: "2026-10-06",
@@ -10335,6 +15578,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "tysons-data-center-expansion-on-hold-ffxnow-2026-10-06",
     date: "2026-10-06",
@@ -10345,6 +15589,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Dalia Palchik", office: "Fairfax official" }],
     scope: "local",
   },
+
   {
     id: "fairfax-ranked-choice-voting-2027-supervisor-races-ffxnow-2026-10-06",
     date: "2026-10-06",
@@ -10355,6 +15600,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Walter Alcorn", office: "Fairfax official" }],
     scope: "local",
   },
+
   {
     id: "arlington-human-rights-commission-medicare-for-all-arlnow-2026-10-06",
     date: "2026-10-06",
@@ -10365,6 +15611,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jimmy McBirney", office: "Arlington official" }],
     scope: "local",
   },
+
   {
     id: "columbia-pike-ice-arrest-excessive-force-claim-arlnow-2026-10-06",
     date: "2026-10-06",
@@ -10375,6 +15622,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fcps-meren-teacher-staffing-hiring-restrictions-wjla-2026-09-30",
     date: "2026-09-30",
@@ -10388,6 +15636,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "spanberger-workforce-training-no1-ranking-vamercury-2026-10-06",
     date: "2026-10-06",
@@ -10397,6 +15646,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "jones-in-state-tuition-ruling-courthousenews-2026-10-05",
     date: "2026-10-05",
@@ -10407,6 +15657,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "angry-reimagining-prince-william-potomaclocal-2026-10-05",
     date: "2026-10-05",
@@ -10420,6 +15671,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "route-7-brt-palchik-bierman-alcorn-ffxnow-2026-10-05",
     date: "2026-10-05",
@@ -10434,6 +15686,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "reston-community-center-lake-anne-alcorn-ffxnow-2026-10-05",
     date: "2026-10-05",
@@ -10444,6 +15697,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Walter Alcorn", office: "Fairfax official" }],
     scope: "local",
   },
+
   {
     id: "descano-responds-judiciary-subpoena-dailysignal-2026-10-01",
     date: "2026-10-01",
@@ -10468,6 +15722,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "mckay-shadow-hearing-election-security-ffxnow-2026-10-05",
     date: "2026-10-05",
@@ -10485,6 +15740,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "arlington-gop-clement-treasurer-arlnow-2026-10-05",
     date: "2026-10-05",
@@ -10495,6 +15751,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Matt de Ferranti", office: "Arlington official" }],
     scope: "local",
   },
+
   {
     id: "arlington-human-rights-office-split-arlnow-2026-10-05",
     date: "2026-10-05",
@@ -10505,6 +15762,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mark Schwartz", office: "Arlington official" }],
     scope: "local",
   },
+
   {
     id: "fcps-teacher-long-term-sub-hiring-freeze-wtop-2026-10-03",
     date: "2026-10-03",
@@ -10526,6 +15784,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Tom Perriello", office: "U.S. House candidate (VA-05)" }],
     scope: "statewide",
   },
+
   {
     id: "wolfe-released-ashworth-plea-potomaclocal-2026-10-04",
     date: "2026-10-04",
@@ -10536,6 +15795,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Amy Ashworth", office: "Prince William Commonwealth's Attorney" }],
     scope: "local",
   },
+
   {
     id: "warner-tv-ads-senate-race-wavy-2026-10-03",
     date: "2026-10-03",
@@ -10547,6 +15807,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mark Warner", office: "U.S. Senator" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-jones-naacp-alexandria-alxnow-2026-10-02",
     date: "2026-10-02",
@@ -10561,6 +15822,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "macy-va6-in-play-national-democrats-cardinal-2026-10-02",
     date: "2026-10-02",
@@ -10572,6 +15834,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Beth Macy", office: "U.S. Representative" }],
     scope: "statewide",
   },
+
   {
     id: "loudoun-homelessness-study-randall-turner-loudounnow-2026-10-02",
     date: "2026-10-02",
@@ -10596,6 +15859,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Suhas Subramanyam", office: "U.S. Representative" }],
     scope: "local",
   },
+
   {
     id: "moore-vindman-volunteer-launch-cole-potomaclocal-2026-10-04",
     date: "2026-10-04",
@@ -10622,6 +15886,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Deshundra Jefferson", office: "Prince William official" }],
     scope: "local",
   },
+
   {
     id: "manassas-journal-candidate-forum-potomaclocal-2026-10-03",
     date: "2026-10-03",
@@ -10642,6 +15907,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-dc-grandfathering-litigation-wbj-2026-10-02",
     date: "2026-10-02",
@@ -10653,6 +15919,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "spanberger-parole-board-releases-wjla-2026-10-02",
     date: "2026-10-02",
@@ -10664,6 +15931,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "herndon-town-manager-fired-ffxnow-2026-10-02",
     date: "2026-10-02",
@@ -10674,6 +15942,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "lake-fairfax-business-center-ffxnow-2026-10-02",
     date: "2026-10-02",
@@ -10685,6 +15954,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "manassas-old-town-rezoning-insidenova-2026-10-02",
     date: "2026-10-02",
@@ -10696,6 +15966,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-gop-rives-school-board-arlnow-2026-10-02",
     date: "2026-10-02",
@@ -10723,6 +15994,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "va08-beyer-sabio-sharman-qa-vpm-2026-10-02",
     date: "2026-10-02",
@@ -10732,6 +16004,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Don Beyer", office: "U.S. Representative" }],
     scope: "local",
   },
+
   {
     id: "taylor-wittman-va01-poll-wapo-2026-10-01",
     date: "2026-10-01",
@@ -10758,6 +16031,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "heritage-hunt-ppp-settlement-insidenova-2026-10-01",
     date: "2026-10-01",
@@ -10768,6 +16042,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "purcellville-financial-liability-study-loudounnow-2026-10-01",
     date: "2026-10-01",
@@ -10782,6 +16057,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "wiehle-reston-east-redevelopment-patch-2026-10-01",
     date: "2026-10-01",
@@ -10793,6 +16069,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "spanberger-energy-plan-wtop-2026-10-01",
     date: "2026-10-01",
@@ -10804,6 +16081,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "beyer-challengers-forum-arlnow-2026-10-01",
     date: "2026-10-01",
@@ -10815,6 +16093,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Don Beyer", office: "U.S. Representative" }],
     scope: "local",
   },
+
   {
     id: "memorial-circle-arch-protest-arlnow-2026-10-01",
     date: "2026-10-01",
@@ -10828,6 +16107,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "aps-sol-scores-arlnow-2026-10-01",
     date: "2026-10-01",
@@ -10855,6 +16135,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "macy-cline-data-center-moratorium-cardinal-2026-10-01",
     date: "2026-10-01",
@@ -10865,6 +16146,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Beth Macy", office: "U.S. Representative" }],
     scope: "statewide",
   },
+
   {
     id: "abortion-votes-va01-02-05-mercury-2026-10-01",
     date: "2026-10-01",
@@ -10879,6 +16161,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "kiggans-luria-financial-mercury-2026-10-01",
     date: "2026-10-01",
@@ -10889,6 +16172,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Elaine Luria", office: "U.S. Representative" }],
     scope: "statewide",
   },
+
   {
     id: "lg-chillers-isle-of-wight-vabusiness-2026-09-30",
     date: "2026-09-30",
@@ -10899,6 +16183,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "jones-federal-overreach-recruiting-wvtf-2026-09-30",
     date: "2026-09-30",
@@ -10910,6 +16195,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "jones-ai-congress-valawyersweekly-2026-09-30",
     date: "2026-09-30",
@@ -10920,6 +16206,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "jones-dhs-asylum-rule-oag-2026-09-30",
     date: "2026-09-30",
@@ -10947,6 +16234,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "woodland-park-housing-ffxnow-2026-09-30",
     date: "2026-09-30",
@@ -10958,6 +16246,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "pw-stacked-condos-route1-potomaclocal-2026-09-30",
     date: "2026-09-30",
@@ -10968,6 +16257,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-jail-body-cameras-arlnow-2026-09-30",
     date: "2026-09-30",
@@ -10982,6 +16272,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "lake-braddock-weapons-detection-ffxnow-2026-09-30",
     date: "2026-09-30",
@@ -10993,6 +16284,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "manassas-mayor-seat-greene-potomaclocal-2026-10-01",
     date: "2026-10-01",
@@ -11015,6 +16307,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "dems-healthcare-strains-mercury-2026-09-30",
     date: "2026-09-30",
@@ -11030,6 +16323,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "spanberger-outdoor-recreation-director-cardinal-2026-09-30",
     date: "2026-09-30",
@@ -11040,6 +16334,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "avio-hurt-groundbreaking-cardinal-2026-09-30",
     date: "2026-09-30",
@@ -11050,6 +16345,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "traffic-camera-fines-michael-jones-mercury-2026-09-30",
     date: "2026-09-30",
@@ -11060,6 +16356,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Michael Jones", office: "State Senator" }],
     scope: "statewide",
   },
+
   {
     id: "briskman-rt28-tax-district-loudounnow-2026-09-29",
     date: "2026-09-29",
@@ -11071,6 +16368,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Juli Briskman", office: "Loudoun Supervisor" }],
     scope: "local",
   },
+
   {
     id: "spanberger-hampton-roads-dcip-gov-2026-09-28",
     date: "2026-09-28",
@@ -11098,6 +16396,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Kevin LeBlanc", office: "Fairfax official" }],
     scope: "local",
   },
+
   {
     id: "manassas-mayor-resignation-potomaclocal-2026-09-29",
     date: "2026-09-29",
@@ -11120,6 +16419,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "powers-griffith-va09-cardinal-2026-09-29",
     date: "2026-09-29",
@@ -11130,6 +16430,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Joy Powers", office: "U.S. Representative" }],
     scope: "statewide",
   },
+
   {
     id: "dominion-nextera-hearings-mercury-2026-09-29",
     date: "2026-09-29",
@@ -11140,6 +16441,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "briskman-amazon-gwu-data-center-loudounnow-2026-09-28",
     date: "2026-09-28",
@@ -11154,6 +16456,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "arlington-alexandria-dominion-intervene-arlnow-2026-09-28",
     date: "2026-09-28",
@@ -11168,6 +16471,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "jones-medicaid-fraud-21m-oag-2026-09-28",
     date: "2026-09-28",
@@ -11179,6 +16483,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-farm-aid-cnn-gov-2026-09-28",
     date: "2026-09-28",
@@ -11190,6 +16495,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "riggleman-republicans-for-perriello-afp-2026-09-28",
     date: "2026-09-28",
@@ -11200,6 +16506,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Tom Perriello", office: "U.S. House candidate (VA-05)" }],
     scope: "statewide",
   },
+
   {
     id: "macy-cline-clifton-forge-forum-off-afp-2026-09-28",
     date: "2026-09-28",
@@ -11223,6 +16530,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Rodney Lusk", office: "Fairfax official" }],
     scope: "local",
   },
+
   {
     id: "arlington-senior-housing-fund-arlnow-2026-09-28",
     date: "2026-09-28",
@@ -11233,6 +16541,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "anna-maynard-human-rights-arlington-2026-09-28",
     date: "2026-09-28",
@@ -11243,6 +16552,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mark Schwartz", office: "Arlington official" }],
     scope: "local",
   },
+
   {
     id: "aps-integration-station-parents-rally-arlnow-2026-09-28",
     date: "2026-09-28",
@@ -11266,6 +16576,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Elaine Luria", office: "U.S. Representative" }],
     scope: "statewide",
   },
+
   {
     id: "marijuana-public-use-fine-mercury-2026-09-28",
     date: "2026-09-28",
@@ -11279,6 +16590,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "voting-rights-restorations-midterms-vpm-2026-09-28",
     date: "2026-09-28",
@@ -11288,6 +16600,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "jones-meta-settlement-share-rtd-2026-09-27",
     date: "2026-09-27",
@@ -11301,6 +16614,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "kaine-macy-lexington-rally-dnr-2026-09-27",
     date: "2026-09-27",
@@ -11312,6 +16626,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Tim Kaine", office: "U.S. Senator" }],
     scope: "statewide",
   },
+
   {
     id: "jones-h1b-visa-tax-comment-oag-2026-09-25",
     date: "2026-09-25",
@@ -11323,6 +16638,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-childcare-helene-grant-mercury-2026-09-25",
     date: "2026-09-25",
@@ -11378,6 +16694,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "purcellville-nett-grand-jury-transcripts-ltm-2026-09-25",
     date: "2026-09-25",
@@ -11389,6 +16706,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "scc-dominion-nextera-fairfax-hearing-ffxnow-2026-09-25",
     date: "2026-09-25",
@@ -11400,6 +16718,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "school-nurse-mandate-favola-wtop-2026-09-25",
     date: "2026-09-25",
@@ -11411,6 +16730,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Barbara Favola", office: "State Senator" }],
     scope: "statewide",
   },
+
   {
     id: "fairfax-economic-growth-fund-ffxnow-2026-09-25",
     date: "2026-09-25",
@@ -11425,6 +16745,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "fairfax-i95-bidirectional-express-ffxnow-2026-09-25",
     date: "2026-09-25",
@@ -11439,6 +16760,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "arlington-governance-schedule-arlnow-2026-09-25",
     date: "2026-09-25",
@@ -11450,6 +16772,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "aps-integration-station-phaseout-wtop-2026-09-25",
     date: "2026-09-25",
@@ -11461,6 +16784,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "sabio-beyer-va8-wtop-2026-09-25",
     date: "2026-09-25",
@@ -11484,6 +16808,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-faith-in-housing-renu-loudounnow-2026-09-24",
     date: "2026-09-24",
@@ -11495,6 +16820,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Phyllis Randall", office: "Loudoun Chair" }],
     scope: "local",
   },
+
   {
     id: "fcps-alpr-flock-ban-fox5-2026-09-24",
     date: "2026-09-24",
@@ -11506,6 +16832,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-ballston-park-affordable-arlnow-2026-09-24",
     date: "2026-09-24",
@@ -11517,6 +16844,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-noisy-vehicles-hold-arlnow-2026-09-24",
     date: "2026-09-24",
@@ -11541,6 +16869,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Ghazala Hashmi", office: "Lieutenant Governor" }],
     scope: "statewide",
   },
+
   {
     id: "descano-minter-petition-fox-2026-09-24",
     date: "2026-09-24",
@@ -11552,6 +16881,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Steve Descano", office: "Fairfax Commonwealth's Attorney" }],
     scope: "local",
   },
+
   {
     id: "descano-dunn-pirio-primary-fox-2026-09-24",
     date: "2026-09-24",
@@ -11562,6 +16892,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Steve Descano", office: "Fairfax Commonwealth's Attorney" }],
     scope: "local",
   },
+
   {
     id: "fairfax-i495-southside-express-ffxnow-2026-09-24",
     date: "2026-09-24",
@@ -11576,6 +16907,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "spanberger-brownfields-data-centers-cardinal-2026-09-24",
     date: "2026-09-24",
@@ -11600,6 +16932,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "pwc-vint-hill-switching-station-insidenova-2026-09-23",
     date: "2026-09-23",
@@ -11615,6 +16948,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "descano-insanity-pleas-examiner-2026-09-21",
     date: "2026-09-21",
@@ -11637,6 +16971,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jeff McKay", office: "Fairfax official" }],
     scope: "local",
   },
+
   {
     id: "lcps-special-permissions-delay-loudounnow-2026-09-23",
     date: "2026-09-23",
@@ -11647,6 +16982,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "April Chandler", office: "Loudoun official" }],
     scope: "local",
   },
+
   {
     id: "lcps-cultural-holidays-calendar-loudounnow-2026-09-23",
     date: "2026-09-23",
@@ -11657,6 +16993,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "April Chandler", office: "Loudoun official" }],
     scope: "local",
   },
+
   {
     id: "purcellville-special-election-deadline-loudounnow-2026-09-23",
     date: "2026-09-23",
@@ -11667,6 +17004,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Susan Khalil", office: "Loudoun official" }],
     scope: "local",
   },
+
   {
     id: "arlington-flock-police-pushback-arlnow-2026-09-23",
     date: "2026-09-23",
@@ -11678,6 +17016,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "descano-dunn-pirio-primary-ffxnow-2026-09-23",
     date: "2026-09-23",
@@ -11689,6 +17028,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Steve Descano", office: "Fairfax Commonwealth's Attorney" }],
     scope: "local",
   },
+
   {
     id: "arlington-board-ice-forum-arlnow-2026-09-23",
     date: "2026-09-23",
@@ -11711,6 +17051,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Ghazala Hashmi", office: "Lieutenant Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-ai-congress-letter-gov-2026-09-22",
     date: "2026-09-22",
@@ -11722,6 +17063,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-wilson-pipe-norfolk-gov-2026-09-22",
     date: "2026-09-22",
@@ -11733,6 +17075,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-phasecraft-arlington-gov-2026-09-21",
     date: "2026-09-21",
@@ -11756,6 +17099,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Deshundra Jefferson", office: "Prince William official" }],
     scope: "local",
   },
+
   {
     id: "lcps-workers-comp-1-8m-loudounnow-2026-09-22",
     date: "2026-09-22",
@@ -11767,6 +17111,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "April Chandler", office: "Loudoun official" }],
     scope: "local",
   },
+
   {
     id: "arlington-safety-bozman-hq-arlnow-2026-09-22",
     date: "2026-09-22",
@@ -11778,6 +17123,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "beckwith-subramanyam-chamber-debate-loudounnow-2026-09-22",
     date: "2026-09-22",
@@ -11799,6 +17145,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mark Warner", office: "U.S. Senator" }],
     scope: "statewide",
   },
+
   {
     id: "jones-medicaid-cms-rule-oag-2026-09-21",
     date: "2026-09-21",
@@ -11810,6 +17157,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "jimenez-improper-driving-annandale-2026-09-21",
     date: "2026-09-21",
@@ -11820,6 +17168,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Andres Jimenez", office: "Fairfax official" }],
     scope: "local",
   },
+
   {
     id: "beyer-faa-ai-smart-wjla-2026-09-21",
     date: "2026-09-21",
@@ -11843,6 +17192,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "jones-dominion-nextera-clock-reset-mercury-2026-09-21",
     date: "2026-09-21",
@@ -11854,6 +17204,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "loudoun-missing-link-sidewalks-57m-loudounnow-2026-09-21",
     date: "2026-09-21",
@@ -11869,6 +17220,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "loudoun-alpr-no-change-loudounnow-2026-09-21",
     date: "2026-09-21",
@@ -11879,6 +17231,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "equality-arlington-marriage-amendment-arlnow-2026-09-21",
     date: "2026-09-21",
@@ -11890,6 +17243,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "malik-chamber-debate-subramanyam-loudounnow-2026-09-21",
     date: "2026-09-21",
@@ -11923,6 +17277,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "spanberger-macy-grottoes-dnr-2026-09-20",
     date: "2026-09-20",
@@ -11934,6 +17289,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "pwc-by-right-data-centers-jefferson-wjla-2026-09-20",
     date: "2026-09-20",
@@ -11945,6 +17301,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Deshundra Jefferson", office: "Prince William official" }],
     scope: "local",
   },
+
   {
     id: "jones-cdl-injunction-oag-2026-09-18",
     date: "2026-09-18",
@@ -11956,6 +17313,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-data-center-reaction-cardinal-2026-09-18",
     date: "2026-09-18",
@@ -11967,6 +17325,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "jones-cac-settlement-oag-2026-09-17",
     date: "2026-09-17",
@@ -11990,6 +17349,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "spanberger-data-center-accountability-eo22-mercury-2026-09-18",
     date: "2026-09-18",
@@ -12001,6 +17361,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "loudoun-pc-route28-data-center-denial-loudountimes-2026-09-18",
     date: "2026-09-18",
@@ -12011,6 +17372,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "subramanyam-warner-data-centers-loudountimes-2026-09-17",
     date: "2026-09-17",
@@ -12024,6 +17386,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "hashmi-dominion-nextera-listening-wtop-2026-09-03",
     date: "2026-09-03",
@@ -12053,6 +17416,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "spanberger-disaster-relief-fund-cardinal-2026-09-18",
     date: "2026-09-18",
@@ -12063,6 +17427,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "jones-warner-early-voting-mail-ballot-mercury-2026-09-18",
     date: "2026-09-18",
@@ -12076,6 +17441,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "mcclellan-murray-qa-vpm-2026-09-18",
     date: "2026-09-18",
@@ -12086,6 +17452,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jennifer McClellan", office: "U.S. Representative" }],
     scope: "statewide",
   },
+
   {
     id: "jones-dhs-election-law-arlnow-2026-09-17",
     date: "2026-09-17",
@@ -12097,6 +17464,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "jones-price-gouging-drought-oag-2026-09-17",
     date: "2026-09-17",
@@ -12111,6 +17479,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "spanberger-recreational-pot-regs-wjla-2026-09-17",
     date: "2026-09-17",
@@ -12121,6 +17490,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "reaser-loudoun-license-plate-loudounnow-2026-09-17",
     date: "2026-09-17",
@@ -12131,6 +17501,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Atoosa Reaser", office: "State Delegate" }],
     scope: "local",
   },
+
   {
     id: "bren-mar-data-center-rally-ffxnow-2026-09-17",
     date: "2026-09-17",
@@ -12142,6 +17513,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "beyer-ai-warning-shot-arlnow-2026-09-17",
     date: "2026-09-17",
@@ -12153,6 +17525,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Don Beyer", office: "U.S. Representative" }],
     scope: "statewide",
   },
+
   {
     id: "manassas-first-friday-future-insidenova-2026-09-17",
     date: "2026-09-17",
@@ -12164,6 +17537,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Michelle Davis-Younger", office: "Prince William official" }],
     scope: "local",
   },
+
   {
     id: "fairfax-early-voting-ballot-ffxnow-2026-09-17",
     date: "2026-09-17",
@@ -12179,6 +17553,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "loudoun-early-voting-ballot-patch-2026-09-17",
     date: "2026-09-17",
@@ -12218,6 +17593,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jeff McKay", office: "Fairfax official" }],
     scope: "local",
   },
+
   {
     id: "aps-integration-station-phaseout-arlnow-2026-09-16",
     date: "2026-09-16",
@@ -12229,6 +17605,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-arson-crime-scene-neighbors-wtop-2026-09-14",
     date: "2026-09-14",
@@ -12252,6 +17629,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "jones-fair-firearms-unit-centersquare-2026-09-16",
     date: "2026-09-16",
@@ -12263,6 +17641,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "warner-subramanyam-data-center-bills-mercury-2026-09-16",
     date: "2026-09-16",
@@ -12276,6 +17655,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "loudoun-valley-north-power-line-loudounnow-2026-09-16",
     date: "2026-09-16",
@@ -12291,6 +17671,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "loudoun-dulles-substation-deny-loudounnow-2026-09-16",
     date: "2026-09-16",
@@ -12301,6 +17682,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-ice-letter-endorse-ltm-2026-09-16",
     date: "2026-09-16",
@@ -12315,6 +17697,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "fairfax-mckay-governance-advice-ffxnow-2026-09-16",
     date: "2026-09-16",
@@ -12326,6 +17709,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jeff McKay", office: "Fairfax official" }],
     scope: "local",
   },
+
   {
     id: "fairfax-criminal-properties-ordinance-ffxnow-2026-09-16",
     date: "2026-09-16",
@@ -12349,6 +17733,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-data-center-pause-vote-nbc-2026-09-15",
     date: "2026-09-15",
@@ -12362,6 +17747,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "deq-microsoft-leesburg-2-5m-loudounnow-2026-09-15",
     date: "2026-09-15",
@@ -12373,6 +17759,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Koran Saines", office: "Loudoun Supervisor" }],
     scope: "local",
   },
+
   {
     id: "loudoun-ice-cooperation-exchange-loudounnow-2026-09-15",
     date: "2026-09-15",
@@ -12386,6 +17773,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "lcps-budget-retreat-enrollment-ltm-2026-09-16",
     date: "2026-09-16",
@@ -12396,6 +17784,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jonathan Pepper", office: "Loudoun official" }],
     scope: "local",
   },
+
   {
     id: "manassas-first-friday-pause-wtop-2026-09-14",
     date: "2026-09-14",
@@ -12419,6 +17808,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jeff McKay", office: "Fairfax official" }],
     scope: "local",
   },
+
   {
     id: "voting-disqualification-guidance-mercury-2026-09-15",
     date: "2026-09-15",
@@ -12433,6 +17823,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "fairfax-crossing-guards-vote-ffxnow-2026-09-15",
     date: "2026-09-15",
@@ -12444,6 +17835,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jeff McKay", office: "Fairfax official" }],
     scope: "local",
   },
+
   {
     id: "descano-house-subpoena-wtop-2026-09-15",
     date: "2026-09-15",
@@ -12469,6 +17861,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "tps-lcps-arcola-ltm-2026-09-15",
     date: "2026-09-15",
@@ -12482,6 +17875,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "spanberger-trans-rulemaking-wvtf-2026-09-14",
     date: "2026-09-14",
@@ -12496,6 +17890,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "spanberger-parole-board-wjla-2026-09-14",
     date: "2026-09-14",
@@ -12507,6 +17902,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "dominion-nextera-va-benefits-ffxnow-2026-09-14",
     date: "2026-09-14",
@@ -12522,6 +17918,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "fairfax-crossing-guards-restore-ffxnow-2026-09-14",
     date: "2026-09-14",
@@ -12533,6 +17930,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Walter Alcorn", office: "Fairfax official" }],
     scope: "local",
   },
+
   {
     id: "lcps-lgbtq-history-proclamation-ltm-2026-09-14",
     date: "2026-09-14",
@@ -12543,6 +17941,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "April Chandler", office: "Loudoun official" }],
     scope: "local",
   },
+
   {
     id: "lcps-14m-state-funds-ltm-2026-09-14",
     date: "2026-09-14",
@@ -12553,6 +17952,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fcps-fy2028-budget-ffxnow-2026-09-14",
     date: "2026-09-14",
@@ -12575,6 +17975,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jeff McKay", office: "Fairfax official" }],
     scope: "local",
   },
+
   {
     id: "saines-flock-chapman-loudounnow-2026-09-13",
     date: "2026-09-13",
@@ -12586,6 +17987,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Koran Saines", office: "Loudoun Supervisor" }],
     scope: "local",
   },
+
   {
     id: "subramanyam-verizon-copper-insidenova-2026-09-13",
     date: "2026-09-13",
@@ -12612,6 +18014,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "loudoun-gd-grant-loudounnow-2026-09-13",
     date: "2026-09-13",
@@ -12622,6 +18025,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Phyllis Randall", office: "Loudoun Chair" }],
     scope: "local",
   },
+
   {
     id: "spanberger-osbourn-park-insidenova-2026-09-12",
     date: "2026-09-12",
@@ -12635,6 +18039,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "spanberger-ebt-chip-cards-mercury-2026-09-11",
     date: "2026-09-11",
@@ -12645,6 +18050,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-tangier-bay-wmdt-2026-09-11",
     date: "2026-09-11",
@@ -12655,6 +18061,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "chapman-declines-ice-bos-ltm-2026-09-10",
     date: "2026-09-10",
@@ -12676,6 +18083,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "alexandria-flock-gaskins-wtop-2026-09-11",
     date: "2026-09-11",
@@ -12686,6 +18094,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "pentagon-visitor-center-arlnow-2026-09-12",
     date: "2026-09-12",
@@ -12696,6 +18105,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mark Warner", office: "U.S. Senator" }],
     scope: "local",
   },
+
   {
     id: "mwcog-data-centers-ghg-ffxnow-2026-09-10",
     date: "2026-09-10",
@@ -12707,6 +18117,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "spanberger-paid-leave-manassas-gov-2026-09-10",
     date: "2026-09-10",
@@ -12722,6 +18133,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "arlington-ice-thrive-grants-arlnow-2026-09-08",
     date: "2026-09-08",
@@ -12733,6 +18145,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "lopez-tps-salvadoran-arlnow-2026-09-11",
     date: "2026-09-11",
@@ -12744,6 +18157,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Alfonso Lopez", office: "State Delegate" }],
     scope: "local",
   },
+
   {
     id: "va08-ai-data-centers-debate-ffxnow-2026-09-11",
     date: "2026-09-11",
@@ -12755,6 +18169,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Don Beyer", office: "U.S. Representative" }],
     scope: "local",
   },
+
   {
     id: "lorton-usar-fire-arrests-ffxnow-2026-09-11",
     date: "2026-09-11",
@@ -12766,6 +18181,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "early-voting-nov2026-elect-2026-09-11",
     date: "2026-09-11",
@@ -12776,6 +18192,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "fairfax-budget-austerity-ffxnow-2026-09-08",
     date: "2026-09-08",
@@ -12787,6 +18204,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "democrats-senate-2027-virginia-scope-2026-09-10",
     date: "2026-09-10",
@@ -12797,6 +18215,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "morrissey-taylor-ad-virginia-scope-2026-09-10",
     date: "2026-09-10",
@@ -12808,6 +18227,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "greene-sheriff-jones-investigation-cbs19-2026-09-10",
     date: "2026-09-10",
@@ -12818,6 +18238,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "data-center-backlash-midterms-axios-2026-09-09",
     date: "2026-09-09",
@@ -12828,6 +18249,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mark Warner", office: "U.S. Senator" }],
     scope: "statewide",
   },
+
   {
     id: "taylor-morrissey-prosecutor-ad-wapo-2026-09-08",
     date: "2026-09-08",
@@ -12839,6 +18261,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "statewide",
   },
+
   {
     id: "manassas-bond-ashworth-pwt-2026-09-08",
     date: "2026-09-08",
@@ -12852,6 +18275,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "ice-detainer-loudoun-overdose-wjla-2026-09-08",
     date: "2026-09-08",
@@ -12867,6 +18291,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "vdoe-911-video-restoration-news-2026-09-02",
     date: "2026-09-02",
@@ -12879,6 +18304,7 @@ export const NEWS: NewsItem[] = [
     scope: "statewide",
     advocacy: true,
   },
+
   {
     id: "arnoldi-hitler-retweet-arlnow-2026-09-09",
     date: "2026-09-09",
@@ -12890,6 +18316,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fairfax-city-sales-tax-sessions-ffxnow-2026-09-09",
     date: "2026-09-09",
@@ -12900,6 +18327,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "fcps-kiss-and-ride-ffxnow-2026-09-09",
     date: "2026-09-09",
@@ -12911,6 +18339,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "arlington-board-debate-arlnow-2026-09-09",
     date: "2026-09-09",
@@ -12922,6 +18351,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "sullivan-vlcv-data-centers-ffxnow-2026-09-09",
     date: "2026-09-09",
@@ -12933,6 +18363,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Rip Sullivan", office: "State Delegate" }],
     scope: "local",
   },
+
   {
     id: "fcps-naming-rights-wtop-2026-09-08",
     date: "2026-09-08",
@@ -12944,6 +18375,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "loudoun-tps-schools-nbcwashington-2026-09-08",
     date: "2026-09-08",
@@ -12955,6 +18387,7 @@ export const NEWS: NewsItem[] = [
     people: [],
     scope: "local",
   },
+
   {
     id: "spanberger-ashworth-manassas-bond-wjla-2026-09-09",
     date: "2026-09-09",
@@ -12969,6 +18402,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "subramanyam-national-data-center-plan-loudounnow-2026-09-09",
     date: "2026-09-09",
@@ -12983,6 +18417,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "spanberger-digital-service-vascope-2026-09-08",
     date: "2026-09-08",
@@ -12993,6 +18428,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "loudoun-supervisor-salary-hearing-loudounnow-2026-09-08",
     date: "2026-09-08",
@@ -13009,6 +18445,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "zargarpur-coles-supervisor-2027-insidenova-2026-06-09",
     date: "2026-06-09",
@@ -13024,6 +18461,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "fairfax-city-chain-bridge-housing-ffxnow-2026-08-04",
     date: "2026-08-04",
@@ -13035,6 +18473,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Stacy Hall", office: "Fairfax official" }],
     scope: "local",
   },
+
   {
     id: "loudoun-aspen-barrister-substations-loudounnow-2026-07-08",
     date: "2026-07-08",
@@ -13050,6 +18489,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "loudoun-54b-budget-adopt-loudounnow-2026-04-08",
     date: "2026-04-08",
@@ -13064,6 +18504,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "loudoun-fy2027-budget-ltm-2026-04-07",
     date: "2026-04-07",
@@ -13077,6 +18518,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "pwcs-29b-budget-insidenova-2026-03-24",
     date: "2026-03-24",
@@ -13090,6 +18532,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "lcso-ice-info-sharing-ltm-2026-09-04",
     date: "2026-09-04",
@@ -13104,6 +18547,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "lcso-ice-foia-field-loudounnow-2026-09-04",
     date: "2026-09-04",
@@ -13119,6 +18563,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "lcso-287g-continue-injunction-ltm-2026-09-02",
     date: "2026-09-02",
@@ -13133,6 +18578,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "payne-287g-injunction-wtop-2026-09-02",
     date: "2026-09-02",
@@ -13149,6 +18595,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "fairfax-615-ice-refusals-fox-2026-07-02",
     date: "2026-07-02",
@@ -13160,6 +18607,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Stacey Kincaid", office: "Fairfax Sheriff" }],
     scope: "local",
   },
+
   {
     id: "lcso-ice-ops-surge-loudounnow-2026-07-24",
     date: "2026-07-24",
@@ -13175,6 +18623,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "lcso-287g-continue-loudounnow-2026-07-22",
     date: "2026-07-22",
@@ -13185,6 +18634,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mike Chapman", office: "Loudoun official" }],
     scope: "local",
   },
+
   {
     id: "loudoun-460-ice-arrests-map-loudounnow-2026-05-28",
     date: "2026-05-28",
@@ -13195,6 +18645,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mike Chapman", office: "Loudoun official" }],
     scope: "local",
   },
+
   {
     id: "lcso-253-ice-pickups-2025-loudounnow-2026-01-05",
     date: "2026-01-05",
@@ -13205,6 +18656,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Mike Chapman", office: "Loudoun official" }],
     scope: "local",
   },
+
   {
     id: "luria-staten-ballot-suit-vascope-2026-09-04",
     date: "2026-09-04",
@@ -13216,6 +18668,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Elaine Luria", office: "U.S. Representative" }],
     scope: "statewide",
   },
+
   {
     id: "acpd-ice-mejia-hernandez-arlnow-2026-09-04",
     date: "2026-09-04",
@@ -13232,6 +18685,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "spanberger-nextera-special-session-vabusiness-2026-09-04",
     date: "2026-09-04",
@@ -13250,6 +18704,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "purcellville-khalil-successor-ltm-2026-09-04",
     date: "2026-09-04",
@@ -13261,6 +18716,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Susan Khalil", office: "Loudoun official" }],
     scope: "local",
   },
+
   {
     id: "arlington-ga-condemn-ice-wtop-2026-09-04",
     date: "2026-09-04",
@@ -13278,6 +18734,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "scott-nextera-scc-letter-vamercury-2026-09-03",
     date: "2026-09-03",
@@ -13289,6 +18746,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Don Scott", office: "State Delegate" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-nextera-special-session-decline-vascope-2026-09-03",
     date: "2026-09-03",
@@ -13300,6 +18758,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-flock-cameras-wtop-2026-09-03",
     date: "2026-09-03",
@@ -13313,6 +18772,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "lucas-wiretap-letters-vascope-2026-09-03",
     date: "2026-09-03",
@@ -13324,6 +18784,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "L. Louise Lucas", office: "State Senator" }],
     scope: "statewide",
   },
+
   {
     id: "descano-recall-petition-ffxtimes-2026-09-04",
     date: "2026-09-04",
@@ -13333,6 +18794,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Steve Descano", office: "Fairfax Commonwealth's Attorney" }],
     scope: "local",
   },
+
   {
     id: "va-job-losses-data-centers-cardinal-2026-09-03",
     date: "2026-09-03",
@@ -13346,6 +18808,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "spanberger-jahelka-weighs-in-wjla-2026-09-02",
     date: "2026-09-02",
@@ -13359,6 +18822,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "loudoun-data-center-grandfather-2026-09-02",
     date: "2026-09-02",
@@ -13374,6 +18838,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "descano-jahelka-release-fox5-2026-09-01",
     date: "2026-09-01",
@@ -13384,6 +18849,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Steve Descano", office: "Fairfax Commonwealth's Attorney" }],
     scope: "local",
   },
+
   {
     id: "spanberger-beef-imports-cardinal-2026-09-02",
     date: "2026-09-02",
@@ -13396,6 +18862,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "wapo-felon-voting-gibney-2026-09-01",
     date: "2026-09-01",
@@ -13409,6 +18876,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "wric-287g-injunction-2026-09-01",
     date: "2026-09-01",
@@ -13418,6 +18886,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "kincaid-descano-fairfax-high-ice-2026-08-31",
     date: "2026-08-31",
@@ -13430,6 +18899,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "spanberger-revenue-team-2026-08-31",
     date: "2026-08-31",
@@ -13439,6 +18909,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "dominion-nextera-special-session-2026-08-31",
     date: "2026-08-31",
@@ -13456,6 +18927,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "umstattd-loudoun-no-reelection-2026-08-31",
     date: "2026-08-31",
@@ -13466,6 +18938,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Kristen Umstattd", office: "Loudoun Supervisor" }],
     scope: "local",
   },
+
   {
     id: "spanberger-voting-rights-100k-2026-08-29",
     date: "2026-08-29",
@@ -13476,6 +18949,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "descano-spanberger-passport-flight-2026-08-28",
     date: "2026-08-28",
@@ -13489,6 +18963,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "descano-minter-fox-recall-2026-08-28",
     date: "2026-08-28",
@@ -13499,6 +18974,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Steve Descano", office: "Fairfax Commonwealth's Attorney" }],
     scope: "local",
   },
+
   {
     id: "jones-ice-local-enforcement-2026-08-28",
     date: "2026-08-28",
@@ -13512,6 +18988,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "statewide",
   },
+
   {
     id: "jones-federal-overreach-unit-2026-08-27",
     date: "2026-08-27",
@@ -13521,6 +18998,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "spanberger-medicaid-snap-eo-2026-08-26",
     date: "2026-08-26",
@@ -13530,6 +19008,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Abigail Spanberger", office: "Governor" }],
     scope: "statewide",
   },
+
   {
     id: "fairfax-tree-commission-eqac-2026-08-26",
     date: "2026-08-26",
@@ -13550,6 +19029,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "jones-meta-settlement-2026-08-26",
     date: "2026-08-26",
@@ -13559,6 +19039,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Jay Jones", office: "Attorney General" }],
     scope: "statewide",
   },
+
   {
     id: "briskman-loudoun-chair-2026-08-25",
     date: "2026-08-25",
@@ -13571,6 +19052,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "descano-jordan-stonewall-2026-08-24",
     date: "2026-08-24",
@@ -13581,6 +19063,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Steve Descano", office: "Fairfax Commonwealth's Attorney" }],
     scope: "local",
   },
+
   {
     id: "descano-recall-minter-2026-08-23",
     date: "2026-08-23",
@@ -13590,6 +19073,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Steve Descano", office: "Fairfax Commonwealth's Attorney" }],
     scope: "local",
   },
+
   {
     id: "kincaid-spanberger-dhs-hold-2026-08-20",
     date: "2026-08-20",
@@ -13602,6 +19086,7 @@ export const NEWS: NewsItem[] = [
     ],
     scope: "local",
   },
+
   {
     id: "ashworth-manassas-self-defense-2026-08-14",
     date: "2026-08-14",
@@ -13611,6 +19096,7 @@ export const NEWS: NewsItem[] = [
     people: [{ name: "Amy Ashworth", office: "Prince William Commonwealth's Attorney" }],
     scope: "local",
   },
+
   {
     id: "ruzic-loudoun-ca-2026-05-06",
     date: "2026-05-06",
@@ -13621,6 +19107,8 @@ export const NEWS: NewsItem[] = [
     scope: "local",
   },
 ];
+
+export const NEWS: NewsItem[] = [...NEWS_A, ...NEWS_B];
 
 export function newsNewestFirst(items: NewsItem[] = NEWS): NewsItem[] {
   return [...items].sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));

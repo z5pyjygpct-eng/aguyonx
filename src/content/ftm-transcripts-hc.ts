@@ -10141,5 +10141,105 @@ export const HC_FTM_TRANSCRIPTS: FtmTranscript[] = [
     "engine": "whisper.cpp · large-v3-turbo",
     "generated": "2026-11-19",
     "sourceFile": "fxco-bos-4333.srt"
+  },
+  {
+    "meetingId": "pwc-sb-6eODMDxi8gk",
+    "venue": "pwc-schools",
+    "url": "/files/find-the-moment/pwc-schools/transcripts/pwc-sb-6eODMDxi8gk.json",
+    "windowCount": 390,
+    "wordCount": 23975,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-11-23",
+    "sourceFile": "pwc-sb-6eODMDxi8gk.srt"
+  },
+  {
+    "meetingId": "fxco-bos-4347",
+    "venue": "fairfax-county-bos",
+    "url": "/files/find-the-moment/fairfax-county-bos/transcripts/fxco-bos-4347.json",
+    "windowCount": 218,
+    "wordCount": 13790,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-11-25",
+    "sourceFile": "fxco-bos-4347.srt"
+  },
+  {
+    "meetingId": "fxco-bos-4345",
+    "venue": "fairfax-county-bos",
+    "url": "/files/find-the-moment/fairfax-county-bos/transcripts/fxco-bos-4345.json",
+    "windowCount": 220,
+    "wordCount": 14519,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-11-25",
+    "sourceFile": "fxco-bos-4345.srt"
+  },
+  {
+    "meetingId": "fxco-bos-4351",
+    "venue": "fairfax-county-bos",
+    "url": "/files/find-the-moment/fairfax-county-bos/transcripts/fxco-bos-4351.json",
+    "windowCount": 228,
+    "wordCount": 14634,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-12-02",
+    "sourceFile": "fxco-bos-4351.srt"
+  },
+  {
+    "meetingId": "fxco-bos-4350",
+    "venue": "fairfax-county-bos",
+    "url": "/files/find-the-moment/fairfax-county-bos/transcripts/fxco-bos-4350.json",
+    "windowCount": 170,
+    "wordCount": 10708,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-12-02",
+    "sourceFile": "fxco-bos-4350.srt"
+  },
+  {
+    "meetingId": "fxco-sb-kRO0uVLl8oA",
+    "venue": "fairfax-county-schools",
+    "url": "/files/find-the-moment/fairfax-county-schools/transcripts/fxco-sb-kRO0uVLl8oA.json",
+    "windowCount": 308,
+    "wordCount": 25045,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-12-02",
+    "sourceFile": "fxco-sb-kRO0uVLl8oA.srt"
+  },
+  {
+    "meetingId": "pwc-bos-3948",
+    "venue": "pwc-bos",
+    "url": "/files/find-the-moment/pwc-bos/transcripts/pwc-bos-3948.json",
+    "windowCount": 500,
+    "wordCount": 29235,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-12-02",
+    "sourceFile": "pwc-bos-3948.srt"
+  },
+  {
+    "meetingId": "fxco-bos-4352",
+    "venue": "fairfax-county-bos",
+    "url": "/files/find-the-moment/fairfax-county-bos/transcripts/fxco-bos-4352.json",
+    "windowCount": 163,
+    "wordCount": 11965,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-12-03",
+    "sourceFile": "fxco-bos-4352.srt"
+  },
+  {
+    "meetingId": "fxco-bos-4356",
+    "venue": "fairfax-county-bos",
+    "url": "/files/find-the-moment/fairfax-county-bos/transcripts/fxco-bos-4356.json",
+    "windowCount": 239,
+    "wordCount": 16558,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-12-03",
+    "sourceFile": "fxco-bos-4356.srt"
+  },
+  {
+    "meetingId": "fxco-sb-saBCruL2W_8",
+    "venue": "fairfax-county-schools",
+    "url": "/files/find-the-moment/fairfax-county-schools/transcripts/fxco-sb-saBCruL2W_8.json",
+    "windowCount": 747,
+    "wordCount": 53921,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-12-07",
+    "sourceFile": "fxco-sb-saBCruL2W_8.srt"
   }
 ];

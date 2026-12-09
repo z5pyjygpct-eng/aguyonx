@@ -3,6 +3,160 @@ import type { VboeRecap } from "./vboe-recaps";
 
 export const VBOE_RECAPS: VboeRecap[] = [
  {
+  "slug": "2026-12-03-business-meeting",
+  "meetingId": "vboe-XXAspKEWTfI",
+  "date": "2026-12-03",
+  "title": "Business Meeting",
+  "dateLabel": "Dec 3, 2026",
+  "whenWhere": "Virginia Board of Education · Business Meeting · video 2h 56m · VDOE YouTube",
+  "transcriptDownloads": {
+   "pdfUrl": "/files/find-the-moment/va-boe/transcripts/coraggio-transcript-va-boe-2026-12-03-business-meeting.pdf",
+   "txtUrl": "/files/find-the-moment/va-boe/transcripts/coraggio-transcript-va-boe-2026-12-03-business-meeting.txt"
+  },
+  "official": {
+   "votesPosted": false,
+   "checkedLabel": "Dec 5, 2026",
+   "note": "Votes unavailable: no official VDOE minutes found for this meeting.",
+   "links": []
+  },
+  "decisions": [],
+  "agenda": [],
+  "moments": [
+   {
+    "seconds": 1178,
+    "label": "Call to order; moment of silence and Pledge of Allegiance."
+   },
+   {
+    "seconds": 1244,
+    "label": "Motion to approve the agenda."
+   },
+   {
+    "seconds": 2391,
+    "label": "Recognition of the 2027 Virginia Regional Teachers of the Year."
+   },
+   {
+    "seconds": 2906,
+    "label": "Recognition of Computer Science Education Week."
+   },
+   {
+    "seconds": 3289,
+    "label": "Recognition of the Virginia RISE Award (Recognizing Inspiring School Employees) recipients."
+   },
+   {
+    "seconds": 4060,
+    "label": "Public comment period begins."
+   },
+   {
+    "seconds": 5331,
+    "label": "Public comment ends; consent agenda (item A)."
+   },
+   {
+    "seconds": 5396,
+    "label": "Item B: final review of the science textbook and high-quality instructional materials review and adoption timeline."
+   },
+   {
+    "seconds": 5574,
+    "label": "Item C: final review of the English textbook and high-quality instructional materials review and adoption timeline."
+   },
+   {
+    "seconds": 6213,
+    "label": "Item D: first and final review of the 2026 Board of Education Annual Report."
+   },
+   {
+    "seconds": 6412,
+    "label": "Item E: first and final review of the Advisory Board on Teacher Education and Licensure recommendation on new education endorsement programs."
+   },
+   {
+    "seconds": 6799,
+    "label": "Item F: first and final review of a timeline for the World Languages Standards of Learning review."
+   },
+   {
+    "seconds": 6979,
+    "label": "Item G: first review of proposed updates to the Virginia Literacy Act division literacy plan template."
+   },
+   {
+    "seconds": 8130,
+    "label": "Item H: first review of the School Construction Assistance Program (SCAP) guidelines."
+   },
+   {
+    "seconds": 9559,
+    "label": "Item I: first review of sickle cell disease training for school nurses."
+   },
+   {
+    "seconds": 9770,
+    "label": "Item J: first review of updates to the model policy on preventing and addressing bullying."
+   },
+   {
+    "seconds": 10580,
+    "label": "Adjournment."
+   }
+  ],
+  "context": []
+ },
+ {
+  "slug": "2026-12-02-work-session-part-2",
+  "meetingId": "vboe-rIIFit7qpWo",
+  "date": "2026-12-02",
+  "title": "Work Session (Part 2)",
+  "dateLabel": "Dec 2, 2026",
+  "whenWhere": "Virginia Board of Education · Work Session (Part 2) · video 5h 41m · VDOE YouTube",
+  "transcriptDownloads": {
+   "pdfUrl": "/files/find-the-moment/va-boe/transcripts/coraggio-transcript-va-boe-2026-12-02-work-session-part-2.pdf",
+   "txtUrl": "/files/find-the-moment/va-boe/transcripts/coraggio-transcript-va-boe-2026-12-02-work-session-part-2.txt"
+  },
+  "official": {
+   "votesPosted": false,
+   "checkedLabel": "Dec 5, 2026",
+   "note": "Votes unavailable: no official VDOE minutes found for this meeting.",
+   "links": []
+  },
+  "decisions": [],
+  "agenda": [],
+  "moments": [
+   {
+    "seconds": 78,
+    "label": "Board returns to open session after a closed meeting; certification read."
+   },
+   {
+    "seconds": 146,
+    "label": "Votes on licensure matters reviewed in closed session (results are in the official minutes)."
+   },
+   {
+    "seconds": 402,
+    "label": "Brief break."
+   },
+   {
+    "seconds": 1188,
+    "label": "Item A: Perkins V career and technical education four-year state plan."
+   },
+   {
+    "seconds": 3440,
+    "label": "Item B: update on artificial intelligence in K-12 education and the AI pilot program."
+   },
+   {
+    "seconds": 7000,
+    "label": "Lunch break."
+   },
+   {
+    "seconds": 10060,
+    "label": "Item C: update on School Performance and Support Framework (SPSF) changes for fall 2027."
+   },
+   {
+    "seconds": 17810,
+    "label": "Presentation: early childhood Virginia Quality Birth to Five (VQB5) ratings update."
+   },
+   {
+    "seconds": 19738,
+    "label": "Superintendent's remarks, including a department update on Albemarle County Public Schools."
+   },
+   {
+    "seconds": 20446,
+    "label": "Motion to adjourn; work session concludes."
+   }
+  ],
+  "context": []
+ },
+ {
   "slug": "2026-10-29-business-meeting",
   "meetingId": "vboe-COnQGrgBtsw",
   "date": "2026-10-29",

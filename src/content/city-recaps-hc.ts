@@ -64995,5 +64995,681 @@ export const HC_RECAPS: CityRecap[] = [
         "label": "Adjournment."
       }
     ]
+  },
+  {
+    "slug": "pwc-sb-6eODMDxi8gk",
+    "meetingId": "pwc-sb-6eODMDxi8gk",
+    "venue": "pwc-schools",
+    "title": "Prince William County School Board Meeting",
+    "dateLabel": "Tuesday, November 17, 2026",
+    "whenWhere": "Prince William County School Board meeting · video 2h 41m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Nov 24, 2026, 7:55 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from the Prince William County School Board's approved minutes. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (YouTube)",
+          "href": "https://www.youtube.com/watch?v=6eODMDxi8gk"
+        },
+        {
+          "label": "School Board page (PWCS)",
+          "href": "https://www.pwcs.edu/about/school_board/"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/pwc-schools/transcripts/coraggio-transcript-pwc-schools-2026-11-17-prince-william-county-school-board-meeting.pdf",
+      "txtUrl": "/files/find-the-moment/pwc-schools/transcripts/coraggio-transcript-pwc-schools-2026-11-17-prince-william-county-school-board-meeting.txt",
+      "pdfNote": "41 pages"
+    },
+    "shareContext": "PWCS, Nov 17, 2026",
+    "moments": [
+      {
+        "seconds": 525,
+        "label": "Pledge of Allegiance."
+      },
+      {
+        "seconds": 2030,
+        "label": "Public comment / public hearing begins."
+      }
+    ]
+  },
+  {
+    "slug": "fxco-bos-4347",
+    "meetingId": "fxco-bos-4347",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Board of Supervisors Land Use Committee",
+    "dateLabel": "Tuesday, November 24, 2026",
+    "whenWhere": "Fairfax County Board of Supervisors meeting · video 1h 24m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Nov 26, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from Fairfax County's adopted Board of Supervisors minutes / Board Summary. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (Fairfax County)",
+          "href": "https://video.fairfaxcounty.gov/player/clip/4347"
+        },
+        {
+          "label": "Board of Supervisors page (Fairfax County)",
+          "href": "https://www.fairfaxcounty.gov/boardofsupervisors/"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-11-24-fairfax-county-board-of-supervisors-land-use-committee.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-11-24-fairfax-county-board-of-supervisors-land-use-committee.txt",
+      "pdfNote": "24 pages"
+    },
+    "shareContext": "Fairfax BOS, Nov 24, 2026",
+    "moments": [
+      {
+        "seconds": 6,
+        "label": "Called to order."
+      },
+      {
+        "seconds": 15,
+        "label": "Minutes of the previous meeting."
+      },
+      {
+        "seconds": 29,
+        "label": "Staff presentation: building height Zoning Ordinance amendment."
+      },
+      {
+        "seconds": 820,
+        "label": "Staff presentation: accessory structures Zoning Ordinance amendment."
+      },
+      {
+        "seconds": 1955,
+        "label": "Update on the Housing Action Plans (housing and economic competitiveness task forces)."
+      },
+      {
+        "seconds": 5061,
+        "label": "Adjournment."
+      }
+    ]
+  },
+  {
+    "slug": "fxco-bos-4345",
+    "meetingId": "fxco-bos-4345",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Board of Supervisors Budget Policy Committee",
+    "dateLabel": "Tuesday, November 24, 2026",
+    "whenWhere": "Fairfax County Board of Supervisors meeting · video 1h 28m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Nov 26, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from Fairfax County's adopted Board of Supervisors minutes / Board Summary. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (Fairfax County)",
+          "href": "https://video.fairfaxcounty.gov/player/clip/4345"
+        },
+        {
+          "label": "Board of Supervisors page (Fairfax County)",
+          "href": "https://www.fairfaxcounty.gov/boardofsupervisors/"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-11-24-fairfax-county-board-of-supervisors-budget-policy-committee.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-11-24-fairfax-county-board-of-supervisors-budget-policy-committee.txt",
+      "pdfNote": "24 pages"
+    },
+    "shareContext": "Fairfax BOS, Nov 24, 2026",
+    "moments": [
+      {
+        "seconds": 7,
+        "label": "Meeting opens; agenda overview."
+      },
+      {
+        "seconds": 26,
+        "label": "Agenda item 1: tax relief for seniors and people with disabilities."
+      },
+      {
+        "seconds": 1514,
+        "label": "Agenda item 2: administration of the tax rebate."
+      },
+      {
+        "seconds": 2217,
+        "label": "Agenda item 3: retirement systems and boards consolidation overview."
+      },
+      {
+        "seconds": 5294,
+        "label": "Adjournment."
+      }
+    ]
+  },
+  {
+    "slug": "fxco-bos-4351",
+    "meetingId": "fxco-bos-4351",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Board of Supervisors Environmental Committee",
+    "dateLabel": "Tuesday, December 1, 2026",
+    "whenWhere": "Fairfax County Board of Supervisors meeting · video 1h 31m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 3, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from Fairfax County's adopted Board of Supervisors minutes / Board Summary. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (Fairfax County)",
+          "href": "https://video.fairfaxcounty.gov/player/clip/4351"
+        },
+        {
+          "label": "Board of Supervisors page (Fairfax County)",
+          "href": "https://www.fairfaxcounty.gov/boardofsupervisors/"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-01-fairfax-county-board-of-supervisors-environmental-committee.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-01-fairfax-county-board-of-supervisors-environmental-committee.txt",
+      "pdfNote": "25 pages"
+    },
+    "shareContext": "Fairfax BOS, Dec 1, 2026",
+    "moments": [
+      {
+        "seconds": 0,
+        "label": "Meeting opens; agenda overview."
+      },
+      {
+        "seconds": 60,
+        "label": "Staff presentation: outlook for the county’s community-wide greenhouse gas reduction goals."
+      },
+      {
+        "seconds": 810,
+        "label": "Board questions and comments on the community-wide outlook."
+      },
+      {
+        "seconds": 2290,
+        "label": "Staff presentation: county operations energy strategy — progress and outlook."
+      },
+      {
+        "seconds": 4560,
+        "label": "Presentation: invasive species roadmap (urban forestry)."
+      },
+      {
+        "seconds": 5505,
+        "label": "Adjournment."
+      }
+    ]
+  },
+  {
+    "slug": "fxco-bos-4350",
+    "meetingId": "fxco-bos-4350",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Board of Supervisors Transportation Committee",
+    "dateLabel": "Tuesday, December 1, 2026",
+    "whenWhere": "Fairfax County Board of Supervisors meeting · video 1h 5m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 3, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from Fairfax County's adopted Board of Supervisors minutes / Board Summary. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (Fairfax County)",
+          "href": "https://video.fairfaxcounty.gov/player/clip/4350"
+        },
+        {
+          "label": "Board of Supervisors page (Fairfax County)",
+          "href": "https://www.fairfaxcounty.gov/boardofsupervisors/"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-01-fairfax-county-board-of-supervisors-transportation-committee.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-01-fairfax-county-board-of-supervisors-transportation-committee.txt",
+      "pdfNote": "18 pages"
+    },
+    "shareContext": "Fairfax BOS, Dec 1, 2026",
+    "moments": [
+      {
+        "seconds": 15,
+        "label": "Transportation Committee meeting called to order."
+      },
+      {
+        "seconds": 30,
+        "label": "Minutes of the previous meeting."
+      },
+      {
+        "seconds": 90,
+        "label": "Presentation: Route 7 bus rapid transit study, southern segment (Northern Virginia Transportation Commission)."
+      },
+      {
+        "seconds": 2040,
+        "label": "Staff presentation: Route 7 northern segment conceptual design and multimodal improvements."
+      },
+      {
+        "seconds": 2860,
+        "label": "Board questions and discussion."
+      },
+      {
+        "seconds": 3950,
+        "label": "Adjournment."
+      }
+    ]
+  },
+  {
+    "slug": "fxco-sb-kRO0uVLl8oA",
+    "meetingId": "fxco-sb-kRO0uVLl8oA",
+    "venue": "fairfax-county-schools",
+    "title": "Fairfax County School Board Work Session",
+    "dateLabel": "Tuesday, December 1, 2026",
+    "whenWhere": "Fairfax County School Board meeting · video 2h 36m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 3, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from the Fairfax County School Board's approved minutes (FCPS BoardDocs). Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (YouTube)",
+          "href": "https://www.youtube.com/watch?v=kRO0uVLl8oA"
+        },
+        {
+          "label": "School Board page (FCPS)",
+          "href": "https://www.fcps.edu/about-fcps/leadership/school-board"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-01-fairfax-county-school-board-work-session.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-01-fairfax-county-school-board-work-session.txt",
+      "pdfNote": "39 pages"
+    },
+    "shareContext": "FCPS, Dec 1, 2026",
+    "moments": [
+      {
+        "seconds": 23,
+        "label": "Work session called to order."
+      },
+      {
+        "seconds": 96,
+        "label": "Staff presentation: options for specialized programming at Westfield High School (business and information technology, skilled trades), in response to the board’s July 16, 2026 motion."
+      },
+      {
+        "seconds": 840,
+        "label": "Board questions and discussion on the Westfield programming options."
+      },
+      {
+        "seconds": 3843,
+        "label": "Recess; the work session resumes with the next topic."
+      },
+      {
+        "seconds": 3878,
+        "label": "Strategic Plan Goal 5 report (Leading for Tomorrow’s Innovation) begins."
+      },
+      {
+        "seconds": 3988,
+        "label": "Goal 5 presentation: high school graduation measures."
+      },
+      {
+        "seconds": 4590,
+        "label": "Remote-participation request taken up; board clarifying questions on graduation."
+      },
+      {
+        "seconds": 7200,
+        "label": "Goal 5 presentation: future readiness and employer demand for skills."
+      },
+      {
+        "seconds": 7829,
+        "label": "Further board questions and discussion on the Goal 5 report."
+      }
+    ]
+  },
+  {
+    "slug": "pwc-bos-3948",
+    "meetingId": "pwc-bos-3948",
+    "venue": "pwc-bos",
+    "title": "Prince William Board of County Supervisors Meeting",
+    "dateLabel": "Tuesday, December 1, 2026",
+    "whenWhere": "Prince William County Board of County Supervisors meeting · video 3h 41m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 3, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from Prince William County's adopted Board of County Supervisors minutes / resolutions. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (Prince William County, Granicus)",
+          "href": "https://pwcgov.granicus.com/player/clip/3948"
+        },
+        {
+          "label": "Board of County Supervisors page (Prince William County)",
+          "href": "https://www.pwcva.gov/department/board-county-supervisors"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/pwc-bos/transcripts/coraggio-transcript-pwc-bos-2026-12-01-prince-william-board-of-county-supervisors-meeting.pdf",
+      "txtUrl": "/files/find-the-moment/pwc-bos/transcripts/coraggio-transcript-pwc-bos-2026-12-01-prince-william-board-of-county-supervisors-meeting.txt",
+      "pdfNote": "48 pages"
+    },
+    "shareContext": "PWC BOCS, Dec 1, 2026",
+    "moments": [
+      {
+        "seconds": 1134,
+        "label": "Invocation / moment of silence."
+      },
+      {
+        "seconds": 1154,
+        "label": "Pledge of Allegiance."
+      },
+      {
+        "seconds": 1186,
+        "label": "Consent agenda."
+      },
+      {
+        "seconds": 1188,
+        "label": "Consent item 5.A: request for VDOT to accept the remaining portion of Annapolis Way (Route 1070) into the state secondary system."
+      },
+      {
+        "seconds": 1233,
+        "label": "Public comment time."
+      },
+      {
+        "seconds": 1914,
+        "label": "Public hearings, including consolidated land use cases."
+      },
+      {
+        "seconds": 2335,
+        "label": "County Executive time."
+      },
+      {
+        "seconds": 2597,
+        "label": "County Attorney time."
+      },
+      {
+        "seconds": 2688,
+        "label": "Presentations: constitutional officers’ Fiscal Year 2028 budgets (Sheriff’s Office, Clerk of the Circuit Court, Commonwealth’s Attorney)."
+      },
+      {
+        "seconds": 8680,
+        "label": "Supervisors' time."
+      },
+      {
+        "seconds": 8790,
+        "label": "Proposed directive: parks and recreation public broadband."
+      },
+      {
+        "seconds": 8973,
+        "label": "Proposed directive: first right of refusal for publicly supported housing."
+      },
+      {
+        "seconds": 9409,
+        "label": "Proposed directive: nighttime economy study."
+      },
+      {
+        "seconds": 9509,
+        "label": "Proposed directive: project labor agreement implementation."
+      },
+      {
+        "seconds": 12804,
+        "label": "Closed meeting."
+      },
+      {
+        "seconds": 12930,
+        "label": "Items following the closed meeting: board appointments, an opioid settlement agreement, and annual performance reviews."
+      },
+      {
+        "seconds": 13165,
+        "label": "Adjournment."
+      }
+    ]
+  },
+  {
+    "slug": "fxco-bos-4352",
+    "meetingId": "fxco-bos-4352",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Board of Supervisors Legislative Committee",
+    "dateLabel": "Tuesday, December 1, 2026",
+    "whenWhere": "Fairfax County Board of Supervisors meeting · video 1h 13m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 4, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from Fairfax County's adopted Board of Supervisors minutes / Board Summary. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (Fairfax County)",
+          "href": "https://video.fairfaxcounty.gov/player/clip/4352"
+        },
+        {
+          "label": "Board of Supervisors page (Fairfax County)",
+          "href": "https://www.fairfaxcounty.gov/boardofsupervisors/"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-01-fairfax-county-board-of-supervisors-legislative-committee.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-01-fairfax-county-board-of-supervisors-legislative-committee.txt",
+      "pdfNote": "20 pages"
+    },
+    "shareContext": "Fairfax BOS, Dec 1, 2026",
+    "moments": [
+      {
+        "seconds": 5,
+        "label": "Legislative Committee called to order."
+      },
+      {
+        "seconds": 25,
+        "label": "Presentation: National Association of Counties on the federal legislative landscape and what it means for local governments."
+      },
+      {
+        "seconds": 1656,
+        "label": "Draft state and federal legislative program: staff review of changes since the October 13 public hearing."
+      },
+      {
+        "seconds": 2040,
+        "label": "State legislative program: e-bike and e-moto safety and regulation."
+      },
+      {
+        "seconds": 2476,
+        "label": "State legislative program: autonomous (automated driving) vehicles work group."
+      },
+      {
+        "seconds": 2895,
+        "label": "Discussion: state school funding models."
+      },
+      {
+        "seconds": 4370,
+        "label": "Closing remarks; meeting concludes."
+      }
+    ]
+  },
+  {
+    "slug": "fxco-bos-4356",
+    "meetingId": "fxco-bos-4356",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Joint Budget w/ School Board Committee",
+    "dateLabel": "Tuesday, December 1, 2026",
+    "whenWhere": "Fairfax County Board of Supervisors meeting · video 1h 38m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 4, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from Fairfax County's adopted Board of Supervisors minutes / Board Summary. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (Fairfax County)",
+          "href": "https://video.fairfaxcounty.gov/player/clip/4356"
+        },
+        {
+          "label": "Board of Supervisors page (Fairfax County)",
+          "href": "https://www.fairfaxcounty.gov/boardofsupervisors/"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-01-fairfax-county-joint-budget-w-school-board-committee.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-01-fairfax-county-joint-budget-w-school-board-committee.txt",
+      "pdfNote": "27 pages"
+    },
+    "shareContext": "Fairfax BOS, Dec 1, 2026",
+    "moments": [
+      {
+        "seconds": 15,
+        "label": "Joint Budget Committee meeting of the Board of Supervisors and the School Board opens."
+      },
+      {
+        "seconds": 135,
+        "label": "Opening remarks from the School Board chair."
+      },
+      {
+        "seconds": 754,
+        "label": "Presentation: county revenue sources and real estate values."
+      },
+      {
+        "seconds": 1255,
+        "label": "Presentation: collective bargaining agreements."
+      },
+      {
+        "seconds": 1860,
+        "label": "Questions from members begin."
+      },
+      {
+        "seconds": 2520,
+        "label": "Discussion: school capital needs and the capital improvement program."
+      },
+      {
+        "seconds": 5885,
+        "label": "Adjournment."
+      }
+    ]
+  },
+  {
+    "slug": "fxco-sb-saBCruL2W_8",
+    "meetingId": "fxco-sb-saBCruL2W_8",
+    "venue": "fairfax-county-schools",
+    "title": "Fairfax County School Board Meeting",
+    "dateLabel": "Thursday, December 3, 2026",
+    "whenWhere": "Fairfax County School Board meeting · video 5h 41m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 8, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from the Fairfax County School Board's approved minutes (FCPS BoardDocs). Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (YouTube)",
+          "href": "https://www.youtube.com/watch?v=saBCruL2W_8"
+        },
+        {
+          "label": "School Board page (FCPS)",
+          "href": "https://www.fcps.edu/about-fcps/leadership/school-board"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-03-fairfax-county-school-board-meeting.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-03-fairfax-county-school-board-meeting.txt",
+      "pdfNote": "85 pages"
+    },
+    "shareContext": "FCPS, Dec 3, 2026",
+    "moments": [
+      {
+        "seconds": 30,
+        "label": "Regular meeting called to order; Pledge of Allegiance, moment of silence and national anthem."
+      },
+      {
+        "seconds": 172,
+        "label": "Agenda item 3.02: Announcements."
+      },
+      {
+        "seconds": 200,
+        "label": "Superintendent’s brief remarks (transportation field-trip figures)."
+      },
+      {
+        "seconds": 281,
+        "label": "Proclamation: Inclusive Schools Week (December 7–11, 2026)."
+      },
+      {
+        "seconds": 548,
+        "label": "Community participation (public speakers) begins."
+      },
+      {
+        "seconds": 2624,
+        "label": "Agenda item 5.01: Student representative matters."
+      },
+      {
+        "seconds": 2793,
+        "label": "Presentation: FY 2027 midyear budget review."
+      },
+      {
+        "seconds": 4049,
+        "label": "Agenda item 6.02: Advanced Academics — proposal to expand full-time AAP centers to Franklin, Hayfield, Holmes, Key and Whitman middle schools."
+      },
+      {
+        "seconds": 7031,
+        "label": "Agenda item 6.03: K–12 school start times project update."
+      },
+      {
+        "seconds": 8041,
+        "label": "Board questions and discussion on school start times."
+      },
+      {
+        "seconds": 10219,
+        "label": "Agenda item 6.04: Academic matters — Fairfax County Youth Survey."
+      },
+      {
+        "seconds": 12611,
+        "label": "Agenda item 6.05: Strategic plan update."
+      },
+      {
+        "seconds": 12987,
+        "label": "Action items begin: certification of closed meeting compliance (Code of Virginia § 2.2-3712(D))."
+      },
+      {
+        "seconds": 13203,
+        "label": "Motion on changes to middle and high school course offerings for the 2027–28 school year; board discussion."
+      },
+      {
+        "seconds": 16048,
+        "label": "Action item 7.04: Amendment to a sole source contract."
+      },
+      {
+        "seconds": 16686,
+        "label": "Agenda item 8.01: Human resources (EL-4) monitoring report."
+      },
+      {
+        "seconds": 20337,
+        "label": "Agenda item 9: Consent agenda."
+      },
+      {
+        "seconds": 20369,
+        "label": "Agenda items 10 and 11: New business and board committee reports."
+      },
+      {
+        "seconds": 20428,
+        "label": "Adjournment (board matters not taken up given the late hour)."
+      }
+    ]
   }
 ];

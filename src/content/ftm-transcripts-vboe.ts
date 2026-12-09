@@ -1451,6 +1451,26 @@ export const VBOE_FTM_TRANSCRIPTS: FtmTranscript[] = [
     generated: "2026-11-05",
     sourceFile: "vboe-P2m7OZiEvpA.srt",
   },
+  {
+    meetingId: "vboe-XXAspKEWTfI",
+    venue: "va-boe",
+    url: "/files/find-the-moment/va-boe/transcripts/vboe-XXAspKEWTfI.json",
+    windowCount: 316,
+    wordCount: 17123,
+    engine: "whisper.cpp \u00b7 large-v3-turbo",
+    generated: "2026-12-05",
+    sourceFile: "vboe-XXAspKEWTfI.srt",
+  },
+  {
+    meetingId: "vboe-rIIFit7qpWo",
+    venue: "va-boe",
+    url: "/files/find-the-moment/va-boe/transcripts/vboe-rIIFit7qpWo.json",
+    windowCount: 525,
+    wordCount: 42803,
+    engine: "whisper.cpp \u00b7 large-v3-turbo",
+    generated: "2026-12-05",
+    sourceFile: "vboe-rIIFit7qpWo.srt",
+  },
 ];
 
 /** Coraggio transcript downloads (PDF + text) per VBOE meeting id. */
@@ -1598,4 +1618,6 @@ export const VBOE_TRANSCRIPT_DOWNLOADS: Record<string, { pdfUrl: string; txtUrl:
   "vboe-qZ239POaKFM": { pdfUrl: "/files/find-the-moment/va-boe/transcripts/coraggio-transcript-va-boe-2020-05-07-business-meeting.pdf", txtUrl: "/files/find-the-moment/va-boe/transcripts/coraggio-transcript-va-boe-2020-05-07-business-meeting.txt" },
   "vboe-COnQGrgBtsw": { pdfUrl: "/files/find-the-moment/va-boe/transcripts/coraggio-transcript-va-boe-2026-10-29-business-meeting.pdf", txtUrl: "/files/find-the-moment/va-boe/transcripts/coraggio-transcript-va-boe-2026-10-29-business-meeting.txt" },
   "vboe-P2m7OZiEvpA": { pdfUrl: "/files/find-the-moment/va-boe/transcripts/coraggio-transcript-va-boe-2026-10-28-work-session-part-2.pdf", txtUrl: "/files/find-the-moment/va-boe/transcripts/coraggio-transcript-va-boe-2026-10-28-work-session-part-2.txt" },
+  "vboe-XXAspKEWTfI": { pdfUrl: "/files/find-the-moment/va-boe/transcripts/coraggio-transcript-va-boe-2026-12-03-business-meeting.pdf", txtUrl: "/files/find-the-moment/va-boe/transcripts/coraggio-transcript-va-boe-2026-12-03-business-meeting.txt" },
+  "vboe-rIIFit7qpWo": { pdfUrl: "/files/find-the-moment/va-boe/transcripts/coraggio-transcript-va-boe-2026-12-02-work-session-part-2.pdf", txtUrl: "/files/find-the-moment/va-boe/transcripts/coraggio-transcript-va-boe-2026-12-02-work-session-part-2.txt" },
 };

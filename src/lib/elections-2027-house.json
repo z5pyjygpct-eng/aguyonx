@@ -1,7 +1,7 @@
 {
  "office": "house",
  "election": "2027-11-02",
- "as_of": "2026-11-19",
+ "as_of": "2026-12-07",
  "source_url": "https://www.elections.virginia.gov/casting-a-ballot/candidate-list/",
  "filings_checked": [
   {
@@ -263,7 +263,7 @@
      "coverage": "part",
      "precincts": 7,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -407,7 +407,7 @@
      "coverage": "part",
      "precincts": 25,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -494,7 +494,7 @@
      "coverage": "part",
      "precincts": 19,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -513,7 +513,7 @@
      "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/14e3beca-e495-4d1c-9a04-276b8837b333",
      "committee_name": "Friends of Irene Shin",
      "election_cycle": "11/2025",
-     "latest_report_filed": "2026-11-19",
+     "latest_report_filed": "2026-12-05",
      "do_not_use": false
     }
    },
@@ -531,7 +531,7 @@
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/14e3beca-e495-4d1c-9a04-276b8837b333",
       "committee_name": "Friends of Irene Shin",
       "election_cycle": "11/2025",
-      "latest_report_filed": "2026-11-19",
+      "latest_report_filed": "2026-12-05",
       "do_not_use": false
      }
     }
@@ -545,7 +545,7 @@
      "coverage": "part",
      "precincts": 15,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -596,7 +596,7 @@
      "coverage": "part",
      "precincts": 18,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -647,7 +647,7 @@
      "coverage": "part",
      "precincts": 23,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -723,7 +723,7 @@
      "coverage": "part",
      "precincts": 15,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     },
     {
      "locality_id": "fairfax-city",
@@ -731,7 +731,7 @@
      "coverage": "all",
      "precincts": 6,
      "locality_precincts": 6,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -794,7 +794,7 @@
      "coverage": "part",
      "precincts": 21,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -905,7 +905,7 @@
      "coverage": "part",
      "precincts": 16,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -998,7 +998,20 @@
      "coverage": "part",
      "precincts": 18,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
+    }
+   ],
+   "announced": [
+    {
+     "name": "John Michael Forrest",
+     "party": "D",
+     "party_label": "Democratic",
+     "basis": "announced",
+     "reported": "2026-11-21",
+     "date": null,
+     "source_url": "https://annandaletoday.com/doge-victim-launches-campaign-for-the-house-of-delegates/",
+     "source_label": "Annandale Today",
+     "note": "Announced 2027 candidate per Annandale Today; no counted 2027 committee in the state campaign finance data used here."
     }
    ]
   },
@@ -1049,7 +1062,7 @@
      "coverage": "part",
      "precincts": 22,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1100,7 +1113,7 @@
      "coverage": "part",
      "precincts": 19,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1151,7 +1164,7 @@
      "coverage": "part",
      "precincts": 19,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1202,7 +1215,7 @@
      "coverage": "part",
      "precincts": 22,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1253,7 +1266,7 @@
      "coverage": "part",
      "precincts": 6,
      "locality_precincts": 265,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     },
     {
      "locality_id": "prince-william",
@@ -1261,7 +1274,7 @@
      "coverage": "part",
      "precincts": 10,
      "locality_precincts": 103,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1281,7 +1294,7 @@
      "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/1d4263cf-43e3-4b1c-9943-df6c457ce5ec",
      "committee_name": "Sonia Vasquez Luna for Delegate",
      "election_cycle": "11/2026",
-     "latest_report_filed": "2026-11-13",
+     "latest_report_filed": "2026-12-04",
      "do_not_use": false
     }
    },
@@ -1300,7 +1313,7 @@
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/1d4263cf-43e3-4b1c-9943-df6c457ce5ec",
       "committee_name": "Sonia Vasquez Luna for Delegate",
       "election_cycle": "11/2026",
-      "latest_report_filed": "2026-11-13",
+      "latest_report_filed": "2026-12-04",
       "do_not_use": false
      }
     }
@@ -1314,7 +1327,7 @@
      "coverage": "part",
      "precincts": 5,
      "locality_precincts": 103,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     },
     {
      "locality_id": "manassas",
@@ -1322,7 +1335,7 @@
      "coverage": "all",
      "precincts": 6,
      "locality_precincts": 6,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1373,7 +1386,7 @@
      "coverage": "part",
      "precincts": 17,
      "locality_precincts": 103,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1460,7 +1473,7 @@
      "coverage": "part",
      "precincts": 18,
      "locality_precincts": 103,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1511,7 +1524,20 @@
      "coverage": "part",
      "precincts": 13,
      "locality_precincts": 103,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
+    }
+   ],
+   "announced": [
+    {
+     "name": "Vern Robinson",
+     "party": "R",
+     "party_label": "Republican",
+     "basis": "announced",
+     "reported": "2026-11-21",
+     "date": null,
+     "source_url": "https://www.vpap.org/elections/house/candidates/general/?competition=all&party_in_power=all&year=2027",
+     "source_label": "VPAP 2027 candidate list",
+     "note": "Announced 2027 candidate per VPAP 2027 candidate list; no counted 2027 committee in the state campaign finance data used here."
     }
    ]
   },
@@ -1574,7 +1600,7 @@
      "coverage": "part",
      "precincts": 19,
      "locality_precincts": 103,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1625,7 +1651,7 @@
      "coverage": "part",
      "precincts": 22,
      "locality_precincts": 103,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1676,7 +1702,7 @@
      "coverage": "part",
      "precincts": 18,
      "locality_precincts": 107,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1727,7 +1753,7 @@
      "coverage": "part",
      "precincts": 19,
      "locality_precincts": 107,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1778,7 +1804,7 @@
      "coverage": "part",
      "precincts": 24,
      "locality_precincts": 107,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1829,7 +1855,7 @@
      "coverage": "part",
      "precincts": 22,
      "locality_precincts": 107,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -1916,7 +1942,7 @@
      "coverage": "part",
      "precincts": 24,
      "locality_precincts": 107,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -2568,7 +2594,20 @@
    ],
    "members_source_url": "https://house.vga.virginia.gov/members",
    "members_known": true,
-   "localities": []
+   "localities": [],
+   "announced": [
+    {
+     "name": "Grayson Cotes",
+     "party": "D",
+     "party_label": "Democratic",
+     "basis": "announced",
+     "reported": "2026-11-21",
+     "date": null,
+     "source_url": "https://www.vpap.org/elections/house/candidates/general/?competition=all&party_in_power=all&year=2027",
+     "source_label": "VPAP 2027 candidate list",
+     "note": "Announced 2027 candidate per VPAP 2027 candidate list; no counted 2027 committee in the state campaign finance data used here."
+    }
+   ]
   },
   {
    "id": "hd41",
@@ -2924,7 +2963,20 @@
    ],
    "members_source_url": "https://house.vga.virginia.gov/members",
    "members_known": true,
-   "localities": []
+   "localities": [],
+   "announced": [
+    {
+     "name": "Heather Lynn Moses",
+     "party": "D",
+     "party_label": "Democratic",
+     "basis": "announced",
+     "reported": "2026-11-21",
+     "date": null,
+     "source_url": "https://www.vpap.org/elections/house/candidates/general/?competition=all&party_in_power=all&year=2027",
+     "source_label": "VPAP 2027 candidate list",
+     "note": "Announced 2027 candidate per VPAP 2027 candidate list; no counted 2027 committee in the state campaign finance data used here."
+    }
+   ]
   },
   {
    "id": "hd46",
@@ -3124,7 +3176,20 @@
    ],
    "members_source_url": "https://house.vga.virginia.gov/members",
    "members_known": true,
-   "localities": []
+   "localities": [],
+   "announced": [
+    {
+     "name": "Maeve McCulloch",
+     "party": "D",
+     "party_label": "Democratic",
+     "basis": "announced",
+     "reported": "2026-11-21",
+     "date": null,
+     "source_url": "https://www.vpap.org/elections/house/candidates/general/?competition=all&party_in_power=all&year=2027",
+     "source_label": "VPAP 2027 candidate list",
+     "note": "Announced 2027 candidate per VPAP 2027 candidate list; no counted 2027 committee in the state campaign finance data used here."
+    }
+   ]
   },
   {
    "id": "hd49",
@@ -3398,6 +3463,7 @@
      "filed_date": null,
      "filed_date_source_url": null,
      "activity": [
+      "Statement of Organization amended in 2026 naming 2027",
       "raised $6,454 on 2026 reports",
       "current officeholder"
      ]
@@ -3577,7 +3643,7 @@
      "coverage": "part",
      "precincts": 9,
      "locality_precincts": 30,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -3640,7 +3706,7 @@
      "coverage": "part",
      "precincts": 21,
      "locality_precincts": 30,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -3770,7 +3836,7 @@
      "coverage": "part",
      "precincts": 16,
      "locality_precincts": 90,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -3821,7 +3887,7 @@
      "coverage": "part",
      "precincts": 24,
      "locality_precincts": 90,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -3933,7 +3999,7 @@
      "coverage": "part",
      "precincts": 10,
      "locality_precincts": 90,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -3968,7 +4034,7 @@
      "statement_url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/82f3a3cd-3a1f-e911-94e1-984be103f032/pdf/cfreports",
      "residence": "Hanover County",
      "office_sought_record": "Member, House Of Delegates",
-     "latest_report_filed": "11/19/2026",
+     "latest_report_filed": "12/3/2026",
      "district_record": "House Of Delegates - 60th District",
      "filed_date": null,
      "filed_date_source_url": null,
@@ -4148,7 +4214,20 @@
    ],
    "members_source_url": "https://house.vga.virginia.gov/members",
    "members_known": true,
-   "localities": []
+   "localities": [],
+   "announced": [
+    {
+     "name": "Tony Boll",
+     "party": "D",
+     "party_label": "Democratic",
+     "basis": "announced",
+     "reported": "2026-11-21",
+     "date": null,
+     "source_url": "https://www.vpap.org/elections/house/candidates/general/?competition=all&party_in_power=all&year=2027",
+     "source_label": "VPAP 2027 candidate list",
+     "note": "Announced 2027 candidate per VPAP 2027 candidate list; no counted 2027 committee in the state campaign finance data used here."
+    }
+   ]
   },
   {
    "id": "hd63",
@@ -4373,7 +4452,20 @@
    ],
    "members_source_url": "https://house.vga.virginia.gov/members",
    "members_known": true,
-   "localities": []
+   "localities": [],
+   "announced": [
+    {
+     "name": "Jannan Holmes",
+     "party": "D",
+     "party_label": "Democratic",
+     "basis": "announced",
+     "reported": "2026-11-21",
+     "date": null,
+     "source_url": "https://www.fredericksburgfreepress.com/2026/09/19/fredericksburg-councilor-holmes-to-run-for-virginia-house-of-delegates/",
+     "source_label": "Fredericksburg Free Press",
+     "note": "Announced 2027 candidate per Fredericksburg Free Press; no counted 2027 committee in the state campaign finance data used here."
+    }
+   ]
   },
   {
    "id": "hd66",
@@ -4440,7 +4532,20 @@
    ],
    "members_source_url": "https://house.vga.virginia.gov/members",
    "members_known": true,
-   "localities": []
+   "localities": [],
+   "announced": [
+    {
+     "name": "Zachary Hulo",
+     "party": "R",
+     "party_label": "Republican",
+     "basis": "announced",
+     "reported": "2026-11-21",
+     "date": null,
+     "source_url": "https://www.vpap.org/elections/house/candidates/general/?competition=all&party_in_power=all&year=2027",
+     "source_label": "VPAP 2027 candidate list",
+     "note": "Announced 2027 candidate per VPAP 2027 candidate list; no counted 2027 committee in the state campaign finance data used here."
+    }
+   ]
   },
   {
    "id": "hd67",
@@ -4660,7 +4765,31 @@
     "member": "Mark C. Downey",
     "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/8b3a192e-96ed-e811-94a7-984be103f032",
     "note": "Mark C. Downey raised $90,391 on 2026 reports, but the latest report is marked final in the Virginia Department of Elections record, so it is not counted."
-   }
+   },
+   "announced": [
+    {
+     "name": "Joshua Hughes",
+     "party": "D",
+     "party_label": "Democratic",
+     "basis": "announced",
+     "reported": "2026-11-21",
+     "date": null,
+     "source_url": "https://www.vpap.org/elections/house/candidates/general/?competition=all&party_in_power=all&year=2027",
+     "source_label": "VPAP 2027 candidate list",
+     "note": "Announced 2027 candidate per VPAP 2027 candidate list; no counted 2027 committee in the state campaign finance data used here."
+    },
+    {
+     "name": "Scott Williams",
+     "party": "D",
+     "party_label": "Democratic",
+     "basis": "announced",
+     "reported": "2026-11-21",
+     "date": null,
+     "source_url": "https://www.vpap.org/elections/house/candidates/general/?competition=all&party_in_power=all&year=2027",
+     "source_label": "VPAP 2027 candidate list",
+     "note": "Announced 2027 candidate per VPAP 2027 candidate list; no counted 2027 committee in the state campaign finance data used here."
+    }
+   ]
   },
   {
    "id": "hd70",
@@ -4855,7 +4984,7 @@
      "coverage": "part",
      "precincts": 7,
      "locality_precincts": 78,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -4906,7 +5035,7 @@
      "coverage": "part",
      "precincts": 19,
      "locality_precincts": 78,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -4969,7 +5098,20 @@
      "coverage": "part",
      "precincts": 16,
      "locality_precincts": 78,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
+    }
+   ],
+   "announced": [
+    {
+     "name": "Steve Stepp",
+     "party": "D",
+     "party_label": "Democratic",
+     "basis": "announced",
+     "reported": "2026-11-21",
+     "date": null,
+     "source_url": "https://www.vpap.org/elections/house/candidates/general/?competition=all&party_in_power=all&year=2027",
+     "source_label": "VPAP 2027 candidate list",
+     "note": "Announced 2027 candidate per VPAP 2027 candidate list; no counted 2027 committee in the state campaign finance data used here."
     }
    ]
   },
@@ -5057,7 +5199,7 @@
      "coverage": "part",
      "precincts": 7,
      "locality_precincts": 78,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -5144,7 +5286,7 @@
      "coverage": "part",
      "precincts": 17,
      "locality_precincts": 78,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -5195,7 +5337,7 @@
      "coverage": "part",
      "precincts": 9,
      "locality_precincts": 78,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -5342,7 +5484,7 @@
      "coverage": "part",
      "precincts": 24,
      "locality_precincts": 90,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -5405,7 +5547,7 @@
      "coverage": "part",
      "precincts": 19,
      "locality_precincts": 90,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     },
     {
      "locality_id": "chesterfield",
@@ -5413,7 +5555,7 @@
      "coverage": "part",
      "precincts": 3,
      "locality_precincts": 78,
-     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv"
+     "source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv"
     }
    ]
   },
@@ -5941,7 +6083,20 @@
    ],
    "members_source_url": "https://house.vga.virginia.gov/members",
    "members_known": true,
-   "localities": []
+   "localities": [],
+   "announced": [
+    {
+     "name": "Rodney Nickens",
+     "party": "D",
+     "party_label": "Democratic",
+     "basis": "announced",
+     "reported": "2026-11-21",
+     "date": null,
+     "source_url": "https://www.vpap.org/elections/house/candidates/general/?competition=all&party_in_power=all&year=2027",
+     "source_label": "VPAP 2027 candidate list",
+     "note": "Announced 2027 candidate per VPAP 2027 candidate list; no counted 2027 committee in the state campaign finance data used here."
+    }
+   ]
   },
   {
    "id": "hd91",
@@ -6158,7 +6313,20 @@
    ],
    "members_source_url": "https://house.vga.virginia.gov/members",
    "members_known": true,
-   "localities": []
+   "localities": [],
+   "announced": [
+    {
+     "name": "John B. Lapetina Jr.",
+     "party": "R",
+     "party_label": "Republican",
+     "basis": "announced",
+     "reported": "2026-11-21",
+     "date": null,
+     "source_url": "https://www.vpap.org/elections/house/candidates/general/?competition=all&party_in_power=all&year=2027",
+     "source_label": "VPAP 2027 candidate list",
+     "note": "Announced 2027 candidate per VPAP 2027 candidate list; no counted 2027 committee in the state campaign finance data used here."
+    }
+   ]
   },
   {
    "id": "hd95",
@@ -6339,7 +6507,20 @@
    ],
    "members_source_url": "https://house.vga.virginia.gov/members",
    "members_known": true,
-   "localities": []
+   "localities": [],
+   "announced": [
+    {
+     "name": "Cheryl Smith",
+     "party": "D",
+     "party_label": "Democratic",
+     "basis": "announced",
+     "reported": "2026-11-21",
+     "date": null,
+     "source_url": "https://www.vpap.org/elections/house/candidates/general/?competition=all&party_in_power=all&year=2027",
+     "source_label": "VPAP 2027 candidate list",
+     "note": "Announced 2027 candidate per VPAP 2027 candidate list; no counted 2027 committee in the state campaign finance data used here."
+    }
+   ]
   },
   {
    "id": "hd99",
@@ -6485,10 +6666,23 @@
    ],
    "members_source_url": "https://house.vga.virginia.gov/members",
    "members_known": true,
-   "localities": []
+   "localities": [],
+   "announced": [
+    {
+     "name": "Ashley Joynes",
+     "party": "D",
+     "party_label": "Democratic",
+     "basis": "announced",
+     "reported": "2026-11-21",
+     "date": null,
+     "source_url": "https://www.vpap.org/elections/house/candidates/general/?competition=all&party_in_power=all&year=2027",
+     "source_label": "VPAP 2027 candidate list",
+     "note": "Announced 2027 candidate per VPAP 2027 candidate list; no counted 2027 committee in the state campaign finance data used here."
+    }
+   ]
   }
  ],
- "coverage_source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/10/csv/Daily_Registrant_Count_By_House_2026_11_01_053921.csv",
+ "coverage_source_url": "https://www.elections.virginia.gov/media/registration-statistics/2026/11/csv/Daily_Registrant_Count_By_House_2026_12_01_054018.csv",
  "coverage_source_label": "Virginia Department of Elections, registered voters by House and Senate district and precinct (current districts drawn by the Supreme Court of Virginia, Dec. 2021, first used 2023)",
  "coverage_page_url": "https://www.elections.virginia.gov/resultsreports/registration-statistics/2026-registration-statistics/",
  "districts_source_url": "https://www.vacourts.gov/static/courts/scv/districting/redistricting_final.pdf",

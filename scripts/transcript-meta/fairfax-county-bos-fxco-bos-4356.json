@@ -1,0 +1,21 @@
+{
+  "windowsFile": "public/files/find-the-moment/fairfax-county-bos/transcripts/fxco-bos-4356.json",
+  "outBase": "public/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-01-fairfax-county-joint-budget-w-school-board-committee",
+  "title": "Fairfax County Joint Budget w/ School Board Committee, Tuesday, December 1, 2026",
+  "shortTitle": "Joint Budget w/ School Board Committee \u00b7 Dec 1, 2026",
+  "date": "Tuesday, December 1, 2026",
+  "place": "Fairfax County Board of Supervisors, Virginia",
+  "length": "1h 38m (video)",
+  "links": [
+    {
+      "label": "Official meeting video (Fairfax County)",
+      "href": "https://video.fairfaxcounty.gov/player/clip/4356"
+    },
+    {
+      "label": "Official Board of Supervisors page (Fairfax County)",
+      "href": "https://www.fairfaxcounty.gov/boardofsupervisors/"
+    }
+  ],
+  "engine": "whisper.cpp, model large-v3-turbo",
+  "generated": "2026-12-03"
+}
