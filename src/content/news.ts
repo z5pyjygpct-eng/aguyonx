@@ -56,6 +56,26 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 const NEWS_A: NewsItem[] = [
   {
+    id: "prince-william-co-to-hold-off-on-installing-new-automated-l-wtop-2026-12-09",
+    date: "2026-12-09",
+    headline: "Prince William Co. to hold off on installing new automated license plate cameras",
+    outlet: "WTOP",
+    url: "https://wtop.com/virginia/2026/12/fw-prince-william-co-to-hold-off-on-installing-new-automated-license-plate-cameras/",
+    people: [],
+    scope: "local",
+  },
+  {
+    id: "will-fairfax-county-s-next-chairman-cut-taxes-here-s-what-ca-wjla-2026-12-08",
+    date: "2026-12-08",
+    filed: "2026-12-09",
+    headline: "Will Fairfax County’s next Chairman cut taxes? Here's what candidates are saying",
+    outlet: "WJLA",
+    url: "https://wjla.com/news/local/will-fairfax-countys-next-chairman-cut-taxes-heres-what-candidates-are-saying",
+    people: [{ name: "Dalia Palchik", office: "Fairfax official" }, { name: "Melanie Meren", office: "Fairfax official" }],
+    scope: "local",
+    locations: ["fairfax-county"],
+  },
+  {
     id: "reaser-announces-re-election-bid-for-27th-district-loudounnow-2026-12-08",
     date: "2026-12-08",
     filed: "2026-12-09",
