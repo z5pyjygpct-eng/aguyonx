@@ -65671,5 +65671,223 @@ export const HC_RECAPS: CityRecap[] = [
         "label": "Adjournment (board matters not taken up given the late hour)."
       }
     ]
+  },
+  {
+    "slug": "fxco-sb-kvqA2O0t_S4",
+    "meetingId": "fxco-sb-kvqA2O0t_S4",
+    "venue": "fairfax-county-schools",
+    "title": "Fairfax County School Board Audit Committee Meeting",
+    "dateLabel": "Monday, December 7, 2026",
+    "whenWhere": "Fairfax County School Board meeting · video 42m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 9, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from the Fairfax County School Board's approved minutes (FCPS BoardDocs). Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (YouTube)",
+          "href": "https://www.youtube.com/watch?v=kvqA2O0t_S4"
+        },
+        {
+          "label": "School Board page (FCPS)",
+          "href": "https://www.fcps.edu/about-fcps/leadership/school-board"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-07-fairfax-county-school-board-audit-committee-meeting.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-07-fairfax-county-school-board-audit-committee-meeting.txt",
+      "pdfNote": "11 pages"
+    },
+    "shareContext": "FCPS, Dec 7, 2026",
+    "moments": [
+      {
+        "seconds": 52,
+        "label": "Committee reconvenes in open session; closed-meeting certification (Code of Virginia § 2.2-3712(D))."
+      },
+      {
+        "seconds": 97,
+        "label": "Agenda item 3.04: Approval of the October 12, 2026 committee minutes."
+      },
+      {
+        "seconds": 125,
+        "label": "Agenda item 3.05: FY 2026 third/fourth-quarter continuous monitoring results and FY 2026 local school activity funds audit."
+      },
+      {
+        "seconds": 836,
+        "label": "Committee questions on the school activity funds audit."
+      },
+      {
+        "seconds": 1620,
+        "label": "Agenda item 3.06: Office of Auditor General (OAG) engagement status updates."
+      },
+      {
+        "seconds": 1950,
+        "label": "Agenda item 3.07: OAG internal inquiry updates (fraud, waste and abuse hotline reporting)."
+      },
+      {
+        "seconds": 2180,
+        "label": "Committee questions and discussion on internal inquiry reporting."
+      },
+      {
+        "seconds": 2497,
+        "label": "Adjournment."
+      }
+    ]
+  },
+  {
+    "slug": "fxco-sb-WgtbnrrvLUw",
+    "meetingId": "fxco-sb-WgtbnrrvLUw",
+    "venue": "fairfax-county-schools",
+    "title": "Fairfax County School Board Audit Committee Meeting — Announcement of Closed Meeting",
+    "dateLabel": "Monday, December 7, 2026",
+    "whenWhere": "Fairfax County School Board meeting · video 48s",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 9, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from the Fairfax County School Board's approved minutes (FCPS BoardDocs). Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (YouTube)",
+          "href": "https://www.youtube.com/watch?v=WgtbnrrvLUw"
+        },
+        {
+          "label": "School Board page (FCPS)",
+          "href": "https://www.fcps.edu/about-fcps/leadership/school-board"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-07-fairfax-county-school-board-audit-committee-meeting-announcement-of-closed-meeting.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-07-fairfax-county-school-board-audit-committee-meeting-announcement-of-closed-meeting.txt",
+      "pdfNote": "2 pages"
+    },
+    "shareContext": "FCPS, Dec 7, 2026",
+    "moments": [
+      {
+        "seconds": 2,
+        "label": "Meeting called to order."
+      },
+      {
+        "seconds": 5,
+        "label": "Motion to go into closed meeting (personnel matters and consultation with legal counsel)."
+      },
+      {
+        "seconds": 39,
+        "label": "Public meeting recessed; committee goes into closed session."
+      }
+    ]
+  },
+  {
+    "slug": "pwc-sb-KLKjJvfjtAA",
+    "meetingId": "pwc-sb-KLKjJvfjtAA",
+    "venue": "pwc-schools",
+    "title": "Prince William County School Board Meeting",
+    "dateLabel": "Wednesday, December 2, 2026",
+    "whenWhere": "Prince William County School Board meeting · video 1h 30m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 9, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from the Prince William County School Board's approved minutes. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (YouTube)",
+          "href": "https://www.youtube.com/watch?v=KLKjJvfjtAA"
+        },
+        {
+          "label": "School Board page (PWCS)",
+          "href": "https://www.pwcs.edu/about/school_board/"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/pwc-schools/transcripts/coraggio-transcript-pwc-schools-2026-12-02-prince-william-county-school-board-meeting.pdf",
+      "txtUrl": "/files/find-the-moment/pwc-schools/transcripts/coraggio-transcript-pwc-schools-2026-12-02-prince-william-county-school-board-meeting.txt",
+      "pdfNote": "24 pages"
+    },
+    "shareContext": "PWCS, Dec 2, 2026",
+    "moments": [
+      {
+        "seconds": 1,
+        "label": "Meeting called to order; item 1.02: approval of the agenda."
+      },
+      {
+        "seconds": 46,
+        "label": "Motion to enter closed session."
+      },
+      {
+        "seconds": 243,
+        "label": "Return to open session; closed session certification."
+      },
+      {
+        "seconds": 323,
+        "label": "Motions on personnel appointments/releases and the closed-session consent item."
+      },
+      {
+        "seconds": 393,
+        "label": "Pledge of Allegiance."
+      },
+      {
+        "seconds": 418,
+        "label": "Thriving Futures focus: recognition of the PWCS Facilities Department’s Energy Systems and Sustainability Team."
+      },
+      {
+        "seconds": 911,
+        "label": "Item 12.01: Consent agenda."
+      },
+      {
+        "seconds": 954,
+        "label": "Item 13.01: Acknowledgements and recognitions."
+      },
+      {
+        "seconds": 990,
+        "label": "Citizen comment time begins."
+      },
+      {
+        "seconds": 2343,
+        "label": "Annual school calendar for 2027–28 (action item)."
+      },
+      {
+        "seconds": 2398,
+        "label": "Student representative time."
+      },
+      {
+        "seconds": 2640,
+        "label": "Superintendent time."
+      },
+      {
+        "seconds": 2936,
+        "label": "Presentation: substance use prevention and support services update."
+      },
+      {
+        "seconds": 4222,
+        "label": "Board matters: first readings of proposed revisions to Policy 721 (student transfers) and Policy 763 (school social work services)."
+      },
+      {
+        "seconds": 4380,
+        "label": "Item 18.03: Waiving the Policy 102 first-reading requirement for proposed Policy 739."
+      },
+      {
+        "seconds": 4466,
+        "label": "Item 18.04: Proposed new Policy 739, equal access to public education regardless of immigration or citizenship status."
+      },
+      {
+        "seconds": 4682,
+        "label": "Board member matters."
+      },
+      {
+        "seconds": 5413,
+        "label": "Adjournment."
+      }
+    ]
   }
 ];

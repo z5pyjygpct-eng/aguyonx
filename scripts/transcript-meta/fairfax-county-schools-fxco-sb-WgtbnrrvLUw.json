@@ -1,0 +1,21 @@
+{
+  "windowsFile": "public/files/find-the-moment/fairfax-county-schools/transcripts/fxco-sb-WgtbnrrvLUw.json",
+  "outBase": "public/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-07-fairfax-county-school-board-audit-committee-meeting-announcement-of-closed-meeting",
+  "title": "Fairfax County School Board Audit Committee Meeting \u2014 Announcement of Closed Meeting, Monday, December 7, 2026",
+  "shortTitle": "School Board Audit Committee Meeting \u2014 Announcement of Closed Meeting \u00b7 Dec 7, 2026",
+  "date": "Monday, December 7, 2026",
+  "place": "Fairfax County School Board, Virginia",
+  "length": "48s (video)",
+  "links": [
+    {
+      "label": "Official meeting video (YouTube)",
+      "href": "https://www.youtube.com/watch?v=WgtbnrrvLUw"
+    },
+    {
+      "label": "Official School Board page (FCPS)",
+      "href": "https://www.fcps.edu/about-fcps/leadership/school-board"
+    }
+  ],
+  "engine": "whisper.cpp, model large-v3-turbo",
+  "generated": "2026-12-08"
+}
