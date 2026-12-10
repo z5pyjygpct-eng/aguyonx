@@ -9,7 +9,6 @@ const root = process.cwd();
 const vite = await createServer({ root, configFile: false, logLevel: "error", resolve: { alias: { "@": path.join(root, "src") } }, server: { middlewareMode: true, hmr: false }, appType: "custom", optimizeDeps: { noDiscovery: true, include: [] } });
 const L = (m) => vite.ssrLoadModule(m);
 const { SITE } = await L("/src/content/site.ts");
-const { ARTICLES } = await L("/src/content/articles.ts");
 const { INVESTIGATIONS } = await L("/src/content/investigations.ts");
 const { DASHBOARDS } = await L("/src/lib/dashboards.ts");
 const { CITIES } = await L("/src/content/cities.ts");
@@ -39,7 +38,6 @@ for (const [f, src] of srcs) {
   add(sectionOf(url), url, title ?? url);
 }
 const pub = (s) => s.access === "public";
-for (const s of ARTICLES.filter(pub)) add("Articles", `/articles/${s.slug}`, s.title);
 for (const s of INVESTIGATIONS.filter(pub)) add("Investigations", `/investigations/${s.slug}`, s.title);
 for (const d of DASHBOARDS) add("Dashboards", `/dashboards/${d.slug}`, `${d.title} dashboard`);
 for (const c of CITIES) add("Places and Find the Moment", `/cities/${c.id}`, c.name);
@@ -47,7 +45,7 @@ for (const l of ftmLocalities()) if (l.live !== false) add("Places and Find the 
 for (const ch of ["house", "senate"]) for (const m of json(`src/lib/ga-members-2026-${ch}.json`).members) add("Members", `/dashboards/${ch}/members/${m.slug}`, `${m.name} (${ch === "house" ? "HD" : "SD"}-${m.district})`);
 for (const m of MEETINGS) add("Meeting recaps", m.href, `${VENUE_LABEL[m.venue]}: ${m.title}, ${m.dateLabel}`);
 
-const ORDER = ["Main pages", "Guides (preview)", "Investigations", "Articles", "Dashboards", "Places and Find the Moment", "General Assembly", "Members", "Library", "Meeting recaps"];
+const ORDER = ["Main pages", "Guides (preview)", "Investigations", "Dashboards", "Places and Find the Moment", "General Assembly", "Members", "Library", "Meeting recaps"];
 const out = [...sections].sort((a, b) => ORDER.indexOf(a[0]) - ORDER.indexOf(b[0])).map(([name, m]) => ({ name, pages: [...m].map(([url, title]) => ({ url, title })).sort((a, b) => name === "Meeting recaps" ? 0 : a.title.localeCompare(b.title)) }));
 const all = out.flatMap((s) => s.pages.map((p) => p.url));
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");

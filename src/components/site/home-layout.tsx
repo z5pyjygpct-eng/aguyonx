@@ -10,7 +10,6 @@ const SHELVES = [
   { to: "/contact" as const, label: "Contact" },
   { to: "/investigations" as const, label: "Investigations" },
   { to: "/videos" as const, label: "Videos" },
-  { to: "/articles" as const, label: "Articles" },
   { to: "/library" as const, label: "Library" },
 ];
 

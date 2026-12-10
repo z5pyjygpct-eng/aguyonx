@@ -1,4 +1,3 @@
-import { ARTICLES } from "@/content/articles";
 import { BOOKS } from "@/content/books";
 import { DELEGATE_FILES } from "@/content/delegates";
 import { SENATOR_FILES } from "@/content/senators";
@@ -12,7 +11,7 @@ import { OFFICE_DOORS } from "@/content/offices";
 import { SITE } from "@/content/site";
 import type { BodyBlock, LibraryItem, Story } from "@/content/types";
 
-export type SearchShelf = "Article" | "News" | "Investigation" | "Library" | "Delegate paper" | "Senator paper" | "Book" | "Page" | "2027" | "Recap" | "Document";
+export type SearchShelf = "News" | "Investigation" | "Library" | "Delegate paper" | "Senator paper" | "Book" | "Page" | "2027" | "Recap" | "Document";
 
 export type SearchHit = {
   id: string;
@@ -219,7 +218,7 @@ function libraryHref(item: LibraryItem): string {
   return item.tool ?? item.file ?? item.href ?? "/library";
 }
 
-function storyDocs(stories: Story[], shelf: "Article" | "Investigation"): SearchDoc[] {
+function storyDocs(stories: Story[], shelf: "Investigation"): SearchDoc[] {
   return stories
     .filter((s) => s.access === "public")
     .map((s) => ({
@@ -227,7 +226,7 @@ function storyDocs(stories: Story[], shelf: "Article" | "Investigation"): Search
       title: s.title,
       snippet: s.dek,
       shelf,
-      href: s.kind === "article" ? `/articles/${s.slug}` : `/investigations/${s.slug}`,
+      href: `/investigations/${s.slug}`,
       titleFields: `${s.title} ${s.topic} ${s.kicker}`,
       body: storyText(s),
       districtNumber: null,
@@ -236,7 +235,6 @@ function storyDocs(stories: Story[], shelf: "Article" | "Investigation"): Search
 
 function buildIndex(): SearchDoc[] {
   const docs: SearchDoc[] = [];
-  docs.push(...storyDocs(ARTICLES, "Article"));
   docs.push(...storyDocs(INVESTIGATIONS, "Investigation"));
 
   for (const item of newsNewestFirst(NEWS)) {

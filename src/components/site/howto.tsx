@@ -9,7 +9,7 @@ export const chipClass = "inline-flex min-h-10 items-center rounded-full border 
 
 export const STEPS: { t: string; title: string; text: string }[] = [
   { t: "0:00–0:10", title: "Type a topic, not a perfect phrase", text: "One or two everyday words work best: “taxes”, “data centers”, a person’s name, or a district like “HD-10”. Or tap one of the examples." },
-  { t: "0:10–0:20", title: "Read the groups", text: "Results come grouped: our articles and investigations, meetings where it came up or was voted on, and news. Start at the top group." },
+  { t: "0:10–0:20", title: "Read the groups", text: "Results come grouped: our investigations, meetings where it came up or was voted on, and news. Start at the top group." },
   { t: "0:20–0:35", title: "Open a meeting to see every vote", text: "A meeting page lists every item the board voted on, with the official tally and a link to the county’s own minutes." },
   { t: "0:35–0:45", title: "Hear it for yourself", text: "“Search what was said” jumps to the moment in the meeting video. Captions are an index, not quotes, so always check the video." },
   { t: "0:45–0:55", title: "Nothing found? Try a neighbor", text: "If a word isn’t on our pages yet, we suggest close terms and send you to the meeting transcripts, where many more words live." },

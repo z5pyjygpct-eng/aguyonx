@@ -22,7 +22,7 @@ function Page() {
       <h2>2027 candidates</h2>
       <p>Candidate lists come from VPAP, with the date we checked.</p>
       <h2>Our own reporting</h2>
-      <p>Articles and investigations list their sources. If you can’t see where a number came from, we leave it out.</p>
+      <p>Investigations list their sources. If you can’t see where a number came from, we leave it out.</p>
       <h2>Mistakes</h2>
       <p>If we get something wrong, tell us and we’ll fix it.</p>
     </DocPage>

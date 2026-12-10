@@ -37,8 +37,8 @@ export const VIDEOS: SiteVideo[] = [
     src: "/videos/aguyonx-sb624-2026-10-27.mp4",
     poster: "/images/aguyonx-sb624-2026-10-27-poster3.jpg",
     dek: "SB 624, the Sharia-Free America Caucus, and the article's allegations, labeled as allegations.",
-    sourceLabel: "Read the full article",
-    sourceUrl: "/articles/sharia-creep-in-virginia-salim-spanberger-hashmi-the-muslim-brotherhood-blueprint",
+    sourceLabel: "Read the full article on X",
+    sourceUrl: "https://x.com/VaChangeAgent/status/2023958840421544138",
   },
   {
     id: "aguyonx-va-constitution-conflicts-2026-10-27",
@@ -67,7 +67,7 @@ export const VIDEOS: SiteVideo[] = [
     byline: "",
     src: "/videos/aguyonx-features-tour-2026-10-27.mp4",
     poster: "/images/aguyonx-features-tour-2026-10-27-poster.jpg",
-    dek: "A quick tour of News, Articles, Investigations, the FOIA desk, Videos and the Research Library.",
+    dek: "A quick tour of News, Investigations, the FOIA desk, Videos and the Research Library.",
   },
   {
     id: "aguyonx-mission-2026-10-27",

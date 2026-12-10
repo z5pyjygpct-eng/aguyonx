@@ -11,13 +11,12 @@ import {
 import { SITE } from "@/content/site";
 import { DASHBOARDS } from "@/lib/dashboards";
 
-/** v4 primary nav (Scott-approved): About, News, Investigations, Videos, Articles, Tools. */
+/** v4 primary nav (Scott-approved): About, News, Investigations, Videos, Tools. */
 export const NAV_PRIMARY = [
   { to: "/about", label: "About" },
   { to: "/news", label: "News" },
   { to: "/investigations", label: "Investigations" },
   { to: "/videos", label: "Videos" },
-  { to: "/articles", label: "Articles" },
 ] as const;
 
 /** Everything else lives under Other Resources so no existing page loses its door.
@@ -35,7 +34,6 @@ export const NAV_TOOLS = [
 
 // Legacy groupings kept for footer/other importers.
 export const NAV_SHELVES = [
-  { to: "/articles", label: "Articles" },
   { to: "/news", label: "News" },
   { to: "/nova-briefing", label: "NoVA Briefing" },
   { to: "/videos", label: "Videos" },

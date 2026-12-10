@@ -11,7 +11,6 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
-import { Route as ArticlesRouteImport } from './routes/articles'
 import { Route as BoardOfEducationRouteImport } from './routes/board-of-education'
 import { Route as CitiesRouteImport } from './routes/cities'
 import { Route as ContactRouteImport } from './routes/contact'
@@ -40,7 +39,7 @@ import { Route as R2027NewsRouteImport } from './routes/2027.news'
 import { Route as R2027RacesRouteImport } from './routes/2027.races'
 import { Route as R2027SenateRouteImport } from './routes/2027.senate'
 import { Route as ArticlesIndexRouteImport } from './routes/articles.index'
-import { Route as ArticlesSlugRouteImport } from './routes/articles.$slug'
+import { Route as ArticlesSplatRouteImport } from './routes/articles.$'
 import { Route as CitiesIndexRouteImport } from './routes/cities.index'
 import { Route as CitiesCityRouteImport } from './routes/cities.$city'
 import { Route as CountiesIndexRouteImport } from './routes/counties.index'
@@ -176,11 +175,6 @@ const IndexRoute = IndexRouteImport.update({
 const AboutRoute = AboutRouteImport.update({
   id: '/about',
   path: '/about',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ArticlesRoute = ArticlesRouteImport.update({
-  id: '/articles',
-  path: '/articles',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BoardOfEducationRoute = BoardOfEducationRouteImport.update({
@@ -319,14 +313,14 @@ const R2027SenateRoute = R2027SenateRouteImport.update({
   getParentRoute: () => rootRouteImport,
 } as any)
 const ArticlesIndexRoute = ArticlesIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => ArticlesRoute,
+  id: '/articles/',
+  path: '/articles/',
+  getParentRoute: () => rootRouteImport,
 } as any)
-const ArticlesSlugRoute = ArticlesSlugRouteImport.update({
-  id: '/$slug',
-  path: '/$slug',
-  getParentRoute: () => ArticlesRoute,
+const ArticlesSplatRoute = ArticlesSplatRouteImport.update({
+  id: '/articles/$',
+  path: '/articles/$',
+  getParentRoute: () => rootRouteImport,
 } as any)
 const CitiesIndexRoute = CitiesIndexRouteImport.update({
   id: '/',
@@ -1052,7 +1046,6 @@ const GeneralAssemblySenateRecapsSlugRoute =
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
-  '/articles': typeof ArticlesRouteWithChildren
   '/board-of-education': typeof BoardOfEducationRoute
   '/cities': typeof CitiesRouteWithChildren
   '/contact': typeof ContactRoute
@@ -1079,7 +1072,7 @@ export interface FileRoutesByFullPath {
   '/2027/news': typeof R2027NewsRoute
   '/2027/races': typeof R2027RacesRoute
   '/2027/senate': typeof R2027SenateRoute
-  '/articles/$slug': typeof ArticlesSlugRoute
+  '/articles/$': typeof ArticlesSplatRoute
   '/cities/$city': typeof CitiesCityRouteWithChildren
   '/counties/loudoun': typeof CountiesLoudounRouteWithChildren
   '/dashboards/general-assembly': typeof DashboardsGeneralAssemblyRoute
@@ -1233,7 +1226,7 @@ export interface FileRoutesByTo {
   '/2027/news': typeof R2027NewsRoute
   '/2027/races': typeof R2027RacesRoute
   '/2027/senate': typeof R2027SenateRoute
-  '/articles/$slug': typeof ArticlesSlugRoute
+  '/articles/$': typeof ArticlesSplatRoute
   '/dashboards/general-assembly': typeof DashboardsGeneralAssemblyRoute
   '/data/republicans-vs-democrats': typeof DataRepublicansVsDemocratsRoute
   '/find-the-moment/$locality': typeof FindTheMomentLocalityRoute
@@ -1363,7 +1356,6 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
-  '/articles': typeof ArticlesRouteWithChildren
   '/board-of-education': typeof BoardOfEducationRoute
   '/cities': typeof CitiesRouteWithChildren
   '/contact': typeof ContactRoute
@@ -1390,7 +1382,7 @@ export interface FileRoutesById {
   '/2027/news': typeof R2027NewsRoute
   '/2027/races': typeof R2027RacesRoute
   '/2027/senate': typeof R2027SenateRoute
-  '/articles/$slug': typeof ArticlesSlugRoute
+  '/articles/$': typeof ArticlesSplatRoute
   '/cities/$city': typeof CitiesCityRouteWithChildren
   '/counties/loudoun': typeof CountiesLoudounRouteWithChildren
   '/dashboards/general-assembly': typeof DashboardsGeneralAssemblyRoute
@@ -1525,7 +1517,6 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/about'
-    | '/articles'
     | '/board-of-education'
     | '/cities'
     | '/contact'
@@ -1552,7 +1543,7 @@ export interface FileRouteTypes {
     | '/2027/news'
     | '/2027/races'
     | '/2027/senate'
-    | '/articles/$slug'
+    | '/articles/$'
     | '/cities/$city'
     | '/counties/loudoun'
     | '/dashboards/general-assembly'
@@ -1706,7 +1697,7 @@ export interface FileRouteTypes {
     | '/2027/news'
     | '/2027/races'
     | '/2027/senate'
-    | '/articles/$slug'
+    | '/articles/$'
     | '/dashboards/general-assembly'
     | '/data/republicans-vs-democrats'
     | '/find-the-moment/$locality'
@@ -1835,7 +1826,6 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/about'
-    | '/articles'
     | '/board-of-education'
     | '/cities'
     | '/contact'
@@ -1862,7 +1852,7 @@ export interface FileRouteTypes {
     | '/2027/news'
     | '/2027/races'
     | '/2027/senate'
-    | '/articles/$slug'
+    | '/articles/$'
     | '/cities/$city'
     | '/counties/loudoun'
     | '/dashboards/general-assembly'
@@ -1996,7 +1986,6 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
-  ArticlesRoute: typeof ArticlesRouteWithChildren
   BoardOfEducationRoute: typeof BoardOfEducationRoute
   CitiesRoute: typeof CitiesRouteWithChildren
   ContactRoute: typeof ContactRoute
@@ -2023,6 +2012,7 @@ export interface RootRouteChildren {
   R2027NewsRoute: typeof R2027NewsRoute
   R2027RacesRoute: typeof R2027RacesRoute
   R2027SenateRoute: typeof R2027SenateRoute
+  ArticlesSplatRoute: typeof ArticlesSplatRoute
   DashboardsGeneralAssemblyRoute: typeof DashboardsGeneralAssemblyRoute
   DataRepublicansVsDemocratsRoute: typeof DataRepublicansVsDemocratsRoute
   FindTheMomentLocalityRoute: typeof FindTheMomentLocalityRoute
@@ -2032,6 +2022,7 @@ export interface RootRouteChildren {
   MockupsTipsRoute: typeof MockupsTipsRoute
   MockupsVoterGuideRoute: typeof MockupsVoterGuideRoute
   R2027IndexRoute: typeof R2027IndexRoute
+  ArticlesIndexRoute: typeof ArticlesIndexRoute
   DashboardsIndexRoute: typeof DashboardsIndexRoute
   ApiWeeklyConfirmRoute: typeof ApiWeeklyConfirmRoute
   ApiWeeklySubscribeRoute: typeof ApiWeeklySubscribeRoute
@@ -2143,13 +2134,6 @@ declare module '@tanstack/react-router' {
       path: '/about'
       fullPath: '/about'
       preLoaderRoute: typeof AboutRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/articles': {
-      id: '/articles'
-      path: '/articles'
-      fullPath: '/articles'
-      preLoaderRoute: typeof ArticlesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/board-of-education': {
@@ -2343,17 +2327,17 @@ declare module '@tanstack/react-router' {
     }
     '/articles/': {
       id: '/articles/'
-      path: '/'
+      path: '/articles'
       fullPath: '/articles/'
       preLoaderRoute: typeof ArticlesIndexRouteImport
-      parentRoute: typeof ArticlesRoute
+      parentRoute: typeof rootRouteImport
     }
-    '/articles/$slug': {
-      id: '/articles/$slug'
-      path: '/$slug'
-      fullPath: '/articles/$slug'
-      preLoaderRoute: typeof ArticlesSlugRouteImport
-      parentRoute: typeof ArticlesRoute
+    '/articles/$': {
+      id: '/articles/$'
+      path: '/articles/$'
+      fullPath: '/articles/$'
+      preLoaderRoute: typeof ArticlesSplatRouteImport
+      parentRoute: typeof rootRouteImport
     }
     '/cities/': {
       id: '/cities/'
@@ -3240,20 +3224,6 @@ declare module '@tanstack/react-router' {
   }
 }
 
-interface ArticlesRouteChildren {
-  ArticlesSlugRoute: typeof ArticlesSlugRoute
-  ArticlesIndexRoute: typeof ArticlesIndexRoute
-}
-
-const ArticlesRouteChildren: ArticlesRouteChildren = {
-  ArticlesSlugRoute: ArticlesSlugRoute,
-  ArticlesIndexRoute: ArticlesIndexRoute,
-}
-
-const ArticlesRouteWithChildren = ArticlesRoute._addFileChildren(
-  ArticlesRouteChildren,
-)
-
 interface CitiesCityRouteChildren {
   CitiesCityFindTheMomentRoute: typeof CitiesCityFindTheMomentRoute
   CitiesCitySchoolsRoute: typeof CitiesCitySchoolsRoute
@@ -3391,7 +3361,6 @@ const LibraryRouteWithChildren =
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
-  ArticlesRoute: ArticlesRouteWithChildren,
   BoardOfEducationRoute: BoardOfEducationRoute,
   CitiesRoute: CitiesRouteWithChildren,
   ContactRoute: ContactRoute,
@@ -3418,6 +3387,7 @@ const rootRouteChildren: RootRouteChildren = {
   R2027NewsRoute: R2027NewsRoute,
   R2027RacesRoute: R2027RacesRoute,
   R2027SenateRoute: R2027SenateRoute,
+  ArticlesSplatRoute: ArticlesSplatRoute,
   DashboardsGeneralAssemblyRoute: DashboardsGeneralAssemblyRoute,
   DataRepublicansVsDemocratsRoute: DataRepublicansVsDemocratsRoute,
   FindTheMomentLocalityRoute: FindTheMomentLocalityRoute,
@@ -3427,6 +3397,7 @@ const rootRouteChildren: RootRouteChildren = {
   MockupsTipsRoute: MockupsTipsRoute,
   MockupsVoterGuideRoute: MockupsVoterGuideRoute,
   R2027IndexRoute: R2027IndexRoute,
+  ArticlesIndexRoute: ArticlesIndexRoute,
   DashboardsIndexRoute: DashboardsIndexRoute,
   ApiWeeklyConfirmRoute: ApiWeeklyConfirmRoute,
   ApiWeeklySubscribeRoute: ApiWeeklySubscribeRoute,

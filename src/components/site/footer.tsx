@@ -6,7 +6,6 @@ const COLS = [
   {
     h: "Desk",
     items: [
-      { to: "/articles", label: "Articles" },
       { to: "/news", label: "News" },
       { to: "/nova-briefing", label: "NoVA Briefing" },
       { to: "/videos", label: "Videos" },
