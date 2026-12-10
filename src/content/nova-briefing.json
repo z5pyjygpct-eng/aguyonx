@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,245 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-10",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Wednesday, Dec 9) local stories from Loudoun Now, Loudoun Times-Mirror, ARLnow, FFXnow, Potomac Local News, Prince William Times and WTOP, each verified (HTTP 200, headline matched on the live page, Dec 9 ET publish date). 25 items, capped at 25; other verified Dec 9 local stories left out to stay under the cap: Loudoun General Assembly delegation reelection plans, a Sterling post-office renaming bill, an Eastern Loudoun arts center concept, a Leesburg-area molestation arrest, a Woodbridge police blotter item, and Manassas holiday trash-collection changes. Gaps: InsideNoVa unavailable (HTTP 403); Blue Ridge Leader not checked; Loudoun Now RSS/sitemap and Prince William Times RSS rate-limited (HTTP 429), so those outlets were checked via their front pages. Excluded: statewide/regional items (WMATA budget, Metro/North Bethesda), daily roundups (ARLnow/FFXnow Daily Debrief and Morning Notes), sponsored posts, opinion, sports, events and restaurant/retail items.",
+      "items": [
+        {
+          "id": "former-teacher-wins-4-6m-in-lawsuit-against-chapman-deputy-loudounnow-2026-12-09",
+          "county": "Loudoun",
+          "headline": "Former Teacher Wins $4.6M in Lawsuit Against Chapman, Deputy",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/former-teacher-wins-4-6m-in-lawsuit-against-chapman-deputy/article_905d3e1d-fd6a-4d02-bb6b-1d5554f9ddf6.html",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "gulledge-sworn-in-as-hamilton-s-newest-council-member-loudounnow-2026-12-09",
+          "county": "Loudoun",
+          "headline": "Gulledge Sworn in as Hamilton’s Newest Council Member",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/gulledge-sworn-in-as-hamilton-s-newest-council-member/article_5f547517-8d6d-4416-a8b6-cb7b1a5546a0.html",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "leesburg-council-approves-east-market-street-plans-loudounnow-2026-12-09",
+          "county": "Loudoun",
+          "headline": "Leesburg Council Approves East Market Street Plans",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/leesburg/leesburg-council-approves-east-market-street-plans/article_18f3c25b-f63b-4164-9243-70782a1fc92f.html",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "purcellville-council-approves-211k-in-budget-amendments-loudounnow-2026-12-09",
+          "county": "Loudoun",
+          "headline": "Purcellville Council Approves $211K in Budget Amendments",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/purcellville-council-approves-211k-in-budget-amendments/article_99ed721a-59e8-4b33-a9e7-b88ce908ae6e.html",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "purcellville-council-moves-to-boost-staffing-morale-loudounnow-2026-12-09",
+          "county": "Loudoun",
+          "headline": "Purcellville Council Moves to Boost Staffing, Morale",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/purcellville-council-moves-to-boost-staffing-morale/article_9b611673-0b53-4617-8bc8-aa4a2a580cee.html",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "supervisors-to-push-school-board-s-bathroom-funding-request-loudounnow-2026-12-09",
+          "county": "Loudoun",
+          "headline": "Supervisors to Push School Board’s Bathroom Funding Request to Next Budget",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/supervisors-to-push-school-board-s-bathroom-funding-request-to-next-budget/article_7f83de65-109e-4800-ac8b-cd524f7dadfa.html",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "bertaut-nett-khalil-luke-sue-purcellville-resident-for-defam-ltm-2026-12-09",
+          "county": "Loudoun",
+          "headline": "Bertaut, Nett, Khalil, Luke sue Purcellville resident for defamation",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/politics_and_government/bertaut-nett-khalil-luke-sue-purcellville-resident-for-defamation/article_2aa94d96-9422-493f-9824-3dc4367718d0.html",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "purcellville-town-council-weighs-options-for-second-special-ltm-2026-12-09",
+          "county": "Loudoun",
+          "headline": "Purcellville Town Council weighs options for second special election",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/politics_and_government/elections/purcellville-town-council-weighs-options-for-second-special-election/article_c347ffc4-e782-43fd-857c-e3ed6cde0ae3.html",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "special-prosecutor-says-plea-deal-prevents-further-harm-as-n-ltm-2026-12-09",
+          "county": "Loudoun",
+          "headline": "Special prosecutor says plea deal prevents 'further harm' as Nett maintains innocence",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/politics_and_government/levels_of_government/municipal/special-prosecutor-says-plea-deal-prevents-further-harm-as-nett-maintains-innocence/article_94c1b738-4e13-4a7c-bbdf-3abea8a7a2d8.html",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "loudoun-county-sheriff-s-office-says-cascades-homicide-suspe-ltm-2026-12-09",
+          "county": "Loudoun",
+          "headline": "Loudoun County Sheriff's Office says Cascades homicide suspect confessed",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/public_safety/crime_and_courts/cascades-homicide-suspect-confessed-to-shooting-sheriffs-office-says/article_603d799a-95a1-40d8-a634-c69b040dcba4.html",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "county-school-division-mostly-opts-out-of-holiday-gift-progr-pwt-2026-12-09",
+          "county": "Prince William",
+          "headline": "County school division mostly opts out of holiday gift program for kids",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/localnews/county-school-division-mostly-opts-out-of-holiday-gift-program-for-kids/article_bc91030e-676f-4d87-ac0f-f408e9e2f331.html",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "rose-data-centers-to-bloom-at-former-merrifield-garden-cente-pwt-2026-12-09",
+          "county": "Fairfax",
+          "headline": "‘Rose’ data centers to bloom at former Merrifield Garden Center site",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/news/rose-data-centers-to-bloom-at-former-merrifield-garden-center-site/article_712fdb7e-84fe-4445-8dfe-46120e2b9241.html",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "demolition-beginning-soon-at-former-office-building-on-colum-arlnow-2026-12-09",
+          "county": "Arlington",
+          "headline": "Demolition beginning soon at former office building on Columbia Pike",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/09/demolition-beginning-soon-at-former-office-building-on-columbia-pike/",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "county-board-eyes-150k-in-grants-to-combat-hunger-in-arlingt-arlnow-2026-12-09",
+          "county": "Arlington",
+          "headline": "County Board eyes $150K in grants to combat hunger in Arlington",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/09/county-board-eyes-150k-in-grants-to-combat-hunger-in-arlington/",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "rehab-work-on-mount-vernon-trail-gets-underway-this-week-arlnow-2026-12-09",
+          "county": "Arlington",
+          "headline": "Rehab work on Mount Vernon Trail gets underway this week",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/09/rehab-work-on-mount-vernon-trail-gets-underway-this-week/",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "restaurant-owner-tussles-with-county-board-over-parking-issu-arlnow-2026-12-09",
+          "county": "Arlington",
+          "headline": "Restaurant owner tussles with County Board over parking issues in Crystal City",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/09/restaurant-owner-tussles-with-county-board-over-parking-issues-in-crystal-city/",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "aps-special-ed-roundtable-zeroes-in-on-staff-retention-integ-arlnow-2026-12-09",
+          "county": "Arlington",
+          "headline": "APS special ed roundtable zeroes in on staff retention, Integration Station debate",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/09/aps-special-ed-roundtable-zeroes-in-on-staff-retention-integration-station-debate/",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-city-council-approves-new-sales-tax-to-fund-schools-ffxnow-2026-12-09",
+          "county": "Fairfax",
+          "headline": "Fairfax City Council approves new sales tax to fund schools or transportation",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/09/fairfax-city-council-approves-new-sales-tax-to-fund-schools-or-transportation/",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "school-board-member-karl-frisch-to-run-for-providence-distri-ffxnow-2026-12-09",
+          "county": "Fairfax",
+          "headline": "School board member Karl Frisch to run for Providence District supervisor",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/09/school-board-member-karl-frisch-to-run-for-providence-district-supervisor/",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "just-in-teen-convicted-of-murder-for-fatally-shooting-herndo-ffxnow-2026-12-09",
+          "county": "Fairfax",
+          "headline": "JUST IN: Teen convicted of murder for fatally shooting Herndon HS student",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/09/just-in-teen-convicted-of-murder-for-fatal-shooting-of-herndon-hs-student/",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fcps-proposal-for-later-middle-school-start-times-fizzles-ou-ffxnow-2026-12-09",
+          "county": "Fairfax",
+          "headline": "FCPS proposal for later middle school start times fizzles out",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/09/fcps-proposal-for-later-middle-school-start-times-fizzles-out/",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fresh-off-edsall-substation-denial-mason-planning-commission-ffxnow-2026-12-09",
+          "county": "Fairfax",
+          "headline": "Fresh off Edsall substation denial, Mason planning commissioner seeks Senate seat",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/09/fresh-off-edsall-substation-denial-mason-planning-commissioner-seeks-senate-seat/",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-county-names-acting-police-chief-ahead-of-search-nex-ffxnow-2026-12-09",
+          "county": "Fairfax",
+          "headline": "Fairfax County names acting police chief ahead of search next year",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/09/fairfax-county-names-acting-police-chief-ahead-of-search-next-year/",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "brescia-apologizes-to-still-at-likely-final-manassas-school-potomaclocal-2026-12-09",
+          "county": "Prince William",
+          "headline": "Brescia apologizes to Still at likely final Manassas School Board meeting as recount looms",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/12/09/brescia-apologizes-to-still-final-meeting-recount-looms/",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-co-to-hold-off-on-installing-new-automated-li-wtop-2026-12-09",
+          "county": "Prince William",
+          "headline": "Prince William Co. to hold off on installing new automated license plate cameras",
+          "outlet": "WTOP",
+          "url": "https://wtop.com/virginia/2026/12/fw-prince-william-co-to-hold-off-on-installing-new-automated-license-plate-cameras/",
+          "published": "2026-12-09",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": [
+        "InsideNoVa (HTTP 403)",
+        "Loudoun Now RSS and news sitemap (HTTP 429; front page used instead)",
+        "Prince William Times and Loudoun Times-Mirror RSS (HTTP 429; front pages used instead)",
+        "Blue Ridge Leader (not checked)"
+      ]
+    },
     {
       "date": "2026-12-09",
       "status": "ok",
