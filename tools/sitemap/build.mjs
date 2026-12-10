@@ -30,6 +30,7 @@ const sectionOf = (u) => u === "/" ? "Main pages" : u.startsWith("/dashboards") 
 for (const [f, src] of srcs) {
   const route = src.match(/createFileRoute\("([^"]+)"\)/)?.[1];
   if (!route || route.includes("$") || route === "__root") continue;
+  if (route === "/articles" || route.startsWith("/articles/")) continue; // section removed; these routes only redirect Home
   if (route.startsWith("/mockups") && !linked.has(route.replace(/\/$/, ""))) continue;
   if (!route.startsWith("/mockups") && /content:\s*"noindex"/.test(src)) continue; // drafts (e.g. /privacy) stay out until approved
   if (/\/_|_\//.test(route) || route.endsWith("_")) continue;
