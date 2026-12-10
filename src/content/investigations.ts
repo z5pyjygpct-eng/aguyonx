@@ -1,6 +1,6 @@
 import type { Story } from "@/content/types";
 
-export const INVESTIGATIONS: Story[] = [
+const ALL_INVESTIGATIONS: Story[] = [
   {
     "slug": "norton-islamic-center-foia-2026",
     "related": [
@@ -1329,6 +1329,18 @@ export const INVESTIGATIONS: Story[] = [
     ],
   },
 ];
+
+/**
+ * Unpublished investigations: kept in the repo (and their files kept on disk) but not linked,
+ * listed, searched or put in the sitemap. Their old URLs 301 to /investigations.
+ */
+export const UNPUBLISHED_INVESTIGATION_SLUGS: ReadonlySet<string> = new Set([
+  "subramanyam-va10-questions-2026",
+]);
+
+export const INVESTIGATIONS: Story[] = ALL_INVESTIGATIONS.filter(
+  (s) => !UNPUBLISHED_INVESTIGATION_SLUGS.has(s.slug),
+);
 
 export function investigationBySlug(slug: string) {
   return INVESTIGATIONS.find((s) => s.slug === slug);

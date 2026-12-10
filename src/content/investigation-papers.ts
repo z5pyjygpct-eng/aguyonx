@@ -6,7 +6,7 @@ export type InvestigationExtract = {
   text: string;
 };
 
-export const INVESTIGATION_EXTRACTS: InvestigationExtract[] = [
+const ALL_INVESTIGATION_EXTRACTS: InvestigationExtract[] = [
   {
     slug: "norton-islamic-center-foia-2026",
     file: "norton-islamic-center-foia-2026.pdf",
@@ -94,3 +94,9 @@ export const INVESTIGATION_EXTRACTS: InvestigationExtract[] = [
   }
 ];
 
+/** Unpublished papers stay on disk but are left out of site search. */
+const UNPUBLISHED_PAPER_SLUGS = new Set(["subramanyam-va10-questions-2026"]);
+
+export const INVESTIGATION_EXTRACTS: InvestigationExtract[] = ALL_INVESTIGATION_EXTRACTS.filter(
+  (p) => !UNPUBLISHED_PAPER_SLUGS.has(p.slug),
+);

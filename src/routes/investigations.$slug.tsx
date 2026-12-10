@@ -1,6 +1,6 @@
-import { createFileRoute, notFound } from "@tanstack/react-router";
+import { createFileRoute, notFound, redirect } from "@tanstack/react-router";
 import { StoryMissing, StoryPage } from "@/components/story/story-page";
-import { investigationBySlug } from "@/content/investigations";
+import { investigationBySlug, UNPUBLISHED_INVESTIGATION_SLUGS } from "@/content/investigations";
 
 const PAGE_OG_IMAGES: Record<string, string> = {
   "lucas-indictment-senator-who-legalized-pot-2026":
@@ -9,6 +9,12 @@ const PAGE_OG_IMAGES: Record<string, string> = {
 
 export const Route = createFileRoute("/investigations/$slug")({
   component: InvestigationPage,
+  beforeLoad: ({ params }) => {
+    // Unpublished papers: old shared links go to the investigations list (301).
+    if (UNPUBLISHED_INVESTIGATION_SLUGS.has(params.slug)) {
+      throw redirect({ to: "/investigations", statusCode: 301 });
+    }
+  },
   loader: ({ params }) => {
     const story = investigationBySlug(params.slug);
     if (!story) throw notFound();
