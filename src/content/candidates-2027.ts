@@ -125,6 +125,13 @@ export const CANDIDATES_2027: Candidate2027[] = [
     status: "declared",
   },
   {
+    id: "karl-frisch",
+    name: "Karl Frisch",
+    officeSought: "Fairfax Providence District Supervisor (Democratic primary vs. Bryan Graham)",
+    locality: "Fairfax County",
+    status: "declared",
+  },
+  {
     id: "bryan-graham",
     name: "Bryan Graham",
     officeSought: "Fairfax Providence District Supervisor",
