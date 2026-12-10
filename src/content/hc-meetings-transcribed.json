@@ -10604,5 +10604,25 @@
     "duration": "1h 30m",
     "provider": "youtube",
     "playerUrl": "https://www.youtube.com/watch?v=KLKjJvfjtAA"
+  },
+  {
+    "id": "fxco-sb-SIGbd-BhS5M",
+    "venue": "fairfax-county-schools",
+    "title": "Fairfax County School Board Governance Committee Meeting",
+    "date": "2026-12-08",
+    "dateLabel": "Dec 8, 2026",
+    "duration": "2h 1m",
+    "provider": "youtube",
+    "playerUrl": "https://www.youtube.com/watch?v=SIGbd-BhS5M"
+  },
+  {
+    "id": "pwc-bos-3951",
+    "venue": "pwc-bos",
+    "title": "Prince William Board of County Supervisors Meeting — Work Session",
+    "date": "2026-12-08",
+    "dateLabel": "Dec 8, 2026",
+    "duration": "4h 35m",
+    "provider": "granicus-page",
+    "playerUrl": "https://pwcgov.granicus.com/player/clip/3951?redirect=true"
   }
 ]

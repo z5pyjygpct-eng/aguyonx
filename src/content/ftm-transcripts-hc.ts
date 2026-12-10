@@ -10271,5 +10271,26 @@ export const HC_FTM_TRANSCRIPTS: FtmTranscript[] = [
     "engine": "whisper.cpp · large-v3-turbo",
     "generated": "2026-12-08",
     "sourceFile": "pwc-sb-KLKjJvfjtAA.srt"
+  },
+  {
+    "meetingId": "fxco-sb-SIGbd-BhS5M",
+    "venue": "fairfax-county-schools",
+    "url": "/files/find-the-moment/fairfax-county-schools/transcripts/fxco-sb-SIGbd-BhS5M.json",
+    "windowCount": 208,
+    "wordCount": 18442,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-12-09",
+    "sourceFile": "fxco-sb-SIGbd-BhS5M.srt"
+  },
+  {
+    "meetingId": "pwc-bos-3951",
+    "venue": "pwc-bos",
+    "url": "/files/find-the-moment/pwc-bos/transcripts/pwc-bos-3951.json",
+    "windowCount": 640,
+    "wordCount": 43696,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-12-09",
+    "sourceFile": "pwc-bos-3951.srt",
+    "note": "2 repeated segments collapsed"
   }
 ];

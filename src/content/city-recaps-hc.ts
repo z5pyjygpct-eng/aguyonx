@@ -65889,5 +65889,189 @@ export const HC_RECAPS: CityRecap[] = [
         "label": "Adjournment."
       }
     ]
+  },
+  {
+    "slug": "fxco-sb-SIGbd-BhS5M",
+    "meetingId": "fxco-sb-SIGbd-BhS5M",
+    "venue": "fairfax-county-schools",
+    "title": "Fairfax County School Board Governance Committee Meeting",
+    "dateLabel": "Tuesday, December 8, 2026",
+    "whenWhere": "Fairfax County School Board meeting · video 2h 1m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 10, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from the Fairfax County School Board's approved minutes (FCPS BoardDocs). Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (YouTube)",
+          "href": "https://www.youtube.com/watch?v=SIGbd-BhS5M"
+        },
+        {
+          "label": "School Board page (FCPS)",
+          "href": "https://www.fcps.edu/about-fcps/leadership/school-board"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-08-fairfax-county-school-board-governance-committee-meeting.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-08-fairfax-county-school-board-governance-committee-meeting.txt",
+      "pdfNote": "27 pages"
+    },
+    "shareContext": "FCPS, Dec 8, 2026",
+    "moments": [
+      {
+        "seconds": 222,
+        "label": "Governance Committee meeting called to order."
+      },
+      {
+        "seconds": 225,
+        "label": "Approval of a committee member's request to participate remotely."
+      },
+      {
+        "seconds": 290,
+        "label": "Approval of minutes from the October committee meeting."
+      },
+      {
+        "seconds": 321,
+        "label": "Educational technology policies: draft Policy 6402 (innovations in instruction and emerging technology) and Policy 3004 (educational technology); plan to bring drafts to the January 12 work session."
+      },
+      {
+        "seconds": 467,
+        "label": "Draft Policy 6402: purpose statement options."
+      },
+      {
+        "seconds": 674,
+        "label": "Draft Policy 6402: definitions section."
+      },
+      {
+        "seconds": 1307,
+        "label": "Draft Policy 6402: philosophy section."
+      },
+      {
+        "seconds": 2739,
+        "label": "Draft Policy 6402: Section A."
+      },
+      {
+        "seconds": 2913,
+        "label": "Draft Policy 6402: Section B."
+      },
+      {
+        "seconds": 3403,
+        "label": "Draft Policy 6402: Section C, including whether the use tables move to the other policy."
+      },
+      {
+        "seconds": 5042,
+        "label": "Draft Policy 6402: AI systems safeguards section."
+      },
+      {
+        "seconds": 5771,
+        "label": "Draft Policy 6402: Section H (accountability and review of AI tools)."
+      },
+      {
+        "seconds": 6485,
+        "label": "Discussion of draft Policy 3004 (educational technology) and the review timeline."
+      },
+      {
+        "seconds": 7237,
+        "label": "Adjournment."
+      }
+    ]
+  },
+  {
+    "slug": "pwc-bos-3951",
+    "meetingId": "pwc-bos-3951",
+    "venue": "pwc-bos",
+    "title": "Prince William Board of County Supervisors Meeting — Work Session",
+    "dateLabel": "Tuesday, December 8, 2026",
+    "whenWhere": "Prince William County Board of County Supervisors meeting · video 4h 35m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 10, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from Prince William County's adopted Board of County Supervisors minutes / resolutions. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (Prince William County, Granicus)",
+          "href": "https://pwcgov.granicus.com/player/clip/3951"
+        },
+        {
+          "label": "Board of County Supervisors page (Prince William County)",
+          "href": "https://www.pwcva.gov/department/board-county-supervisors"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/pwc-bos/transcripts/coraggio-transcript-pwc-bos-2026-12-08-prince-william-board-of-county-supervisors-meeting-work-session.pdf",
+      "txtUrl": "/files/find-the-moment/pwc-bos/transcripts/coraggio-transcript-pwc-bos-2026-12-08-prince-william-board-of-county-supervisors-meeting-work-session.txt",
+      "pdfNote": "69 pages"
+    },
+    "shareContext": "PWC BOCS, Dec 8, 2026",
+    "moments": [
+      {
+        "seconds": 1189,
+        "label": "Pledge of Allegiance."
+      },
+      {
+        "seconds": 1214,
+        "label": "Public comment time."
+      },
+      {
+        "seconds": 1915,
+        "label": "County Executive time."
+      },
+      {
+        "seconds": 2027,
+        "label": "County Attorney time; motion to authorize a closed meeting (right-of-way acquisition for the Route 1 / Fraley Boulevard widening project)."
+      },
+      {
+        "seconds": 2130,
+        "label": "Work sessions begin."
+      },
+      {
+        "seconds": 2200,
+        "label": "Work session 7.A: winter preparedness planning (National Weather Service, VDOT, Office of Emergency Management)."
+      },
+      {
+        "seconds": 5480,
+        "label": "Work session 7.B: public safety update, beginning with drones as first responders."
+      },
+      {
+        "seconds": 8166,
+        "label": "Public safety update continued: automated enforcement program."
+      },
+      {
+        "seconds": 9099,
+        "label": "Public safety update continued: community safety cameras (automated license plate readers, ALPR)."
+      },
+      {
+        "seconds": 12022,
+        "label": "Work session 7.C: agribusiness and agritourism study (Economic Development and Tourism)."
+      },
+      {
+        "seconds": 15629,
+        "label": "Supervisors' time."
+      },
+      {
+        "seconds": 16326,
+        "label": "Board goes into closed meeting."
+      },
+      {
+        "seconds": 16396,
+        "label": "Certification of the closed meeting."
+      },
+      {
+        "seconds": 16438,
+        "label": "Motion following the closed meeting: settlement of a right-of-way property acquisition for the Route 1 (Fraley Boulevard) widening project."
+      },
+      {
+        "seconds": 16479,
+        "label": "Adjournment."
+      }
+    ]
   }
 ];

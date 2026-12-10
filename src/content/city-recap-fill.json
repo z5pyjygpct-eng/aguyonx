@@ -69198,5 +69198,53 @@
     "href": "https://pwcgov.granicus.com/MinutesViewer.php?view_id=23&clip_id=3948"
    }
   ]
+ },
+ "pwc-bos-3951": {
+  "decisions": [
+   {
+    "item": "6.A",
+    "action": "Approved: Authorize a Closed Meeting. Motion by Supervisor Bailey, second by Supervisor Stewart. (Res. No. 26-708)",
+    "tally": "Unanimous / ABSENT FROM MEETING: Angry",
+    "source": {
+     "label": "Board Brief (Prince William County)",
+     "href": "https://pwcgov.granicus.com/MinutesViewer.php?view_id=23&clip_id=3951"
+    }
+   },
+   {
+    "item": "9.A",
+    "action": "Approved: Certify the Closed Meeting. Motion by Supervisor Boddye, second by Supervisor Gordy. (Res. No. 26-709)",
+    "tally": "Unanimous / ABSENT FROM MEETING: Angry",
+    "source": {
+     "label": "Board Brief (Prince William County)",
+     "href": "https://pwcgov.granicus.com/MinutesViewer.php?view_id=23&clip_id=3951"
+    }
+   },
+   {
+    "item": "9. Closed Meeting",
+    "action": "Approved: Authorize Settlement of the Acquisition of the Property Located at 18014 Fraley Boulevard Owned by Reliable Auto Sales and Services, Inc., also Known of Record as Reliable Auto Sales and Service, Inc., a Virginia Corporation - Route 1 (Fraley Boulevard) Widening Project - Potomac Magisterial District. Motion by Supervisor Bailey, second by Supervisor Stewart. (Res. No. 26-710)",
+    "tally": "Unanimous / ABSENT FROM MEETING: Angry",
+    "source": {
+     "label": "Board Brief (Prince William County)",
+     "href": "https://pwcgov.granicus.com/MinutesViewer.php?view_id=23&clip_id=3951"
+    }
+   },
+   {
+    "item": "10.A",
+    "action": "Approved: Adjourn the Meeting at 6:25 P.M.. Motion by Supervisor Boddye, second by Supervisor Stewart. (Res. No. 26-711)",
+    "tally": "Unanimous / ABSENT FROM MEETING: Angry",
+    "source": {
+     "label": "Board Brief (Prince William County)",
+     "href": "https://pwcgov.granicus.com/MinutesViewer.php?view_id=23&clip_id=3951"
+    }
+   }
+  ],
+  "noVotesRecorded": false,
+  "votesSource": "brief",
+  "links": [
+   {
+    "label": "Board Brief (official actions, PWC Granicus)",
+    "href": "https://pwcgov.granicus.com/MinutesViewer.php?view_id=23&clip_id=3951"
+   }
+  ]
  }
 }
