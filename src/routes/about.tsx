@@ -5,8 +5,10 @@ import { SITE } from "@/content/site";
 import { BOOKS } from "@/content/books";
 import { V4Main } from "@/components/site/lcps-v4";
 import { Breadcrumbs } from "@/components/site/breadcrumbs";
+import { pageDesc } from "@/lib/page-meta";
 
-export const Route = createFileRoute("/about")({ component: AboutPage });
+export const Route = createFileRoute("/about")({
+  head: () => ({ meta: [{ title: "About · A Guy on X" }, ...pageDesc("About A Guy on X and aguyonx.com: who runs it, why it exists, and the books behind it.", "About")] }), component: AboutPage });
 
 function AboutPage() {
   return (

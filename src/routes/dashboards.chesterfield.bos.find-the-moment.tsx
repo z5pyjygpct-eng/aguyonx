@@ -4,11 +4,12 @@ import { FtmV4Page } from "@/components/site/venue-v4";
 import { V4_VENUES } from "@/lib/v4-venues";
 import { ccMeetings } from "@/lib/civicclerk-v4";
 import { CityMeetingSearch } from "@/components/site/city-meeting-search";
+import { pageDesc } from "@/lib/page-meta";
 
 const DATA = ccMeetings("chesterfield-bos");
 export const Route = createFileRoute("/dashboards/chesterfield/bos/find-the-moment")({
   validateSearch: (s: Record<string, unknown>) => ({ page: Math.max(1, Number(s.page) || 1) }),
-  head: () => ({ meta: [{ title: "Chesterfield BOS Find the Moment · A Guy on X" }] }),
+  head: () => ({ meta: [{ title: "Chesterfield BOS Find the Moment · A Guy on X" }, ...pageDesc("Search Chesterfield BOS meeting videos and jump to the moment a topic came up.", "Chesterfield BOS Find the Moment")] }),
   component: Page,
 });
 

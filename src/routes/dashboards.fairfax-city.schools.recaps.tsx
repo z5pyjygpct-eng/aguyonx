@@ -3,13 +3,14 @@ import { SiteShell } from "@/components/site/shell";
 import { RecapsV4Page } from "@/components/site/venue-v4";
 import { V4_VENUES } from "@/lib/v4-venues";
 import { albMeetings, albRecaps } from "@/lib/albemarle-v4";
+import { pageDesc } from "@/lib/page-meta";
 
 
 const DATA = albRecaps("fairfax-city-schools");
 void albMeetings; void albRecaps;
 export const Route = createFileRoute("/dashboards/fairfax-city/schools/recaps")({
   validateSearch: (s: Record<string, unknown>) => ({ page: Math.max(1, Number(s.page) || 1) }),
-  head: () => ({ meta: [{ title: "Fairfax City Schools Meeting Recaps · A Guy on X" }] }),
+  head: () => ({ meta: [{ title: "Fairfax City Schools Meeting Recaps · A Guy on X" }, ...pageDesc("Date-first recaps of Fairfax City Schools meetings, from the meeting video and official records.", "Fairfax City Schools Meeting Recaps")] }),
   component: Page,
 });
 

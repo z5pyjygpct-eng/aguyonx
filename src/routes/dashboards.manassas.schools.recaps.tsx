@@ -3,13 +3,14 @@ import { SiteShell } from "@/components/site/shell";
 import { RecapsV4Page } from "@/components/site/venue-v4";
 import { V4_VENUES } from "@/lib/v4-venues";
 import { albMeetings, albRecaps } from "@/lib/albemarle-v4";
+import { pageDesc } from "@/lib/page-meta";
 
 
 const DATA = albRecaps("manassas-schools");
 void albMeetings; void albRecaps;
 export const Route = createFileRoute("/dashboards/manassas/schools/recaps")({
   validateSearch: (s: Record<string, unknown>) => ({ page: Math.max(1, Number(s.page) || 1) }),
-  head: () => ({ meta: [{ title: "MCPS Meeting Recaps · A Guy on X" }] }),
+  head: () => ({ meta: [{ title: "MCPS Meeting Recaps · A Guy on X" }, ...pageDesc("Date-first recaps of MCPS meetings, from the meeting video and official records.", "MCPS Meeting Recaps")] }),
   component: Page,
 });
 

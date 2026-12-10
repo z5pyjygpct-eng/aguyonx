@@ -4,8 +4,10 @@ import { HomeSearch } from "@/components/site/home-search";
 import { ArrowRight } from "lucide-react";
 import { LEGACY_SOON, LEGACY_TILE, LegacyHero, LegacyV4 } from "@/components/site/legacy-v4";
 import { COUNTY_SHELVES, type ShelfDoor } from "@/content/counties";
+import { pageDesc } from "@/lib/page-meta";
 
-export const Route = createFileRoute("/counties/")({ component: CountiesIndex });
+export const Route = createFileRoute("/counties/")({
+  head: () => ({ meta: [{ title: "VA Counties · A Guy on X" }, ...pageDesc("Virginia counties on aguyonx.com, with their boards of supervisors, school boards and meeting tools.", "VA Counties")] }), component: CountiesIndex });
 
 function DoorCard({ door }: { door: ShelfDoor }) {
   if (door.live && door.to) {

@@ -1,10 +1,11 @@
 import { createFileRoute, notFound, redirect } from "@tanstack/react-router";
 import { StoryMissing, StoryPage } from "@/components/story/story-page";
 import { investigationBySlug, UNPUBLISHED_INVESTIGATION_SLUGS } from "@/content/investigations";
+import { pageDesc } from "@/lib/page-meta";
 
 const PAGE_OG_IMAGES: Record<string, string> = {
   "lucas-indictment-senator-who-legalized-pot-2026":
-    "https://aguyonx.com/og/lucas-indictment-senator-who-legalized-pot-2026.png",
+    "https://aguyonx.com/og/lucas-indictment-senator-who-legalized-pot-2026-v2.png",
 };
 
 export const Route = createFileRoute("/investigations/$slug")({
@@ -20,11 +21,19 @@ export const Route = createFileRoute("/investigations/$slug")({
     if (!story) throw notFound();
     return { story };
   },
-  head: ({ params }) => {
+  head: ({ params, loaderData }) => {
+    const story = loaderData?.story;
+    const meta: Array<Record<string, string>> = story
+      ? [
+          { title: `${story.title} · A Guy on X` },
+          ...pageDesc(story.dek ?? "An aguyonx.com investigation built from public records.", story.title),
+        ]
+      : [];
     const img = PAGE_OG_IMAGES[params.slug];
-    if (!img) return {};
+    if (!img) return { meta };
     return {
       meta: [
+        ...meta,
         { property: "og:image", content: img },
         { property: "og:image:width", content: "1200" },
         { property: "og:image:height", content: "630" },

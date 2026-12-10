@@ -3,11 +3,12 @@ import { SiteShell } from "@/components/site/shell";
 import { RecapsV4Page } from "@/components/site/venue-v4";
 import { V4_VENUES } from "@/lib/v4-venues";
 import { albRecaps } from "@/lib/albemarle-v4";
+import { pageDesc } from "@/lib/page-meta";
 
 const DATA = albRecaps("pwc-schools");
 export const Route = createFileRoute("/dashboards/prince-william/schools/recaps")({
   validateSearch: (s: Record<string, unknown>) => ({ page: Math.max(1, Number(s.page) || 1) }),
-  head: () => ({ meta: [{ title: "PWCS Meeting Recaps · A Guy on X" }] }),
+  head: () => ({ meta: [{ title: "PWCS Meeting Recaps · A Guy on X" }, ...pageDesc("Date-first recaps of PWCS meetings, from the meeting video and official records.", "PWCS Meeting Recaps")] }),
   component: Page,
 });
 

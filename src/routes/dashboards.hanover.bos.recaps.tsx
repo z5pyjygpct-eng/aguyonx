@@ -3,11 +3,12 @@ import { SiteShell } from "@/components/site/shell";
 import { RecapsV4Page } from "@/components/site/venue-v4";
 import { V4_VENUES } from "@/lib/v4-venues";
 import { albRecaps } from "@/lib/albemarle-v4";
+import { pageDesc } from "@/lib/page-meta";
 
 const DATA = albRecaps("hanover-bos");
 export const Route = createFileRoute("/dashboards/hanover/bos/recaps")({
   validateSearch: (s: Record<string, unknown>) => ({ page: Math.max(1, Number(s.page) || 1) }),
-  head: () => ({ meta: [{ title: "Hanover BOS Meeting Recaps · A Guy on X" }] }),
+  head: () => ({ meta: [{ title: "Hanover BOS Meeting Recaps · A Guy on X" }, ...pageDesc("Date-first recaps of Hanover BOS meetings, from the meeting video and official records.", "Hanover BOS Meeting Recaps")] }),
   component: Page,
 });
 

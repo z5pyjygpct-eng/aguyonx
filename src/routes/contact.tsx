@@ -2,8 +2,10 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site/shell";
 import { LegacyHero, LegacyV4 } from "@/components/site/legacy-v4";
 import { SITE } from "@/content/site";
+import { pageDesc } from "@/lib/page-meta";
 
-export const Route = createFileRoute("/contact")({ component: ContactPage });
+export const Route = createFileRoute("/contact")({
+  head: () => ({ meta: [{ title: "Contact · A Guy on X" }, ...pageDesc("How to reach the A Guy on X desk with a question, a correction or a tip.", "Contact")] }), component: ContactPage });
 
 function ContactPage() {
   return (

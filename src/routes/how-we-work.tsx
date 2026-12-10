@@ -1,9 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { DocPage } from "@/components/site/doc-page";
 import { FTM_TRANSCRIPTS } from "@/content/ftm-transcripts";
+import { pageDesc } from "@/lib/page-meta";
 
 export const Route = createFileRoute("/how-we-work")({
-  head: () => ({ meta: [{ title: "How we work (draft) · A Guy on X" }, { name: "robots", content: "noindex" }] }),
+  head: () => ({ meta: [{ title: "How we work · A Guy on X" }, ...pageDesc("Where our information comes from, and how we check it.", "How we work"), { name: "robots", content: "noindex" }] }),
   component: Page,
 });
 

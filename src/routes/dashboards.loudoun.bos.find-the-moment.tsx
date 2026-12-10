@@ -6,6 +6,7 @@ import { FtmV4Page, type V4Meeting } from "@/components/site/venue-v4";
 import { V4_VENUES } from "@/lib/v4-venues";
 import { bosKind, hostFromUrl } from "@/lib/v4-kinds";
 import { LOUDOUN_MEETINGS } from "@/content/loudoun";
+import { pageDesc } from "@/lib/page-meta";
 
 const MEETINGS: V4Meeting[] = LOUDOUN_MEETINGS.map((m) => ({
   id: m.id, dateLabel: m.dateLabel, title: m.title.replace(/^Loudoun BOS /, "Board of Supervisors "), kind: bosKind(m.title),
@@ -14,7 +15,7 @@ const MEETINGS: V4Meeting[] = LOUDOUN_MEETINGS.map((m) => ({
 }));
 export const Route = createFileRoute("/dashboards/loudoun/bos/find-the-moment")({
   validateSearch: (s: Record<string, unknown>) => ({ page: Math.max(1, Number(s.page) || 1) }),
-  head: () => ({ meta: [{ title: "Loudoun BOS Find the Moment · A Guy on X" }] }),
+  head: () => ({ meta: [{ title: "Loudoun BOS Find the Moment · A Guy on X" }, ...pageDesc("Search Loudoun BOS meeting videos and jump to the moment a topic came up.", "Loudoun BOS Find the Moment")] }),
   component: Page,
 });
 

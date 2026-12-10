@@ -5,10 +5,12 @@ import { HomeSearch } from "@/components/site/home-search";
 import { V4Main } from "@/components/site/lcps-v4";
 import { STORY_TILE, StoryHero, StoryMeta } from "@/components/story/story-page";
 import { INVESTIGATIONS } from "@/content/investigations";
+import { pageDesc } from "@/lib/page-meta";
 
 const INDEX_TILE = STORY_TILE.replace("sm:grid-cols-12 sm:items-center", "h-full content-start");
 
-export const Route = createFileRoute("/investigations/")({ component: InvestigationsIndex });
+export const Route = createFileRoute("/investigations/")({
+  head: () => ({ meta: [{ title: "Investigations · A Guy on X" }, ...pageDesc("Long-form investigations built from public records, each with its sources listed and a PDF to download.", "Investigations")] }), component: InvestigationsIndex });
 
 function InvestigationsIndex() {
   return (

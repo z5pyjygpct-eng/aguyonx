@@ -5,6 +5,7 @@ import { V4Main } from "@/components/site/lcps-v4";
 import { GA_PREVIEW_ROBOTS } from "@/lib/ga-dashboard";
 import { V4_VENUES } from "@/lib/v4-venues";
 import { Breadcrumbs } from "@/components/site/breadcrumbs";
+import { pageDesc } from "@/lib/page-meta";
 
 /**
  * Got Tips? (preview, noindex). No form and no backend: every button is a plain mailto link that opens the
@@ -12,7 +13,7 @@ import { Breadcrumbs } from "@/components/site/breadcrumbs";
  * Privacy + "What happens next" wording is DRAFT for Scott's review. /mockups/tips is the earlier mockup (unchanged).
  */
 export const Route = createFileRoute("/tips")({
-  head: () => ({ meta: [{ title: "Got Tips? · A Guy on X" }, ...GA_PREVIEW_ROBOTS] }),
+  head: () => ({ meta: [{ title: "Got Tips? · A Guy on X" }, ...pageDesc("Send a tip about a Virginia public body, and see what happens after you do.", "Got Tips?"), ...GA_PREVIEW_ROBOTS] }),
   component: TipsPage,
 });
 

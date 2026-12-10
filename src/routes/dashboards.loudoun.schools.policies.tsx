@@ -6,9 +6,10 @@ import { V4VenueHero, FoiaButton } from "@/components/site/venue-v4";
 import { V4_VENUES } from "@/lib/v4-venues";
 import { LcpsPolicySearch } from "@/components/site/lcps-policy-search";
 import { LCPS_POLICIES, LCPS_POLICY_BOOK, LCPS_POLICY_SECTIONS, lcpsPolicyCount, lcpsPolicyHostedCount, lcpsPolicyHref, type LcpsPolicy } from "@/content/lcps-policies";
+import { pageDesc } from "@/lib/page-meta";
 
 export const Route = createFileRoute("/dashboards/loudoun/schools/policies")({
-  head: () => ({ meta: [{ title: "LCPS Policies · A Guy on X" }] }),
+  head: () => ({ meta: [{ title: "LCPS Policies · A Guy on X" }, ...pageDesc("LCPS policies, with links to the official policy documents.", "LCPS Policies")] }),
   component: Page,
 });
 

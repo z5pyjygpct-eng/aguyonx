@@ -2,10 +2,11 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site/shell";
 import { DashboardTemplate } from "@/components/site/dashboard-template";
 import { DASHBOARD_BY_SLUG } from "@/lib/dashboards";
+import { pageDesc } from "@/lib/page-meta";
 
 export const Route = createFileRoute("/dashboards/$body/")({
   head: ({ params }) => ({
-    meta: [{ title: `${DASHBOARD_BY_SLUG[params.body]?.title ?? "Dashboard"} Dashboard · A Guy on X` }],
+    meta: [{ title: `${DASHBOARD_BY_SLUG[params.body]?.title ?? "Dashboard"} Dashboard · A Guy on X` }, ...pageDesc(`${DASHBOARD_BY_SLUG[params.body]?.title ?? "Local"} dashboard on aguyonx.com: public bodies, meetings and local news in one place.`, `${DASHBOARD_BY_SLUG[params.body]?.title ?? "Dashboard"} Dashboard`)],
   }),
   component: Page,
 });

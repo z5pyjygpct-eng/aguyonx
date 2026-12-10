@@ -17,20 +17,20 @@ const ALL_INVESTIGATIONS: Story[] = [
       }
     ],
     "kind": "investigation",
-    "title": "FOIA's for the Norton, VA Islamic Center",
-    "dek": "FOIA's should be sent to: Jeff Shupe, City Manager - jeffs@nortonva.org. Ready-made Virginia Freedom of Information Act requests any Virginia resident can copy and send to get the emails, texts, permits, money records and meeting records behind the planned Islamic center at 702 Park Avenue NW.",
+    "title": "FOIAs for the Norton, VA Islamic Center",
+    "dek": "FOIAs should be sent to: Jeff Shupe, City Manager - jeffs@nortonva.org. Ready-made Virginia Freedom of Information Act requests any Virginia resident can copy and send to get the emails, texts, permits, money records and meeting records behind the planned Islamic center at 702 Park Avenue NW.",
     "date": "2026-11-25",
     "displayDate": "November 25, 2026",
     "topic": "Accountability",
     "kicker": "Norton / Wise County",
     "image": "/images/investigations/norton-islamic-center-foia-2026.png",
-    "imageAlt": "Cover of FOIA's for the Norton, VA Islamic Center",
+    "imageAlt": "Cover of FOIAs for the Norton, VA Islamic Center",
     "access": "public",
     "readMinutes": 20,
     "body": [
       {
         "type": "callout",
-        "title": "FOIA's should be sent to",
+        "title": "FOIAs should be sent to",
         "text": "Jeff Shupe, City Manager -",
         "link": {
           "href": "mailto:jeffs@nortonva.org",
@@ -141,7 +141,7 @@ const ALL_INVESTIGATIONS: Story[] = [
     "documents": [
       {
         "id": "pdf",
-        "title": "FOIA's for the Norton, VA Islamic Center (PDF)",
+        "title": "FOIAs for the Norton, VA Islamic Center (PDF)",
         "href": "/files/investigations/norton-islamic-center-foia-2026.pdf",
         "kind": "pdf"
       },
@@ -164,7 +164,7 @@ const ALL_INVESTIGATIONS: Story[] = [
     "related": [
       {
         "type": "investigation",
-        "title": "FOIA's for the Norton, VA Islamic Center (ready-made records requests)",
+        "title": "FOIAs for the Norton, VA Islamic Center (ready-made records requests)",
         "href": "/investigations/norton-islamic-center-foia-2026"
       },
       {
@@ -515,7 +515,7 @@ const ALL_INVESTIGATIONS: Story[] = [
       {
         "type": "graphic",
         "title": "Share graphic (1080×1080)",
-        "href": "/images/investigations/lucas-indictment-senator-who-legalized-pot-2026-graphic-1080.png"
+        "href": "/images/investigations/lucas-indictment-senator-who-legalized-pot-2026-graphic-1080-v2.png"
       },
       {
         "type": "pdf",
@@ -591,7 +591,7 @@ const ALL_INVESTIGATIONS: Story[] = [
       {
         "id": "graphic",
         "title": "Share graphic (1080×1080)",
-        "href": "/images/investigations/lucas-indictment-senator-who-legalized-pot-2026-graphic-1080.png",
+        "href": "/images/investigations/lucas-indictment-senator-who-legalized-pot-2026-graphic-1080-v2.png",
         "kind": "link"
       }
     ]
@@ -602,7 +602,7 @@ const ALL_INVESTIGATIONS: Story[] = [
       {
         "type": "graphic",
         "title": "Share graphic (1600×900)",
-        "href": "/images/investigations/va-democrats-same-issues-same-side-in-court-2026-graphic.png"
+        "href": "/images/investigations/va-democrats-same-issues-same-side-in-court-2026-graphic-v2.png"
       },
       {
         "type": "x-thread",
@@ -617,14 +617,14 @@ const ALL_INVESTIGATIONS: Story[] = [
       }
     ],
     "kind": "investigation",
-    "title": "Same Issues, Same Side in Court",
-    "dek": "How Jay Jones, Abigail Spanberger and Virginia Democrats line up with the groups Data Republican named",
+    "title": "Same Side in Court, No Coordination Found",
+    "dek": "Where Jay Jones, Abigail Spanberger and Virginia Democrats took the same side as the groups Data Republican named, and why that is not proof they worked together",
     "date": "2026-10-20",
     "displayDate": "October 20, 2026",
     "topic": "Elections",
     "kicker": "Virginia",
     "image": "/images/investigations/va-democrats-same-issues-same-side-in-court-2026.png",
-    "imageAlt": "Cover of Same Issues, Same Side in Court",
+    "imageAlt": "Cover of Same Side in Court, No Coordination Found",
     "access": "public",
     "readMinutes": 12,
     "body": [
@@ -638,7 +638,7 @@ const ALL_INVESTIGATIONS: Story[] = [
       },
       {
         "type": "p",
-        "text": "On October 19, Data Republican posted two threads about a web of pro-democracy groups getting ready for the 2026 midterms. Virginia isn't in her videos. But I wanted to know how Virginia's own Democrats line up with what those groups are calling for.",
+        "text": "On October 19, Data Republican posted two threads about pro-democracy groups getting ready for the 2026 midterms. Virginia isn't in her videos. But I wanted to know how Virginia's own Democrats line up with what those groups are calling for.",
         "cites": [
           "c1",
           "c2"
@@ -658,7 +658,7 @@ const ALL_INVESTIGATIONS: Story[] = [
       },
       {
         "type": "p",
-        "text": "I'm not claiming anyone took orders. I'm showing you who is pushing what, and who in Richmond is doing it."
+        "text": "To be plain: I found no coordination, no direction and no shared staff between these groups and Jones or Spanberger. Being on the same side isn't the same as working together. This just shows where they line up on the record."
       },
       {
         "type": "p",
@@ -710,7 +710,7 @@ const ALL_INVESTIGATIONS: Story[] = [
     "documents": [
       {
         "id": "pdf",
-        "title": "Same Issues, Same Side in Court (PDF)",
+        "title": "Same Side in Court, No Coordination Found (PDF)",
         "href": "/files/investigations/va-democrats-same-issues-same-side-in-court-2026.pdf",
         "kind": "pdf"
       }

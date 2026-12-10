@@ -13,8 +13,10 @@ import { newsNewestFirst, type NewsItem } from "@/content/news";
 import briefing from "@/content/nova-briefing.json";
 import { COMING_SOON_LOCALITIES, DASHBOARDS } from "@/lib/dashboards";
 import { FEATURED_SECTIONS, featuredPool, pickFeatured } from "@/lib/featured-rotation";
+import { pageDesc } from "@/lib/page-meta";
 
-export const Route = createFileRoute("/")({ component: Home });
+export const Route = createFileRoute("/")({
+  head: () => ({ meta: [{ title: "A Guy on X" }, ...pageDesc("Free, plain-language tools for following Virginia government: meeting videos by moment, recaps, investigations, bills and the 2027 elections.", "A Guy on X")] }), component: Home });
 
 const PRIORITY = ["Loudoun", "Fairfax", "Prince William", "Arlington", "Statewide"] as const;
 type Loc = (typeof PRIORITY)[number];

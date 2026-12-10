@@ -5,10 +5,11 @@ import { ArrowRight } from "lucide-react";
 import { LEGACY_TILE, LegacyHero, LegacyV4 } from "@/components/site/legacy-v4";
 import { SENATE_MEETINGS, senateTranscriptCount } from "@/content/va-senate";
 import { HOUSE_MEETINGS, houseTranscriptCount } from "@/content/va-house";
+import { pageDesc } from "@/lib/page-meta";
 
 export const Route = createFileRoute("/general-assembly/")({
   component: GeneralAssemblyIndex,
-  head: () => ({ meta: [{ title: "Virginia General Assembly · Find the Moment · A Guy on X" }] }),
+  head: () => ({ meta: [{ title: "Virginia General Assembly · Find the Moment · A Guy on X" }, ...pageDesc("Virginia General Assembly floor sessions for the House and Senate, with meeting video you can search by moment.", "Virginia General Assembly · Find the Moment")] }),
 });
 
 function GeneralAssemblyIndex() {

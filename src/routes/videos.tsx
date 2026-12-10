@@ -4,8 +4,10 @@ import { V4Main } from "@/components/site/lcps-v4";
 import { HomeSearch } from "@/components/site/home-search";
 import { VIDEOS, VIDEOS_DEK } from "@/content/videos";
 import { Breadcrumbs } from "@/components/site/breadcrumbs";
+import { pageDesc } from "@/lib/page-meta";
 
-export const Route = createFileRoute("/videos")({ component: VideosIndex });
+export const Route = createFileRoute("/videos")({
+  head: () => ({ meta: [{ title: "Videos · A Guy on X" }, ...pageDesc("Short videos from aguyonx.com: site tours, how-tos and clips from public meetings and local reporting.", "Videos")] }), component: VideosIndex });
 
 function formatDate(iso: string) {
   const [y, m, d] = iso.split("-").map(Number);

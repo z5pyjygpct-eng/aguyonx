@@ -1,10 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { DocPage } from "@/components/site/doc-page";
 import DATA from "@/lib/sitemap.gen.json";
+import { pageDesc } from "@/lib/page-meta";
 
 /** Human sitemap. Built from routes + data by tools/sitemap/build.mjs (same list as /sitemap.xml). */
 export const Route = createFileRoute("/sitemap")({
-  head: () => ({ meta: [{ title: "Site map · A Guy on X" }] }),
+  head: () => ({ meta: [{ title: "Site map · A Guy on X" }, ...pageDesc("Every public page on aguyonx.com in one list.", "Site map")] }),
   component: Page,
 });
 

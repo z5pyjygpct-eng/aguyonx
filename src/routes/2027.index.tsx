@@ -12,6 +12,7 @@ import CO from "@/lib/elections-2027-co.json";
 import type { Race } from "@/lib/elections-2027";
 import { rowsForView, VIEW_BY_ID } from "@/lib/elections-2027-challengers";
 import { localGaps, localSections, type LocalFile, type LocalOffice } from "@/lib/elections-2027-local";
+import { pageDesc } from "@/lib/page-meta";
 
 /**
  * /2027: 2027 Election Dashboard landing page. Same hero, search bar, column cards, tiles and gold News box
@@ -25,7 +26,7 @@ export const Route = createFileRoute("/2027/")({
     const s = (location.search ?? {}) as Record<string, unknown>;
     if (OLD_KEYS.some((k) => s[k] !== undefined && s[k] !== "")) throw redirect({ to: "/2027/races", search: s as never, hash: location.hash || undefined });
   },
-  head: () => ({ meta: [{ title: "2027 Election Dashboard · A Guy on X" }, { name: "robots", content: "noindex" }] }),
+  head: () => ({ meta: [{ title: "2027 Election Dashboard · A Guy on X" }, ...pageDesc("Virginia's 2027 elections: the seats on the ballot, who holds them and who has filed or announced.", "2027 Election Dashboard"), { name: "robots", content: "noindex" }] }),
   component: Page,
 });
 

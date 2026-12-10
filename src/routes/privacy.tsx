@@ -1,8 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { DocPage } from "@/components/site/doc-page";
+import { pageDesc } from "@/lib/page-meta";
 
 export const Route = createFileRoute("/privacy")({
-  head: () => ({ meta: [{ title: "Privacy · A Guy on X" }] }),
+  head: () => ({ meta: [{ title: "Privacy · A Guy on X" }, ...pageDesc("What this website keeps track of, in plain words.", "Privacy")] }),
   component: () => (
     <DocPage crumb="Privacy" titleA="Privacy" dek="What this website keeps track of, in plain words.">
       <p>This page describes how the site is built today. It is not a legal document.</p>
