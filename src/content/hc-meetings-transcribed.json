@@ -10624,5 +10624,15 @@
     "duration": "4h 35m",
     "provider": "granicus-page",
     "playerUrl": "https://pwcgov.granicus.com/player/clip/3951?redirect=true"
+  },
+  {
+    "id": "fxco-bos-4366",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Board of Supervisors Meeting",
+    "date": "2026-12-08",
+    "dateLabel": "Dec 8, 2026",
+    "duration": "7h 0m",
+    "provider": "granicus-page",
+    "playerUrl": "https://video.fairfaxcounty.gov/player/clip/4366?redirect=true"
   }
 ]

@@ -10292,5 +10292,15 @@ export const HC_FTM_TRANSCRIPTS: FtmTranscript[] = [
     "generated": "2026-12-09",
     "sourceFile": "pwc-bos-3951.srt",
     "note": "2 repeated segments collapsed"
+  },
+  {
+    "meetingId": "fxco-bos-4366",
+    "venue": "fairfax-county-bos",
+    "url": "/files/find-the-moment/fairfax-county-bos/transcripts/fxco-bos-4366.json",
+    "windowCount": 1054,
+    "wordCount": 60280,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-12-10",
+    "sourceFile": "fxco-bos-4366.srt"
   }
 ];

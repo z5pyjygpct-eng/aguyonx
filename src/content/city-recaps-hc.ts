@@ -66073,5 +66073,199 @@ export const HC_RECAPS: CityRecap[] = [
         "label": "Adjournment."
       }
     ]
+  },
+  {
+    "slug": "fxco-bos-4366",
+    "meetingId": "fxco-bos-4366",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Board of Supervisors Meeting",
+    "dateLabel": "Tuesday, December 8, 2026",
+    "whenWhere": "Fairfax County Board of Supervisors meeting · video 7h 0m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 11, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from Fairfax County's adopted Board of Supervisors minutes / Board Summary. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (Fairfax County)",
+          "href": "https://video.fairfaxcounty.gov/player/clip/4366"
+        },
+        {
+          "label": "Board of Supervisors page (Fairfax County)",
+          "href": "https://www.fairfaxcounty.gov/boardofsupervisors/"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-08-fairfax-county-board-of-supervisors-meeting.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-08-fairfax-county-board-of-supervisors-meeting.txt",
+      "pdfNote": "104 pages"
+    },
+    "shareContext": "Fairfax BOS, Dec 8, 2026",
+    "moments": [
+      {
+        "seconds": 6,
+        "label": "Meeting opens; presentations."
+      },
+      {
+        "seconds": 237,
+        "label": "Presentation of the 2026 VACo (Virginia Association of Counties) Achievement Awards."
+      },
+      {
+        "seconds": 1260,
+        "label": "Proclamation: January 19–25, 2027 as Teen Cancer Awareness Week."
+      },
+      {
+        "seconds": 1825,
+        "label": "Resolution recognizing county election officers who have served in more than 50 elections."
+      },
+      {
+        "seconds": 2970,
+        "label": "Resolution recognizing a former Board chairman's decades of public service."
+      },
+      {
+        "seconds": 4406,
+        "label": "Presentation by the Electoral Board on Election Year 2026."
+      },
+      {
+        "seconds": 6567,
+        "label": "Board appointments to citizen boards, authorities, commissions and advisory groups."
+      },
+      {
+        "seconds": 6638,
+        "label": "Board adoption of the 2027 State and Federal Legislative Program."
+      },
+      {
+        "seconds": 7120,
+        "label": "Matters presented by Board members."
+      },
+      {
+        "seconds": 9516,
+        "label": "Items presented by the County Executive: administrative items 1–10."
+      },
+      {
+        "seconds": 9865,
+        "label": "Action item 1: scheduling a vote on proposed amendments to the Rules of Procedure."
+      },
+      {
+        "seconds": 9900,
+        "label": "Action item 2: revisions to the Personnel Regulations."
+      },
+      {
+        "seconds": 9930,
+        "label": "Action item 3: bond underwriter pool."
+      },
+      {
+        "seconds": 9950,
+        "label": "Action item 4: sale of general obligation public improvement bonds and refunding bonds."
+      },
+      {
+        "seconds": 9984,
+        "label": "Action item 5: waiver to administer four precincts as split precincts (Franconia and Springfield Districts)."
+      },
+      {
+        "seconds": 10039,
+        "label": "Action item 6: funding allocations for active transportation improvement projects and maintenance."
+      },
+      {
+        "seconds": 10212,
+        "label": "Information item: FY 2026 Annual Comprehensive Financial Report (ACFR) and Popular Annual Financial Report (PAFR)."
+      },
+      {
+        "seconds": 10340,
+        "label": "Closed session."
+      },
+      {
+        "seconds": 11102,
+        "label": "Public hearings begin."
+      },
+      {
+        "seconds": 11229,
+        "label": "Public hearing: SE-2026-PR-00022 (Diamond Z Engineering, Inc.), Providence District."
+      },
+      {
+        "seconds": 11491,
+        "label": "Public hearing: SE-2025-DR-00047 (FCGP-Metro Development LLC), Dranesville District (intent to defer to Jan 12, 2027)."
+      },
+      {
+        "seconds": 11532,
+        "label": "Public hearing: SE-2026-DR-00008 (Hitt HQ, LLC), Dranesville District."
+      },
+      {
+        "seconds": 12688,
+        "label": "Public hearing: SE-2025-SU-00030 (Bazaar Depot LLC d/b/a Cozmo One), Sully District."
+      },
+      {
+        "seconds": 12911,
+        "label": "Public hearing: RZ-2026-HM-00003 (BE Tysons LLC), Hunter Mill District."
+      },
+      {
+        "seconds": 14737,
+        "label": "Public hearing: PCA-2006-SU-007-03 / CDPA-2006-SU-007 (Pulte Home Company and Potomac Land Group III), Sully District."
+      },
+      {
+        "seconds": 15176,
+        "label": "Public hearing: PCA/CDPA-2014-MA-023 (Columbia Crossroads 4 and 9 Limited Partnerships), Mason District."
+      },
+      {
+        "seconds": 15777,
+        "label": "Public hearing: SE-2025-SP-00031 (Fair Lakes League), Springfield District."
+      },
+      {
+        "seconds": 16097,
+        "label": "Public hearing: SEA-97-V-033-03 (Mount Vernon Country Club), Mount Vernon District (intent to defer to Jan 12, 2027)."
+      },
+      {
+        "seconds": 16140,
+        "label": "Public hearing: Site-Specific Plan Amendment 2025-II-2M (Vinson Hall), McLean Planning District, Dranesville District."
+      },
+      {
+        "seconds": 18603,
+        "label": "Public hearing: Site-Specific Plan Amendment 2023-III-18UP (Dulles Greene), Innovation Center Transit Station Area, Dranesville District."
+      },
+      {
+        "seconds": 19818,
+        "label": "Public hearing: ordinance adopting Article 33 of Chapter 4 (Taxation and Finance) on affordable housing property exempted by designation."
+      },
+      {
+        "seconds": 21714,
+        "label": "Public hearing: Article 33 tax exemption by designation for property owned by Columbia Crossroads 4 Limited Partnership."
+      },
+      {
+        "seconds": 21874,
+        "label": "Public hearing: Article 33 tax exemption by designation for property owned by Dulles Greene North Nine Limited Partnership."
+      },
+      {
+        "seconds": 22092,
+        "label": "Public hearing: Article 33 tax exemption by designation for property owned by Dulles Greene North Four Limited Partnership."
+      },
+      {
+        "seconds": 22225,
+        "label": "Public hearing: ordinance to divide and create precincts (Hunter Mill and Dranesville) and move polling places (Mason and Providence)."
+      },
+      {
+        "seconds": 22702,
+        "label": "Public hearing: ordinance amending Chapter 3 (County Employees), Article 5 (Financial Disclosures), Section 3-5-2.1."
+      },
+      {
+        "seconds": 22837,
+        "label": "Public hearing: ordinance establishing an Economic Revitalization Zone for Skyline Buildings 4, 5 and 6, Mason District."
+      },
+      {
+        "seconds": 23275,
+        "label": "Public hearing: proposal to vacate a portion of Wood Oak Drive, Dranesville District."
+      },
+      {
+        "seconds": 23428,
+        "label": "Public comment."
+      },
+      {
+        "seconds": 25198,
+        "label": "Adjournment."
+      }
+    ]
   }
 ];
