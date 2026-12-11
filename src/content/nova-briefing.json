@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,227 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-11",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Thursday, Dec 10) local stories from Loudoun Times-Mirror, Loudoun Now, ARLnow, FFXnow, Potomac Local News, Prince William Times and WTOP, each verified (HTTP 200, outlet headline on live page, Dec 10 publish date in page metadata or outlet URL). 23 items. Left out: statewide/regional (Spanberger AI powers, Metro fare proposal), events, retail/restaurant/business openings, press releases, opinion, sports, daily roundups, and one Loudoun Now item whose date was unclear. The Prince William Times Bristow substation planning commission story is stamped Dec 11 and goes to the next edition. Merged Loudoun News Monitor.",
+      "items": [
+        {
+          "id": "digest-housing-tax-exemptions-and-new-projects-at-the-board-loudountimes-2026-12-10",
+          "county": "Loudoun",
+          "headline": "Digest: Housing, tax exemptions, and new projects at the Board of Supervisors",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/business_and_economy/real_estate_and_development/digest-housing-tax-exemptions-and-new-projects-at-the-board-of-supervisors/article_72a727bf-e46a-4331-bb08-adae8348712e.html",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "leesburg-man-gets-20-years-for-sexually-assaulting-girl-loudountimes-2026-12-10",
+          "county": "Loudoun",
+          "headline": "Leesburg man gets 20 years for sexually assaulting girl",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/public_safety/leesburg-man-gets-20-years-for-sexually-assaulting-girl/article_2e117772-6ad1-4e20-9dda-6dadf2bf8ed4.html",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "purcellville-and-upper-loudoun-little-league-discuss-new-lea-loudountimes-2026-12-10",
+          "county": "Loudoun",
+          "headline": "Purcellville and Upper Loudoun Little League discuss new lease agreement at Haske Field",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/arts_and_entertainment/purcellville-and-upper-loudoun-little-league-discuss-new-lease-agreement-at-haske-field/article_34e1da97-d5c9-4ded-b743-57b36a844760.html",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "swastikas-found-drawn-at-two-loudoun-schools-loudounnow-2026-12-10",
+          "county": "Loudoun",
+          "headline": "Swastikas Found Drawn at Two Loudoun Schools",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/swastikas-found-drawn-at-two-loudoun-schools/article_beaf1d47-78b7-44a6-8075-1b6d07f3461f.html",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "purcellville-adopts-retail-cannabis-regulations-loudounnow-2026-12-10",
+          "county": "Loudoun",
+          "headline": "Purcellville Adopts Retail Cannabis Regulations",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/purcellville-adopts-retail-cannabis-regulations/article_dd716f26-647e-49ec-a0bf-9c43df38b82a.html",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "nett-bertaut-khalil-file-defamation-lawsuit-against-politica-loudounnow-2026-12-10",
+          "county": "Loudoun",
+          "headline": "Nett, Bertaut, Khalil File Defamation Lawsuit Against Political Opponent",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/nett-bertaut-khalil-file-defamation-lawsuit-against-political-opponent/article_bf75dbc8-b80c-4646-9470-e1a5c2d7953a.html",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "school-board-briefed-on-latest-hiring-data-loudounnow-2026-12-10",
+          "county": "Loudoun",
+          "headline": "School Board Briefed on Latest Hiring Data",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/education/school-board-briefed-on-latest-hiring-data/article_80c65433-a5e5-4fed-80b2-94156f5a8b45.html",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "updated-deputies-find-missing-12-year-old-safe-in-ashburn-loudounnow-2026-12-10",
+          "county": "Loudoun",
+          "headline": "Updated: Deputies Find Missing 12-Year-Old Safe in Ashburn",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/public_safety/updated-deputies-find-missing-12-year-old-safe-in-ashburn/article_50b26ff9-c134-461a-bb0b-3cd3d125443a.html",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "leesburg-woman-arrested-another-flees-during-ice-operations-loudounnow-2026-12-10",
+          "county": "Loudoun",
+          "headline": "Leesburg Woman Arrested, Another Flees During ICE Operations",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/public_safety/leesburg-woman-arrested-another-flees-during-ice-operations/article_db0cee1d-e217-41ad-9077-155b60018d9f.html",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "arlington-housing-market-remained-slow-in-november-part-of-r-arlnow-2026-12-10",
+          "county": "Arlington",
+          "headline": "Arlington housing market remained slow in November, part of region-wide trend",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/10/arlington-housing-market-remained-slow-in-november-part-of-nationwide-trend/",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "new-preschool-makes-progress-at-former-bank-on-langston-blvd-arlnow-2026-12-10",
+          "county": "Arlington",
+          "headline": "New preschool makes progress at former bank on Langston Blvd",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/10/new-preschool-makes-progress-at-former-bank-on-langston-blvd/",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "new-dog-park-exercise-equipment-play-areas-planned-in-virgin-arlnow-2026-12-10",
+          "county": "Arlington",
+          "headline": "New dog park, exercise equipment, play areas planned in Virginia Square parks",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/10/new-dog-park-exercise-equipment-play-areas-planned-in-virginia-square-parks/",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "man-and-teen-arrested-with-guns-drugs-after-foot-chase-near-arlnow-2026-12-10",
+          "county": "Arlington",
+          "headline": "Man and teen arrested with guns, drugs after foot chase near Columbia Pike",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/10/man-and-teen-arrested-with-guns-drugs-after-foot-chase-near-columbia-pike/",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "arlington-democrats-prep-for-defining-year-before-2028-presi-arlnow-2026-12-10",
+          "county": "Arlington",
+          "headline": "Arlington Democrats prep for ‘defining year’ before 2028 presidential primary",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/10/arlington-democrats-prep-for-defining-year-before-2028-presidential-primary/",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-leaders-split-on-spending-more-to-meet-climate-goals-ffxnow-2026-12-10",
+          "county": "Fairfax",
+          "headline": "Fairfax leaders split on spending more to meet climate goals for county buildings",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/10/fairfax-leaders-split-on-spending-more-to-meet-climate-goals-for-county-buildings/",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "former-congressional-staffer-seeks-providence-district-schoo-ffxnow-2026-12-10",
+          "county": "Fairfax",
+          "headline": "Former Congressional staffer seeks Providence District school board seat",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/10/former-congressional-staffer-seeks-providence-district-school-board-seat/",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "centreville-man-charged-after-road-rage-shooting-in-merrifie-ffxnow-2026-12-10",
+          "county": "Fairfax",
+          "headline": "Centreville man charged after ‘road rage’ shooting in Merrifield",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/10/centreville-man-charged-after-road-rage-shooting-in-merrifield/",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fcpd-seeks-additional-suspects-after-arrest-in-1-9-million-j-ffxnow-2026-12-10",
+          "county": "Fairfax",
+          "headline": "FCPD seeks additional suspects after arrest in $1.9 million jewelry heist",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/10/fcpd-seeks-additional-suspects-after-arrest-in-1-9-million-jewelry-heist/",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "review-of-2026-elections-shows-more-fairfax-county-voters-ar-ffxnow-2026-12-10",
+          "county": "Fairfax",
+          "headline": "Review of 2026 elections shows more Fairfax County voters are casting early ballots",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/10/review-of-2026-elections-shows-more-fairfax-county-voters-are-casting-early-ballots/",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "repeat-fires-at-former-school-campus-on-popes-head-road-unde-ffxnow-2026-12-10",
+          "county": "Fairfax",
+          "headline": "Repeat fires at former school campus on Popes Head Road under investigation",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/10/repeat-fires-at-former-school-site-on-popes-head-road-under-investigation/",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "police-blotter-brandishing-arrest-made-in-november-incident-potomaclocal-2026-12-10",
+          "county": "Prince William",
+          "headline": "Police Blotter: Brandishing Arrest Made in November Incident at Woodbridge Apartments; Swastika Etched Into Cello at Benton Middle School",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/12/10/police-blotter-brandishing-arrest-made-in-november-incident-at-woodbridge-apartments-swastika-etched-into-cello-at-benton-middle-school/",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "del-franklin-supervisor-bailey-launch-prince-william-county-wtop-2026-12-10",
+          "county": "Prince William",
+          "headline": "Del. Franklin, Supervisor Bailey launch Prince William County’s first maternal health task force",
+          "outlet": "WTOP",
+          "url": "https://wtop.com/virginia/2026/12/del-franklin-supervisor-bailey-launch-prince-william-countys-first-maternal-health-task-force/",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "woodbridge-pastor-files-lawsuit-challenging-va-marriage-equa-pwt-2026-12-10",
+          "county": "Prince William",
+          "headline": "Woodbridge pastor files lawsuit challenging Va. marriage equality amendment",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/localnews/woodbridge-pastor-files-lawsuit-challenging-va-marriage-equality-amendment/article_30cc8a05-aee8-44ea-a42d-06cd9cf1fb09.html",
+          "published": "2026-12-10",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": [
+        "InsideNoVa (HTTP 403)",
+        "Loudoun Now and Loudoun Times-Mirror RSS (404/429; front pages used instead)",
+        "Blue Ridge Leader (not checked)",
+        "Patch Leesburg RSS (404)"
+      ]
+    },
     {
       "date": "2026-12-10",
       "status": "ok",
