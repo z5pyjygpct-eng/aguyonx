@@ -67,6 +67,20 @@ const BOARDDOCS_PUBLIC =
 /** School Board meetings + committees/closed/appeals — CY2025 + 2026 YTD (lean lazy-load). */
 export const LCPS_MEETINGS: LcpsMeeting[] = [
   {
+    id: "2026-12-10-1254392740",
+    vimeoId: "1254392740",
+    title: "School Board Elementary School Attendance Zone Briefing & Public Hearing",
+    dateLabel: "Dec 10, 2026",
+    duration: "35m",
+    playerUrl: "https://player.vimeo.com/video/1254392740?rel=0",
+    boardDocsUrl: BOARDDOCS_PUBLIC,
+    lcpsTvUrl: LCPS_TV,
+    windowsUrl: "/files/find-the-moment/loudoun-lcps/1254392740.json",
+    windowCount: 68,
+    kind: "committee",
+    committeeName: "School Board Elementary School Attendance Zone Briefing & Public Hearing",
+  },
+  {
     id: "2026-12-08-1253740796",
     vimeoId: "1253740796",
     title: "Performance Monitoring Committee Meeting",
