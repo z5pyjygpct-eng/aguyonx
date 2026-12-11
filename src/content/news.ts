@@ -56,6 +56,36 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 const NEWS_A: NewsItem[] = [
   {
+    id: "spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies-wtop-2026-12-10",
+    date: "2026-12-10",
+    filed: "2026-12-11",
+    headline: "Spanberger seeks power to restrict dangerous AI models in emergencies",
+    outlet: "WTOP",
+    url: "https://wtop.com/virginia/2026/12/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+  {
+    id: "spanberger-unveils-ai-enforcement-agenda-including-1m-daily-fine-virginiabusiness-2026-12-10",
+    date: "2026-12-10",
+    filed: "2026-12-11",
+    headline: "Spanberger unveils AI enforcement agenda, including $1M daily fine on companies",
+    outlet: "Virginia Business",
+    url: "https://virginiabusiness.com/spanberger-unveils-ai-enforcement-agenda-including-1m-daily-fine-on-companies/",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+  {
+    id: "attorney-general-jones-moves-to-defend-virginias-in-state-tuition-law-oag-2026-12-10",
+    date: "2026-12-10",
+    filed: "2026-12-11",
+    headline: "Attorney General Jones Moves to Defend Virginia’s In-State Tuition Law",
+    outlet: "Office of the Attorney General (press release)",
+    url: "https://www.oag.state.va.us/?view=article&id=2951:attorney-general-jones-moves-to-defend-virginias-in-state-tuition-law&catid=2",
+    people: [{ name: "Jay Jones", office: "Attorney General" }],
+    scope: "statewide",
+  },
+  {
     id: "digest-housing-tax-exemptions-and-new-projects-at-the-board-loudountimes-2026-12-10",
     date: "2026-12-10",
     filed: "2026-12-11",

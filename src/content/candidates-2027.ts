@@ -201,6 +201,13 @@ export const CANDIDATES_2027: Candidate2027[] = [
     locality: "Loudoun and Fauquier",
     status: "declared",
   },
+  {
+    id: "deshundra-jefferson",
+    name: "Deshundra Jefferson",
+    officeSought: "Prince William Board of County Supervisors Chair (reelection)",
+    locality: "Prince William County",
+    status: "declared",
+  },
 ];
 
 export function newsForCandidate(name: string): NewsItem[] {
