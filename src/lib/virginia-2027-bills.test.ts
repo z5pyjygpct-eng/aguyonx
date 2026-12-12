@@ -39,15 +39,15 @@ const bills = newFilings(ledger);
 const continued = continuedFilings(ledger);
 const mixed = [...bills, ...continued];
 
-test("published ledger keeps 52 new filings and 443 continued records", () => {
-  assert.equal(bills.length, 52);
+test("published ledger keeps 53 new filings and 443 continued records", () => {
+  assert.equal(bills.length, 53);
   assert.equal(continued.length, 443);
-  assert.equal(ledger.new_filings.length, 52);
+  assert.equal(ledger.new_filings.length, 53);
   assert.equal(ledger.continued.length, 443);
   assert.deepEqual(ledgerProblems(ledger), []);
   assert.equal(JSON.stringify(ledger).includes("source_fields"), false);
   assert.equal(ledger.meta.session_code, "20271");
-  assert.equal(new Set(bills.map((b) => b.bill_number)).size, 52);
+  assert.equal(new Set(bills.map((b) => b.bill_number)).size, 53);
   const sb852 = bills.find((b) => b.bill_number === "SB852");
   assert.ok(sb852);
   assert.equal(sb852.title, "Virginia Clean Energy & Community Flood Preparedness Act; repeal, electric utility customer credit.");
@@ -219,12 +219,12 @@ test("published ledger keeps 52 new filings and 443 continued records", () => {
 });
 
 test("default filters and sort keep every new filing", () => {
-  assert.equal(filterBills(bills, {}).length, 52);
-  assert.equal(filterBills(mixed, {}).length, 52);
+  assert.equal(filterBills(bills, {}).length, 53);
+  assert.equal(filterBills(mixed, {}).length, 53);
   assert.equal(filterBills(mixed, { party: "R" }).length, 18);
   assert.equal(filterBills(continued, {}).length, 0);
   const sorted = sortBills(bills);
-  assert.equal(sorted.length, 52);
+  assert.equal(sorted.length, 53);
   assert.deepEqual(new Set(sorted.map((b) => b.bill_number)), new Set(bills.map((b) => b.bill_number)));
   const newest = sorted[0]!;
   assert.equal(newest.bill_number, "SB875");
@@ -286,7 +286,7 @@ test("chamber, party, and status partitions cover every filing exactly once", ()
       assert.equal(hits.length, count, `${key}=${value}`);
       seen += hits.length;
     }
-    assert.equal(seen, 52, key);
+    assert.equal(seen, 53, key);
   }
 });
 
@@ -308,7 +308,7 @@ test("patron filter keeps co-patron bills and does not invent a party for them",
 
 test("a filter excludes only non-matches", () => {
   const house = filterBills(bills, { chamber: "House" });
-  assert.ok(house.length > 0 && house.length < 52);
+  assert.ok(house.length > 0 && house.length < 53);
   assert.ok(house.every((b) => b.chamber === "House"));
   const senateNumbers = new Set(bills.filter((b) => b.chamber === "Senate").map((b) => b.bill_number));
   for (const bill of house) assert.equal(senateNumbers.has(bill.bill_number), false);
@@ -316,7 +316,7 @@ test("a filter excludes only non-matches", () => {
   assert.equal(filterBills(bills, { category: "not-a-category" }).length, 0);
   const withSummary = bills.filter((b) => b.summary_plain);
   const without = bills.filter((b) => !b.summary_plain);
-  assert.equal(withSummary.length, 52);
+  assert.equal(withSummary.length, 53);
   assert.equal(without.length, 0);
   assert.ok(without.every((b) => b.summary_plain == null));
 });
@@ -325,8 +325,8 @@ test("Republican and Democrat shortcuts follow the chief patron only", () => {
   const republican = filterBills(bills, { party: "R" });
   const democrat = filterBills(bills, { party: "D" });
   assert.deepEqual(republican.map((b) => b.bill_number).sort(), ["HB1532", "HB1533", "HB1534", "HB1536", "HB1537", "SB852", "SB854", "SB855", "SB856", "SB861", "SB864", "SB865", "SB866", "SB867", "SB868", "SB871", "SJ297", "SR173"]);
-  assert.equal(democrat.length, 34);
-  assert.equal(republican.length + democrat.length, 52);
+  assert.equal(democrat.length, 35);
+  assert.equal(republican.length + democrat.length, 53);
   assert.ok(republican.every((b) => b.chief_patron_party_code === "R" && b.chief_patron_party === "Republican"));
   assert.ok(democrat.every((b) => b.chief_patron_party_code === "D" && b.chief_patron_party === "Democrat"));
   for (const number of ["SB839", "SB841", "SB843"]) {
@@ -337,10 +337,10 @@ test("Republican and Democrat shortcuts follow the chief patron only", () => {
     filterBills(bills, { party: "R", chamber: "House" }).map((b) => b.bill_number).sort(),
     ["HB1532", "HB1533", "HB1534", "HB1536", "HB1537"],
   );
-  assert.deepEqual(filterBills(bills, { party: "D", q: "Favola" }).map((b) => b.bill_number).sort(), ["SB837", "SB844", "SB851", "SB857", "SB869", "SB872", "SB875"]);
+  assert.deepEqual(filterBills(bills, { party: "D", q: "Favola" }).map((b) => b.bill_number).sort(), ["SB837", "SB844", "SB851", "SB857", "SB869", "SB872", "SB875", "SB877"]);
   assert.equal(filterBills(bills, { party: "R", q: "Favola" }).length, 0);
   assert.deepEqual(filterBills(bills, { party: "R", q: "Cherry" }).map((b) => b.bill_number).sort(), ["HB1532", "HB1533"]);
-  assert.equal(filterBills(bills, {}).length, 52);
+  assert.equal(filterBills(bills, {}).length, 53);
   const energy = filterBills(bills, { category: "energy-data-centers" }).map((b) => b.bill_number);
   assert.ok(energy.includes("SB852") && energy.includes("SB856"));
 });
@@ -473,7 +473,7 @@ test("forgiving bill-number formats for real ledger bills, including leading zer
 });
 
 test("bare bill prefixes select every bill of that kind, including the new HR resolutions", () => {
-  assert.equal(hits("SB").length, 214);
+  assert.equal(hits("SB").length, 215);
   assert.ok(hits("SB").every((id) => id.startsWith("SB")));
   assert.equal(hits("HB").length, 261);
   assert.ok(hits("HB").every((id) => id.startsWith("HB")));
@@ -586,11 +586,11 @@ test("Older than 30 days is the complement of Last 30 days on the current filing
   assert.equal(month.length, 21);
   assert.equal(older.length, 11);
   // Bills filed after this asOf date (SJ297, SJ298, the 10 Dec 1 additions, SB873 and SB874, HB1537, and HJ318, HR487 and HR488) match neither window.
-  assert.equal(month.length + older.length, bills.length - 20);
+  assert.equal(month.length + older.length, bills.length - 21);
   const monthIds = new Set(month.map((b) => b.bill_number));
   const olderIds = new Set(older.map((b) => b.bill_number));
   const future = bills.filter((b) => !monthIds.has(b.bill_number) && !olderIds.has(b.bill_number)).map((b) => b.bill_number).sort();
-  assert.deepEqual(future, ["HB1536", "HB1537", "HJ318", "HR487", "HR488", "SB864", "SB865", "SB866", "SB867", "SB868", "SB869", "SB870", "SB871", "SB872", "SB873", "SB874", "SB875", "SB876", "SJ297", "SJ298"]);
+  assert.deepEqual(future, ["HB1536", "HB1537", "HJ318", "HR487", "HR488", "SB864", "SB865", "SB866", "SB867", "SB868", "SB869", "SB870", "SB871", "SB872", "SB873", "SB874", "SB875", "SB876", "SB877", "SJ297", "SJ298"]);
   for (const bill of bills) {
     const inMonth = monthIds.has(bill.bill_number);
     const inOlder = olderIds.has(bill.bill_number);
@@ -626,7 +626,7 @@ test("New 2027 default sort is official filed date, newest first", () => {
   assert.equal(sorted[0]?.introduction_date, "12/10/2026");
   assert.deepEqual(
     sorted.slice(0, 4).map((b) => b.bill_number),
-    ["SB875", "SB876", "HR487", "HR488"],
+    ["SB875", "SB876", "SB877", "HR487"],
   );
   const missingFirst = sortBills([
     { ...bills[0]!, bill_number: "SB000", introduction_date: "" },
@@ -661,7 +661,7 @@ test("Left in Committee status line replaces Continued from prior session only w
 });
 
 test("status filter and default view stay honest for Left in Committee cards", () => {
-  assert.equal(filterBills(mixed, {}).length, 52);
+  assert.equal(filterBills(mixed, {}).length, 53);
   assert.equal(filterBills(mixed, { filing: "continued" }).length, 443);
   const transport = "Left in Committee (Transportation), 11/17/2026";
   const hits = filterBills(mixed, { filing: "continued", status: transport });
