@@ -1,0 +1,21 @@
+{
+  "windowsFile": "public/files/find-the-moment/loudoun-lcps/transcripts/2026-12-10-1254392740.json",
+  "outBase": "public/files/find-the-moment/loudoun-lcps/transcripts/coraggio-transcript-loudoun-lcps-2026-12-10-school-board-elementary-school-attendance-zone-briefing-public-hearing",
+  "title": "Loudoun County School Board, School Board Elementary School Attendance Zone Briefing & Public Hearing, Thursday, December 10, 2026",
+  "shortTitle": "School Board Elementary School Attendance Zone Briefing & Public Hearing \u00b7 Dec 10, 2026",
+  "date": "Thursday, December 10, 2026",
+  "place": "Loudoun County Public Schools / School Board committee meeting (see BoardDocs / LCPS-TV)",
+  "length": "35m (video)",
+  "links": [
+    {
+      "label": "Official meeting video (Vimeo / LCPS-TV)",
+      "href": "https://player.vimeo.com/video/1254392740?rel=0"
+    },
+    {
+      "label": "BoardDocs (School Board)",
+      "href": "https://go.boarddocs.com/vsba/loudoun/Board.nsf/Public"
+    }
+  ],
+  "engine": "whisper.cpp, model large-v3-turbo",
+  "generated": "2026-12-11"
+}

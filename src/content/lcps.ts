@@ -67,6 +67,20 @@ const BOARDDOCS_PUBLIC =
 /** School Board meetings + committees/closed/appeals — CY2025 + 2026 YTD (lean lazy-load). */
 export const LCPS_MEETINGS: LcpsMeeting[] = [
   {
+    id: "2026-12-10-1254455989",
+    vimeoId: "1254455989",
+    title: "Audit Committee Meeting with Closed Session",
+    dateLabel: "Dec 10, 2026",
+    duration: "1h 9m",
+    playerUrl: "https://player.vimeo.com/video/1254455989?rel=0",
+    boardDocsUrl: BOARDDOCS_PUBLIC,
+    lcpsTvUrl: LCPS_TV,
+    windowsUrl: "/files/find-the-moment/loudoun-lcps/1254455989.json",
+    windowCount: 147,
+    kind: "committee",
+    committeeName: "Audit Committee Meeting with Closed Session",
+  },
+  {
     id: "2026-12-10-1254392740",
     vimeoId: "1254392740",
     title: "School Board Elementary School Attendance Zone Briefing & Public Hearing",
