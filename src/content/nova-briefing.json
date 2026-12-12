@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,191 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-12",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Friday, Dec 11) local stories from Loudoun Times-Mirror, Loudoun Now, ARLnow, FFXnow, Potomac Local News, Prince William Times and WTOP, each verified (HTTP 200, outlet headline on live page, Dec 11 publish date in page metadata or outlet URL). 19 items. Left out: statewide/regional stories, events, polls, business openings, award/feature pieces, daily roundups, and the Leesburg boil water advisory (Loudoun Now original publish time unclear; WTOP stamp is Dec 12). Merged Loudoun News Monitor.",
+      "items": [
+        {
+          "id": "facing-30m-arlington-budget-gap-county-manager-warns-of-poss-arlnow-2026-12-11",
+          "county": "Arlington",
+          "headline": "Facing $30M+ Arlington budget gap, county manager warns of possible program cuts",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/11/facing-30m-arlington-budget-gap-county-manager-warns-of-possible-program-cuts/",
+          "published": "2026-12-11",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "teen-arrested-in-douglas-park-shooting-police-say-more-suspe-arlnow-2026-12-11",
+          "county": "Arlington",
+          "headline": "Teen arrested in Douglas Park shooting, police say more suspects may be at large",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/11/teen-arrested-in-douglas-park-shooting-police-say-more-suspects-may-be-at-large/",
+          "published": "2026-12-11",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "e-bike-rider-hurt-in-crash-with-turning-driver-on-langston-b-arlnow-2026-12-11",
+          "county": "Arlington",
+          "headline": "E-bike rider hurt in crash with turning driver on Langston Blvd",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/11/e-bike-rider-hurt-in-crash-with-turning-driver-on-langston-blvd/",
+          "published": "2026-12-11",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "new-virginia-supreme-court-declares-missing-middle-invalid-f-arlnow-2026-12-11",
+          "county": "Arlington",
+          "headline": "NEW: Virginia Supreme Court declares Missing Middle invalid for now",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/11/new-virginia-supreme-court-declares-missing-middle-invalid-for-now/",
+          "published": "2026-12-11",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "kate-hanley-honored-for-decades-of-public-service-to-fairfax-ffxnow-2026-12-11",
+          "county": "Fairfax",
+          "headline": "Kate Hanley honored for decades of public service to Fairfax County, state",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/11/kate-hanley-honored-for-decades-of-public-service-to-fairfax-county-state/",
+          "published": "2026-12-11",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "county-board-oks-400m-bond-sale-for-capital-projects-but-kee-ffxnow-2026-12-11",
+          "county": "Fairfax",
+          "headline": "County board OKs $400M bond sale for capital projects, but keeps eye on interest rates",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/11/county-board-oks-400m-bond-sale-for-capital-projects-but-keeps-eye-on-interest-rates/",
+          "published": "2026-12-11",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "man-who-raped-woman-on-w-od-trail-is-sentenced-to-18-years-ffxnow-2026-12-11",
+          "county": "Fairfax",
+          "headline": "Man who raped woman on W&OD Trail is sentenced to 18 years",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/11/man-who-raped-woman-on-wod-trail-is-sentenced-to-18-years/",
+          "published": "2026-12-11",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fcps-funding-a-top-concern-for-retired-diplomat-seeking-at-l-ffxnow-2026-12-11",
+          "county": "Fairfax",
+          "headline": "FCPS funding a top concern for retired diplomat seeking at-large school board seat",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/11/fcps-funding-a-top-concern-for-retired-diplomat-seeking-at-large-school-board-seat/",
+          "published": "2026-12-11",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-board-backs-curbside-loading-for-easternmost-part-of-ffxnow-2026-12-11",
+          "county": "Fairfax",
+          "headline": "Fairfax board backs curbside loading for easternmost part of Route 7 transit line",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/11/fairfax-board-backs-curbside-loading-for-easternmost-part-of-route-7-transit-line/",
+          "published": "2026-12-11",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "police-blotter-dumfries-man-held-without-bond-after-indecent-potomaclocal-2026-12-11",
+          "county": "Prince William",
+          "headline": "Police Blotter: Dumfries Man Held Without Bond After Indecent Exposure at Woodbridge Vape Shop; Clerk Sprayed With Eye Irritant at Wawa Near Manassas",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/12/11/police-blotter-dumfries-man-held-without-bond-after-indecent-exposure-at-woodbridge-vape-shop-clerk-sprayed-with-eye-irritant-at-wawa-near-manassas/",
+          "published": "2026-12-11",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-supervisors-to-take-up-winter-salt-rezonings-potomaclocal-2026-12-11",
+          "county": "Prince William",
+          "headline": "Prince William supervisors to take up winter salt, rezonings and audit Dec. 15",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/12/11/prince-william-supervisors-to-take-up-winter-salt-rezonings-and-audit-dec-15/",
+          "published": "2026-12-11",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "city-of-fairfax-approves-1-sales-tax-to-fund-schools-transpo-wtop-2026-12-11",
+          "county": "Fairfax",
+          "headline": "City of Fairfax approves 1% sales tax to fund schools, transportation",
+          "outlet": "WTOP",
+          "url": "https://wtop.com/virginia/2026/12/city-of-fairfax-approves-1-sales-tax-to-fund-schools-transportation/",
+          "published": "2026-12-11",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-county-judge-lops-16-years-off-murder-sentence-in-de-wtop-2026-12-11",
+          "county": "Fairfax",
+          "headline": "Fairfax County judge lops 16 years off murder sentence in death of 73-year-old man at ATM",
+          "outlet": "WTOP",
+          "url": "https://wtop.com/virginia/2026/12/fairfax-county-judge-lops-16-years-off-murder-sentence-in-death-of-73-year-old-man-at-atm/",
+          "published": "2026-12-11",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-co-students-weigh-in-on-future-cafeteria-meal-option-wtop-2026-12-11",
+          "county": "Fairfax",
+          "headline": "Fairfax Co. students weigh in on future cafeteria meal options",
+          "outlet": "WTOP",
+          "url": "https://wtop.com/virginia/2026/12/fairfax-co-students-weigh-in-on-future-cafeteria-meal-options/",
+          "published": "2026-12-11",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "former-girlfriend-of-man-convicted-in-fatal-fire-signs-plea-loudounnow-2026-12-11",
+          "county": "Loudoun",
+          "headline": "Former Girlfriend of Man Convicted in Fatal Fire Signs Plea Deal for Fraud Charges",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/former-girlfriend-of-man-convicted-in-fatal-fire-signs-plea-deal-for-fraud-charges/article_4ad0e275-e3d0-47ef-9f25-0ff4fce17a8c.html",
+          "published": "2026-12-11",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "bogatin-files-lawsuit-over-belongings-left-in-countryside-of-loudounnow-2026-12-11",
+          "county": "Loudoun",
+          "headline": "Bogatin Files Lawsuit Over Belongings Left in Countryside Office Building",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/bogatin-files-lawsuit-over-belongings-left-in-countryside-office-building/article_cc224ff3-337e-4855-b0d7-5a31785a79d6.html",
+          "published": "2026-12-11",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "man-sentenced-to-3-years-for-furnace-mountain-robbery-loudounnow-2026-12-11",
+          "county": "Loudoun",
+          "headline": "Man Sentenced to 3 Years for Furnace Mountain Robbery",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/public_safety/man-sentenced-to-3-years-for-furnace-mountain-robbery/article_81a68f72-6ef9-488b-9eb6-091ad02a32cd.html",
+          "published": "2026-12-11",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "early-village-plan-meetings-scheduled-for-three-rural-commun-loudountimes-2026-12-11",
+          "county": "Loudoun",
+          "headline": "Early village plan meetings scheduled for three rural communities",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/community/early-village-plan-meetings-scheduled-for-three-rural-communities/article_6bfaa227-ef14-4cae-891a-4a8a84e351f0.html",
+          "published": "2026-12-11",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "planning-commission-changes-course-approves-data-center-subs-pwt-2026-12-11",
+          "county": "Prince William",
+          "headline": "Planning commission changes course, approves data center substation in Bristow",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/localnews/planning-commission-changes-course-approves-data-center-substation-in-bristow/article_5d46a4fc-b64f-4fce-a974-0fb3563b28a2.html",
+          "published": "2026-12-11",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": [
+        "InsideNoVa (HTTP 403)",
+        "Loudoun Now, Loudoun Times-Mirror and Prince William Times RSS (HTTP 429; front pages used instead)",
+        "Blue Ridge Leader (not checked)",
+        "Patch Leesburg RSS (404)"
+      ]
+    },
     {
       "date": "2026-12-11",
       "status": "ok",
