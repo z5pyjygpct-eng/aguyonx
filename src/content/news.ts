@@ -56,6 +56,37 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 const NEWS_A: NewsItem[] = [
   {
+    id: "protesters-call-for-accountability-in-arlington-fatal-polic-nbcwashington-2026-12-12",
+    date: "2026-12-12",
+    filed: "2026-12-13",
+    headline: "Protesters call for accountability in Arlington fatal police shooting",
+    outlet: "NBC Washington",
+    url: "https://www.nbcwashington.com/news/local/northern-virginia/protesters-call-for-accountability-in-arlington-fatal-police-shooting/4195662/",
+    people: [{ name: "J.D. Spain Sr.", office: "Arlington official" }, { name: "Maureen Coffey", office: "Arlington official" }],
+    scope: "local",
+  },
+  {
+    id: "supervisors-approve-columbia-crossroads-annandaletoday-2026-12-12",
+    date: "2026-12-12",
+    filed: "2026-12-13",
+    headline: "Supervisors approve Columbia Crossroads",
+    outlet: "Annandale Today",
+    url: "https://annandaletoday.com/supervisors-approve-columbia-crossroads/",
+    people: [],
+    scope: "local",
+  },
+  {
+    id: "incoming-purcellville-council-members-prepare-for-new-direc-loudounnow-2026-12-12",
+    date: "2026-12-12",
+    filed: "2026-12-13",
+    headline: "Incoming Purcellville Council Members Prepare for New Direction",
+    outlet: "Loudoun Now",
+    url: "https://www.loudounnow.com/news/incoming-purcellville-council-members-prepare-for-new-direction/article_235194c3-e132-471b-9db2-4a3ba78c7d10.html",
+    people: [{ name: "Erin Rayner", office: "Loudoun official" }, { name: "Phyllis Randall", office: "Loudoun Chair" }],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+  {
     id: "county-cannabis-regulations-head-to-board-of-supervisors-ahe-loudountimes-2026-12-12",
     date: "2026-12-12",
     filed: "2026-12-13",
