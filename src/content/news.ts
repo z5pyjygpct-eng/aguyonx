@@ -56,6 +56,28 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 const NEWS_A: NewsItem[] = [
   {
+    id: "county-cannabis-regulations-head-to-board-of-supervisors-ahe-loudountimes-2026-12-12",
+    date: "2026-12-12",
+    filed: "2026-12-13",
+    headline: "County cannabis regulations head to Board of Supervisors ahead of legal state market",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/business_and_economy/retail/county-cannabis-regulations-head-to-board-of-supervisors-ahead-of-legal-state-market/article_35adc197-595a-4b51-bac7-16923e1f8743.html",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+  {
+    id: "after-recount-brescia-still-falls-short-in-manassas-school-b-pwt-2026-12-12",
+    date: "2026-12-12",
+    filed: "2026-12-13",
+    headline: "After recount, Brescia still falls short in Manassas School Board race",
+    outlet: "Prince William Times",
+    url: "https://www.princewilliamtimes.com/localnews/after-recount-brescia-still-falls-short-in-manassas-school-board-race/article_d3fbf3a1-922a-47ea-adff-64b3d67723dc.html",
+    people: [],
+    scope: "local",
+    locations: ["manassas"],
+  },
+  {
     id: "a-new-law-is-forcing-virginia-sheriffs-to-suspend-their-ice-bolts-2026-12-11",
     date: "2026-12-11",
     filed: "2026-12-12",

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,35 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-13",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Saturday, Dec 12) local stories checked across ARLnow, FFXnow, Loudoun Times-Mirror, Potomac Local News, Prince William Times, WTOP (feeds) and Loudoun Now (feed unavailable). 2 items verified (HTTP 200, outlet headline on live page, Dec 12 publish date in page metadata). ARLnow, FFXnow and Potomac Local feeds showed nothing dated Dec 12. Left out: press releases and non-local items. Merged Loudoun News Monitor.",
+      "items": [
+        {
+          "id": "county-cannabis-regulations-head-to-board-of-supervisors-ahe-loudountimes-2026-12-12",
+          "county": "Loudoun",
+          "headline": "County cannabis regulations head to Board of Supervisors ahead of legal state market",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/business_and_economy/retail/county-cannabis-regulations-head-to-board-of-supervisors-ahead-of-legal-state-market/article_35adc197-595a-4b51-bac7-16923e1f8743.html",
+          "published": "2026-12-12",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "after-recount-brescia-still-falls-short-in-manassas-school-b-pwt-2026-12-12",
+          "county": "Prince William",
+          "headline": "After recount, Brescia still falls short in Manassas School Board race",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/localnews/after-recount-brescia-still-falls-short-in-manassas-school-board-race/article_d3fbf3a1-922a-47ea-adff-64b3d67723dc.html",
+          "published": "2026-12-12",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": [
+        "Loudoun Now feed returned 404 / archive rate-limited; not checked"
+      ]
+    },
     {
       "date": "2026-12-12",
       "status": "ok",
