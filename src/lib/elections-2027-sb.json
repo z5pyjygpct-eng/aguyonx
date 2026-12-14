@@ -1,7 +1,7 @@
 {
  "office": "sb",
  "election": "2027-11-02",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-14",
  "source_url": "https://www.elections.virginia.gov/casting-a-ballot/candidate-list/",
  "filings_checked": [
   {
@@ -815,12 +815,12 @@
      "statement_url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/4ba6fad3-b2af-4337-bfea-edd5292da2b0/pdf/cfreports",
      "residence": "Fairfax County",
      "office_sought_record": "Member School Board",
-     "latest_report_filed": "7/15/2026",
+     "latest_report_filed": "12/11/2026",
      "district_record": "Election - Providence District",
      "filed_date": null,
      "filed_date_source_url": null,
      "activity": [
-      "raised $23,802 on 2026 reports",
+      "raised $23,856 on 2026 reports",
       "current officeholder"
      ]
     }
@@ -1334,7 +1334,32 @@
    "source_url": "https://www.elections.virginia.gov/media/boardpapers/calendar/2027_2031CountySchoolBoard.pdf",
    "filing_source_url": "https://www.elections.virginia.gov/casting-a-ballot/candidate-list/",
    "local_filing_source_url": "https://www.pwcvotes.org/ontheballot",
-   "candidates": [],
+   "candidates": [
+    {
+     "name": "Shantell Eyvette Rock",
+     "incumbent": false,
+     "party": "Other",
+     "party_label": "Independent",
+     "endorsement": null,
+     "party_source_url": "https://cfreports.elections.virginia.gov/Committee/Index/a8b383d6-9221-445c-9a82-814c8d8d6beb",
+     "filing_kind": "registration",
+     "label": "Registered campaign committee, not yet on the ballot",
+     "committee_name": "Rock For Woodbridge District Schools",
+     "committee_code": "CC-23-00215",
+     "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/a8b383d6-9221-445c-9a82-814c8d8d6beb",
+     "filing_source_url": "https://cfreports.elections.virginia.gov/Committee/Index/a8b383d6-9221-445c-9a82-814c8d8d6beb",
+     "statement_url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/a8b383d6-9221-445c-9a82-814c8d8d6beb/pdf/cfreports",
+     "residence": "Prince William County",
+     "office_sought_record": "Member School Board",
+     "latest_report_filed": "7/15/2026",
+     "district_record": "Election - Woodbridge District",
+     "filed_date": null,
+     "filed_date_source_url": null,
+     "activity": [
+      "Statement of Organization amended in 2026 naming 2027"
+     ]
+    }
+   ],
    "current_members": [
     {
      "name": "Loree Y. Williams",

@@ -1,7 +1,7 @@
 {
  "office": "senate",
  "election": "2027-11-02",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-14",
  "source_url": "https://www.elections.virginia.gov/casting-a-ballot/candidate-list/",
  "filings_checked": [
   {
@@ -1329,7 +1329,7 @@
      "statement_url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/5f4bb6e0-87a2-4072-bc93-8afb98947578/pdf/cfreports",
      "residence": "Suffolk City",
      "office_sought_record": "State Senate",
-     "latest_report_filed": "12/2/2026",
+     "latest_report_filed": "12/10/2026",
      "district_record": "17",
      "filed_date": null,
      "filed_date_source_url": null,
@@ -2182,7 +2182,7 @@
      "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/a83e0c52-fe37-4367-9ae8-c28322dfc112",
      "committee_name": "Friends of Russet Perry",
      "election_cycle": "11/2023",
-     "latest_report_filed": "2026-12-08",
+     "latest_report_filed": "2026-12-12",
      "do_not_use": false
     }
    },
@@ -2200,7 +2200,7 @@
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/a83e0c52-fe37-4367-9ae8-c28322dfc112",
       "committee_name": "Friends of Russet Perry",
       "election_cycle": "11/2023",
-      "latest_report_filed": "2026-12-08",
+      "latest_report_filed": "2026-12-12",
       "do_not_use": false
      }
     }
@@ -2622,7 +2622,14 @@
     "party": "D",
     "slug": "jennifer-b-boysko",
     "source_url": "https://apps.senate.virginia.gov/Senator/index.php",
-    "party_source_url": "https://apps.senate.virginia.gov/Senator/index.php"
+    "party_source_url": "https://apps.senate.virginia.gov/Senator/index.php",
+    "finance_committee": {
+     "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/04e7e9eb-a6e2-e811-94a7-984be103f032",
+     "committee_name": "Friends of Jennifer Boysko",
+     "election_cycle": "11/2023",
+     "latest_report_filed": "2026-12-12",
+     "do_not_use": false
+    }
    },
    "source_url": "https://www.elections.virginia.gov/media/boardpapers/calendar/Five_year_election_day_calendar-2026_2030.pdf",
    "filing_source_url": "https://www.elections.virginia.gov/casting-a-ballot/candidate-list/",
@@ -2633,7 +2640,14 @@
      "party": "D",
      "slug": "jennifer-b-boysko",
      "source_url": "https://apps.senate.virginia.gov/Senator/index.php",
-     "party_source_url": "https://apps.senate.virginia.gov/Senator/index.php"
+     "party_source_url": "https://apps.senate.virginia.gov/Senator/index.php",
+     "finance_committee": {
+      "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/04e7e9eb-a6e2-e811-94a7-984be103f032",
+      "committee_name": "Friends of Jennifer Boysko",
+      "election_cycle": "11/2023",
+      "latest_report_filed": "2026-12-12",
+      "do_not_use": false
+     }
     }
    ],
    "members_source_url": "https://apps.senate.virginia.gov/Senator/index.php",
