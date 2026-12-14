@@ -9,6 +9,7 @@ import { LIBRARY_VIEW as LIBRARY, START_HERE, shelfOf } from "@/lib/library-shel
 import { SHELVES, type ShelfId } from "@/lib/library-shelf-defs";
 import OSINT from "@/lib/osint-va.json";
 import { cn } from "@/lib/utils";
+import { pageDesc } from "@/lib/page-meta";
 
 /**
  * Research Library (v4 preview). 96 library items (98 minus 2 Scott-approved removals, see library-overrides.json) on 7 shelves + 203 Virginia research sources (22 categories,
@@ -25,7 +26,7 @@ export const Route = createFileRoute("/library/")({
     ...(typeof s.cat === "string" && CAT_IDS.has(s.cat) ? { cat: s.cat as Cat } : {}),
     ...(typeof s.q === "string" && s.q.trim() ? { q: s.q.slice(0, 120) } : {}),
   }),
-  head: () => ({ meta: [{ title: "Research Library · A Guy on X" }] }),
+  head: () => ({ meta: [{ title: "Research Library · A Guy on X" }, ...pageDesc("A research library of official Virginia sources: laws, agencies, budgets and public-records links in one place.", "Research Library")] }),
   component: LibraryIndex,
 });
 

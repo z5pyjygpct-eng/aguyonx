@@ -10241,5 +10241,66 @@ export const HC_FTM_TRANSCRIPTS: FtmTranscript[] = [
     "engine": "whisper.cpp · large-v3-turbo",
     "generated": "2026-12-07",
     "sourceFile": "fxco-sb-saBCruL2W_8.srt"
+  },
+  {
+    "meetingId": "fxco-sb-kvqA2O0t_S4",
+    "venue": "fairfax-county-schools",
+    "url": "/files/find-the-moment/fairfax-county-schools/transcripts/fxco-sb-kvqA2O0t_S4.json",
+    "windowCount": 87,
+    "wordCount": 6002,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-12-08",
+    "sourceFile": "fxco-sb-kvqA2O0t_S4.srt"
+  },
+  {
+    "meetingId": "fxco-sb-WgtbnrrvLUw",
+    "venue": "fairfax-county-schools",
+    "url": "/files/find-the-moment/fairfax-county-schools/transcripts/fxco-sb-WgtbnrrvLUw.json",
+    "windowCount": 2,
+    "wordCount": 121,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-12-08",
+    "sourceFile": "fxco-sb-WgtbnrrvLUw.srt"
+  },
+  {
+    "meetingId": "pwc-sb-KLKjJvfjtAA",
+    "venue": "pwc-schools",
+    "url": "/files/find-the-moment/pwc-schools/transcripts/pwc-sb-KLKjJvfjtAA.json",
+    "windowCount": 235,
+    "wordCount": 13365,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-12-08",
+    "sourceFile": "pwc-sb-KLKjJvfjtAA.srt"
+  },
+  {
+    "meetingId": "fxco-sb-SIGbd-BhS5M",
+    "venue": "fairfax-county-schools",
+    "url": "/files/find-the-moment/fairfax-county-schools/transcripts/fxco-sb-SIGbd-BhS5M.json",
+    "windowCount": 208,
+    "wordCount": 18442,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-12-09",
+    "sourceFile": "fxco-sb-SIGbd-BhS5M.srt"
+  },
+  {
+    "meetingId": "pwc-bos-3951",
+    "venue": "pwc-bos",
+    "url": "/files/find-the-moment/pwc-bos/transcripts/pwc-bos-3951.json",
+    "windowCount": 640,
+    "wordCount": 43696,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-12-09",
+    "sourceFile": "pwc-bos-3951.srt",
+    "note": "2 repeated segments collapsed"
+  },
+  {
+    "meetingId": "fxco-bos-4366",
+    "venue": "fairfax-county-bos",
+    "url": "/files/find-the-moment/fairfax-county-bos/transcripts/fxco-bos-4366.json",
+    "windowCount": 1054,
+    "wordCount": 60280,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-12-10",
+    "sourceFile": "fxco-bos-4366.srt"
   }
 ];

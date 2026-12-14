@@ -4,8 +4,10 @@ import { SiteShell } from "@/components/site/shell";
 import { HomeSearch } from "@/components/site/home-search";
 import { LegacyHero, LegacyV4 } from "@/components/site/legacy-v4";
 import { SENATOR_FILES } from "@/content/senators";
+import { pageDesc } from "@/lib/page-meta";
 
-export const Route = createFileRoute("/senators")({ component: SenatorsPage });
+export const Route = createFileRoute("/senators")({
+  head: () => ({ meta: [{ title: "VA Senators · A Guy on X" }, ...pageDesc("Members of the Senate of Virginia, with their 2026 vote papers and links to official records.", "VA Senators")] }), component: SenatorsPage });
 
 function SenatorsPage() {
   return (

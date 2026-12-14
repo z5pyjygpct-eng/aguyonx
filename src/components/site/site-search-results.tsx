@@ -5,8 +5,8 @@ import { ftmSnippet, ftmStats, jumpHref, searchFtm, type FtmMeetingHit, type Ftm
 /** Grouped site search results (homepage, hubs, dashboards). Per-group limits with "Show more"; no global cap. */
 const FIRST = 5;
 const MORE = 10;
-const ORDER = ["Investigation", "Article", "Recap", "Page", "2027", "Library", "Book", "Delegate paper", "Senator paper", "Document", "News"];
-const LABEL: Record<string, string> = { Recap: "Meeting recaps and votes", Document: "Documents (PDF full text)", Investigation: "Investigations", Article: "Articles", Page: "Pages", "2027": "2027 candidates", Library: "Library", Book: "Books", "Delegate paper": "Delegate papers", "Senator paper": "Senator papers", News: "News" };
+const ORDER = ["Investigation", "Recap", "Page", "2027", "Library", "Book", "Delegate paper", "Senator paper", "Document", "News"];
+const LABEL: Record<string, string> = { Recap: "Meeting recaps and votes", Document: "Documents (PDF full text)", Investigation: "Investigations", Page: "Pages", "2027": "2027 candidates", Library: "Library", Book: "Books", "Delegate paper": "Delegate papers", "Senator paper": "Senator papers", News: "News" };
 const external = (h: string) => /^https?:/.test(h) || /\.(pdf|md|csv|txt)$/i.test(h);
 const clock = (s: number) => { const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), x = Math.floor(s % 60); return `${h ? `${h}:${String(m).padStart(2, "0")}` : m}:${String(x).padStart(2, "0")}`; };
 

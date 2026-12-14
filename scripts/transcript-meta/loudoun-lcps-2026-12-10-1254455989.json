@@ -1,0 +1,21 @@
+{
+  "windowsFile": "public/files/find-the-moment/loudoun-lcps/transcripts/2026-12-10-1254455989.json",
+  "outBase": "public/files/find-the-moment/loudoun-lcps/transcripts/coraggio-transcript-loudoun-lcps-2026-12-10-audit-committee-meeting-with-closed-session",
+  "title": "Loudoun County School Board, Audit Committee Meeting with Closed Session, Thursday, December 10, 2026",
+  "shortTitle": "Audit Committee Meeting with Closed Session \u00b7 Dec 10, 2026",
+  "date": "Thursday, December 10, 2026",
+  "place": "Loudoun County Public Schools / School Board committee meeting (see BoardDocs / LCPS-TV)",
+  "length": "1h 9m (video)",
+  "links": [
+    {
+      "label": "Official meeting video (Vimeo / LCPS-TV)",
+      "href": "https://player.vimeo.com/video/1254455989?rel=0"
+    },
+    {
+      "label": "BoardDocs (School Board)",
+      "href": "https://go.boarddocs.com/vsba/loudoun/Board.nsf/Public"
+    }
+  ],
+  "engine": "whisper.cpp, model large-v3-turbo",
+  "generated": "2026-12-11"
+}

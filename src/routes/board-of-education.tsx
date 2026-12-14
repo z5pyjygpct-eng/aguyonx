@@ -16,11 +16,12 @@ import {
   vboeMeetingType,
   vboeVideoUrl,
 } from "@/content/va-boe";
+import { pageDesc } from "@/lib/page-meta";
 
 export const Route = createFileRoute("/board-of-education")({
   component: VboePage,
   head: () => ({
-    meta: [{ title: "Virginia Board of Education meetings · Find the Moment · A Guy on X" }],
+    meta: [{ title: "Virginia Board of Education meetings · Find the Moment · A Guy on X" }, ...pageDesc("Virginia Board of Education meetings: search the meeting video by moment and read date-first recaps.", "Virginia Board of Education meetings · Find the Moment")],
   }),
 });
 

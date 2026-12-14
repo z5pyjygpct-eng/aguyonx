@@ -12,7 +12,6 @@ This repository is the canonical source for the public site. Content lives in or
 | Path | Purpose |
 | --- | --- |
 | `/` | Home |
-| `/articles` | Commentary from the file |
 | `/investigations` | Long-form research with citations, charts, X posts, source documents |
 | `/library` | Reports, FOIA, datasets, government records, campaign finance |
 | `/library/foia` | Virginia FOIA letter desk |
@@ -37,7 +36,7 @@ npm run build
 
 ## Content
 
-- Stories: `src/content/articles.ts`, `src/content/investigations.ts`
+- Stories: `src/content/investigations.ts` (the Articles section was removed; `src/content/articles.ts` is kept unused, and /articles redirects Home)
 - Library catalog: `src/content/library.ts`
 - Site identity: `src/content/site.ts`
 - Body blocks support paragraphs, headings, quotes, images, charts, X posts, and callouts. Citations and downloadable documents hang off each story.

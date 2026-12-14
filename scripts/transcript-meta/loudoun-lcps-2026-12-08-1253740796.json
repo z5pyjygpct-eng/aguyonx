@@ -1,0 +1,21 @@
+{
+  "windowsFile": "public/files/find-the-moment/loudoun-lcps/transcripts/2026-12-08-1253740796.json",
+  "outBase": "public/files/find-the-moment/loudoun-lcps/transcripts/coraggio-transcript-loudoun-lcps-2026-12-08-performance-monitoring-committee-meeting",
+  "title": "Loudoun County School Board, Performance Monitoring Committee Meeting, Tuesday, December 8, 2026",
+  "shortTitle": "Performance Monitoring Committee Meeting \u00b7 Dec 8, 2026",
+  "date": "Tuesday, December 8, 2026",
+  "place": "Loudoun County Public Schools / School Board committee meeting (see BoardDocs / LCPS-TV)",
+  "length": "1h 10m (video)",
+  "links": [
+    {
+      "label": "Official meeting video (Vimeo / LCPS-TV)",
+      "href": "https://player.vimeo.com/video/1253740796?rel=0"
+    },
+    {
+      "label": "BoardDocs (School Board)",
+      "href": "https://go.boarddocs.com/vsba/loudoun/Board.nsf/Public"
+    }
+  ],
+  "engine": "whisper.cpp, model large-v3-turbo",
+  "generated": "2026-12-09"
+}

@@ -42,14 +42,14 @@ export function StoryMeta({ kicker, date, extra }: { kicker: string; date: strin
 }
 
 /** "Not in the folder" page for both story routes. */
-export function StoryMissing({ to, label }: { to: "/articles" | "/investigations"; label: string }) {
+export function StoryMissing({ to, label }: { to: "/investigations"; label: string }) {
   return (
     <SiteShell>
       <V4Main>
         <section className="relative bg-gradient-to-r from-navy-900 from-40% to-navy-700">
           <span aria-hidden className="absolute inset-y-0 left-0 w-1.5 bg-flag" />
           <div className="mx-auto max-w-xl px-4 py-24 text-center">
-            <Breadcrumbs items={[{ label: to === "/investigations" ? "Investigations" : "Articles", to }, { label: "Not in the folder" }]} className="mb-8 [&_ol]:justify-center" />
+            <Breadcrumbs items={[{ label: "Investigations", to }, { label: "Not in the folder" }]} className="mb-8 [&_ol]:justify-center" />
             <h1 className="font-serif text-4xl font-bold uppercase">Not in the folder</h1>
             <Button asChild className="mt-8">
               <Link to={to}>{label}</Link>
@@ -77,17 +77,17 @@ export function StoryPage({ story }: { story: Story }) {
           <div className="mx-auto w-full max-w-3xl px-5 pt-6 pb-10 sm:px-8">
             <Breadcrumbs
               items={[
-                story.kind === "investigation" ? { label: "Investigations", to: "/investigations" } : { label: "Articles", to: "/articles" },
+                { label: "Investigations", to: "/investigations" },
                 { label: story.title },
               ]}
               className="mb-4"
             />
             <Link
-              to={story.kind === "investigation" ? "/investigations" : "/articles"}
+              to="/investigations"
               className="-ml-1 inline-flex min-h-10 items-center gap-2 rounded px-1 text-sm font-semibold text-gold hover:text-gold-hover"
             >
               <ArrowLeft className="size-4" />
-              {story.kind === "investigation" ? "All investigations" : "All articles"}
+              All investigations
             </Link>
             <div className="mt-6">
               <StoryMeta

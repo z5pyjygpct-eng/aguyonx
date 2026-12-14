@@ -213,7 +213,6 @@ export const DELEGATE_FILES: DelegateFile[] = [
     name: "John Chilton McAuliff",
     district: "HD-30",
     locality: "Loudoun County",
-    tax: "/files/delegates/mcauliff-hd30-tax.pdf",
     energy: "/files/delegates/mcauliff-hd30-energy.pdf",
   },
 {

@@ -4,8 +4,10 @@ import { HomeSearch } from "@/components/site/home-search";
 import { ArrowRight } from "lucide-react";
 import { LEGACY_TILE, LegacyHero, LegacyV4 } from "@/components/site/legacy-v4";
 import { CITIES, CITY_VENUES, cityMeetingsFor, cityTranscriptCount } from "@/content/cities";
+import { pageDesc } from "@/lib/page-meta";
 
-export const Route = createFileRoute("/cities/")({ component: CitiesIndex });
+export const Route = createFileRoute("/cities/")({
+  head: () => ({ meta: [{ title: "VA Cities · A Guy on X" }, ...pageDesc("Virginia cities on aguyonx.com, with their councils, school boards and meeting tools.", "VA Cities")] }), component: CitiesIndex });
 
 function CitiesIndex() {
   return (

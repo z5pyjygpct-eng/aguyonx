@@ -105,7 +105,7 @@ export function issueStories(issue: Issue): SearchHit[] {
   const seen = new Set<string>();
   const out: SearchHit[] = [];
   for (const t of issue.searchTerms) for (const h of searchSite(t)) {
-    if ((h.shelf === "Investigation" || h.shelf === "Article") && !seen.has(h.id)) { seen.add(h.id); out.push(h); }
+    if (h.shelf === "Investigation" && !seen.has(h.id)) { seen.add(h.id); out.push(h); }
   }
   return out;
 }

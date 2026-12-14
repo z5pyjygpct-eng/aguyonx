@@ -22,8 +22,8 @@ const lab = "font-mono text-xs tracking-widest text-gold uppercase";
 const chip = "inline-flex min-h-10 items-center rounded-full border border-navy-line bg-navy-800 px-4 text-sm font-semibold text-white hover:border-gold hover:text-gold";
 
 const external = (h: string) => /^https?:/.test(h) || /\.(pdf|md|csv|txt)$/i.test(h);
-const SHELF_ORDER = ["Investigation", "Article", "Page", "2027", "Library", "Book", "Delegate paper", "Senator paper", "News"];
-const SHELF_LABEL: Record<string, string> = { Investigation: "Our investigations", Article: "Our articles", Page: "Site pages", "2027": "2027 candidates", Library: "Research Library", Book: "Books", "Delegate paper": "Delegate papers", "Senator paper": "Senator papers", News: "News coverage (other outlets)" };
+const SHELF_ORDER = ["Investigation", "Page", "2027", "Library", "Book", "Delegate paper", "Senator paper", "News"];
+const SHELF_LABEL: Record<string, string> = { Investigation: "Our investigations", Page: "Site pages", "2027": "2027 candidates", Library: "Research Library", Book: "Books", "Delegate paper": "Delegate papers", "Senator paper": "Senator papers", News: "News coverage (other outlets)" };
 
 function Hit({ h }: { h: SearchHit }) {
   return (
@@ -91,7 +91,7 @@ function Results({ q, onPick }: { q: string; onPick: (s: string) => void }) {
       {none ? (
         <div className={`${card} p-5`}>
           <p className="font-serif text-2xl font-semibold">Nothing on our pages says “{q}” yet.</p>
-          <p className="mt-2 text-on-dark-muted">That doesn’t mean nobody said it. Our page search covers articles, investigations, the Library, news headlines and candidate names, but not what was said inside meetings.</p>
+          <p className="mt-2 text-on-dark-muted">That doesn’t mean nobody said it. Our page search covers investigations, the Library, news headlines and candidate names, but not what was said inside meetings.</p>
           {related.length ? (
             <>
               <p className={`${lab} mt-4`}>Try a related word</p>

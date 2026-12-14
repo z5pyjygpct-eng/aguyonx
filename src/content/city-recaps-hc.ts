@@ -65671,5 +65671,601 @@ export const HC_RECAPS: CityRecap[] = [
         "label": "Adjournment (board matters not taken up given the late hour)."
       }
     ]
+  },
+  {
+    "slug": "fxco-sb-kvqA2O0t_S4",
+    "meetingId": "fxco-sb-kvqA2O0t_S4",
+    "venue": "fairfax-county-schools",
+    "title": "Fairfax County School Board Audit Committee Meeting",
+    "dateLabel": "Monday, December 7, 2026",
+    "whenWhere": "Fairfax County School Board meeting · video 42m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 9, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from the Fairfax County School Board's approved minutes (FCPS BoardDocs). Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (YouTube)",
+          "href": "https://www.youtube.com/watch?v=kvqA2O0t_S4"
+        },
+        {
+          "label": "School Board page (FCPS)",
+          "href": "https://www.fcps.edu/about-fcps/leadership/school-board"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-07-fairfax-county-school-board-audit-committee-meeting.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-07-fairfax-county-school-board-audit-committee-meeting.txt",
+      "pdfNote": "11 pages"
+    },
+    "shareContext": "FCPS, Dec 7, 2026",
+    "moments": [
+      {
+        "seconds": 52,
+        "label": "Committee reconvenes in open session; closed-meeting certification (Code of Virginia § 2.2-3712(D))."
+      },
+      {
+        "seconds": 97,
+        "label": "Agenda item 3.04: Approval of the October 12, 2026 committee minutes."
+      },
+      {
+        "seconds": 125,
+        "label": "Agenda item 3.05: FY 2026 third/fourth-quarter continuous monitoring results and FY 2026 local school activity funds audit."
+      },
+      {
+        "seconds": 836,
+        "label": "Committee questions on the school activity funds audit."
+      },
+      {
+        "seconds": 1620,
+        "label": "Agenda item 3.06: Office of Auditor General (OAG) engagement status updates."
+      },
+      {
+        "seconds": 1950,
+        "label": "Agenda item 3.07: OAG internal inquiry updates (fraud, waste and abuse hotline reporting)."
+      },
+      {
+        "seconds": 2180,
+        "label": "Committee questions and discussion on internal inquiry reporting."
+      },
+      {
+        "seconds": 2497,
+        "label": "Adjournment."
+      }
+    ]
+  },
+  {
+    "slug": "fxco-sb-WgtbnrrvLUw",
+    "meetingId": "fxco-sb-WgtbnrrvLUw",
+    "venue": "fairfax-county-schools",
+    "title": "Fairfax County School Board Audit Committee Meeting — Announcement of Closed Meeting",
+    "dateLabel": "Monday, December 7, 2026",
+    "whenWhere": "Fairfax County School Board meeting · video 48s",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 9, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from the Fairfax County School Board's approved minutes (FCPS BoardDocs). Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (YouTube)",
+          "href": "https://www.youtube.com/watch?v=WgtbnrrvLUw"
+        },
+        {
+          "label": "School Board page (FCPS)",
+          "href": "https://www.fcps.edu/about-fcps/leadership/school-board"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-07-fairfax-county-school-board-audit-committee-meeting-announcement-of-closed-meeting.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-07-fairfax-county-school-board-audit-committee-meeting-announcement-of-closed-meeting.txt",
+      "pdfNote": "2 pages"
+    },
+    "shareContext": "FCPS, Dec 7, 2026",
+    "moments": [
+      {
+        "seconds": 2,
+        "label": "Meeting called to order."
+      },
+      {
+        "seconds": 5,
+        "label": "Motion to go into closed meeting (personnel matters and consultation with legal counsel)."
+      },
+      {
+        "seconds": 39,
+        "label": "Public meeting recessed; committee goes into closed session."
+      }
+    ]
+  },
+  {
+    "slug": "pwc-sb-KLKjJvfjtAA",
+    "meetingId": "pwc-sb-KLKjJvfjtAA",
+    "venue": "pwc-schools",
+    "title": "Prince William County School Board Meeting",
+    "dateLabel": "Wednesday, December 2, 2026",
+    "whenWhere": "Prince William County School Board meeting · video 1h 30m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 9, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from the Prince William County School Board's approved minutes. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (YouTube)",
+          "href": "https://www.youtube.com/watch?v=KLKjJvfjtAA"
+        },
+        {
+          "label": "School Board page (PWCS)",
+          "href": "https://www.pwcs.edu/about/school_board/"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/pwc-schools/transcripts/coraggio-transcript-pwc-schools-2026-12-02-prince-william-county-school-board-meeting.pdf",
+      "txtUrl": "/files/find-the-moment/pwc-schools/transcripts/coraggio-transcript-pwc-schools-2026-12-02-prince-william-county-school-board-meeting.txt",
+      "pdfNote": "24 pages"
+    },
+    "shareContext": "PWCS, Dec 2, 2026",
+    "moments": [
+      {
+        "seconds": 1,
+        "label": "Meeting called to order; item 1.02: approval of the agenda."
+      },
+      {
+        "seconds": 46,
+        "label": "Motion to enter closed session."
+      },
+      {
+        "seconds": 243,
+        "label": "Return to open session; closed session certification."
+      },
+      {
+        "seconds": 323,
+        "label": "Motions on personnel appointments/releases and the closed-session consent item."
+      },
+      {
+        "seconds": 393,
+        "label": "Pledge of Allegiance."
+      },
+      {
+        "seconds": 418,
+        "label": "Thriving Futures focus: recognition of the PWCS Facilities Department’s Energy Systems and Sustainability Team."
+      },
+      {
+        "seconds": 911,
+        "label": "Item 12.01: Consent agenda."
+      },
+      {
+        "seconds": 954,
+        "label": "Item 13.01: Acknowledgements and recognitions."
+      },
+      {
+        "seconds": 990,
+        "label": "Citizen comment time begins."
+      },
+      {
+        "seconds": 2343,
+        "label": "Annual school calendar for 2027–28 (action item)."
+      },
+      {
+        "seconds": 2398,
+        "label": "Student representative time."
+      },
+      {
+        "seconds": 2640,
+        "label": "Superintendent time."
+      },
+      {
+        "seconds": 2936,
+        "label": "Presentation: substance use prevention and support services update."
+      },
+      {
+        "seconds": 4222,
+        "label": "Board matters: first readings of proposed revisions to Policy 721 (student transfers) and Policy 763 (school social work services)."
+      },
+      {
+        "seconds": 4380,
+        "label": "Item 18.03: Waiving the Policy 102 first-reading requirement for proposed Policy 739."
+      },
+      {
+        "seconds": 4466,
+        "label": "Item 18.04: Proposed new Policy 739, equal access to public education regardless of immigration or citizenship status."
+      },
+      {
+        "seconds": 4682,
+        "label": "Board member matters."
+      },
+      {
+        "seconds": 5413,
+        "label": "Adjournment."
+      }
+    ]
+  },
+  {
+    "slug": "fxco-sb-SIGbd-BhS5M",
+    "meetingId": "fxco-sb-SIGbd-BhS5M",
+    "venue": "fairfax-county-schools",
+    "title": "Fairfax County School Board Governance Committee Meeting",
+    "dateLabel": "Tuesday, December 8, 2026",
+    "whenWhere": "Fairfax County School Board meeting · video 2h 1m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 10, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from the Fairfax County School Board's approved minutes (FCPS BoardDocs). Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (YouTube)",
+          "href": "https://www.youtube.com/watch?v=SIGbd-BhS5M"
+        },
+        {
+          "label": "School Board page (FCPS)",
+          "href": "https://www.fcps.edu/about-fcps/leadership/school-board"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-08-fairfax-county-school-board-governance-committee-meeting.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-08-fairfax-county-school-board-governance-committee-meeting.txt",
+      "pdfNote": "27 pages"
+    },
+    "shareContext": "FCPS, Dec 8, 2026",
+    "moments": [
+      {
+        "seconds": 222,
+        "label": "Governance Committee meeting called to order."
+      },
+      {
+        "seconds": 225,
+        "label": "Approval of a committee member's request to participate remotely."
+      },
+      {
+        "seconds": 290,
+        "label": "Approval of minutes from the October committee meeting."
+      },
+      {
+        "seconds": 321,
+        "label": "Educational technology policies: draft Policy 6402 (innovations in instruction and emerging technology) and Policy 3004 (educational technology); plan to bring drafts to the January 12 work session."
+      },
+      {
+        "seconds": 467,
+        "label": "Draft Policy 6402: purpose statement options."
+      },
+      {
+        "seconds": 674,
+        "label": "Draft Policy 6402: definitions section."
+      },
+      {
+        "seconds": 1307,
+        "label": "Draft Policy 6402: philosophy section."
+      },
+      {
+        "seconds": 2739,
+        "label": "Draft Policy 6402: Section A."
+      },
+      {
+        "seconds": 2913,
+        "label": "Draft Policy 6402: Section B."
+      },
+      {
+        "seconds": 3403,
+        "label": "Draft Policy 6402: Section C, including whether the use tables move to the other policy."
+      },
+      {
+        "seconds": 5042,
+        "label": "Draft Policy 6402: AI systems safeguards section."
+      },
+      {
+        "seconds": 5771,
+        "label": "Draft Policy 6402: Section H (accountability and review of AI tools)."
+      },
+      {
+        "seconds": 6485,
+        "label": "Discussion of draft Policy 3004 (educational technology) and the review timeline."
+      },
+      {
+        "seconds": 7237,
+        "label": "Adjournment."
+      }
+    ]
+  },
+  {
+    "slug": "pwc-bos-3951",
+    "meetingId": "pwc-bos-3951",
+    "venue": "pwc-bos",
+    "title": "Prince William Board of County Supervisors Meeting — Work Session",
+    "dateLabel": "Tuesday, December 8, 2026",
+    "whenWhere": "Prince William County Board of County Supervisors meeting · video 4h 35m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 10, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from Prince William County's adopted Board of County Supervisors minutes / resolutions. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (Prince William County, Granicus)",
+          "href": "https://pwcgov.granicus.com/player/clip/3951"
+        },
+        {
+          "label": "Board of County Supervisors page (Prince William County)",
+          "href": "https://www.pwcva.gov/department/board-county-supervisors"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/pwc-bos/transcripts/coraggio-transcript-pwc-bos-2026-12-08-prince-william-board-of-county-supervisors-meeting-work-session.pdf",
+      "txtUrl": "/files/find-the-moment/pwc-bos/transcripts/coraggio-transcript-pwc-bos-2026-12-08-prince-william-board-of-county-supervisors-meeting-work-session.txt",
+      "pdfNote": "69 pages"
+    },
+    "shareContext": "PWC BOCS, Dec 8, 2026",
+    "moments": [
+      {
+        "seconds": 1189,
+        "label": "Pledge of Allegiance."
+      },
+      {
+        "seconds": 1214,
+        "label": "Public comment time."
+      },
+      {
+        "seconds": 1915,
+        "label": "County Executive time."
+      },
+      {
+        "seconds": 2027,
+        "label": "County Attorney time; motion to authorize a closed meeting (right-of-way acquisition for the Route 1 / Fraley Boulevard widening project)."
+      },
+      {
+        "seconds": 2130,
+        "label": "Work sessions begin."
+      },
+      {
+        "seconds": 2200,
+        "label": "Work session 7.A: winter preparedness planning (National Weather Service, VDOT, Office of Emergency Management)."
+      },
+      {
+        "seconds": 5480,
+        "label": "Work session 7.B: public safety update, beginning with drones as first responders."
+      },
+      {
+        "seconds": 8166,
+        "label": "Public safety update continued: automated enforcement program."
+      },
+      {
+        "seconds": 9099,
+        "label": "Public safety update continued: community safety cameras (automated license plate readers, ALPR)."
+      },
+      {
+        "seconds": 12022,
+        "label": "Work session 7.C: agribusiness and agritourism study (Economic Development and Tourism)."
+      },
+      {
+        "seconds": 15629,
+        "label": "Supervisors' time."
+      },
+      {
+        "seconds": 16326,
+        "label": "Board goes into closed meeting."
+      },
+      {
+        "seconds": 16396,
+        "label": "Certification of the closed meeting."
+      },
+      {
+        "seconds": 16438,
+        "label": "Motion following the closed meeting: settlement of a right-of-way property acquisition for the Route 1 (Fraley Boulevard) widening project."
+      },
+      {
+        "seconds": 16479,
+        "label": "Adjournment."
+      }
+    ]
+  },
+  {
+    "slug": "fxco-bos-4366",
+    "meetingId": "fxco-bos-4366",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Board of Supervisors Meeting",
+    "dateLabel": "Tuesday, December 8, 2026",
+    "whenWhere": "Fairfax County Board of Supervisors meeting · video 7h 0m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 11, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from Fairfax County's adopted Board of Supervisors minutes / Board Summary. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (Fairfax County)",
+          "href": "https://video.fairfaxcounty.gov/player/clip/4366"
+        },
+        {
+          "label": "Board of Supervisors page (Fairfax County)",
+          "href": "https://www.fairfaxcounty.gov/boardofsupervisors/"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-08-fairfax-county-board-of-supervisors-meeting.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-08-fairfax-county-board-of-supervisors-meeting.txt",
+      "pdfNote": "104 pages"
+    },
+    "shareContext": "Fairfax BOS, Dec 8, 2026",
+    "moments": [
+      {
+        "seconds": 6,
+        "label": "Meeting opens; presentations."
+      },
+      {
+        "seconds": 237,
+        "label": "Presentation of the 2026 VACo (Virginia Association of Counties) Achievement Awards."
+      },
+      {
+        "seconds": 1260,
+        "label": "Proclamation: January 19–25, 2027 as Teen Cancer Awareness Week."
+      },
+      {
+        "seconds": 1825,
+        "label": "Resolution recognizing county election officers who have served in more than 50 elections."
+      },
+      {
+        "seconds": 2970,
+        "label": "Resolution recognizing a former Board chairman's decades of public service."
+      },
+      {
+        "seconds": 4406,
+        "label": "Presentation by the Electoral Board on Election Year 2026."
+      },
+      {
+        "seconds": 6567,
+        "label": "Board appointments to citizen boards, authorities, commissions and advisory groups."
+      },
+      {
+        "seconds": 6638,
+        "label": "Board adoption of the 2027 State and Federal Legislative Program."
+      },
+      {
+        "seconds": 7120,
+        "label": "Matters presented by Board members."
+      },
+      {
+        "seconds": 9516,
+        "label": "Items presented by the County Executive: administrative items 1–10."
+      },
+      {
+        "seconds": 9865,
+        "label": "Action item 1: scheduling a vote on proposed amendments to the Rules of Procedure."
+      },
+      {
+        "seconds": 9900,
+        "label": "Action item 2: revisions to the Personnel Regulations."
+      },
+      {
+        "seconds": 9930,
+        "label": "Action item 3: bond underwriter pool."
+      },
+      {
+        "seconds": 9950,
+        "label": "Action item 4: sale of general obligation public improvement bonds and refunding bonds."
+      },
+      {
+        "seconds": 9984,
+        "label": "Action item 5: waiver to administer four precincts as split precincts (Franconia and Springfield Districts)."
+      },
+      {
+        "seconds": 10039,
+        "label": "Action item 6: funding allocations for active transportation improvement projects and maintenance."
+      },
+      {
+        "seconds": 10212,
+        "label": "Information item: FY 2026 Annual Comprehensive Financial Report (ACFR) and Popular Annual Financial Report (PAFR)."
+      },
+      {
+        "seconds": 10340,
+        "label": "Closed session."
+      },
+      {
+        "seconds": 11102,
+        "label": "Public hearings begin."
+      },
+      {
+        "seconds": 11229,
+        "label": "Public hearing: SE-2026-PR-00022 (Diamond Z Engineering, Inc.), Providence District."
+      },
+      {
+        "seconds": 11491,
+        "label": "Public hearing: SE-2025-DR-00047 (FCGP-Metro Development LLC), Dranesville District (intent to defer to Jan 12, 2027)."
+      },
+      {
+        "seconds": 11532,
+        "label": "Public hearing: SE-2026-DR-00008 (Hitt HQ, LLC), Dranesville District."
+      },
+      {
+        "seconds": 12688,
+        "label": "Public hearing: SE-2025-SU-00030 (Bazaar Depot LLC d/b/a Cozmo One), Sully District."
+      },
+      {
+        "seconds": 12911,
+        "label": "Public hearing: RZ-2026-HM-00003 (BE Tysons LLC), Hunter Mill District."
+      },
+      {
+        "seconds": 14737,
+        "label": "Public hearing: PCA-2006-SU-007-03 / CDPA-2006-SU-007 (Pulte Home Company and Potomac Land Group III), Sully District."
+      },
+      {
+        "seconds": 15176,
+        "label": "Public hearing: PCA/CDPA-2014-MA-023 (Columbia Crossroads 4 and 9 Limited Partnerships), Mason District."
+      },
+      {
+        "seconds": 15777,
+        "label": "Public hearing: SE-2025-SP-00031 (Fair Lakes League), Springfield District."
+      },
+      {
+        "seconds": 16097,
+        "label": "Public hearing: SEA-97-V-033-03 (Mount Vernon Country Club), Mount Vernon District (intent to defer to Jan 12, 2027)."
+      },
+      {
+        "seconds": 16140,
+        "label": "Public hearing: Site-Specific Plan Amendment 2025-II-2M (Vinson Hall), McLean Planning District, Dranesville District."
+      },
+      {
+        "seconds": 18603,
+        "label": "Public hearing: Site-Specific Plan Amendment 2023-III-18UP (Dulles Greene), Innovation Center Transit Station Area, Dranesville District."
+      },
+      {
+        "seconds": 19818,
+        "label": "Public hearing: ordinance adopting Article 33 of Chapter 4 (Taxation and Finance) on affordable housing property exempted by designation."
+      },
+      {
+        "seconds": 21714,
+        "label": "Public hearing: Article 33 tax exemption by designation for property owned by Columbia Crossroads 4 Limited Partnership."
+      },
+      {
+        "seconds": 21874,
+        "label": "Public hearing: Article 33 tax exemption by designation for property owned by Dulles Greene North Nine Limited Partnership."
+      },
+      {
+        "seconds": 22092,
+        "label": "Public hearing: Article 33 tax exemption by designation for property owned by Dulles Greene North Four Limited Partnership."
+      },
+      {
+        "seconds": 22225,
+        "label": "Public hearing: ordinance to divide and create precincts (Hunter Mill and Dranesville) and move polling places (Mason and Providence)."
+      },
+      {
+        "seconds": 22702,
+        "label": "Public hearing: ordinance amending Chapter 3 (County Employees), Article 5 (Financial Disclosures), Section 3-5-2.1."
+      },
+      {
+        "seconds": 22837,
+        "label": "Public hearing: ordinance establishing an Economic Revitalization Zone for Skyline Buildings 4, 5 and 6, Mason District."
+      },
+      {
+        "seconds": 23275,
+        "label": "Public hearing: proposal to vacate a portion of Wood Oak Drive, Dranesville District."
+      },
+      {
+        "seconds": 23428,
+        "label": "Public comment."
+      },
+      {
+        "seconds": 25198,
+        "label": "Adjournment."
+      }
+    ]
   }
 ];

@@ -3,11 +3,12 @@ import { SiteShell } from "@/components/site/shell";
 import { ListV4Page, type V4Row } from "@/components/site/list-v4";
 import { newsFiledLine, personChip } from "@/content/news";
 import { election2027News } from "@/lib/news-2027-elections";
+import { pageDesc } from "@/lib/page-meta";
 
 /** /2027/news: every story on the news shelf about the 2027 Virginia elections. Same list page as /dashboards/$body/news. */
 export const Route = createFileRoute("/2027/news")({
   validateSearch: (s: Record<string, unknown>): { page?: number } => (Number(s.page) > 1 ? { page: Math.floor(Number(s.page)) } : {}),
-  head: () => ({ meta: [{ title: "2027 Election Related News | A Guy on X" }, { name: "robots", content: "noindex" }] }),
+  head: () => ({ meta: [{ title: "2027 Election Related News | A Guy on X" }, ...pageDesc("News about Virginia's 2027 elections, newest first, with a link to every original story.", "2027 Election Related News"), { name: "robots", content: "noindex" }] }),
   component: Page,
 });
 

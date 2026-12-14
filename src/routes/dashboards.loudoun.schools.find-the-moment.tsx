@@ -6,6 +6,7 @@ import { FtmV4Page, type V4Meeting } from "@/components/site/venue-v4";
 import { hostFromUrl } from "@/lib/v4-kinds";
 import { V4_VENUES } from "@/lib/v4-venues";
 import { LCPS_MEETINGS } from "@/content/lcps";
+import { pageDesc } from "@/lib/page-meta";
 
 const KIND: Record<string, string> = { full_board: "Full board", committee: "Committee", appeals: "Appeals", closed: "Closed session", other: "Other" };
 const MEETINGS: V4Meeting[] = LCPS_MEETINGS.map((m) => ({
@@ -14,7 +15,7 @@ const MEETINGS: V4Meeting[] = LCPS_MEETINGS.map((m) => ({
 }));
 export const Route = createFileRoute("/dashboards/loudoun/schools/find-the-moment")({
   validateSearch: (s: Record<string, unknown>) => ({ page: Math.max(1, Number(s.page) || 1) }),
-  head: () => ({ meta: [{ title: "LCPS Find the Moment · A Guy on X" }] }),
+  head: () => ({ meta: [{ title: "LCPS Find the Moment · A Guy on X" }, ...pageDesc("Search LCPS meeting videos and jump to the moment a topic came up.", "LCPS Find the Moment")] }),
   component: Page,
 });
 

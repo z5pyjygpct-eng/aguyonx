@@ -4,8 +4,10 @@ import { SiteShell } from "@/components/site/shell";
 import { HomeSearch } from "@/components/site/home-search";
 import { LegacyHero, LegacyV4 } from "@/components/site/legacy-v4";
 import { DELEGATE_FILES } from "@/content/delegates";
+import { pageDesc } from "@/lib/page-meta";
 
-export const Route = createFileRoute("/delegates")({ component: DelegatesPage });
+export const Route = createFileRoute("/delegates")({
+  head: () => ({ meta: [{ title: "VA Delegates · A Guy on X" }, ...pageDesc("Members of the Virginia House of Delegates, with their 2026 vote papers and links to official records.", "VA Delegates")] }), component: DelegatesPage });
 
 function DelegatesPage() {
   return (

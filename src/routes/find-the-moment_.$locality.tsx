@@ -5,12 +5,13 @@ import { HomeSearch } from "@/components/site/home-search";
 import { V4Main } from "@/components/site/lcps-v4";
 import { ftmLocalities } from "@/content/ftm-localities";
 import { Breadcrumbs } from "@/components/site/breadcrumbs";
+import { pageDesc } from "@/lib/page-meta";
 
 export const Route = createFileRoute("/find-the-moment_/$locality")({
   component: LocalityHub,
   // Title lookup lives in the (code-split) loader so the localities data stays out of the main bundle.
   loader: ({ params }) => ({ title: ftmLocalities().find((x) => x.id === params.locality)?.title }),
-  head: ({ loaderData }) => ({ meta: [{ title: `${loaderData?.title ?? "Locality"} · Find the Moment · A Guy on X` }] }),
+  head: ({ loaderData }) => ({ meta: [{ title: `${loaderData?.title ?? "Locality"} · Find the Moment · A Guy on X` }, ...pageDesc(`Search ${loaderData?.title ?? "local"} public meeting videos and jump to the moment a topic came up.`, `${loaderData?.title ?? "Locality"} · Find the Moment`)] }),
 });
 
 function LocalityHub() {

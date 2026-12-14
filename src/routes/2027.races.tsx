@@ -17,6 +17,7 @@ import { LocalityChart, REGISTRATIONS_SUBTITLE, StatewideChart } from "@/compone
 import { candidatesWithoutDate, districtsForLocality, entriesForLocality, facetCount, FILED_WINDOWS, filedWindowCandidateCount, todayET, type FiledWindow, filterEntries, groupEntries, isCheck, memberNotFiled, OFFICE_LABEL, OFFICE_ORDER, parseDirSearch, PARTY_LABEL, raceTitle, STATUS_LABEL, statusOf, toFilters, toggle, type Coverage, type Entry, type PartyFilter, type Race, type StatusFilter } from "@/lib/elections-2027";
 import { parseQuery, raceMatchesQuery, summary, type Term } from "@/lib/elections-2027-search";
 import { fmtDate, TILE, Tile, Legend, ext, Hi, MemberLine, RegCandidate, rdLine, seatSuffix, SeatNote, statusWord, Card, ENTRIES, ENTRY_BY_KEY, LOC_OPTIONS, REG_SOURCE } from "@/components/site/elections-2027-seats";
+import { pageDesc } from "@/lib/page-meta";
 
 /**
  * /2027/races: the full 2027 race directory (moved from /2027, which is now the 2027 Election Dashboard landing page). Data: src/lib/elections-2027-{house,senate,sb,bos,co}.json,
@@ -52,7 +53,7 @@ export const Route = createFileRoute("/2027/races")({
     ...(typeof s.seat === "string" && s.seat ? { seat: s.seat } : {}),
     ...parseDirSearch(s),
   }),
-  head: () => ({ meta: [{ title: "2027 races · 2027 Election Dashboard · A Guy on X" }, { name: "robots", content: "noindex" }] }),
+  head: () => ({ meta: [{ title: "2027 races · 2027 Election Dashboard · A Guy on X" }, ...pageDesc("Every 2027 race on the dashboard, with who holds the seat and who has filed or announced.", "2027 races · 2027 Election Dashboard"), { name: "robots", content: "noindex" }] }),
   component: Election2027Page,
 });
 

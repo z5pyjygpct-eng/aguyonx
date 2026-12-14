@@ -22,8 +22,10 @@ import {
   type FoiaDraft,
 } from "@/lib/foia";
 import { Breadcrumbs } from "@/components/site/breadcrumbs";
+import { pageDesc } from "@/lib/page-meta";
 
-export const Route = createFileRoute("/library/foia")({ component: FoiaDesk });
+export const Route = createFileRoute("/library/foia")({
+  head: () => ({ meta: [{ title: "FOIA request writer · A Guy on X" }, ...pageDesc("Write a Virginia Freedom of Information Act request to a local public body, then copy it and send it yourself.", "FOIA request writer")] }), component: FoiaDesk });
 
 const empty: FoiaDraft = {
   agencyId: "loudoun-county",

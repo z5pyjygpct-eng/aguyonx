@@ -1,9 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { DocPage } from "@/components/site/doc-page";
 import { FTM_TRANSCRIPTS } from "@/content/ftm-transcripts";
+import { pageDesc } from "@/lib/page-meta";
 
 export const Route = createFileRoute("/how-we-work")({
-  head: () => ({ meta: [{ title: "How we work (draft) · A Guy on X" }, { name: "robots", content: "noindex" }] }),
+  head: () => ({ meta: [{ title: "How we work · A Guy on X" }, ...pageDesc("Where our information comes from, and how we check it.", "How we work"), { name: "robots", content: "noindex" }] }),
   component: Page,
 });
 
@@ -22,7 +23,7 @@ function Page() {
       <h2>2027 candidates</h2>
       <p>Candidate lists come from VPAP, with the date we checked.</p>
       <h2>Our own reporting</h2>
-      <p>Articles and investigations list their sources. If you can’t see where a number came from, we leave it out.</p>
+      <p>Investigations list their sources. If you can’t see where a number came from, we leave it out.</p>
       <h2>Mistakes</h2>
       <p>If we get something wrong, tell us and we’ll fix it.</p>
     </DocPage>

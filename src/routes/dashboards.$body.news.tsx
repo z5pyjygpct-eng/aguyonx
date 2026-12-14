@@ -5,10 +5,11 @@ import type { Crumb } from "@/components/site/breadcrumbs";
 import { DASHBOARD_BY_SLUG } from "@/lib/dashboards";
 import { newsForLocation } from "@/lib/news-locations";
 import { newsFiledLine, personChip } from "@/content/news";
+import { pageDesc } from "@/lib/page-meta";
 
 export const Route = createFileRoute("/dashboards/$body/news")({
   validateSearch: (s: Record<string, unknown>): { page?: number } => (Number(s.page) > 1 ? { page: Math.floor(Number(s.page)) } : {}),
-  head: ({ params }) => ({ meta: [{ title: `${DASHBOARD_BY_SLUG[params.body]?.title ?? "Location"} News | A Guy on X` }] }),
+  head: ({ params }) => ({ meta: [{ title: `${DASHBOARD_BY_SLUG[params.body]?.title ?? "Location"} News | A Guy on X` }, ...pageDesc(`Local news for ${DASHBOARD_BY_SLUG[params.body]?.title ?? "this place"}, newest first, with a link to every original story.`, `${DASHBOARD_BY_SLUG[params.body]?.title ?? "Location"} News`)] }),
   component: Page,
 });
 

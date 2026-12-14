@@ -10574,5 +10574,65 @@
     "duration": "5h 41m",
     "provider": "youtube",
     "playerUrl": "https://www.youtube.com/watch?v=saBCruL2W_8"
+  },
+  {
+    "id": "fxco-sb-kvqA2O0t_S4",
+    "venue": "fairfax-county-schools",
+    "title": "Fairfax County School Board Audit Committee Meeting",
+    "date": "2026-12-07",
+    "dateLabel": "Dec 7, 2026",
+    "duration": "42m",
+    "provider": "youtube",
+    "playerUrl": "https://www.youtube.com/watch?v=kvqA2O0t_S4"
+  },
+  {
+    "id": "fxco-sb-WgtbnrrvLUw",
+    "venue": "fairfax-county-schools",
+    "title": "Fairfax County School Board Audit Committee Meeting — Announcement of Closed Meeting",
+    "date": "2026-12-07",
+    "dateLabel": "Dec 7, 2026",
+    "duration": "48s",
+    "provider": "youtube",
+    "playerUrl": "https://www.youtube.com/watch?v=WgtbnrrvLUw"
+  },
+  {
+    "id": "pwc-sb-KLKjJvfjtAA",
+    "venue": "pwc-schools",
+    "title": "Prince William County School Board Meeting",
+    "date": "2026-12-02",
+    "dateLabel": "Dec 2, 2026",
+    "duration": "1h 30m",
+    "provider": "youtube",
+    "playerUrl": "https://www.youtube.com/watch?v=KLKjJvfjtAA"
+  },
+  {
+    "id": "fxco-sb-SIGbd-BhS5M",
+    "venue": "fairfax-county-schools",
+    "title": "Fairfax County School Board Governance Committee Meeting",
+    "date": "2026-12-08",
+    "dateLabel": "Dec 8, 2026",
+    "duration": "2h 1m",
+    "provider": "youtube",
+    "playerUrl": "https://www.youtube.com/watch?v=SIGbd-BhS5M"
+  },
+  {
+    "id": "pwc-bos-3951",
+    "venue": "pwc-bos",
+    "title": "Prince William Board of County Supervisors Meeting — Work Session",
+    "date": "2026-12-08",
+    "dateLabel": "Dec 8, 2026",
+    "duration": "4h 35m",
+    "provider": "granicus-page",
+    "playerUrl": "https://pwcgov.granicus.com/player/clip/3951?redirect=true"
+  },
+  {
+    "id": "fxco-bos-4366",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Board of Supervisors Meeting",
+    "date": "2026-12-08",
+    "dateLabel": "Dec 8, 2026",
+    "duration": "7h 0m",
+    "provider": "granicus-page",
+    "playerUrl": "https://video.fairfaxcounty.gov/player/clip/4366?redirect=true"
   }
 ]
