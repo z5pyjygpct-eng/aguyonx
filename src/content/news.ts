@@ -56,6 +56,38 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 const NEWS_A: NewsItem[] = [
   {
+    id: "data-center-coalition-promises-environmental-protections-virginiamercury-2026-12-14",
+    date: "2026-12-14",
+    filed: "2026-12-14",
+    headline: "Data Center Coalition promises environmental protections; lawmakers, advocacy groups don’t buy it.",
+    outlet: "Virginia Mercury",
+    url: "https://virginiamercury.com/2026/12/14/data-center-coalition-promises-environmental-protections-lawmakers-advocacy-groups-arent-buying-it/",
+    people: [{ name: "Glen Sturtevant", office: "State Senator" }],
+    scope: "statewide",
+    locations: ["senate"],
+  },
+  {
+    id: "unions-lawmakers-to-keep-working-at-collective-bargaining-bi-virginiamercury-2026-12-14",
+    date: "2026-12-14",
+    filed: "2026-12-14",
+    headline: "Unions, lawmakers to ‘keep working at’ collective bargaining bill",
+    outlet: "Virginia Mercury",
+    url: "https://virginiamercury.com/2026/12/14/unions-lawmakers-to-keep-working-at-collective-bargaining-bill/",
+    people: [{ name: "Scott Surovell", office: "State Senator" }, { name: "Kathy Tran", office: "State Delegate" }, { name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+    locations: ["house", "senate"],
+  },
+  {
+    id: "data-center-development-shines-light-on-nondisclosure-agreem-cardinalnews-2026-12-14",
+    date: "2026-12-14",
+    filed: "2026-12-14",
+    headline: "Data center development shines light on nondisclosure agreements",
+    outlet: "Cardinal News",
+    url: "https://cardinalnews.org/2026/12/14/data-center-development-shines-light-on-nondisclosure-agreements/",
+    people: [{ name: "Deshundra Jefferson", office: "Prince William official" }, { name: "Mike Jones", office: "State Senator" }, { name: "David Suetterlein", office: "State Senator" }, { name: "Joe McNamara", office: "State Delegate" }],
+    scope: "statewide",
+  },
+  {
     id: "police-mclean-teen-arrested-following-fathers-fatal-sta-ffxnow-2026-12-13",
     date: "2026-12-13",
     filed: "2026-12-14",
