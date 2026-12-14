@@ -56,6 +56,17 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 const NEWS_A: NewsItem[] = [
   {
+    id: "police-mclean-teen-arrested-following-fathers-fatal-sta-ffxnow-2026-12-13",
+    date: "2026-12-13",
+    filed: "2026-12-14",
+    headline: "Police: McLean teen arrested following father’s fatal stabbing",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/13/police-mclean-teen-arrested-following-fathers-fatal-stabbing/",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+  {
     id: "protesters-call-for-accountability-in-arlington-fatal-polic-nbcwashington-2026-12-12",
     date: "2026-12-12",
     filed: "2026-12-13",
