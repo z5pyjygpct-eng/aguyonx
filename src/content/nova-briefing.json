@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,113 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-15",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Monday, Dec 14) local stories checked across ARLnow, FFXnow, Potomac Local News and WTOP (feeds). Loudoun Times-Mirror, Loudoun Now and InsideNoVA feeds blocked or unavailable (HTTP 429/403/404), so not checked; Potomac Local feed showed nothing dated Dec 14. Prince William Times feed had only syndicated features. 11 items verified (HTTP 200, outlet headline on live page, Dec 14 publish date in page metadata). No Dec 14 local items on the News page. Merged Loudoun News Monitor: no Loudoun items verified.",
+      "items": [
+        {
+          "id": "protesters-press-for-accountability-in-officer-involved-arlnow-2026-12-14",
+          "county": "Arlington",
+          "headline": "Protesters press for accountability in officer-involved shooting on Columbia Pike",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/14/protesters-press-for-accountability-in-officer-involved-shooting-on-columbia-pike/",
+          "published": "2026-12-14",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "more-discussion-on-arlington-towing-fees-happening-tomo-arlnow-2026-12-14",
+          "county": "Arlington",
+          "headline": "More discussion on Arlington towing fees happening tomorrow night",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/14/more-discussion-on-arlington-towing-fees-happening-tomorrow-night/",
+          "published": "2026-12-14",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "advocate-for-sex-offenders-rights-is-accused-of-violati-arlnow-2026-12-14",
+          "county": "Arlington",
+          "headline": "Advocate for sex offenders’ rights is accused of violating probation to talk to young boys",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/14/advocate-for-sex-offenders-rights-is-accused-of-violating-probation-to-talk-to-young-boys/",
+          "published": "2026-12-14",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "missing-data-blocks-proposal-to-analyze-past-ranked-cho-arlnow-2026-12-14",
+          "county": "Arlington",
+          "headline": "Missing data blocks proposal to analyze past ranked-choice election in Arlington",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/14/missing-data-blocks-proposal-to-analyze-past-ranked-choice-election-in-arlington/",
+          "published": "2026-12-14",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "funding-approved-for-crosswalks-on-wiehle-avenue-chanti-ffxnow-2026-12-14",
+          "county": "Fairfax",
+          "headline": "Funding approved for crosswalks on Wiehle Avenue, Chantilly site where teen was killed",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/14/funding-approved-for-crosswalks-on-wiehle-avenue-chantilly-site-where-teen-was-killed/",
+          "published": "2026-12-14",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "ex-physical-therapist-pleads-guilty-to-five-aggravated-ffxnow-2026-12-14",
+          "county": "Fairfax",
+          "headline": "Ex-physical therapist pleads guilty to five aggravated sexual battery charges",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/14/ex-physical-therapist-pleads-guilty-to-five-aggravated-sexual-battery-charges/",
+          "published": "2026-12-14",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "house-to-be-razed-at-kingstowne-park-eyed-for-developme-ffxnow-2026-12-14",
+          "county": "Fairfax",
+          "headline": "House to be razed at Kingstowne park eyed for development",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/14/house-to-be-razed-at-kingstowne-park-eyed-for-development/",
+          "published": "2026-12-14",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "school-bus-crash-shuts-down-westbound-arlington-blvd-in-ffxnow-2026-12-14",
+          "county": "Fairfax",
+          "headline": "School bus crash shuts down westbound Arlington Blvd in West Falls Church",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/14/now-school-bus-crash-shuts-down-westbound-arlington-blvd-in-west-falls-church/",
+          "published": "2026-12-14",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "del-dan-helmer-joins-race-for-fairfax-county-board-of-s-ffxnow-2026-12-14",
+          "county": "Fairfax",
+          "headline": "Del. Dan Helmer joins race for Fairfax County Board of Supervisors chair",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/14/del-dan-helmer-joins-race-for-fairfax-county-board-of-supervisors-chair/",
+          "published": "2026-12-14",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "pedestrian-dies-from-injuries-after-crash-on-route-50-ffxnow-2026-12-14",
+          "county": "Fairfax",
+          "headline": "Pedestrian dies from injuries after crash on Route 50",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/14/pedestrian-dies-from-injuries-after-crash-on-route-50/",
+          "published": "2026-12-14",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "economic-fears-depress-fairfax-real-estate-market-in-ne-ffxnow-2026-12-14",
+          "county": "Fairfax",
+          "headline": "Economic fears depress Fairfax real estate market in new monthly data",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/14/economic-fears-depress-fairfax-real-estate-market-in-new-monthly-data/",
+          "published": "2026-12-14",
+          "tier": "Reported Claim"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "status": "ok",
