@@ -1,7 +1,7 @@
 {
  "office": "house",
  "election": "2027-11-02",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "source_url": "https://www.elections.virginia.gov/casting-a-ballot/candidate-list/",
  "filings_checked": [
   {
@@ -5693,7 +5693,7 @@
      "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/3151ff6f-45b4-482a-9006-3b71e9ea5dc6",
      "committee_name": "Nadarius Clark for Delegate",
      "election_cycle": "11/2025",
-     "latest_report_filed": "2026-07-15",
+     "latest_report_filed": "2026-12-14",
      "do_not_use": false
     }
    },
@@ -5737,7 +5737,7 @@
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/3151ff6f-45b4-482a-9006-3b71e9ea5dc6",
       "committee_name": "Nadarius Clark for Delegate",
       "election_cycle": "11/2025",
-      "latest_report_filed": "2026-07-15",
+      "latest_report_filed": "2026-12-14",
       "do_not_use": false
      }
     }
