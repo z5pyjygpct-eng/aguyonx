@@ -117,6 +117,20 @@ export const LOUDOUN_BOS: BosMember[] = [
 /** Searchable BOS meeting index — Granicus archive + eScribe (post-migration). */
 export const LOUDOUN_MEETINGS: LoudounMeeting[] = [
   {
+    id: "escribe-69f580e6",
+    provider: "escribe",
+    escribeId: "69f580e6-8384-4fa8-9843-4adce0e1020e",
+    title: "Loudoun BOS Public Hearing",
+    dateLabel: "Dec 9, 2026",
+    duration: "1h 42m",
+    playerUrl:
+      "https://pub-loudoun.escribemeetings.com/VideoStream.aspx?MeetingId=69f580e6-8384-4fa8-9843-4adce0e1020e",
+    videoUrl:
+      "https://video.isilive.ca/loudouncty/100-Board-of-Supervisors-Public-Hearing-2026-12-9-22-54.mp4",
+    windowsUrl: "/files/find-the-moment/loudoun-bos/escribe-69f580e6.json",
+    windowCount: 190,
+  },
+  {
     id: "escribe-8b5ccfc7",
     provider: "escribe",
     escribeId: "8b5ccfc7-6dea-46e8-9efe-deea43a204b0",

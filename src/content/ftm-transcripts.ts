@@ -13618,6 +13618,17 @@ export const FTM_TRANSCRIPTS: FtmTranscript[] = [
     sourceFile: "escribe-e3f455d0.srt",
   },
   {
+    meetingId: "escribe-69f580e6",
+    venue: "loudoun-bos",
+    url: "/files/find-the-moment/loudoun-bos/transcripts/escribe-69f580e6.json",
+    windowCount: 236,
+    wordCount: 14196,
+    engine: "whisper.cpp \u00b7 large-v3-turbo",
+    generated: "2026-12-14",
+    sourceFile: "escribe-69f580e6.srt",
+    note: "Posted video ends during closing comments on item 3.n, before the vote",
+  },
+  {
     meetingId: "escribe-8b5ccfc7",
     venue: "loudoun-bos",
     url: "/files/find-the-moment/loudoun-bos/transcripts/escribe-8b5ccfc7.json",
