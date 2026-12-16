@@ -6458,6 +6458,71 @@
         "full_text_doc1": "SB877",
         "full_text_date1": "12/10/2026"
       }
+    },
+    "SB878": {
+      "summary": "This bill is about tenant screening and background checks for rental housing. It would take away a landlord's current ability to reject a rental applicant because of a conviction for illegally making or selling a controlled substance, or because the applicant poses a clear and present threat of substantial harm to others or to the building itself. It would also take away a landlord's ability to require an applicant to disclose criminal convictions or to agree in writing to a criminal record check. A landlord covered by the Virginia Residential Landlord and Tenant Act could not judge an applicant based on certain criminal background information, as the bill describes. If a landlord takes adverse action, as the bill defines it, against an applicant, the landlord would have to give the applicant written notice within three days stating the reasons, along with a copy of any consumer report or record the landlord used.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-16",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Virginia Fair Housing Law; Virginia Residential Landlord and Tenant Act; tenant screenings and background checks; adverse action. Removes from consideration as an exemption from unlawful discriminatory housing practices the authority of an owner or managing agent of a rental property to reject an applicant for rental housing due to a conviction of the illegal manufacture or distribution of a controlled substance or to reject an applicant because he poses a clear and present threat of substantial harm to others or to the dwelling itself. The bill also removes the authority of an owner or managing agent of a rental property to require disclosure by an applicant of any criminal convictions and to require as a condition of acceptance of the rental application that the applicant consent in writing to a criminal record check to verify disclosures made by the applicant in the rental application. The bill prohibits a landlord covered by the Virginia Residential Landlord and Tenant Act from evaluating an applicant for a residential tenancy based on certain criminal background information, as specified in the bill. The bill requires a landlord that takes adverse action, as defined in the bill, against an applicant to provide such applicant, within three days, with a written notice stating his reasons for doing so along with a copy of any consumer report or record the landlord used to make the determination.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB878/text/SB878",
+        "full_text_doc1": "SB878",
+        "full_text_date1": "12/11/2026"
+      }
+    },
+    "SB879": {
+      "summary": "This bill would let localities set and enforce operating hours for cemeteries they have decided are abandoned and neglected. It would make it a Class 4 misdemeanor to trespass at night on an abandoned and neglected cemetery where a locality has set operating hours. Current law bars people from entering cemeteries during the nighttime without the consent of the owner, proprietor, or custodian.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-16",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Abandoned and neglected cemeteries; operating hours; penalty. Permits localities to establish and enforce operating hours for cemeteries it has determined to be abandoned and neglected. The bill also makes it a Class 4 misdemeanor for trespass during the nighttime on abandoned and neglected cemeteries for which a locality has established operating hours. Current law bars persons from entering cemeteries during the nighttime without the consent of the owner, proprietor, or custodian.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB879/text/SB879",
+        "full_text_doc1": "SB879",
+        "full_text_date1": "12/11/2026"
+      }
+    },
+    "SB880": {
+      "summary": "This bill would allow internet gaming in Virginia, regulated by the Virginia Lottery Board. A casino gaming operator that wants to offer internet gaming would have to send a separate notice of intent for each internet gaming platform, along with a $5 million fee that goes into the Internet Gaming Fee Holding Fund to pay for start-up and other costs of creating a gaming commission. The Board could give an internet gaming operator license to a casino gaming operator that applies, meets certain qualifications, and pays an initial licensing fee of $1 million. Operators would pay a 15 percent tax on their adjusted gross internet gaming revenue, with small shares going to problem gambling treatment, gaming regulation, and, until July 1, 2038, an Internet Lottery Hold Harmless Fund, and the rest going to the general fund. Except for the notice and fee rules, the bill would take effect on October 1, 2028, unless a combined gaming agency in Virginia starts operating before then.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-16",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Virginia Lottery; casinos; internet gaming authorized; penalties. Authorizes internet gaming in the Commonwealth to be regulated by the Virginia Lottery Board (the Board). The bill requires a casino gaming operator that intends to conduct internet gaming to submit a separate notice of intent to the Director of the Virginia Lottery for each internet gaming platform that it intends to offer accompanied by a $5 million fee that is to be deposited into the Internet Gaming Fee Holding Fund for the purpose of funding start-up costs and other costs associated with the implementation and creation of a gaming commission. The bill permits the Board to issue an internet gaming operator license to a casino gaming operator that submits an application on forms approved by the Board, meets certain qualifications, and pays an initial licensing fee of $1 million. The tax rate is set at 15 percent of an internet gaming operator's adjusted gross internet gaming revenue, with two and one half percent of the tax revenue allocated to the Problem Gambling Treatment and Support Fund and two percent to the Gaming Proceeds Fund for the administration and regulation of internet gaming and, until July 1, 2038, two and one-half percent allocated to the Internet Lottery Hold Harmless Fund, and with the remaining 93 percent before July 1, 2038, and 95.5 percent after July 1, 2038, allocated to the general fund. With the exception of the provisions regarding the submission of a notice of intent and fee, the bill has a delayed effective date of October 1, 2028, unless a combined gaming agency in the Commonwealth becomes operational before such date.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB880/text/SB880",
+        "full_text_doc1": "SB880",
+        "full_text_date1": "12/11/2026"
+      }
+    },
+    "SB881": {
+      "summary": "This bill is about who can serve on the State Board for Community Colleges, which oversees Virginia's public community colleges. Under current law, each member of the State Board for Community Colleges must be a resident of the Commonwealth. The bill would remove that residency requirement.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-16",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Public institutions of higher education; State Board for Community Colleges; membership; residency requirement; removal. Removes the requirement that each member of the State Board for Community Colleges be a resident of the Commonwealth.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB881/text/SB881",
+        "full_text_doc1": "SB881",
+        "full_text_date1": "12/11/2026"
+      }
+    },
+    "SB882": {
+      "summary": "This bill would let localities, by ordinance, lower the speed limit in a high pedestrian traffic corridor during times when many people are crossing. The speed limit could be lowered by no more than 15 miles per hour below the posted speed limit. The lowered speed limit could be no less than 15 miles per hour, and the change would be subject to the requirements in the bill.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-16",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Reduced speed limits; high pedestrian traffic corridors. Authorizes localities to, by ordinance, reduce the speed limit in a high pedestrian traffic corridor during periods of concentrated pedestrian crossing by no more than 15 miles per hour below the posted speed limit and to a speed limit of no less than 15 miles per hour, subject to the requirements in the bill.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB882/text/SB882",
+        "full_text_doc1": "SB882",
+        "full_text_date1": "12/11/2026"
+      }
     }
   }
 }
