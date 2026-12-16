@@ -215,6 +215,13 @@ export const CANDIDATES_2027: Candidate2027[] = [
     locality: "Fairfax County",
     status: "declared",
   },
+  {
+    id: "shavonda-fernandez",
+    name: "Shavonda Fernandez",
+    officeSought: "House of Delegates, District 77 (Democratic primary vs. Del. Charlie Schmidt)",
+    locality: "Richmond",
+    status: "declared",
+  },
 ];
 
 export function newsForCandidate(name: string): NewsItem[] {
