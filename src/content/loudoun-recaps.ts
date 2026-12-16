@@ -108,6 +108,7 @@ const ACTION_NOV5 = doc(2446);
 const ACTION_NOV12 = doc(2599);
 const ACTION_NOV17 = doc(2683);
 const ACTION_DEC1 = doc(3125);
+const ACTION_DEC9 = doc(3480);
 const OCT20_AGENDA_HTML = `${ESCRIBE}/Meeting.aspx?Id=22e65f92-8862-46da-afba-f594bd09768a&Agenda=Agenda&lang=English`;
 const OCT14_AGENDA_HTML = `${ESCRIBE}/Meeting.aspx?Id=7960f118-c668-45ef-a975-2362de95de1c&Agenda=Agenda&lang=English`;
 const OCT6_AGENDA_HTML = `${ESCRIBE}/Meeting.aspx?Id=3a6eea40-36a8-49b2-9488-cedd456be4d9&Agenda=Agenda&lang=English`;
@@ -126,6 +127,240 @@ const boarddocsMeeting = (id: string) =>
   `https://go.boarddocs.com/vsba/loudoun/Board.nsf/goto?open&id=${id}`;
 
 const LOUDOUN_RECAPS_RAW: LoudounRecap[] = [
+
+  // --- 2026-12-15 morning: Dec 9 BOS Public Hearing (Whisper transcript + Action Report memo dated Dec 11, eScribe DocumentId 3480) ---
+  {
+    slug: "bos-2026-12-09-public-hearing",
+    shareEnabled: true,
+    shareContext: "Loudoun BOS, Dec 9, 2026",
+    meetingId: "escribe-69f580e6",
+    title: "Board of Supervisors Public Hearing",
+    dateLabel: "Wednesday, Dec 9, 2026",
+    whenWhere: "Board Room, Government Center, Leesburg · video 1h 42m",
+    official: {
+      votesPosted: true,
+      checkedLabel: "Dec 15, 2026, 7:51 AM ET",
+      note: "Votes and outcomes below are taken from the county Action Report (memo dated Dec 11, 2026).",
+      links: [
+        { label: "Agenda (eScribe)", href: "https://pub-loudoun.escribemeetings.com/Meeting.aspx?Id=69f580e6-8384-4fa8-9843-4adce0e1020e&Agenda=Agenda&lang=English" },
+        { label: "Action Report (PDF)", href: ACTION_DEC9 },
+        { label: "Meeting video (eScribe)", href: "https://pub-loudoun.escribemeetings.com/VideoStream.aspx?MeetingId=69f580e6-8384-4fa8-9843-4adce0e1020e" },
+        { label: "County document folder for Board meetings", href: LASERFICHE_BOS },
+      ],
+    },
+    decisions: [
+      {
+        item: "3.a",
+        action:
+          "Resolution adopted approving, solely for purposes of Section 147(f) of the Internal Revenue Code of 1986 and Section 66.0304(11)(a) of the Wisconsin Statutes, the issuance by the Public Finance Authority of up to $140,000,000 Revenue Obligations for the benefit of IAD Hangars LLC (Sky Harbour Washington Dulles International Airport Project), provided as Attachment 1 to the Action Item (motion by Vice Chair Turner, seconded by Supervisor Briskman). Consolidated hearing item.",
+        tally: "7-0-2 (Chair Randall and Supervisor Letourneau absent)",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.b",
+        action:
+          "Amendments to the Fiscal Years 2023-2026 Annual Action Plans approved, to acquire up to four properties for low- and moderate-income first-time homebuyers and to increase the available amount in the Community Development Block Grant (CDBG) 2027-2028 Request for Proposals for non-public service activities (motion by Vice Chair Turner, seconded by Supervisor TeKrony). Consolidated hearing item.",
+        tally: "7-0-2 (Chair Randall and Supervisor Letourneau absent)",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.c",
+        action:
+          "Real Estate Exchange Agreement with Broadlands Commercial Development, L.L.C. approved, substantially in the form of Attachment 1 to the staff report, and the County Administrator or his designee authorized to execute the Agreement and required documents (motion by Vice Chair Turner, seconded by Supervisor Saines). Consolidated hearing item.",
+        tally: "8-0-1 (Chair Randall absent)",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.d",
+        action:
+          "Resolution approved authorizing the future vacation of the County Stormwater Management Pond Easement (SWM 1) on PIN 203-19-0571, subject to the construction of a replacement stormwater management pond easement to Loudoun County (motion by Supervisor Letourneau, seconded by Supervisor Briskman). Consolidated hearing item.",
+        tally: "8-0-1 (Chair Randall absent)",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.e",
+        action:
+          "Addition to the Codified Ordinances adopted for Real Estate Tax Exemption of Real Property Owned by Surviving Spouses of Certain Persons Killed in the Line of Duty, as provided in Attachment 1 to the staff report (motion by Vice Chair Turner, seconded by Supervisor Kershner). Consolidated hearing item.",
+        tally: "8-0-1 (Chair Randall absent)",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.f",
+        action:
+          "Amendments to Chapter 466 of the Codified Ordinances (Operation of Vehicles) approved, as outlined in Attachment 1 to the staff report (motion by Vice Chair Turner, seconded by Supervisor Saines). Consolidated hearing item.",
+        tally: "8-0-1 (Chair Randall absent)",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.g",
+        action:
+          "Motion by Supervisor Briskman to add a Right-to-Work policy statement (support legislation repealing Sections 40.1-58 through 40.1-69 of the Code of Virginia) under Employment and Benefits, and to support S.B. 858, died for lack of a second.",
+        tally: "No second; no vote",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.g",
+        action:
+          "Position on JLARC Recommendation #1 replaced with: support legislation prohibiting new data center projects with anticipated peak electrical demand of 25 MW or greater from receiving assistance through the Virginia Business Ready Sites Program or similar state programs, consistent with Executive Order 22 (motion by Supervisor Briskman, seconded by Supervisor TeKrony).",
+        tally: "7-1-1 (Supervisor Umstattd opposed; Chair Randall absent)",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.g",
+        action:
+          "Position on JLARC Recommendation #2 amended to read: see policy statement titled “Utilities’ obligation to deliver power” under Energy and Environment (motion by Supervisor Briskman, seconded by Supervisor TeKrony). Board request: Supervisor Umstattd requested staff research whether there are any inconsistencies with the motion and Dominion Energy’s existing policies regarding power grid usage by large power users.",
+        tally: "7-1-1 (Supervisor Umstattd opposed; Chair Randall absent)",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.g",
+        action:
+          "Position on JLARC Recommendation #8 amended by striking the final sentence (“Furthermore, support legislation that grandfathers in existing projects.”) (motion by Supervisor Briskman, seconded by Supervisor TeKrony).",
+        tally: "7-1-1 (Supervisor Umstattd opposed; Chair Randall absent)",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.g",
+        action:
+          "Divided motion (at Supervisor Saines’ request), Motion 1: final sentence of each of the positions on JLARC Policy Options 1, 5, 6 and 7 struck (motion by Supervisor Briskman, seconded by Supervisor TeKrony).",
+        tally: "8-0-1 (Chair Randall absent)",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.g",
+        action:
+          "Divided motion, Motion 2: language under each of the positions on JLARC Policy Options 8, 9 and 10 replaced with “See policy statement titled ‘Sales and Use Tax Exemption’ under Energy and Environment” (motion by Supervisor Briskman, seconded by Supervisor TeKrony).",
+        tally: "8-0-1 (Chair Randall absent)",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.g",
+        action:
+          "Divided motion, Motion 3 (amend the final sentence of the “Income / Sales and Use Tax Incentives” policy statement to oppose the elimination of incentives with the exception of the Data Center Retail Sales and Use Tax exemption) tabled indefinitely (motion to table by Vice Chair Turner, seconded by Supervisor Letourneau).",
+        tally: "7-1-1 (Supervisor Briskman opposed; Chair Randall absent)",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.g",
+        action:
+          "Motion by Supervisor Briskman to amend the “Sharing Jury Data for List Maintenance Purposes” policy statement by replacing “Support” with “Oppose” died for lack of a second.",
+        tally: "No second; no vote",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.g",
+        action:
+          "Motion by Supervisor Briskman to add to the “immigration enforcement” policy statement support for legislation establishing additional protections against civil immigration enforcement at sensitive locations died for lack of a second.",
+        tally: "No second; no vote",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.g",
+        action:
+          "Motion by Supervisor Briskman to add to the “Civil fines for noise violations” policy statement support for enhanced civil penalties for data center noise violations (seconded by Supervisor TeKrony) was withdrawn. The Board, by consensus, requested staff research Virginia Code §15.2-908 and its applicability to the proposed motion.",
+        tally: "Withdrawn; consensus request to staff",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.h",
+        action:
+          "DOAM-2026-0001, Loudoun County Facilities Standards Manual Standards for Cultural Resources, adopted with an effective date of January 1, 2027 (motion by Vice Chair Turner, seconded by Supervisor TeKrony). Consolidated hearing item.",
+        tally: "8-0-1 (Chair Randall absent)",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.i",
+        action:
+          "DOAM-2026-0002, Loudoun County Facilities Standards Manual Standards for Fire Apparatus Access Road Shoulders, adopted with an effective date of January 1, 2027 (motion by Vice Chair Turner, seconded by Supervisor Glass). Consolidated hearing item.",
+        tally: "8-0-1 (Chair Randall absent)",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.j",
+        action:
+          "LEGI-2025-0062, One Loudoun Animal Hospital: SPEX-2025-0148 approved, subject to the Conditions of Approval dated October 29, 2026 (motion by Supervisor Glass, seconded by Supervisor Briskman). Consolidated hearing item.",
+        tally: "8-0-1 (Chair Randall absent)",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.k",
+        action:
+          "LEGI-2025-0032, Berwick Energy Center, LLC: CMPT-2025-0006 ratified (Commission Permit Plat dated August 17, 2026) and SPEX-2025-0059 approved, subject to the Conditions of Approval dated November 23, 2026 (motion by Supervisor Umstattd, seconded by Supervisor TeKrony). Consolidated hearing item.",
+        tally: "8-0-1 (Chair Randall absent)",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.l",
+        action:
+          "LEGI-2025-0035, Loudoun County Adult Detention Center Expansion Phase III: SPEX-2025-0098, SPEX-2025-0099 & SPEX-2025-0100 approved, subject to the Conditions of Approval dated November 20, 2026 (motion by Supervisor Umstattd, seconded by Supervisor Glass). Consolidated hearing item.",
+        tally: "8-0-1 (Chair Randall absent)",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.m",
+        action:
+          "LEGI-2025-0043, Kincora Village Center Landbay N2A: SPEX-2025-0119 & SPEX-2025-0120 approved, subject to the Conditions of Approval dated November 20, 2026 (motion by Supervisor Glass, seconded by Supervisor Saines). Consolidated hearing item.",
+        tally: "8-0-1 (Chair Randall absent)",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+      {
+        item: "3.n",
+        action:
+          "LEGI-2023-0081, Dulles Landing South: ZMAP-2023-0009 & ZMOD-2024-0002 forwarded to the January 20, 2027 Board of Supervisors Business Meeting for action (motion by Supervisor Letourneau, seconded by Supervisor TeKrony).",
+        tally: "8-0-1 (Chair Randall absent)",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+    ],
+    context: [
+      {
+        text: "Vice Chair Turner announced the Consolidated Hearing Agenda to include items 3a, 3b, 3c, 3d, 3e, 3f, 3h, 3i, 3j, 3k, 3l, and 3m, and opened the public hearing on the items.",
+        source: { label: "Dec 9, 2026 Action Report", href: ACTION_DEC9 },
+      },
+    ],
+    agenda: [
+      {
+        heading: "Hearing items (as published on the eScribe agenda)",
+        dek: "Consolidated Hearing Agenda covered 3.a–3.f and 3.h–3.m (per the Action Report). 3.g and 3.n were heard separately.",
+        items: [
+          { num: "3.a", title: "Sky Harbour TEFRA (Dulles)", href: doc(2947) },
+          { num: "3.b", title: "Reallocation of Unspent Community Development Block Grant Funds (Countywide)", href: doc(2943) },
+          { num: "3.c", title: "Proposed Conveyance of County Property: Real Estate Exchange Agreement with Broadlands Commercial Development, L.L.C. for Broadlands Lot 3, Section 108 (Ashburn)", href: doc(2951) },
+          { num: "3.d", title: "Future Vacation of Stormwater Pond Easement (Dulles)", href: doc(3007) },
+          { num: "3.e", title: "Proposed Addition to the Codified Ordinances for Real Estate Tax Exemption of Real Property Owned by Surviving Spouses of Certain Persons Killed in the Line of Duty (Countywide)", href: doc(2984) },
+          { num: "3.f", title: "Proposed Amendments to Chapter 466 of the Codified Ordinances, Operation of Vehicles (Countywide)", href: doc(2994) },
+          { num: "3.g", title: "2027 Legislative Program (Countywide)", href: doc(2953) },
+          { num: "3.h", title: "DOAM-2026-0001, Loudoun County Facilities Standards Manual Standards for Cultural Resources (Countywide)", href: doc(2986) },
+          { num: "3.i", title: "DOAM-2026-0002, Loudoun County Facilities Standards Manual Standards for Fire Apparatus Access Road Shoulders (Countywide)", href: doc(2990) },
+          { num: "3.j", title: "LEGI-2025-0062, One Loudoun Animal Hospital: SPEX-2025-0148 (Broad Run)", href: doc(2968) },
+          { num: "3.k", title: "LEGI-2025-0032, Berwick Energy Center, LLC: CMPT-2025-0006 & SPEX-2025-0059 (Leesburg)", href: doc(3010) },
+          { num: "3.l", title: "LEGI-2025-0035, Loudoun County Adult Detention Center Expansion Phase III: SPEX-2025-0098, SPEX-2025-0099 & SPEX-2025-0100 (Leesburg)", href: doc(2957) },
+          { num: "3.m", title: "LEGI-2025-0043, Kincora Village Center Landbay N2A: SPEX-2025-0119 & SPEX-2025-0120 (Broad Run)", href: doc(2976) },
+          { num: "3.n", title: "LEGI-2023-0081, Dulles Landing South: ZMAP-2023-0009 & ZMOD-2024-0002 (Dulles)", href: doc(2998) },
+        ],
+      },
+    ],
+    transcriptDownloads: {
+      pdfUrl: "/files/find-the-moment/loudoun-bos/transcripts/coraggio-transcript-loudoun-bos-2026-12-09-board-of-supervisors-public-hearing.pdf",
+      txtUrl: "/files/find-the-moment/loudoun-bos/transcripts/coraggio-transcript-loudoun-bos-2026-12-09-board-of-supervisors-public-hearing.txt",
+      pdfNote: "25 pages",
+    },
+    moments: [
+      { seconds: 543, label: "Meeting called to order." },
+      { seconds: 590, label: "Pledge of Allegiance." },
+      { seconds: 688, item: "2", label: "Consolidated hearing items read (3.a–3.f and 3.h–3.m)." },
+      { seconds: 870, item: "2", label: "Call for speakers on the consolidated items; consolidated public hearing closed." },
+      { seconds: 909, item: "2", label: "Consolidated motions taken item by item." },
+      { seconds: 1583, item: "3.g", label: "2027 Legislative Program public hearing taken up." },
+      { seconds: 1707, item: "3.g", label: "Proposed amendments to the 2027 Legislative Program offered and discussed." },
+      { seconds: 2464, item: "3.g", label: "Motion divided into three parts." },
+      { seconds: 2966, item: "3.g", label: "Motion to table the third part of the divided motion." },
+      { seconds: 3387, item: "3.g", label: "Public hearing on the Legislative Program closed." },
+      { seconds: 3396, item: "3.n", label: "Dulles Landing South (ZMAP-2023-0009 and ZMOD-2024-0002) taken up; staff presentation." },
+      { seconds: 4228, item: "3.n", label: "Applicant presentation." },
+      { seconds: 5686, item: "3.n", label: "Public speakers on Dulles Landing South." },
+      { seconds: 5918, item: "3.n", label: "Board discussion on the motion." },
+    ],
+  },
 
   // --- 2026-12-03 morning: Dec 1 BOS Business Meeting (Whisper transcript; votes pending the county Action Report) ---
   {
