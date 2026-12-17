@@ -3,7 +3,7 @@
  * pages: 20 on landing, 40 per page after, Year/Month/Type + keyword filters, FOIA button.
  * Roll out to another body by normalizing its meetings/recaps into V4Meeting / V4Recap.
  */
-import { useMemo, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, ExternalLink, Mail, Play, Search } from "lucide-react";
 import { MONTHS } from "@/components/site/meeting-filters";
@@ -124,6 +124,18 @@ function usePaging(page: number, onPage: (p: number) => void) {
   };
 }
 
+/** Meeting card thumbnail. If the file is missing (404) or fails, render nothing so only the card's fallback design shows (no broken-image icon), even when the error happened before hydration. */
+function CardThumb({ src }: { src: string }) {
+  const ref = useRef<HTMLImageElement>(null);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (el && el.complete && el.naturalWidth === 0) setFailed(true);
+  }, [src]);
+  if (failed) return null;
+  return <img ref={ref} src={src} alt="" loading="lazy" className="absolute inset-0 size-full object-cover" onError={() => setFailed(true)} />;
+}
+
 export function FtmV4Page({ venue, meetings, search, page, onPage }: { venue: V4Venue; meetings: V4Meeting[]; search?: ReactNode; page: number; onPage: (p: number) => void }) {
   const sorted = useMemo(() => [...meetings].map((m) => ({ ...m, title: cleanTitle(m.title) })).sort(byDateDesc), [meetings]);
   const f = useV4Filters(sorted, "meetings", page, onPage);
@@ -155,7 +167,7 @@ export function FtmV4Page({ venue, meetings, search, page, onPage }: { venue: V4
                     <span className="font-serif text-sm tracking-[0.14em] text-white uppercase">{m.kind}</span>
                     <span className="font-mono text-[11px] text-night-muted">{m.dateLabel.replace(/^[A-Za-z]+, /, "")}</span>
                   </span>
-                  {m.thumb ? <img src={m.thumb} alt="" loading="lazy" className="absolute inset-0 size-full object-cover" onError={(e) => { e.currentTarget.style.display = "none"; }} /> : null}
+                  {m.thumb ? <CardThumb src={m.thumb} /> : null}
                   {m.duration ? <span className="absolute right-2 bottom-2 rounded bg-black/70 px-2 py-0.5 font-serif text-xs">{m.duration}</span> : null}
                 </div>
                 <div className="p-3">
@@ -239,9 +251,10 @@ export function VideoChart({ meetings }: { meetings: { dateLabel: string }[] }) 
         <h3 className="font-serif text-xl font-semibold uppercase">Total videos <span className="font-mono text-gold">{meetings.length}</span></h3>
         <p className="font-mono text-xs text-night-muted">by year</p>
       </div>
-      <ul className="mt-3 flex items-end gap-3" style={{ height: 120 }}>
+      {/* Phones: each year keeps a readable width and the row scrolls inside the card, so the page never scrolls sideways. Desktop (sm+): unchanged, bars share the width. */}
+      <ul className="mt-3 flex items-end gap-2 overflow-x-auto sm:gap-3 sm:overflow-x-visible" style={{ height: 120 }}>
         {years.map((y) => (
-          <li key={y} className="flex h-full flex-1 flex-col items-center justify-end gap-1">
+          <li key={y} className="flex h-full min-w-9 flex-1 flex-col items-center justify-end gap-1 sm:min-w-0">
             <span className="font-mono text-xs">{by[y]}</span>
             <span className="w-full max-w-16 rounded-t bg-gold" style={{ height: `${(by[y] / max) * 80}%` }} />
             <span className="font-mono text-xs text-night-muted">{y}</span>
