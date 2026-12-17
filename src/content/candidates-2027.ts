@@ -222,6 +222,41 @@ export const CANDIDATES_2027: Candidate2027[] = [
     locality: "Richmond",
     status: "declared",
   },
+  {
+    id: "barbara-favola",
+    name: "Barbara Favola",
+    officeSought: "Virginia Senate, District 40 (reelection)",
+    locality: "Arlington",
+    status: "declared",
+  },
+  {
+    id: "paul-gilbert",
+    name: "Paul Gilbert",
+    officeSought: "Virginia Senate, District 35 (Democratic primary for Sen. Dave Marsden's seat)",
+    locality: "Fairfax County",
+    status: "declared",
+  },
+  {
+    id: "saddam-azlan-salim",
+    name: "Saddam Azlan Salim",
+    officeSought: "Virginia Senate, District 37 (reelection)",
+    locality: "Fairfax City, Falls Church, Fairfax County",
+    status: "declared",
+  },
+  {
+    id: "mike-williamson",
+    name: "Mike Williamson",
+    officeSought: "Virginia Senate, District 17 (Democratic primary vs. Del. Nadarius Clark)",
+    locality: "Suffolk, Isle of Wight",
+    status: "declared",
+  },
+  {
+    id: "nadarius-clark",
+    name: "Nadarius Clark",
+    officeSought: "Virginia Senate, District 17 (Democratic primary vs. Mike Williamson; currently Del., HD-84)",
+    locality: "Suffolk, Isle of Wight",
+    status: "declared",
+  },
 ];
 
 export function newsForCandidate(name: string): NewsItem[] {
