@@ -1,0 +1,21 @@
+{
+  "windowsFile": "public/files/find-the-moment/loudoun-lcps/transcripts/2026-12-14-1255356585.json",
+  "outBase": "public/files/find-the-moment/loudoun-lcps/transcripts/coraggio-transcript-loudoun-lcps-2026-12-14-student-behavior-and-accountability-committee-sbac",
+  "title": "Loudoun County School Board, Student Behavior and Accountability Committee (SBAC), Monday, December 14, 2026",
+  "shortTitle": "Student Behavior and Accountability Committee (SBAC) \u00b7 Dec 14, 2026",
+  "date": "Monday, December 14, 2026",
+  "place": "Loudoun County Public Schools / School Board committee meeting (see BoardDocs / LCPS-TV)",
+  "length": "28m (video)",
+  "links": [
+    {
+      "label": "Official meeting video (Vimeo / LCPS-TV)",
+      "href": "https://player.vimeo.com/video/1255356585?rel=0"
+    },
+    {
+      "label": "BoardDocs (School Board)",
+      "href": "https://go.boarddocs.com/vsba/loudoun/Board.nsf/Public"
+    }
+  ],
+  "engine": "whisper.cpp, model large-v3-turbo",
+  "generated": "2026-12-16"
+}

@@ -66267,5 +66267,273 @@ export const HC_RECAPS: CityRecap[] = [
         "label": "Adjournment."
       }
     ]
+  },
+  {
+    "slug": "fxco-bos-4381",
+    "meetingId": "fxco-bos-4381",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Board of Supervisors Safety & Security Committee",
+    "dateLabel": "Tuesday, December 15, 2026",
+    "whenWhere": "Fairfax County Board of Supervisors meeting · video 1h 30m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 17, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from Fairfax County's adopted Board of Supervisors minutes / Board Summary. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (Fairfax County)",
+          "href": "https://video.fairfaxcounty.gov/player/clip/4381"
+        },
+        {
+          "label": "Board of Supervisors page (Fairfax County)",
+          "href": "https://www.fairfaxcounty.gov/boardofsupervisors/"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-15-fairfax-county-board-of-supervisors-safety-security-committee.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-15-fairfax-county-board-of-supervisors-safety-security-committee.txt",
+      "pdfNote": "25 pages"
+    },
+    "shareContext": "Fairfax BOS, Dec 15, 2026",
+    "moments": [
+      {
+        "seconds": 13,
+        "label": "Safety and Security Committee meeting called to order; one agenda item: update on the police automated license plate reader (ALPR) program."
+      },
+      {
+        "seconds": 382,
+        "label": "Staff presentation continues: county IT on storing ALPR data on county servers and the transition away from the current fixed-camera vendor."
+      },
+      {
+        "seconds": 638,
+        "label": "Board questions and discussion begin."
+      }
+    ]
+  },
+  {
+    "slug": "fxco-bos-4379",
+    "meetingId": "fxco-bos-4379",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Board of Supervisors Economic Initiatives Committee",
+    "dateLabel": "Tuesday, December 15, 2026",
+    "whenWhere": "Fairfax County Board of Supervisors meeting · video 1h 21m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 17, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from Fairfax County's adopted Board of Supervisors minutes / Board Summary. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (Fairfax County)",
+          "href": "https://video.fairfaxcounty.gov/player/clip/4379"
+        },
+        {
+          "label": "Board of Supervisors page (Fairfax County)",
+          "href": "https://www.fairfaxcounty.gov/boardofsupervisors/"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-15-fairfax-county-board-of-supervisors-economic-initiatives-committee.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-bos/transcripts/coraggio-transcript-fairfax-county-bos-2026-12-15-fairfax-county-board-of-supervisors-economic-initiatives-committee.txt",
+      "pdfNote": "22 pages"
+    },
+    "shareContext": "Fairfax BOS, Dec 15, 2026",
+    "moments": [
+      {
+        "seconds": 40,
+        "label": "Economic Initiatives Committee meeting called to order; agenda overview."
+      },
+      {
+        "seconds": 289,
+        "label": "Presentation: office repositioning and tools to support redevelopment of commercial areas."
+      },
+      {
+        "seconds": 1497,
+        "label": "Board questions and discussion on the office repositioning presentation."
+      },
+      {
+        "seconds": 3095,
+        "label": "Presentation: supporting vibrant commercial areas through place development organizations (Virginia Main Street program pilot)."
+      },
+      {
+        "seconds": 4256,
+        "label": "Administrative item: proposed micro-business procurement ordinance (authorize a public hearing)."
+      },
+      {
+        "seconds": 4908,
+        "label": "Adjournment."
+      }
+    ]
+  },
+  {
+    "slug": "pwc-bos-3953",
+    "meetingId": "pwc-bos-3953",
+    "venue": "pwc-bos",
+    "title": "Prince William Board of County Supervisors Meeting",
+    "dateLabel": "Tuesday, December 15, 2026",
+    "whenWhere": "Prince William County Board of County Supervisors meeting · video 4h 16m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 17, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from Prince William County's adopted Board of County Supervisors minutes / resolutions. Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (Prince William County, Granicus)",
+          "href": "https://pwcgov.granicus.com/player/clip/3953"
+        },
+        {
+          "label": "Board of County Supervisors page (Prince William County)",
+          "href": "https://www.pwcva.gov/department/board-county-supervisors"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/pwc-bos/transcripts/coraggio-transcript-pwc-bos-2026-12-15-prince-william-board-of-county-supervisors-meeting.pdf",
+      "txtUrl": "/files/find-the-moment/pwc-bos/transcripts/coraggio-transcript-pwc-bos-2026-12-15-prince-william-board-of-county-supervisors-meeting.txt",
+      "pdfNote": "58 pages"
+    },
+    "shareContext": "PWC BOCS, Dec 15, 2026",
+    "moments": [
+      {
+        "seconds": 910,
+        "label": "Invocation / moment of silence."
+      },
+      {
+        "seconds": 930,
+        "label": "Pledge of Allegiance."
+      },
+      {
+        "seconds": 971,
+        "label": "Approval of the minutes of November 17, 2026."
+      },
+      {
+        "seconds": 1118,
+        "label": "Proclamation 5.A: Winter Salt Awareness Week, January 25-29, 2027."
+      },
+      {
+        "seconds": 1344,
+        "label": "Commendation 5.C: ACTS Food Distribution."
+      },
+      {
+        "seconds": 1551,
+        "label": "Consent agenda."
+      },
+      {
+        "seconds": 1909,
+        "label": "Public comment time."
+      },
+      {
+        "seconds": 6302,
+        "label": "Public hearings, including consolidated land use cases."
+      },
+      {
+        "seconds": 6490,
+        "label": "County Executive time."
+      },
+      {
+        "seconds": 6932,
+        "label": "Presentation 9.A: Fiscal Year 2026 external audit results and Annual Comprehensive Financial Report."
+      },
+      {
+        "seconds": 7594,
+        "label": "County Attorney time; 10.A motion to authorize a closed meeting."
+      },
+      {
+        "seconds": 7758,
+        "label": "Agency item 11.A: initiate Comprehensive Plan Amendment CPA2026-00010 (Savage Estates)."
+      },
+      {
+        "seconds": 8695,
+        "label": "Agency item 11.B: amend initiation of and reinitiate Zoning Map Amendment DPA2027-00001 (Nokesville Road), Brentsville Magisterial District."
+      },
+      {
+        "seconds": 8893,
+        "label": "Supervisors' time: proposed directives (12.A state and federal funding for housing preservation; 12.B High Energy Use Facilities law implementation; 12.C adding food insecurity to the 2025-2028 Strategic Plan)."
+      },
+      {
+        "seconds": 10661,
+        "label": "Actions following the closed meeting."
+      },
+      {
+        "seconds": 11063,
+        "label": "Commendation 5.D: Extension Master Gardeners and community partners of the Plant a Row for the Hungry project."
+      },
+      {
+        "seconds": 11591,
+        "label": "Public hearing 14.A: Special Use Permit SUP2025-00021, Potomac District Islamic Center, Potomac Magisterial District."
+      },
+      {
+        "seconds": 14868,
+        "label": "Public comment time."
+      },
+      {
+        "seconds": 15330,
+        "label": "Adjournment."
+      }
+    ]
+  },
+  {
+    "slug": "fxco-sb--y_zbQFquKg",
+    "meetingId": "fxco-sb--y_zbQFquKg",
+    "venue": "fairfax-county-schools",
+    "title": "Fairfax County School Board Work Session",
+    "dateLabel": "Tuesday, December 15, 2026",
+    "whenWhere": "Fairfax County School Board meeting · video 39m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 17, 2026, 8:00 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from the Fairfax County School Board's approved minutes (FCPS BoardDocs). Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (YouTube)",
+          "href": "https://www.youtube.com/watch?v=-y_zbQFquKg"
+        },
+        {
+          "label": "School Board page (FCPS)",
+          "href": "https://www.fcps.edu/about-fcps/leadership/school-board"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-15-fairfax-county-school-board-work-session.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-15-fairfax-county-school-board-work-session.txt",
+      "pdfNote": "9 pages"
+    },
+    "shareContext": "FCPS, Dec 15, 2026",
+    "moments": [
+      {
+        "seconds": 322,
+        "label": "Work session begins; City of Fairfax School Board members welcomed as guests."
+      },
+      {
+        "seconds": 357,
+        "label": "Topic: the School Services Agreement (SSA) between FCPS and the City of Fairfax."
+      },
+      {
+        "seconds": 809,
+        "label": "Topic: healthy school start times."
+      },
+      {
+        "seconds": 1459,
+        "label": "Topic: how City of Fairfax constituents communicate with the Fairfax County School Board."
+      },
+      {
+        "seconds": 2315,
+        "label": "Adjournment."
+      }
+    ]
   }
 ];
