@@ -122,18 +122,6 @@ function Virginia2027BillsPage() {
             {kinds.length ? (
               <p className="mt-1 max-w-3xl font-mono text-sm text-gold">{kinds.map((k) => `${k.label}: ${k.count}`).join(" · ")}</p>
             ) : null}
-            <p className="mt-2 max-w-3xl text-sm text-on-dark-muted">
-              Snapshot captured {LEDGER.meta.captured_at}
-              {LEDGER.meta.timezone_note ? ` (${LEDGER.meta.timezone_note})` : ""}. Daily filing updates are a handoff from the CoS watch to Web. This page does not pull LIS itself. Official records:{" "}
-              <a href="https://lis.virginia.gov/" target="_blank" rel="noreferrer" className="font-semibold text-gold underline">
-                Legislative Information System
-              </a>
-              {" · "}
-              <a href={LEDGER.meta.source_primary} target="_blank" rel="noreferrer" className="font-semibold text-gold underline">
-                session bills file
-              </a>
-              .
-            </p>
           </div>
         </section>
 
