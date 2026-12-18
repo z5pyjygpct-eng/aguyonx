@@ -109,6 +109,7 @@ const ACTION_NOV12 = doc(2599);
 const ACTION_NOV17 = doc(2683);
 const ACTION_DEC1 = doc(3125);
 const ACTION_DEC9 = doc(3480);
+const ACTION_DEC15 = doc(3549);
 const OCT20_AGENDA_HTML = `${ESCRIBE}/Meeting.aspx?Id=22e65f92-8862-46da-afba-f594bd09768a&Agenda=Agenda&lang=English`;
 const OCT14_AGENDA_HTML = `${ESCRIBE}/Meeting.aspx?Id=7960f118-c668-45ef-a975-2362de95de1c&Agenda=Agenda&lang=English`;
 const OCT6_AGENDA_HTML = `${ESCRIBE}/Meeting.aspx?Id=3a6eea40-36a8-49b2-9488-cedd456be4d9&Agenda=Agenda&lang=English`;
@@ -127,6 +128,231 @@ const boarddocsMeeting = (id: string) =>
   `https://go.boarddocs.com/vsba/loudoun/Board.nsf/goto?open&id=${id}`;
 
 const LOUDOUN_RECAPS_RAW: LoudounRecap[] = [
+
+  // --- 2026-12-18 morning: Dec 15 BOS Business Meeting (Whisper transcript + Action Report memo dated Dec 17, eScribe DocumentId 3549) ---
+  {
+    slug: "bos-2026-12-15-business-meeting",
+    shareEnabled: true,
+    shareContext: "Loudoun BOS, Dec 15, 2026",
+    meetingId: "escribe-2a965834",
+    title: "Board of Supervisors Business Meeting",
+    dateLabel: "Tuesday, Dec 15, 2026",
+    whenWhere: "Board Room, Government Center, Leesburg · video 3h 39m",
+    official: {
+      votesPosted: true,
+      checkedLabel: "Dec 18, 2026, 7:55 AM ET",
+      note: "Votes and outcomes below are taken from the county Action Report (memo dated Dec 17, 2026).",
+      links: [
+        { label: "Agenda (eScribe)", href: "https://pub-loudoun.escribemeetings.com/Meeting.aspx?Id=2a965834-12e8-4343-a1cd-dd771a8f5dfc&Agenda=Agenda&lang=English" },
+        { label: "Action Report (PDF)", href: ACTION_DEC15 },
+        { label: "Meeting video (eScribe)", href: "https://pub-loudoun.escribemeetings.com/VideoStream.aspx?MeetingId=2a965834-12e8-4343-a1cd-dd771a8f5dfc" },
+        { label: "County document folder for Board meetings", href: LASERFICHE_BOS },
+      ],
+    },
+    decisions: [
+      {
+        item: "4",
+        action:
+          "Consent Agenda adopted, approving items 7a, 7b, 7c, 7d, 11a, 12a, 13a, 13b (as amended by the Alternate Motion read into the record), 14a, 14c, 14d, 14e, and 14f (motion by Chair Randall, seconded by Vice Chair Turner).",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "7.a",
+        action:
+          "Resolution to Honor the Life and Service of Former Broad Run District Supervisor David G. McWatters approved (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "7.b",
+        action:
+          "Resolution to Recognize ADAMS Scouting America Troop 1576 Eagle Scout Shayaan Ashraf approved (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "7.c",
+        action:
+          "Resolution to Recognize ADAMS Scouting America Troop 1576 Eagle Scout Zayd Ahmed Qidwai approved (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "7.d",
+        action:
+          "Resolution to Recognize ADAMS Scouting America Troop 1576 Eagle Scout Shafi Noor Uddin approved (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "11.a",
+        action:
+          "FY 2027 CIP amended to establish a capital project and move $2,360,000 from IT Contingency to the Capital Projects Fund to replace the Kinship Platform (Family Services Case Management Information System), and Purchasing Agent authorized to increase Carahsoft Technology Corp Software Solutions and Services contract award authority by $1,500,000 to $5,500,000 (FGOEDC recommendation; motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "12.a",
+        action:
+          "Agricultural and Forestal District Program 2026 Annual Report endorsed (TLUC recommendation; motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "13.a",
+        action:
+          "Joint Board of Supervisors and School Board Committee 2027 Schedule of Meetings approved (Joint Committee recommendation; motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "13.b",
+        action:
+          "Revised 2026–2027 Joint Board of Supervisors and School Board Committee Work Plan approved with the amendment that the Repurposing Schools for Other Public Uses topic be removed and remanded back to the Joint Committee for further discussion (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "14.a",
+        action:
+          "Appointments confirmed: Louise Zwicker (Advisory Plans Examiner Board, term expires 12/14/2030), Jacqueline Melton and Anthony Totman (Community Services Board, terms expire 6/30/2029), Thomas Saxon (Leesburg Executive Airport Commission, term expires 12/14/2028), Terrence Allen (Loudoun Water, term expires 12/31/2030), and Tim Cox (Transit Advisory Board, Sterling District, term expires 12/31/2027) (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "14.c",
+        action:
+          "Administrative Items Report of December 15, 2026 approved, including: FY 2027 budget adjustments (+$68,944.54 General Fund, +$1,429,400 Rental Assistance Program Fund, +$515,216.37 State and Federal Grant Fund) (14.c.1); FY 2025 Byrne JAG grant application and acceptance (14.c.2); Albertsons opioid settlement resolution (14.c.3); Fred Dodds reactivated as Designated Plans Examiner (14.c.4); RDAB-2000-0003 Kirk Branch Road VDOT Form AM 4.3 (14.c.5); Deed of Partial Vacation and Boundary Line Adjustment (14.c.6); 108-day timeline extension to April 30, 2027 for Planning Commission action on LEGI-2025-0038 Firehouse Substation (14.c.7); acceptance of estate bequest for Animal Services / Animal Program Trust Fund (14.c.8); amended Resolution of Intent to Amend CPAM-2025-0001 & ZOAM-2025-0002 Data Center Standards and Locations Phase 2 (14.c.9); and Board minutes Attachments 1–6 (14.c.10) (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "14.d",
+        action:
+          "Resolution of Intent to Amend the Loudoun County Zoning Ordinance (ZOAM-2026-0007), Land Subdivision and Development Ordinance (DOAM-2026-0006), and Chapters 1096, 1410, and 1602 of the Codified Ordinances adopted (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "14.e",
+        action:
+          "Response to Board Member Initiative on Addressing Homelessness and Housing Instability: accepted $125,000 grant under MOA with the Community Foundation for Loudoun and Northern Fauquier Counties, appropriated up to $175,000 in County funds, and authorized execution of the MOA (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "14.f",
+        action:
+          "Loudoun County Transit Title VI 2026 Program Update, Service Standards Monitoring Results, and Major Service Change, Disparate Impact, and Disproportionate Burden policies acknowledged and approved (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "14.g",
+        action:
+          "FY 2027 CIP amendment endorsed directing staff to execute a budget adjustment of $160,600 from Project Management Consulting Services to a newly established capital account in the Capital Projects Fund for the Richland Forest Cut-Through Traffic Study (motion by Chair Randall, seconded by Supervisor TeKrony).",
+        tally: "6-0-1-2 (Supervisor Briskman absent; Supervisors Letourneau and Randall abstained)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "14.h",
+        action:
+          "LEGI-2026-0008, Old Arcola Residential: ZCPA-2026-0005 deferred to the January 20, 2027 Board Business Meeting at the applicant’s request.",
+        tally: "Deferred (no vote)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "14.i",
+        action:
+          "LEGI-2025-0001, Western Loudoun Recreation Complex: SPEX-2025-0012, SPEX-2025-0013, & SPEX-2026-0033 approved, subject to Conditions of Approval dated November 16, 2026, and based on Findings for Approval (Attachments 1 and 2) (motion by Supervisor Kershner, seconded by Chair Randall).",
+        tally: "8-0-1 (Supervisor Briskman absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "14.j",
+        action:
+          "APPL-2026-0008 denied, and the Planning Commission’s denial of LEGI-2024-0059, NOVEC-Deimos Substation: CMPT-2024-0010 ratified and affirmed, subject to Findings for Denial (Attachment 5) (motion by Supervisor TeKrony, seconded by Chair Randall).",
+        tally: "7-1-1 (Supervisor Umstattd opposed; Supervisor Briskman absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "15.a",
+        action:
+          "Closed Session Item 15.a (annual performance review of the County Administrator and County Attorney) deferred to the January 5, 2027 Board Business Meeting.",
+        tally: "Deferred (no vote)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+    ],
+    context: [
+      {
+        text: "Under Additions/Deletions (Item 3), Chair Randall announced that Closed Session Item 15.a was deferred to January 5, 2027, and Item 14.h (Old Arcola Residential) was deferred to January 20, 2027 at the applicant’s request.",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        text: "Under Item 14.b (Nominations), supervisors nominated Tammie Williams (Advisory Commission on Youth), Alisha Reay (Art Advisory Committee), Shantell McKamey (Family Services Advisory Board), Anthony Howard (Housing Advisory Board), and Deborah Rogers (Housing Choice Voucher Resident Advisory Board).",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+    ],
+    agenda: [
+      {
+        heading: "Committee reports",
+        dek: "All four committee report items were adopted on the Consent Agenda (13.b with an alternate motion).",
+        items: [
+          { num: "11.a", title: "Award Authority Increase and CIP Amendment — Family Services Case Management Information System (Countywide)", href: doc(3468) },
+          { num: "12.a", title: "Agricultural and Forestal District Program 2026 Annual Report (Countywide)", href: doc(3419) },
+          { num: "13.a", title: "Joint Committee 2027 Schedule of Meetings (Countywide)", href: doc(3447) },
+          { num: "13.b", title: "Revised 2026–2027 Joint Committee Work Plan (Countywide)", href: doc(3443) },
+        ],
+      },
+      {
+        heading: "Action items",
+        dek: "Items 14.a and 14.c–14.f passed on consent; 14.h was deferred; 14.g, 14.i, and 14.j were heard separately.",
+        items: [
+          { num: "14.a", title: "Appointments: Confirmations", href: doc(3408) },
+          { num: "14.b", title: "Appointments: Nominations", href: doc(3410) },
+          { num: "14.c.1", title: "Fiscal Year 2027 Budget Adjustments", href: doc(3445) },
+          { num: "14.c.2", title: "Fiscal Year 2025 Edward Byrne Memorial Justice Assistance Grant Award", href: doc(3466) },
+          { num: "14.c.3", title: "Opioid Settlement Resolution — Albertsons", href: doc(3453) },
+          { num: "14.c.4", title: "Approval of Fred Dodds as a Reactivated Designated Plans Examiner", href: doc(3448) },
+          { num: "14.c.5", title: "RDAB-2000-0003, Kirk Branch Road (Route 754) Abandonment", href: doc(3426) },
+          { num: "14.c.6", title: "Deed for Approval (PLAT-2026-0093)", href: doc(3424) },
+          { num: "14.c.7", title: "Timeline Extension — LEGI-2025-0038, Firehouse Substation: CMPT-2025-0010 & SPEX-2025-0108", href: doc(3441) },
+          { num: "14.c.8", title: "Acceptance and Assignment of Bequeathed Funds to the Department of Animal Services", href: doc(3455) },
+          { num: "14.c.9", title: "Resolution of Intent to Amend: CPAM-2025-0001 & ZOAM-2025-0002, Data Center Standards and Locations Phase 2", href: doc(3476) },
+          { num: "14.c.10", title: "Board of Supervisors’ Minutes for Approval", href: doc(3469) },
+          { num: "14.d", title: "Resolution of Intent to Amend Zoning Ordinance (ZOAM-2026-0007), LSDO (DOAM-2026-0006), and Codified Ordinances Ch. 1096, 1410, 1602", href: doc(3450) },
+          { num: "14.e", title: "Response to Board Member Initiative: Addressing Homelessness and Housing Instability in Loudoun County", href: doc(3417) },
+          { num: "14.f", title: "Loudoun County Transit Title VI 2026 Program Update", href: doc(3421) },
+          { num: "14.g", title: "Proposed Cut-Through Traffic Study in Richland Forest (Algonkian)", href: doc(3412) },
+          { num: "14.h", title: "LEGI-2026-0008, Old Arcola Residential: ZCPA-2026-0005 (Dulles) — deferred", href: doc(3428) },
+          { num: "14.i", title: "LEGI-2025-0001, Western Loudoun Recreation Complex: SPEX-2025-0012, SPEX-2025-0013, & SPEX-2026-0033 (Catoctin)", href: doc(3433) },
+          { num: "14.j", title: "APPL-2026-0008 – LEGI-2024-0059, NOVEC-Deimos Substation: CMPT-2024-0010 (Little River)", href: doc(3456) },
+        ],
+      },
+    ],
+    transcriptDownloads: {
+      pdfUrl: "/files/find-the-moment/loudoun-bos/transcripts/coraggio-transcript-loudoun-bos-2026-12-15-board-of-supervisors-business-meeting.pdf",
+      txtUrl: "/files/find-the-moment/loudoun-bos/transcripts/coraggio-transcript-loudoun-bos-2026-12-15-board-of-supervisors-business-meeting.txt",
+      pdfNote: "46 pages",
+    },
+    moments: [
+      { seconds: 785, item: "1", label: "Meeting called to order." },
+      { seconds: 859, item: "2", label: "Pledge of Allegiance and words of inspiration." },
+      { seconds: 916, item: "3", label: "Agenda additions and deletions announced (items 15.a and 14.h deferred)." },
+      { seconds: 987, item: "4", label: "Consent agenda read, alternate motion for item 13.b entered, and consent motion taken." },
+      { seconds: 2357, item: "5", label: "Voice for a Cause presentation (NOVA Creative Reuse Center)." },
+      { seconds: 2750, item: "6", label: "County Administrator comments." },
+      { seconds: 2990, item: "9", label: "Board disclosures, nominations, and comments." },
+      { seconds: 4151, item: "7.a", label: "Presentation of ceremonial resolution honoring a former Broad Run District supervisor." },
+      { seconds: 4553, label: "Board recesses before the public input session." },
+      { seconds: 6343, item: "8", label: "Public input session opens." },
+      { seconds: 8809, item: "14.g", label: "Proposed Cut-Through Traffic Study in Richland Forest taken up." },
+      { seconds: 9020, item: "14.i", label: "Western Loudoun Recreation Complex taken up." },
+      { seconds: 10259, item: "14.j", label: "NOVEC-Deimos Substation appeal taken up; staff presentation." },
+      { seconds: 13145, item: "16", label: "Meeting adjourned." },
+    ],
+  },
 
   // --- 2026-12-15 morning: Dec 9 BOS Public Hearing (Whisper transcript + Action Report memo dated Dec 11, eScribe DocumentId 3480) ---
   {
