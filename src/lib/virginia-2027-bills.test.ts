@@ -348,15 +348,30 @@ test("Republican and Democrat shortcuts follow the chief patron only", () => {
 test("continued subset stays separate from the 50 new filings", () => {
   assert.equal(filterBills(mixed, { filing: "continued" }).length, 443);
   assert.equal(filterBills(mixed, { filing: "continued", party: "R" }).length, 140);
-  assert.equal(filterBills(mixed, { filing: "continued", party: "D" }).length, 294);
-  assert.equal(filterBills(mixed, { filing: "continued", party: "missing" }).length, 9);
-  const missing = filterBills(mixed, { filing: "continued", party: "missing" }).map((b) => b.bill_number).sort();
-  assert.deepEqual(missing, ["HB1314", "HB377", "HB382", "HB635", "HB638", "HB96", "SB318", "SB638", "SB760"]);
-  for (const bill of filterBills(mixed, { filing: "continued", party: "missing" })) {
-    assert.equal(bill.chief_patron_party_code, null);
-    assert.equal(bill.chief_patron_party, null);
-    assert.equal(bill.status_label, "Continued from prior session");
+  // Dec 17: departed 2026 members restored from official LIS 20261 sponsors; no chief patron is missing a party.
+  assert.equal(filterBills(mixed, { filing: "continued", party: "D" }).length, 303);
+  assert.equal(filterBills(mixed, { filing: "continued", party: "missing" }).length, 0);
+  const restored: Record<string, string> = {
+    HB1314: "Michelle Lopes Maldonado",
+    HB635: "Michelle Lopes Maldonado",
+    HB638: "Michelle Lopes Maldonado",
+    HB377: "Elizabeth B. Bennett-Parker",
+    HB382: "Elizabeth B. Bennett-Parker",
+    HB96: "Elizabeth B. Bennett-Parker",
+    SB318: "Adam P. Ebbin",
+    SB638: "Adam P. Ebbin",
+    SB760: "Adam P. Ebbin",
+  };
+  for (const [id, name] of Object.entries(restored)) {
+    const bill = continued.find((b) => b.bill_number === id)!;
+    assert.equal(bill.chief_patron_name, name, id);
+    assert.equal(bill.chief_patron_party_code, "D", id);
   }
+  assert.ok([...bills, ...continued].every((b) => Boolean(b.chief_patron_name)));
+  const sb624 = continued.find((b) => b.bill_number === "SB624")!;
+  assert.equal(sb624.chief_patron_name, "Saddam Azlan Salim");
+  assert.equal(sb624.sponsors.length, 18);
+  assert.ok(sb624.sponsors.some((s) => s.member_name === "Michelle Lopes Maldonado"));
   assert.equal(filterBills(mixed, { q: "HB1003" }).length, 0);
   assert.deepEqual(filterBills(mixed, { filing: "continued", q: "HB1003" }).map((b) => b.bill_number), ["HB1003"]);
   const backToNew = filterBills(mixed, { party: "R" });
@@ -638,24 +653,34 @@ test("New 2027 default sort is official filed date, newest first", () => {
 
 test("Left in Committee status line replaces Continued from prior session only when failed and official action exist", () => {
   const left = continued.filter((b) => leftInCommitteeStatus(b));
-  assert.equal(left.length, 216);
+  assert.equal(left.length, 443);
+  const houseLeft = continued.filter((b) => displayStatus(b).startsWith("Left in Committee ("));
+  assert.equal(houseLeft.length, 216);
   assert.ok(left.every((b) => b.status?.failed === true));
-  assert.ok(left.every((b) => (b.status?.last_house_action ?? "").startsWith("Left in Committee ")));
+  assert.ok(houseLeft.every((b) => (b.status?.last_house_action ?? "").startsWith("Left in Committee ")));
   assert.ok(left.every((b) => b.status_label === "Continued from prior session"));
   const hb1003 = continued.find((b) => b.bill_number === "HB1003")!;
   assert.equal(displayStatus(hb1003), "Left in Committee (Transportation), 11/17/2026");
   assert.equal(hb1003.status_label, "Continued from prior session");
   const unchanged = continued.filter((b) => !leftInCommitteeStatus(b));
-  assert.equal(unchanged.length, 227);
-  assert.ok(unchanged.every((b) => displayStatus(b) === b.status_label));
-  assert.ok(unchanged.every((b) => displayStatus(b) === "Continued from prior session"));
-  // failed=true but not a Left in Committee action: keep the stored label
-  for (const id of ["HB1238", "SB228", "SB393"]) {
+  assert.equal(unchanged.length, 0);
+  assert.ok(continued.every((b) => displayStatus(b).startsWith("Left in ")));
+  assert.equal(continued.filter((b) => displayStatus(b) === "Continued from prior session").length, 0);
+  // Senate "Left in <committee>" actions now show the Senate committee line
+  for (const [id, line] of [
+    ["HB1238", "Left in Senate Committee (Agriculture, Conservation and Natural Resources), 11/17/2026"],
+    ["SB228", "Left in Senate Committee (Finance and Appropriations), 11/17/2026"],
+    ["SB393", "Left in Senate Committee (Finance and Appropriations), 11/17/2026"],
+    ["SB624", "Left in Senate Committee (Courts of Justice), 11/17/2026"],
+  ] as const) {
     const bill = continued.find((b) => b.bill_number === id)!;
     assert.equal(bill.status?.failed, true);
-    assert.equal(leftInCommitteeStatus(bill), null);
-    assert.equal(displayStatus(bill), "Continued from prior session");
+    assert.equal(displayStatus(bill), line);
   }
+  // House "Left in <committee>" without the word Committee (HB1070)
+  const hb1070 = continued.find((b) => b.bill_number === "HB1070")!;
+  assert.equal(hb1070.status?.last_house_action, "Left in Courts of Justice");
+  assert.equal(displayStatus(hb1070), "Left in House Committee (Courts of Justice), 11/17/2026");
   // new filings are untouched
   assert.ok(bills.every((b) => displayStatus(b) === b.status_label));
 });
@@ -667,12 +692,12 @@ test("status filter and default view stay honest for Left in Committee cards", (
   const hits = filterBills(mixed, { filing: "continued", status: transport });
   assert.equal(hits.length, 8);
   assert.ok(hits.every((b) => displayStatus(b) === transport));
-  assert.equal(filterBills(mixed, { filing: "continued", status: "Continued from prior session" }).length, 227);
+  assert.equal(filterBills(mixed, { filing: "continued", status: "Continued from prior session" }).length, 0);
   const options = statusOptions(continued);
   const leftOpts = options.filter((o) => o.value.startsWith("Left in Committee ("));
   const prior = options.find((o) => o.value === "Continued from prior session");
   assert.equal(leftOpts.reduce((n, o) => n + o.count, 0), 216);
-  assert.equal(prior?.count, 227);
+  assert.equal(prior?.count ?? 0, 0);
   assert.equal(options.reduce((n, o) => n + o.count, 0), 443);
   // A status filter from the new-filing set still matches by the displayed label
   const referred = bills[0]!.status_label;
