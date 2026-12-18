@@ -1,7 +1,7 @@
 {
  "office": "house",
  "election": "2027-11-02",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "source_url": "https://www.elections.virginia.gov/casting-a-ballot/candidate-list/",
  "filings_checked": [
   {
@@ -4402,7 +4402,7 @@
      "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/cfb7de61-5d42-44e4-ad48-ed9945849051",
      "committee_name": "Cole 4 VA",
      "election_cycle": "11/2025",
-     "latest_report_filed": "2026-07-15",
+     "latest_report_filed": "2026-12-17",
      "do_not_use": false
     }
    },
@@ -4420,7 +4420,7 @@
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/cfb7de61-5d42-44e4-ad48-ed9945849051",
       "committee_name": "Cole 4 VA",
       "election_cycle": "11/2025",
-      "latest_report_filed": "2026-07-15",
+      "latest_report_filed": "2026-12-17",
       "do_not_use": false
      }
     }
@@ -4428,6 +4428,12 @@
    "members_source_url": "https://house.vga.virginia.gov/members",
    "members_known": true,
    "localities": [],
+   "check": {
+    "label": "Check",
+    "member": "Joshua G. Cole",
+    "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/cfb7de61-5d42-44e4-ad48-ed9945849051",
+    "note": "Joshua G. Cole raised $46,084 on 2026 reports, but the latest report is marked final in the Virginia Department of Elections record, so it is not counted."
+   },
    "announced": [
     {
      "name": "Jannan Holmes",
