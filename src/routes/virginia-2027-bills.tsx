@@ -150,6 +150,17 @@ function Virginia2027BillsPage() {
               </div>
             </form>
 
+            <MatchCountLine
+              visibleCount={visible.length}
+              populationCount={population.length}
+              filing={filing}
+              q={search.q}
+              patronName={search.patron ? patrons.find((p) => p.value === search.patron)?.label : undefined}
+              narrowed={Boolean(search.q?.trim() || search.category || search.patron || search.chamber || search.party || search.status || search.filed)}
+              active={active}
+              onClear={() => navigate({ search: {}, replace: true, resetScroll: false })}
+            />
+
             <FilingShortcuts
               fresh={fresh.length}
               carried={carried.length}
@@ -303,6 +314,64 @@ function Virginia2027BillsPage() {
         </div>
       </V4Main>
     </SiteShell>
+  );
+}
+
+/** Prominent live count right under the search box, so the total is visible without scrolling. */
+function MatchCountLine({
+  visibleCount,
+  populationCount,
+  filing,
+  q,
+  patronName,
+  narrowed,
+  active,
+  onClear,
+}: {
+  visibleCount: number;
+  populationCount: number;
+  filing: "new" | "continued";
+  q?: string;
+  patronName?: string;
+  narrowed: boolean;
+  active: boolean;
+  onClear: () => void;
+}) {
+  const listName = filing === "continued" ? "continued from 2026" : "new 2027 filings";
+  const query = (q ?? "").trim();
+  const noun = visibleCount === 1 ? "matching bill" : "matching bills";
+  let body: ReactNode;
+  if (query) {
+    body = (
+      <>
+        <span className="font-semibold text-gold">{visibleCount} {noun}</span> for “{query}”{" "}
+        <span className="text-on-dark-muted">(of {populationCount} {listName})</span>
+      </>
+    );
+  } else if (narrowed) {
+    body = (
+      <>
+        <span className="font-semibold text-gold">{visibleCount} {noun}</span>
+        {patronName ? <> for {patronName}</> : null}{" "}
+        <span className="text-on-dark-muted">(of {populationCount} {listName})</span>
+      </>
+    );
+  } else {
+    body = (
+      <>
+        <span className="font-semibold text-gold">{populationCount}</span> {listName}
+      </>
+    );
+  }
+  return (
+    <p className="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-1 text-base text-white" aria-live="polite" data-match-count>
+      <span>{body}</span>
+      {active ? (
+        <button type="button" onClick={onClear} className="inline-flex min-h-11 items-center text-sm font-semibold text-gold underline">
+          Clear filters
+        </button>
+      ) : null}
+    </p>
   );
 }
 

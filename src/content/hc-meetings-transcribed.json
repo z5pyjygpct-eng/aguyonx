@@ -10634,5 +10634,45 @@
     "duration": "7h 0m",
     "provider": "granicus-page",
     "playerUrl": "https://video.fairfaxcounty.gov/player/clip/4366?redirect=true"
+  },
+  {
+    "id": "fxco-bos-4381",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Board of Supervisors Safety & Security Committee",
+    "date": "2026-12-15",
+    "dateLabel": "Dec 15, 2026",
+    "duration": "1h 30m",
+    "provider": "granicus-page",
+    "playerUrl": "https://video.fairfaxcounty.gov/player/clip/4381?redirect=true"
+  },
+  {
+    "id": "fxco-bos-4379",
+    "venue": "fairfax-county-bos",
+    "title": "Fairfax County Board of Supervisors Economic Initiatives Committee",
+    "date": "2026-12-15",
+    "dateLabel": "Dec 15, 2026",
+    "duration": "1h 21m",
+    "provider": "granicus-page",
+    "playerUrl": "https://video.fairfaxcounty.gov/player/clip/4379?redirect=true"
+  },
+  {
+    "id": "pwc-bos-3953",
+    "venue": "pwc-bos",
+    "title": "Prince William Board of County Supervisors Meeting",
+    "date": "2026-12-15",
+    "dateLabel": "Dec 15, 2026",
+    "duration": "4h 16m",
+    "provider": "granicus-page",
+    "playerUrl": "https://pwcgov.granicus.com/player/clip/3953?redirect=true"
+  },
+  {
+    "id": "fxco-sb--y_zbQFquKg",
+    "venue": "fairfax-county-schools",
+    "title": "Fairfax County School Board Work Session",
+    "date": "2026-12-15",
+    "dateLabel": "Dec 15, 2026",
+    "duration": "39m",
+    "provider": "youtube",
+    "playerUrl": "https://www.youtube.com/watch?v=-y_zbQFquKg"
   }
 ]

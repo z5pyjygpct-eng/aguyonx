@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,240 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-18",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Thursday, Dec 17) local stories checked across ARLnow, FFXnow, Blue Ridge Leader (feeds), WTOP (Virginia feed and Virginia page), Potomac Local News (feed), Loudoun Now and Loudoun Times-Mirror (site pages), Prince William Times (home page) and InsideNoVA (news sitemap), plus WJLA local news, and News page entries dated Dec 17. Prince William Times RSS feed returned HTTP 429 and its news sitemap 404/429; its home page was checked instead. Loudoun Now and Loudoun Times-Mirror RSS feeds returned HTTP 429; their site pages were checked instead. 25 items verified (HTTP 200, outlet headline on live page, Dec 17 publish date in page metadata); capped at 25. Left out: sponsored posts, daily debriefs and morning notes, business sales, openings and features (Dan Kain Trophies sale, bartending school retirement, Santa visit to AWLA, Tiny’s Corner Play Cafe opening, Pied Piper Theatre), hospital designation feature (Sentara), holiday feature (Santa at Inova Loudoun), opinion, sports, regional/national stories (aviation safety bill, grid operator data-center power, Spanberger budget), WTOP story on the Katelin Akens case (locality not stated), the Fairfax City gym story (independent city; WJLA version published Dec 18), stories published Dec 18 (WTOP Sterling father arrest, 1:02 AM), and older stories re-surfaced on listing pages (LTM ICE entered school property, published Dec 16; PWT crash sentencing, published Dec 16). Over the 25 cap, these verified Dec 17 local items were not kept: ARLnow Lacey Woods Park renovations; Prince William Times Islamic center approval (same event as the Dec 16 Potomac Local story already briefed). Same-event duplicates not kept: Loudoun Times-Mirror data center zoning updates (same as kept Loudoun Now story); InsideNoVA Sterling father arrest and WJLA Northern Virginia father (same as kept Loudoun Now story); WTOP, Potomac Local (story and police blotter), InsideNoVA and WJLA Woodbridge stabbing (same as kept Prince William Times story); InsideNoVA Micron (same as kept Potomac Local story). 0 Dec 17 local items were already on the News page. Merged Loudoun News Monitor: 12 Loudoun items verified.",
+      "items": [
+        {
+          "id": "de-ferranti-is-sworn-into-third-term-on-arlington-count-arlnow-2026-12-17",
+          "county": "Arlington",
+          "headline": "De Ferranti is sworn into third term on Arlington County Board",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/17/de-ferranti-is-sworn-into-third-term-on-arlington-county-board/",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "acpd-staffing-levels-continue-to-improve-with-swearing-arlnow-2026-12-17",
+          "county": "Arlington",
+          "headline": "ACPD staffing levels continue to improve with swearing-in of 17 new officers",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/17/acpd-staffing-levels-continue-to-improve-with-swearing-in-of-17-new-officers/",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-county-leaders-express-concern-about-reported-i-ffxnow-2026-12-17",
+          "county": "Fairfax",
+          "headline": "Fairfax County leaders express concern about reported ICE surge in N. Va.",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/17/fairfax-county-leaders-express-concern-about-reported-ice-surge-in-n-va/",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-county-considers-testing-main-street-programs-t-ffxnow-2026-12-17",
+          "county": "Fairfax",
+          "headline": "Fairfax County considers testing ‘Main Street’ programs to boost commercial areas",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/17/fairfax-county-considers-testing-main-street-programs-to-boost-commercial-areas/",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "park-authority-begins-major-solar-power-expansion-with-ffxnow-2026-12-17",
+          "county": "Fairfax",
+          "headline": "Park Authority begins major solar power expansion with three rec center projects",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/17/park-authority-begins-major-solar-power-expansion-with-three-rec-center-projects/",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fcpd-one-drunk-driver-hit-police-car-while-another-was-ffxnow-2026-12-17",
+          "county": "Fairfax",
+          "headline": "FCPD: One drunk driver hit police car while another was arrested in DWI stop",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/17/fcpd-one-drunk-driver-hit-police-car-while-another-was-arrested-in-dwi-stop/",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-office-market-stabilizing-but-older-sites-still-ffxnow-2026-12-17",
+          "county": "Fairfax",
+          "headline": "Fairfax office market stabilizing, but older sites still challenged, county staff say",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/17/as-office-vacancy-rate-dips-fairfax-county-seeks-to-help-property-owners-adapt/",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "ice-captures-accused-child-rapist-after-fairfax-county-wjla-2026-12-17",
+          "county": "Fairfax",
+          "headline": "ICE captures accused child rapist after Fairfax County released him twice: DHS",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/ice-captures-accused-child-rapist-after-fairfax-county-released-him-twice-dhs-brayan-fernando-seija-quevedo-federal-immigration-detainers-illegal-immigrant-steve-descano",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "2-security-alerts-at-cardinal-forest-elementary-after-u-wjla-2026-12-17",
+          "county": "Fairfax",
+          "headline": "2 security alerts at Cardinal Forest Elementary after unauthorized entry",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/2-security-alerts-at-cardinal-forest-elementary-after-unauthorized-entry",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "loudoun-board-sends-proposed-new-data-center-rules-to-p-loudounnow-2026-12-17",
+          "county": "Loudoun",
+          "headline": "Loudoun Board Sends Proposed New Data Center Rules to Planning Commission",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/loudoun-board-sends-proposed-new-data-center-rules-to-planning-commission/article_5646b494-4ea9-4a39-b2f2-8296c04f01b7.html",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "sterling-father-charged-with-abusing-infant-loudounnow-2026-12-17",
+          "county": "Loudoun",
+          "headline": "Sterling Father Charged with Abusing Infant",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/sterling-father-charged-with-abusing-infant/article_d3d77784-b7b9-4afc-ada0-036a63680e31.html",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "school-board-aide-announces-run-for-at-large-seat-loudounnow-2026-12-17",
+          "county": "Loudoun",
+          "headline": "School Board Aide Announces Run for At-Large Seat",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/school-board-aide-announces-run-for-at-large-seat/article_d7eb04f8-7781-431d-9f93-3768e80feee3.html",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "martinez-announces-reelection-campaign-loudounnow-2026-12-17",
+          "county": "Loudoun",
+          "headline": "Martinez Announces Reelection Campaign",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/martinez-announces-reelection-campaign/article_263d8776-e54b-436b-b106-a359a3588657.html",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "school-board-approves-38-9m-contract-for-transition-aca-loudounnow-2026-12-17",
+          "county": "Loudoun",
+          "headline": "School Board Approves $38.9M Contract for Transition Academy",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/school-board-approves-38-9m-contract-for-transition-academy/article_a44cff87-a0d4-4f36-abd4-f23a33327d24.html",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "school-board-rejects-proposal-to-form-hr-committee-loudounnow-2026-12-17",
+          "county": "Loudoun",
+          "headline": "School Board Rejects Proposal to Form HR Committee",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/education/school-board-rejects-proposal-to-form-hr-committee/article_bf1896d6-bf57-4959-b100-162126ca9bea.html",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "school-board-approves-2027-32-strategic-plan-loudounnow-2026-12-17",
+          "county": "Loudoun",
+          "headline": "School Board Approves 2027-32 Strategic Plan",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/education/school-board-approves-2027-32-strategic-plan/article_7c5707be-bc6c-4a5e-b909-f017e8e4fd79.html",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "school-board-approves-widening-evergreen-mills-road-loudounnow-2026-12-17",
+          "county": "Loudoun",
+          "headline": "School Board Approves Widening Evergreen Mills Road",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/education/school-board-approves-widening-evergreen-mills-road/article_63ce5257-8f75-46f5-aef0-6faef2d50179.html",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "jewelry-robber-admits-guilt-ltm-2026-12-17",
+          "county": "Loudoun",
+          "headline": "Jewelry robber admits guilt",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/public_safety/crime_and_courts/jewelry-robber-admits-guilt/article_b3546050-609f-49d5-bc85-a342719d56f1.html",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "gaithersburg-man-gets-7-months-for-sex-sting-solicitati-ltm-2026-12-17",
+          "county": "Loudoun",
+          "headline": "Gaithersburg man gets 7 months for sex sting solicitation",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/public_safety/gaithersburg-man-gets-7-months-for-sex-sting-solicitation/article_aefe2c1a-e7c7-475d-9174-b86fb665e70e.html",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "sheriffs-office-says-charges-coming-as-new-video-shows-wjla-2026-12-17",
+          "county": "Loudoun",
+          "headline": "Sheriff’s office says charges coming as new video shows Loudoun school fight",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/potomac-falls-high-school-loudoun-county-virginia-lcps-student-fights-brawl-walkout-protest-bomb-threats-police-presence-sheriff-investigation-charges-amy-riccardi-board-campus-safety-security-violence-sterling-teenagers-social-media-video-parents-admini",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "leesburg-police-charge-man-in-auto-dealership-burglary-blueridgeleader-2026-12-17",
+          "county": "Loudoun",
+          "headline": "Leesburg Police Charge Man in Auto Dealership Burglary and Vehicle Theft",
+          "outlet": "Blue Ridge Leader",
+          "url": "https://blueridgeleader.com/leesburg-police-charge-man-in-auto-dealership-burglary-and-vehicle-theft/",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "breaking-woodbridge-man-18-arrested-in-mothers-fatal-st-pwt-2026-12-17",
+          "county": "Prince William",
+          "headline": "BREAKING: Woodbridge man, 18, arrested in mother’s fatal stabbing",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/localnews/breaking-woodbridge-man-18-arrested-in-mother-s-fatal-stabbing/article_3f83f5f3-7fec-4e33-b269-3535d2fb405c.html",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "blue-flip-gops-woodbridge-trailblazer-jeannie-lacroix-p-potomaclocal-2026-12-17",
+          "county": "Prince William",
+          "headline": "BLUE FLIP? GOP’s Woodbridge trailblazer Jeannie LaCroix plans to go Democrat, sources say",
+          "outlet": "Potomac Local",
+          "url": "https://www.potomaclocal.com/2026/12/17/blue-flip-gops-woodbridge-trailblazer-jeannie-lacroix-plans-to-go-democrat-sources-say/",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "micron-to-invest-more-than-1-billion-in-manassas-fab-un-potomaclocal-2026-12-17",
+          "county": "Prince William",
+          "headline": "Micron to invest more than $1 billion in Manassas fab under Apple memory deal",
+          "outlet": "Potomac Local",
+          "url": "https://www.potomaclocal.com/2026/12/17/micron-to-invest-more-than-1-billion-in-manassas-fab-under-apple-memory-deal/",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "scrooged-in-manassas-park-city-halves-employee-bonuses-potomaclocal-2026-12-17",
+          "county": "Prince William",
+          "headline": "Scrooged in Manassas Park: City Halves Employee Bonuses Weeks After Firing Manager",
+          "outlet": "Potomac Local",
+          "url": "https://www.potomaclocal.com/2026/12/17/manassas-park-halves-employee-holiday-bonuses-after-manager-exit/",
+          "published": "2026-12-17",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": []
+    },
     {
       "date": "2026-12-17",
       "status": "ok",

@@ -124,21 +124,49 @@ const LEFT_IN_COMMITTEE_PREFIX = "Left in Committee ";
  * Uses last_house_action and last_house_action_date only. Returns null when
  * those official words are not present, so the stored status_label is kept.
  */
+const LEFT_IN_SENATE_PREFIX = "Left in ";
+
+function withDate(text: string, date: string | null | undefined): string {
+  const d = date?.trim() ?? "";
+  return d ? `${text}, ${d}` : text;
+}
+
+/**
+ * Official LIS "Left in ..." line for failed bills.
+ * 1. House "Left in Committee <committee>"  -> "Left in Committee (<committee>), <date>" (unchanged behavior)
+ * 2. Otherwise Senate "Left in <committee>" -> "Left in Senate Committee (<committee>), <date>"
+ * 3. Otherwise House "Left in <committee>" (no "Committee" word, e.g. HB1070 "Left in Courts of Justice")
+ *                                            -> "Left in House Committee (<committee>), <date>"
+ * Returns null when status.failed is not true or no official "Left in" action exists.
+ */
 export function leftInCommitteeStatus(bill: BillRecord): string | null {
-  if (!bill.status?.failed) return null;
-  const action = bill.status.last_house_action?.trim() ?? "";
-  if (!action.startsWith(LEFT_IN_COMMITTEE_PREFIX)) return null;
-  const committee = action.slice(LEFT_IN_COMMITTEE_PREFIX.length).trim();
-  if (!committee) return null;
-  const date = bill.status.last_house_action_date?.trim() ?? "";
-  return date ? `Left in Committee (${committee}), ${date}` : `Left in Committee (${committee})`;
+  const st = bill.status;
+  if (!st?.failed) return null;
+  const house = st.last_house_action?.trim() ?? "";
+  if (house.startsWith(LEFT_IN_COMMITTEE_PREFIX)) {
+    const committee = house.slice(LEFT_IN_COMMITTEE_PREFIX.length).trim();
+    if (committee) return withDate(`Left in Committee (${committee})`, st.last_house_action_date);
+  }
+  const senate = st.last_senate_action?.trim() ?? "";
+  if (senate.startsWith(LEFT_IN_SENATE_PREFIX) && !senate.startsWith(LEFT_IN_COMMITTEE_PREFIX)) {
+    const committee = senate.slice(LEFT_IN_SENATE_PREFIX.length).trim();
+    if (committee) return withDate(`Left in Senate Committee (${committee})`, st.last_senate_action_date);
+  }
+  if (senate.startsWith(LEFT_IN_COMMITTEE_PREFIX)) {
+    const committee = senate.slice(LEFT_IN_COMMITTEE_PREFIX.length).trim();
+    if (committee) return withDate(`Left in Senate Committee (${committee})`, st.last_senate_action_date);
+  }
+  if (house.startsWith(LEFT_IN_SENATE_PREFIX) && !house.startsWith(LEFT_IN_COMMITTEE_PREFIX)) {
+    const committee = house.slice(LEFT_IN_SENATE_PREFIX.length).trim();
+    if (committee) return withDate(`Left in House Committee (${committee})`, st.last_house_action_date);
+  }
+  return null;
 }
 
 /** Status text shown on the card and used by the status filter. */
 export function displayStatus(bill: BillRecord): string {
   return leftInCommitteeStatus(bill) || bill.status_label || "";
 }
-
 
 export type CalendarDate = { y: number; m: number; d: number };
 
