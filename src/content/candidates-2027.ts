@@ -257,6 +257,20 @@ export const CANDIDATES_2027: Candidate2027[] = [
     locality: "Suffolk, Isle of Wight",
     status: "declared",
   },
+  {
+    id: "marty-martinez",
+    name: "Marty Martinez",
+    officeSought: "House of Delegates, District 29 (reelection)",
+    locality: "Loudoun County",
+    status: "declared",
+  },
+  {
+    id: "jimmy-bierman",
+    name: "Jimmy Bierman",
+    officeSought: "Fairfax Dranesville District Supervisor (reelection)",
+    locality: "Fairfax County",
+    status: "declared",
+  },
 ];
 
 export function newsForCandidate(name: string): NewsItem[] {
