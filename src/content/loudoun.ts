@@ -117,6 +117,20 @@ export const LOUDOUN_BOS: BosMember[] = [
 /** Searchable BOS meeting index — Granicus archive + eScribe (post-migration). */
 export const LOUDOUN_MEETINGS: LoudounMeeting[] = [
   {
+    id: "escribe-4ffdae8c",
+    provider: "escribe",
+    escribeId: "4ffdae8c-d6ca-4aaa-aa41-61447228612e",
+    title: "Loudoun BOS Committee of the Whole Work Session",
+    dateLabel: "Dec 16, 2026",
+    duration: "5h 11m",
+    playerUrl:
+      "https://pub-loudoun.escribemeetings.com/VideoStream.aspx?MeetingId=4ffdae8c-d6ca-4aaa-aa41-61447228612e",
+    videoUrl:
+      "https://video.isilive.ca/loudouncty/134-Board-of-Supervisors-Committee-of-the-Whole-Work-Session-2026-12-16-21-58.mp4",
+    windowsUrl: "/files/find-the-moment/loudoun-bos/escribe-4ffdae8c.json",
+    windowCount: 585,
+  },
+  {
     id: "escribe-2a965834",
     provider: "escribe",
     escribeId: "2a965834-12e8-4343-a1cd-dd771a8f5dfc",
