@@ -1,0 +1,21 @@
+{
+  "windowsFile": "public/files/find-the-moment/loudoun-lcps/transcripts/2026-12-17-1256300451.json",
+  "outBase": "public/files/find-the-moment/loudoun-lcps/transcripts/coraggio-transcript-loudoun-lcps-2026-12-17-student-services-committee-meeting",
+  "title": "Loudoun County School Board, Student Services Committee Meeting, December 17, 2026",
+  "shortTitle": "Student Services Committee Meeting \u00b7 Dec 17, 2026",
+  "date": "December 17, 2026",
+  "place": "Loudoun County Public Schools / Student Services Committee (see BoardDocs / LCPS-TV)",
+  "length": "5m (video)",
+  "links": [
+    {
+      "label": "Official meeting video (Vimeo / LCPS-TV)",
+      "href": "https://player.vimeo.com/video/1256300451?rel=0"
+    },
+    {
+      "label": "BoardDocs (School Board)",
+      "href": "https://go.boarddocs.com/vsba/loudoun/Board.nsf/Public"
+    }
+  ],
+  "engine": "whisper.cpp, model large-v3-turbo",
+  "generated": "2026-12-18"
+}

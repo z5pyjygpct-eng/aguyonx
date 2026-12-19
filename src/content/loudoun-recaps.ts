@@ -110,6 +110,7 @@ const ACTION_NOV17 = doc(2683);
 const ACTION_DEC1 = doc(3125);
 const ACTION_DEC9 = doc(3480);
 const ACTION_DEC15 = doc(3549);
+const ACTION_DEC16 = doc(3573);
 const OCT20_AGENDA_HTML = `${ESCRIBE}/Meeting.aspx?Id=22e65f92-8862-46da-afba-f594bd09768a&Agenda=Agenda&lang=English`;
 const OCT14_AGENDA_HTML = `${ESCRIBE}/Meeting.aspx?Id=7960f118-c668-45ef-a975-2362de95de1c&Agenda=Agenda&lang=English`;
 const OCT6_AGENDA_HTML = `${ESCRIBE}/Meeting.aspx?Id=3a6eea40-36a8-49b2-9488-cedd456be4d9&Agenda=Agenda&lang=English`;
@@ -128,6 +129,220 @@ const boarddocsMeeting = (id: string) =>
   `https://go.boarddocs.com/vsba/loudoun/Board.nsf/goto?open&id=${id}`;
 
 const LOUDOUN_RECAPS_RAW: LoudounRecap[] = [
+  {
+    slug: "bos-2026-12-16-committee-of-the-whole-work-session",
+    meetingId: "escribe-4ffdae8c",
+    venue: "loudoun-bos",
+    title: "Board of Supervisors Committee of the Whole Work Session",
+    dateLabel: "Wednesday, December 16, 2026",
+    whenWhere: "5:00 p.m. · Board Room, Loudoun County Government Center · video 5h 11m",
+    official: {
+      votesPosted: true,
+      checkedLabel: "Dec 19, 2026, 7:50 AM ET",
+      note: "All 23 formal votes below are copied from the official Action Report (County Administrator memo dated Dec 18, 2026; eScribe DocumentId 3573). Consensus staff requests (other noise-sensitive uses, noise measurement/low-frequency definitions, co-located substations, Statement 7 rebalancing, retrofitting language, and Environmental Commission opinion on tree conservation) are noted in the Action Report without formal votes.",
+      links: [
+        { label: "Action Report (Dec 16, 2026, PDF)", href: ACTION_DEC16 },
+        { label: "Agenda (eScribe)", href: "https://pub-loudoun.escribemeetings.com/Meeting.aspx?Id=4ffdae8c-d6ca-4aaa-aa41-61447228612e&Agenda=Agenda&lang=English" },
+        { label: "Meeting video (eScribe)", href: "https://pub-loudoun.escribemeetings.com/VideoStream.aspx?MeetingId=4ffdae8c-d6ca-4aaa-aa41-61447228612e" },
+      ],
+    },
+    decisions: [
+      {
+        item: "3.a",
+        action:
+          "Setbacks (ZOAM 4.06.02.G.1.a): Directed staff to require data center buildings, mechanical yards, and associated equipment to be set back at least 1,000 feet from property lines of residential properties/districts and school property boundaries (motion by Supervisor Saines, seconded by Supervisor TeKrony).",
+        tally: "6-1-2 (Supervisor Umstattd opposed; Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Setbacks (ZOAM 4.06.02.G.1.a.1): Directed staff to amend the Modification of Residential Setback first sentence to apply to data centers that received an occupancy permit prior to March 18, 2025 (motion by Vice Chair Turner, seconded by Chair Randall).",
+        tally: "5-2-2 (Supervisors Briskman and Umstattd opposed; Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Setbacks (ZOAM 4.07.09.I.1 & 2): Directed staff to require all electrical substations to be a minimum of 1,000 feet from a residential use (motion by Supervisor Saines, seconded by Chair Randall).",
+        tally: "6-1-2 (Supervisor Umstattd opposed; Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Setbacks (ZOAM 4.07.02.B.2.a.4): Directed staff to require battery energy storage systems (BESS) to be at least 1,000 feet from a residential use (motion by Supervisor TeKrony, seconded by Supervisor Saines).",
+        tally: "4-3-2 (Supervisors Glass, Turner, and Umstattd opposed; Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Setbacks (ZOAM 4.07.12.B.4): Directed staff to require on-site power generation facilities to be at least 1,000 feet from a residential use and from school properties (motion by Supervisor Saines, seconded by Supervisor TeKrony).",
+        tally: "6-1-2 (Supervisor Umstattd opposed; Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Minor Additions and Non-Conformity (ZOAM 1.03.03.B.1.c): Directed that all additions resulting in an expansion to administratively approved data center buildings require Special Exception (SPEX) approval (Alternate motion by Vice Chair Turner, seconded by Chair Randall, as amended).",
+        tally: "6-1-2 (Supervisor Umstattd opposed; Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Minor Additions and Non-Conformity (ZOAM draft 1.03.03.B.2): Directed staff to amend Legislative Review and Approval so improvements or enlargements submitted under Subsection 1.03.03.B.1 require legislative approval by the Board of Supervisors (motion by Vice Chair Turner, seconded by Chair Randall).",
+        tally: "6-1-2 (Supervisor Umstattd opposed; Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Backup Generators and Power Generation (CPAM): Directed staff to draft language preferring a mix of diesel backup generators, fuel cells, energy storage systems, and/or other appropriate alternatives to reduce the total number of required backup diesel generators (Alternate motion by Supervisor Saines, seconded by Supervisor Glass).",
+        tally: "7-0-2 (Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Backup Generators and Power Generation (ZOAM 4.06.02.G.8.a.1): Directed staff to limit routine testing May 1 through September 30 (Monday–Friday, 4:00–8:00 p.m.) to a maximum of two hours (consecutive or nonconsecutive) and prohibit testing on federal, state, and county holidays (motion by Supervisor Saines, seconded by Chair Randall).",
+        tally: "7-0-2 (Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Backup Generators and Power Generation (CPAM Action 6.4.J): Directed staff to monitor the evolution of emerging technologies including regulatory requirements, safety considerations, public acceptance, and feasibility for non-traditional uses (motion by Supervisor TeKrony, seconded by Chair Randall).",
+        tally: "7-0-2 (Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Backup Generators and Power Generation (CPAM): Directed staff to remove the option of natural gas turbines and natural gas reciprocating engines for on-site power generation (motion by Supervisor TeKrony, seconded by Supervisor Saines).",
+        tally: "6-2-1 (Supervisors Turner and Umstattd opposed; Supervisor Kershner absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Backup Generators and Power Generation (ZOAM Ch. 12): Directed staff to amend the definition of Temporary Power Generation and return to the Board with amended language for review (Alternate motion by Chair Randall, seconded by Supervisor TeKrony).",
+        tally: "8-0-1 (Supervisor Kershner absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Battery Energy Storage Systems (ZOAM Table 3.02.05-1): Directed staff to require a Special Exception (SPEX) for energy storage systems above a certain threshold in all districts (motion by Vice Chair Turner, seconded by Supervisor TeKrony).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Substations (ZOAM Ch. 12): Directed staff to amend the Substation, Electrical definition to cover utility- or customer-owned facilities including air-insulated, gas-insulated, hybrid, indoor, outdoor, switching, converter, or collector transition substations (motion by Vice Chair Turner, seconded by Chair Randall).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Substations (ZOAM): Directed staff to research and return to the Board with definitions of a reliability substation and what is not a reliability substation (motion by Supervisor Saines, seconded by Chair Randall).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Substations (ZOAM 4.07.09.K): Directed staff to delete Section 4.07.09.K under electrical substations from the Zoning Ordinance (motion by Supervisor TeKrony, seconded by Vice Chair Turner).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Policy Language (CPAM Ch. 3 Strategy 2.6): Directed staff to add an action under Groundwater Resources stating that no data center development is permitted to rely on groundwater or install wells for any onsite water needs including onsite power generation, backup water, and cooling systems (motion by Supervisor TeKrony, seconded by Chair Randall).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Policy Language (CPAM, divided Motion 1): Directed staff to include a statement that data centers are not envisioned in the rural policy area (motion by Supervisor TeKrony, seconded by Chair Randall).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Policy Language (CPAM, divided Motion 2, as amended): Directed staff to amend the 2019 General Plan to remove the reference to the Leesburg Joint Land Management Area (JLMA) as a growth area for data centers and utility substations, and to hold a discussion with the Leesburg Town Council and staff (motion by Supervisor TeKrony, seconded by Chair Randall; friendly amendment by Chair Randall).",
+        tally: "6-0-2-1 (Supervisors Kershner and Umstattd absent; Supervisor Letourneau abstained)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Other Standards (ZOAM 10.11.11.B.2.g): Directed staff to include transmission lines in the Concept Development Plan (motion by Vice Chair Turner, seconded by Supervisor Letourneau).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Definitions (ZOAM): Directed staff to amend the Data Center definition to remove accessory infrastructure and uses and supporting equipment and infrastructure (motion by Supervisor TeKrony, seconded by Supervisor Briskman).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Definitions (ZOAM, as amended): Directed staff to draft Zoning Ordinance language permitting painted or drawn murals on data center walls and to research lighting options for murals and return with recommendations (motion by Chair Randall, seconded by Supervisor Glass; friendly amendment by Supervisor Letourneau).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Referral to Planning Commission: Forwarded CPAM-2025-0001 and ZOAM-2025-0002, as amended during the December 16, 2026 Committee of the Whole Work Session, to the Planning Commission for review and recommendation (motion by Chair Randall, seconded by Vice Chair Turner).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+    ],
+    context: [],
+    agenda: [
+      {
+        heading: "Action Items (Committee of the Whole)",
+        dek: "Single work-session item covering Data Center Standards and Locations Phase 2 (CPAM-2025-0001 and ZOAM-2025-0002), forwarded to the Planning Commission.",
+        items: [
+          { num: "3.a", title: "CPAM-2025-0001 & ZOAM-2025-0002, Data Center Standards and Locations Phase 2 (Countywide)", href: doc(3485) },
+        ],
+      },
+    ],
+    transcriptDownloads: {
+      pdfUrl: "/files/find-the-moment/loudoun-bos/transcripts/coraggio-transcript-loudoun-bos-2026-12-16-committee-of-the-whole-work-session.pdf",
+      txtUrl: "/files/find-the-moment/loudoun-bos/transcripts/coraggio-transcript-loudoun-bos-2026-12-16-committee-of-the-whole-work-session.txt",
+      pdfNote: "67 pages",
+    },
+    shareContext: "Loudoun BOS, Dec 16, 2026",
+    moments: [
+      { seconds: 553, item: "1", label: "Remote participation announcements and opening preliminaries." },
+      { seconds: 1104, item: "2", label: "Pledge of Allegiance." },
+      { seconds: 1327, item: "3.a", label: "DPZ staff overview of CPAM-2025-0001 and ZOAM-2025-0002 (Data Center Standards and Locations Phase 2)." },
+      { seconds: 1370, item: "3.a", label: "Topic: Setbacks for data centers, substations, battery storage, and on-site power generation." },
+      { seconds: 4581, item: "3.a", label: "Topic: Minor additions and non-conforming data center structures." },
+      { seconds: 7093, item: "3.a", label: "Topic: Backup generators and on-site power generation." },
+      { seconds: 11026, label: "Board takes a dinner recess." },
+      { seconds: 12952, label: "Board reconvenes from recess." },
+      { seconds: 13248, item: "3.a", label: "Topic: Noise standards and noise-sensitive uses." },
+      { seconds: 13609, item: "3.a", label: "Topic: Battery Energy Storage Systems (BESS)." },
+      { seconds: 14284, item: "3.a", label: "Topic: Electrical substations." },
+      { seconds: 16212, item: "3.a", label: "Topic: Comprehensive Plan policy language (groundwater, rural policy area, Leesburg JLMA)." },
+      { seconds: 17298, item: "3.a", label: "Topic: Other standards (transmission lines on Concept Development Plans and tree conservation)." },
+      { seconds: 17878, item: "3.a", label: "Topic: Definitions and murals on data center walls." },
+      { seconds: 18579, item: "3.a", label: "Referral of CPAM-2025-0001 and ZOAM-2025-0002 to the Planning Commission and adjournment." },
+    ],
+  },
 
   // --- 2026-12-18 morning: Dec 15 BOS Business Meeting (Whisper transcript + Action Report memo dated Dec 17, eScribe DocumentId 3549) ---
   {

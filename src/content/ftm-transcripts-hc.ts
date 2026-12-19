@@ -10343,5 +10343,15 @@ export const HC_FTM_TRANSCRIPTS: FtmTranscript[] = [
     "engine": "whisper.cpp · large-v3-turbo",
     "generated": "2026-12-16",
     "sourceFile": "fxco-sb--y_zbQFquKg.srt"
+  },
+  {
+    "meetingId": "fxco-sb-KjSMNLXEnJM",
+    "venue": "fairfax-county-schools",
+    "url": "/files/find-the-moment/fairfax-county-schools/transcripts/fxco-sb-KjSMNLXEnJM.json",
+    "windowCount": 565,
+    "wordCount": 33744,
+    "engine": "whisper.cpp · large-v3-turbo",
+    "generated": "2026-12-18",
+    "sourceFile": "fxco-sb-KjSMNLXEnJM.srt"
   }
 ];

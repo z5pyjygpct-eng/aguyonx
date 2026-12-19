@@ -66535,5 +66535,111 @@ export const HC_RECAPS: CityRecap[] = [
         "label": "Adjournment."
       }
     ]
+  },
+  {
+    "slug": "fxco-sb-KjSMNLXEnJM",
+    "meetingId": "fxco-sb-KjSMNLXEnJM",
+    "venue": "fairfax-county-schools",
+    "title": "Fairfax County School Board Regular Meeting",
+    "dateLabel": "Thursday, December 17, 2026",
+    "whenWhere": "Fairfax County School Board meeting · video 3h 47m",
+    "official": {
+      "votesPosted": false,
+      "checkedLabel": "Dec 19, 2026, 7:50 AM ET",
+      "note": "Official votes for this meeting have not been added yet. They will be copied only from the Fairfax County School Board's approved minutes (FCPS BoardDocs). Nothing is inferred from video or transcript.",
+      "links": [
+        {
+          "label": "meeting video (YouTube)",
+          "href": "https://www.youtube.com/watch?v=KjSMNLXEnJM"
+        },
+        {
+          "label": "School Board page (FCPS)",
+          "href": "https://www.fcps.edu/about-fcps/leadership/school-board"
+        }
+      ]
+    },
+    "decisions": [],
+    "context": [],
+    "agenda": [],
+    "transcriptDownloads": {
+      "pdfUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-17-fairfax-county-school-board-regular-meeting.pdf",
+      "txtUrl": "/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-17-fairfax-county-school-board-regular-meeting.txt",
+      "pdfNote": "57 pages"
+    },
+    "shareContext": "FCPS, Dec 17, 2026",
+    "moments": [
+      {
+        "seconds": 155,
+        "label": "Call to order, Pledge of Allegiance, and moment of silence."
+      },
+      {
+        "seconds": 290,
+        "label": "Item 3.02: Announcements and virtual participation."
+      },
+      {
+        "seconds": 498,
+        "label": "Item 4.01: Community participation."
+      },
+      {
+        "seconds": 2754,
+        "label": "Item 5.01: Student Representative Matters."
+      },
+      {
+        "seconds": 2983,
+        "label": "Item 6.01: Specialized Pre-K Programs."
+      },
+      {
+        "seconds": 5736,
+        "label": "Item 6.02: Academic Matters."
+      },
+      {
+        "seconds": 6828,
+        "label": "Item 7.01: Certification of closed meeting compliance."
+      },
+      {
+        "seconds": 6913,
+        "label": "Item 7.02: Confirmation of action taken in a closed meeting."
+      },
+      {
+        "seconds": 7225,
+        "label": "Item 7.03: FY 2027 mid-year budget review."
+      },
+      {
+        "seconds": 7442,
+        "label": "Item 7.04: Strategic Plan Goal 5 report."
+      },
+      {
+        "seconds": 9796,
+        "label": "Item 7.05: K-12 school start times project update."
+      },
+      {
+        "seconds": 11692,
+        "label": "Item 7.06: Advanced academics proposal."
+      },
+      {
+        "seconds": 11948,
+        "label": "Item 7.07: Amendment to consultant services contract."
+      },
+      {
+        "seconds": 12081,
+        "label": "Item 8: Consent Agenda."
+      },
+      {
+        "seconds": 12129,
+        "label": "New business and Item 10: Board committee reports."
+      },
+      {
+        "seconds": 12233,
+        "label": "Item 11: Superintendent Matters."
+      },
+      {
+        "seconds": 12303,
+        "label": "Item 12: Board Matters."
+      },
+      {
+        "seconds": 13581,
+        "label": "Adjournment."
+      }
+    ]
   }
 ];
