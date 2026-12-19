@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,204 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-19",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Friday, Dec 18) local stories checked across ARLnow, FFXnow, Blue Ridge Leader (feed), WTOP (Virginia feed and Virginia page), Potomac Local News (feed), Loudoun Now (feed), Loudoun Times-Mirror and Prince William Times (site pages), InsideNoVA and Patch Leesburg (home pages), and WJLA local news, plus News page entries dated Dec 18. Loudoun Times-Mirror and Prince William Times RSS feeds returned HTTP 429; their site pages were checked instead. 21 items verified (HTTP 200, outlet headline on live page, Dec 18 publish date in page metadata). Left out: sponsored posts, daily debriefs and morning notes, reader polls, business openings, closings and leases (Makers Union, Fair Oaks Mall bookstore, Woodhouse Spa, Reston Town Center lease), holiday and community features (Shirlington mini-markers, Arlington snowplow names, South Lakes donation drive, Santa at Inova Loudoun, Maryland church gifts for the juvenile detention center, Prince William parks and MLK Day event notices, Battle of the Band), the City of Falls Church story (independent city), the WJLA City of Fairfax fitness-facility arrest (City of Fairfax police), statewide stories (Cardinal News data-center NDAs, AG robocalls), the WTOP Prince William holiday-gift story (published Dec 19), and older stories re-surfaced on listing pages (Prince William Times Bristow substation Dec 11, Camp Snyder and marriage-amendment lawsuit Dec 10, Woodbridge hit-and-run Dec 14). Same-event duplicates not kept: WJLA Douglas Park stabbing (same as kept ARLnow story); Loudoun Times-Mirror, WJLA and Patch Potomac Falls fight stories (same as kept Loudoun Now story); Loudoun Times-Mirror and Patch Leesburg oath stories (same as kept Loudoun Now story); Loudoun Times-Mirror Lovettsville swearing-in (same as kept Loudoun Now story); WTOP Sterling father arrest (same event as the Dec 17 Loudoun Now story already briefed). 0 Dec 18 local items were already on the News page. Merged Loudoun News Monitor: 7 Loudoun items verified.",
+      "items": [
+        {
+          "id": "ice-activity-in-arlington-prompts-condemnation-fro-arlnow-2026-12-18",
+          "county": "Arlington",
+          "headline": "ICE activity in Arlington prompts condemnation from local leaders",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/18/ice-activity-in-arlington-prompts-message-from-school-board/",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "acpd-young-girl-critically-injured-in-douglas-park-arlnow-2026-12-18",
+          "county": "Arlington",
+          "headline": "ACPD: Young girl critically injured in Douglas Park stabbing",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/18/acpd-young-girl-critically-injured-in-douglas-park-stabbing/",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "change-of-government-study-coming-next-year-with-p-arlnow-2026-12-18",
+          "county": "Arlington",
+          "headline": "Change-of-government study coming next year, with potential vote in 2028",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/18/change-of-government-study-coming-next-year-with-potential-vote-in-2028/",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "county-board-may-face-dwindling-budget-options-as-arlnow-2026-12-18",
+          "county": "Arlington",
+          "headline": "County Board may face ‘dwindling’ budget options as expenses rise faster than revenues",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/18/county-board-may-face-dwindling-budget-options-as-costs-rise-faster-than-revenues/",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "person-hospitalized-after-car-fire-on-i-395-in-arl-wjla-2026-12-18",
+          "county": "Arlington",
+          "headline": "Person hospitalized after car fire on I-395 in Arlington",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/person-hospitalized-after-car-fire-on-i-395-in-arlington",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "report-mental-health-visit-came-before-stabbings-b-ffxnow-2026-12-18",
+          "county": "Fairfax",
+          "headline": "Report: Mental health visit came before stabbings by McLean man on I-495",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/18/report-mental-health-visit-came-before-stabbings-by-mclean-man-on-i-495/",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "developing-two-injured-in-annandale-crash-ice-agen-ffxnow-2026-12-18",
+          "county": "Fairfax",
+          "headline": "DEVELOPING: Two injured in Annandale crash, ICE agents spotted at scene",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/18/developing-two-injured-in-annandale-crash-ice-agents-spotted-at-scene/",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "jimmy-bierman-to-seek-reelection-as-dranesville-di-ffxnow-2026-12-18",
+          "county": "Fairfax",
+          "headline": "Jimmy Bierman to seek reelection as Dranesville District supervisor",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/18/jimmy-bierman-to-seek-reelection-as-dranesville-district-supervisor/",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-county-public-schools-overwhelmingly-rejec-wjla-2026-12-18",
+          "county": "Fairfax",
+          "headline": "Fairfax County Public Schools overwhelmingly rejects new start times for next year",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/fairfax-county-public-schools-overwhelmingly-rejects-new-start-times-next-year-2028-fcps-students-schedule-parents-concern-routine-class-times-bell-sports-sleep-health",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "41-women-sue-virginia-ob-gyn-over-alleged-counterf-wjla-2026-12-18",
+          "county": "Fairfax",
+          "headline": "41 women sue Virginia OB-GYN over alleged counterfeit IUDs, birth control implants",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/virginia-arlington-county-circuit-court-counterfeit-birth-control-devices-obgyn-centreville-chantilly-fda-nexplanon-mirena-paragard-iud-privia-medical-group-all-female-obgun",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "lovettsville-welcomes-3-new-council-members-mayor-loudounnow-2026-12-18",
+          "county": "Loudoun",
+          "headline": "Lovettsville Welcomes 3 New Council Members, Mayor Readies for New Term",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/lovettsville-welcomes-3-new-council-members-mayor-readies-for-new-term/article_412021c3-e21e-41fa-a4b8-e12351633e1a.html",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "hayes-announces-candidacy-for-ashburn-district-sup-loudounnow-2026-12-18",
+          "county": "Loudoun",
+          "headline": "Hayes Announces Candidacy for Ashburn District Supervisor Seat",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/hayes-announces-candidacy-for-ashburn-district-supervisor-seat/article_eefc0920-7e22-4b38-8391-24ae72117384.html",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "man-charged-in-south-riding-robberies-pleads-guilt-loudounnow-2026-12-18",
+          "county": "Loudoun",
+          "headline": "Man Charged in South Riding Robberies Pleads Guilty",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/man-charged-in-south-riding-robberies-pleads-guilty/article_77f5ad57-0f26-4009-8978-35bfdff3b299.html",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "public-service-celebrated-as-leesburg-council-memb-loudounnow-2026-12-18",
+          "county": "Loudoun",
+          "headline": "Public Service Celebrated as Leesburg Council Member Take Oaths",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/public-service-celebrated-as-leesburg-council-member-take-oaths/article_a9b286dc-306a-4db0-ab1e-5fde382f0e84.html",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "7-potomac-falls-students-charged-after-fight-loudounnow-2026-12-18",
+          "county": "Loudoun",
+          "headline": "7 Potomac Falls Students Charged After Fight",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/7-potomac-falls-students-charged-after-fight/article_1c4575aa-8653-4e1d-8cf6-bb4cefd447cb.html",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "lcdc-chair-coolen-to-run-for-ashburn-district-supe-ltm-2026-12-18",
+          "county": "Loudoun",
+          "headline": "LCDC Chair Coolen to run for Ashburn District supervisor seat",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/politics_and_government/elections/lcdc-chair-coolen-to-run-for-ashburn-district-supervisor-seat/article_b5c1dad5-d878-4993-b9c1-45dfdadcb9c4.html",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "leesburg-cannabis-proposal-limits-store-sizes-loca-patch-2026-12-18",
+          "county": "Loudoun",
+          "headline": "Leesburg Cannabis Proposal Limits Store Sizes, Locations",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/leesburg/leesburg-cannabis-proposal-limits-store-sizes-locations",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "police-blotter-manassas-man-29-charged-with-attemp-potomaclocal-2026-12-18",
+          "county": "Prince William",
+          "headline": "Police Blotter: Manassas Man, 29, Charged With Attempted Malicious Wounding of Officer at Hospital; Police Seek Missing Endangered Woodbridge Man",
+          "outlet": "Potomac Local",
+          "url": "https://www.potomaclocal.com/2026/12/18/police-blotter-manassas-man-29-charged-with-attempted-malicious-wounding-of-officer-at-hospital-police-seek-missing-endangered-woodbridge-man/",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "exclusive-woodbridge-district-democrat-mejia-react-insidenova-2026-12-18",
+          "county": "Prince William",
+          "headline": "EXCLUSIVE: Woodbridge District Democrat Mejia reacts to rumored party switch from GOP's LaCroix",
+          "outlet": "InsideNoVA",
+          "url": "https://www.insidenova.com/news/woodbridge-supervisor-race-heats-up-as-democrat-mejia-reacts-to-alleged-party-switch-from-gops-lacroix-in-2027-d5638862",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "what-to-know-about-forever-chemicals-and-private-w-pwt-2026-12-18",
+          "county": "Prince William",
+          "headline": "What to know about 'forever chemicals' and private wells",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/localnews/what-to-know-about-forever-chemicals-and-private-wells/article_10cd5d3e-8527-4433-810c-d1e106ad5f1e.html",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "virginia-railway-express-board-passes-budget-that-wjla-2026-12-18",
+          "county": "Prince William",
+          "headline": "Virginia Railway Express board passes budget that slashes service by about 40%",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/virginia-railway-express-board-passes-budget-that-slashes-service-by-about-40-fairfax-county-prince-william-manassas-money-vre-dc-trips",
+          "published": "2026-12-18",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": []
+    },
     {
       "date": "2026-12-18",
       "status": "ok",
