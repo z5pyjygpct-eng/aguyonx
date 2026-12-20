@@ -57,6 +57,19 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 const NEWS_A: NewsItem[] = [
   {
+    id: "virginia-officials-comment-reports-2-crashes-ice-annandale-arlington-wusa9-2026-12-19",
+    date: "2026-12-19",
+    filed: "2026-12-20",
+    headline: "Virginia officials comment on reports of 2 crashes involving ICE agents in Annandale, Arlington",
+    outlet: "WUSA9",
+    url: "https://www.wusa9.com/article/news/politics/immigration-news/virginia-officials-comment-reports-2-crashes-involving-ice-agents-annandale-arlington/65-286598f0-f5c2-4f1b-a5fa-76ae645eb840",
+    people: [
+      { name: "Andres Jimenez", office: "Fairfax official" },
+      { name: "Don Beyer", office: "U.S. Representative" },
+    ],
+    scope: "local",
+  },
+  {
     id: "arlington-woman-charged-after-juvenile-stabbed-in-patch-2026-12-19",
     date: "2026-12-19",
     filed: "2026-12-20",
