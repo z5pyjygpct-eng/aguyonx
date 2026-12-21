@@ -57,6 +57,17 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 const NEWS_A: NewsItem[] = [
   {
+    id: "single-vehicle-crash-on-i-495-in-springfield-wjla-2026-12-20",
+    date: "2026-12-20",
+    filed: "2026-12-21",
+    headline: "Single-vehicle crash on I-495 in Springfield leaves 2 people dead",
+    outlet: "WJLA",
+    url: "https://wjla.com/news/local/single-vehicle-crash-on-i-495-in-springfield-leaves-2-people-dead-i-395-ramp-closed",
+    people: [],
+    scope: "local",
+    locations: ["fairfax"],
+  },
+  {
     id: "virginia-officials-comment-reports-2-crashes-ice-annandale-arlington-wusa9-2026-12-19",
     date: "2026-12-19",
     filed: "2026-12-20",

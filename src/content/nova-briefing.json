@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,28 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-21",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Sunday, Dec 20) local stories checked across ARLnow (feed, news sitemap and home page), FFXnow (feed, news sitemap and home page), Annandale Today (feed and home page), Blue Ridge Leader (feed and home page), WTOP (Virginia feed and Virginia page), Potomac Local News (feed and home page), Loudoun Now (home page and news page), Loudoun Times-Mirror (home page and news page), Prince William Times (feed and home page), Fairfax County Times (home page), InsideNoVA (home page and Prince William tag page), Patch Leesburg, Ashburn, Arlington, Reston, Woodbridge and Manassas (home pages), WJLA local news, FOX 5 DC (news and Loudoun tag pages), NBC4 Washington (Northern Virginia page and feed), WUSA9 (local page and feed), The Alexandria Brief (home page), Lake Ridge Today, Ashburn Today, and the Loudoun, Fairfax and Prince William county news pages, plus News page entries dated Dec 20. Loudoun Now and Loudoun Times-Mirror RSS feeds returned HTTP 429; their site pages were checked instead. ARLnow and FFXnow feeds and home pages showed nothing newer than Dec 18. 1 item verified (HTTP 200, outlet headline on live page, Dec 20 publish date in page metadata). No Arlington, Loudoun or Prince William story from Dec 20 qualified, so all three are recorded as gaps for this edition. Left out: holiday and community features (Loudoun Now Wreaths Across America at Ketoctin Cemetery, WTOP Arlington National Cemetery Wreaths Across America, WJLA Mount Vernon Delaware River crossing reenactment, NBC4 Mrs. Claus at Reagan National Airport, InsideNoVA Salvation Army Christmas Basket, InsideNoVA Prince William students in national program), the WTOP Douglas Park stabbing charges story (same arrest as the Patch story briefed Dec 20), the WUSA9 Falls Church ICE protest (independent city), the WTOP and WJLA I-64 rockslide reopening stories (statewide), and Patch AM newsletters. 0 Dec 20 local items were already on the News page. Merged Loudoun News Monitor: 1 new Loudoun item seen (Ketoctin Cemetery wreaths), none kept.",
+      "items": [
+        {
+          "id": "single-vehicle-crash-on-i-495-in-springfield-wjla-2026-12-20",
+          "county": "Fairfax",
+          "headline": "Single-vehicle crash on I-495 in Springfield leaves 2 people dead",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/single-vehicle-crash-on-i-495-in-springfield-leaves-2-people-dead-i-395-ramp-closed",
+          "published": "2026-12-20",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": [
+        "Arlington: no qualifying Dec 20 local story verified",
+        "Loudoun: no qualifying Dec 20 local story verified",
+        "Prince William: no qualifying Dec 20 local story verified"
+      ]
+    },
     {
       "date": "2026-12-20",
       "status": "ok",
