@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,231 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-22",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Monday, Dec 21) local stories checked across ARLnow, FFXnow, Annandale Today, Blue Ridge Leader, WTOP Virginia (feeds), Loudoun Now, Loudoun Times-Mirror and Prince William Times (feeds and site pages), Potomac Local News (feed and date archive), InsideNoVA (home page), Patch (Leesburg, Ashburn, Arlington, Reston, Woodbridge, Manassas, Fairfax City), WJLA, FOX 5 DC, NBC4 Washington, WUSA9, Fairfax County Times, the Loudoun, Fairfax and Prince William county news pages, and News page entries dated Dec 21. The InsideNoVA news sitemap and Prince William page and the Alexandria Brief feed returned 404. 24 items verified (HTTP 200, outlet headline on live page, Dec 21 publish date). Left out: sponsored posts and press releases, daily debriefs and morning notes, business openings and closings, features, obituaries, statewide and regional stories, the Falls Church city story (independent city), and duplicate accounts of the same events. Merged Loudoun News Monitor: 4 Loudoun items verified.",
+      "items": [
+        {
+          "id": "arlington-commonwealths-attorney-treasurer-p-arlnow-2026-12-21",
+          "county": "Arlington",
+          "headline": "Arlington commonwealth’s attorney, treasurer plan reelection campaigns",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/21/arlington-commonwealths-attorney-treasurer-plan-reelection-campaigns/",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "del-mcclure-pushes-for-better-healthcare-pay-arlnow-2026-12-21",
+          "county": "Arlington",
+          "headline": "Del. McClure pushes for better healthcare, pay for airport workers",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/21/del-mcclure-pushes-for-better-healthcare-pay-for-airport-workers/",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "redevelopment-project-rises-in-ballston-with-arlnow-2026-12-21",
+          "county": "Arlington",
+          "headline": "Redevelopment project rises in Ballston, with Whole Foods cited as possible grocer",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/21/redevelopment-project-rises-in-ballston-whole-foods-cited-as-possible-grocer/",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "smaller-footprint-additional-tree-cover-prop-arlnow-2026-12-21",
+          "county": "Arlington",
+          "headline": "Smaller footprint, additional tree cover proposed at new VHC Health facility",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/21/smaller-footprint-additional-tree-cover-proposed-at-new-vhc-health-facility/",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "arlington-board-pledges-aid-for-families-aff-patch-2026-12-21",
+          "county": "Arlington",
+          "headline": "Arlington Board Pledges Aid For Families Affected By ICE Operations",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/arlington-va/arlington-board-pledges-aid-families-affected-ice-operations",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "man-faces-drug-charges-after-arrest-in-wjla-2026-12-21",
+          "county": "Arlington",
+          "headline": "Man faces drug charges after arrest in Arlington",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/springfield-man-faces-drug-related-charges-after-arrest-in-arlington-marijuana-oxycodone-pills-thc-possession-intent-to-distribute",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "n-va-leaders-fear-state-might-not-ffxnow-2026-12-21",
+          "county": "Fairfax",
+          "headline": "N. Va. leaders fear state might not commit to DMV Moves Metro funding in time",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/21/n-va-leaders-fear-state-might-not-commit-to-dmv-moves-metro-funding-in-time/",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "pregnant-woman-two-children-killed-in-crash-ffxnow-2026-12-21",
+          "county": "Fairfax",
+          "headline": "Pregnant woman, two children killed in crash on I-495 in Springfield",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/21/pregnant-woman-two-children-killed-in-crash-on-i-495-in-springfield/",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "providence-district-school-board-candidate-i-ffxnow-2026-12-21",
+          "county": "Fairfax",
+          "headline": "Providence District school board candidate inspired by son’s experiences attending FCPS",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/21/providence-district-school-board-candidate-inspired-by-sons-experiences-attending-fcps/",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "reston-association-seeks-more-election-candi-ffxnow-2026-12-21",
+          "county": "Fairfax",
+          "headline": "Reston Association seeks more election candidates after another resignation",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/21/reston-association-seeks-more-election-candidates-after-another-resignation/",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "teen-pleads-guilty-to-second-degree-murder-ffxnow-2026-12-21",
+          "county": "Fairfax",
+          "headline": "Teen pleads guilty to second-degree murder in Huntington stabbing death",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/21/teen-pleads-guilty-to-second-degree-murder-in-huntington-stabbing-death/",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prosecutors-drop-charges-against-mclean-pare-nbc4-2026-12-21",
+          "county": "Fairfax",
+          "headline": "Prosecutors drop charges against McLean parents who hosted huge teen party",
+          "outlet": "NBC Washington",
+          "url": "https://www.nbcwashington.com/news/local/northern-virginia/prosecutors-drop-charges-against-mclean-parents-who-hosted-huge-teen-party/4198789/",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "stand-up-for-our-community-protest-calls-nbc4-2026-12-21",
+          "county": "Fairfax",
+          "headline": "‘Stand up for our community': Protest calls out ICE arrests in Fairfax County",
+          "outlet": "NBC Washington",
+          "url": "https://www.nbcwashington.com/news/local/stand-up-for-our-community-protest-calls-out-ice-arrests-in-fairfax-county/4198736/",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "dozens-of-women-sue-nova-clinic-obgyn-patch-2026-12-21",
+          "county": "Fairfax",
+          "headline": "Dozens Of Women Sue NoVA Clinic, OB/GYN Over Counterfeit Birth Control: Law Firm",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/arlington-va/dozens-women-sue-nova-clinic-ob-gyn-over-counterfeit-birth-control-law-firm",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "sidewalk-upgrade-underway-on-columbia-pike-annandaletoday-2026-12-21",
+          "county": "Fairfax",
+          "headline": "Sidewalk upgrade underway on Columbia Pike",
+          "outlet": "Annandale Today",
+          "url": "https://annandaletoday.com/sidewalk-upgrade-underway-on-columbia-pike/",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "woodbridge-supervisor-breaks-her-silence-on--pwtimes-2026-12-21",
+          "county": "Prince William",
+          "headline": "Woodbridge supervisor breaks her silence on switching parties: ‘I’m seriously praying about it’",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/localnews/woodbridge-supervisor-breaks-her-silence-on-switching-parties-i-m-seriously-praying-about-it/article_87414873-49b4-4f8b-b536-3521ce32140a.html",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "democrat-carrington-launches-campaign-for-pr-insidenova-2026-12-21",
+          "county": "Prince William",
+          "headline": "Democrat Carrington launches campaign for Prince William's Brentsville District",
+          "outlet": "InsideNoVA",
+          "url": "https://www.insidenova.com/news/democrat-carrington-launches-campaign-for-prince-williams-brentsville-district-e0e27bec",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-supervisors-approve-242-homes-insidenova-2026-12-21",
+          "county": "Prince William",
+          "headline": "Prince William supervisors approve 242 homes just outside Haymarket",
+          "outlet": "InsideNoVA",
+          "url": "https://www.insidenova.com/news/prince-william-supervisors-approve-lumina-rezoning-43ac910e",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "telegraph-road-reopens-in-woodbridge-as-majo-patch-2026-12-21",
+          "county": "Prince William",
+          "headline": "Telegraph Road Reopens In Woodbridge As Major Road Project Nears Completion",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/woodbridge-va/telegraph-road-reopens-woodbridge-major-road-project-nears-completion",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "manassas-bets-6m-soft-loan-on-workforce-potomaclocal-2026-12-21",
+          "county": "Prince William",
+          "headline": "Manassas bets $6M soft loan on workforce apartments at old DMV site — city gets paid only if there’s leftover cash",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/12/21/manassas-bets-6m-soft-loan-on-workforce-apartments-at-old-dmv-site/",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "new-details-emerge-in-potomac-falls-fight-loudounnow-2026-12-21",
+          "county": "Loudoun",
+          "headline": "New Details Emerge in Potomac Falls Fight Case",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/new-details-emerge-in-potomac-falls-fight-case/article_b8aa3660-2267-4990-bc8c-34b31828c381.html",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "school-board-approves-90-million-capital-bud-ltm-2026-12-21",
+          "county": "Loudoun",
+          "headline": "School Board approves $90 million capital budget",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/education/school-board-approves-90-million-capital-budget/article_cfbb48c5-5744-49bd-89e3-d7304ad7e6cc.html",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "school-board-wont-rezone-6-schools-in-ltm-2026-12-21",
+          "county": "Loudoun",
+          "headline": "School Board won't rezone 6 schools in northeastern Loudoun County",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/education/school-board-wont-rezone-6-schools-in-northeastern-loudoun-county/article_75395b14-7825-495e-ac99-0ba53de98328.html",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "hamilton-council-says-goodbye-to-mayor-wine-loudounnow-2026-12-21",
+          "county": "Loudoun",
+          "headline": "Hamilton Council Says Goodbye to Mayor Wine",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/hamilton-council-says-goodbye-to-mayor-wine/article_39324532-4e52-4830-8bfd-3de4b5ac122b.html",
+          "published": "2026-12-21",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": []
+    },
     {
       "date": "2026-12-21",
       "status": "ok",
