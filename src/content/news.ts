@@ -57,6 +57,15 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 const NEWS_A: NewsItem[] = [
   {
+    id: "class-action-lawsuit-filed-against-sterling-data-center-loudountimes-2026-12-22",
+    date: "2026-12-22",
+    headline: "Class-action lawsuit filed against Sterling data center running on gas turbines",
+    outlet: "Loudoun Times-Mirror",
+    url: "https://www.loudountimes.com/news/continuing_coverage/class-action-lawsuit-filed-against-sterling-data-center-running-on-gas-turbines/article_a28b0c49-d711-4a3f-9e0f-ee0069ab6159.html",
+    people: [],
+    scope: "local",
+  },
+  {
     id: "arlington-commonwealths-attorney-treasurer-p-arlnow-2026-12-21",
     date: "2026-12-21",
     filed: "2026-12-22",
