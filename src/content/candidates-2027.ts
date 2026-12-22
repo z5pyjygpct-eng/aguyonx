@@ -306,6 +306,13 @@ export const CANDIDATES_2027: Candidate2027[] = [
     locality: "Prince William County",
     status: "declared",
   },
+  {
+    id: "carylee-carrington",
+    name: "Carylee Carrington",
+    officeSought: "Prince William Brentsville District Supervisor",
+    locality: "Prince William County",
+    status: "declared",
+  },
 ];
 
 export function newsForCandidate(name: string): NewsItem[] {
