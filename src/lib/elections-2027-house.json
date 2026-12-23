@@ -1,7 +1,7 @@
 {
  "office": "house",
  "election": "2027-11-02",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-23",
  "source_url": "https://www.elections.virginia.gov/casting-a-ballot/candidate-list/",
  "filings_checked": [
   {
@@ -513,7 +513,7 @@
      "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/14e3beca-e495-4d1c-9a04-276b8837b333",
      "committee_name": "Friends of Irene Shin",
      "election_cycle": "11/2025",
-     "latest_report_filed": "2026-12-05",
+     "latest_report_filed": "2026-12-21",
      "do_not_use": false
     }
    },
@@ -531,7 +531,7 @@
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/14e3beca-e495-4d1c-9a04-276b8837b333",
       "committee_name": "Friends of Irene Shin",
       "election_cycle": "11/2025",
-      "latest_report_filed": "2026-12-05",
+      "latest_report_filed": "2026-12-21",
       "do_not_use": false
      }
     }
@@ -4034,7 +4034,7 @@
      "statement_url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/82f3a3cd-3a1f-e911-94e1-984be103f032/pdf/cfreports",
      "residence": "Hanover County",
      "office_sought_record": "Member, House Of Delegates",
-     "latest_report_filed": "12/15/2026",
+     "latest_report_filed": "12/22/2026",
      "district_record": "House Of Delegates - 60th District",
      "filed_date": null,
      "filed_date_source_url": null,

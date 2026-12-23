@@ -1,7 +1,7 @@
 {
  "office": "sb",
  "election": "2027-11-02",
- "as_of": "2026-12-18",
+ "as_of": "2026-12-23",
  "source_url": "https://www.elections.virginia.gov/casting-a-ballot/candidate-list/",
  "filings_checked": [
   {
@@ -421,7 +421,7 @@
     {
      "name": "Kyle McDaniel",
      "party": null,
-     "source_url": "https://www.fcps.edu/school-board/school-board-members",
+     "source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members",
      "finance_committee": {
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/20ca7eca-c89e-4a74-8a6d-650fe8f1ca22",
       "committee_name": "Elect Kyle McDaniel",
@@ -433,12 +433,12 @@
     {
      "name": "Ryan McElveen",
      "party": null,
-     "source_url": "https://www.fcps.edu/school-board/school-board-members"
+     "source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members"
     },
     {
      "name": "Ilryong Moon",
      "party": null,
-     "source_url": "https://www.fcps.edu/school-board/school-board-members",
+     "source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members",
      "finance_committee": {
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/8a6701cd-a50e-e911-8e39-984be103f032",
       "committee_name": "Moon for School Board",
@@ -448,7 +448,7 @@
      }
     }
    ],
-   "members_source_url": "https://www.fcps.edu/school-board/school-board-members",
+   "members_source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members",
    "members_known": true,
    "announced": [
     {
@@ -567,10 +567,10 @@
     {
      "name": "Tom Dannan",
      "party": null,
-     "source_url": "https://www.fcps.edu/school-board/school-board-members"
+     "source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members"
     }
    ],
-   "members_source_url": "https://www.fcps.edu/school-board/school-board-members",
+   "members_source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members",
    "members_known": true
   },
   {
@@ -614,10 +614,10 @@
     {
      "name": "Robyn Lady",
      "party": null,
-     "source_url": "https://www.fcps.edu/school-board/school-board-members"
+     "source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members"
     }
    ],
-   "members_source_url": "https://www.fcps.edu/school-board/school-board-members",
+   "members_source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members",
    "members_known": true
   },
   {
@@ -661,10 +661,10 @@
     {
      "name": "Marcia St. John-Cunning",
      "party": null,
-     "source_url": "https://www.fcps.edu/school-board/school-board-members"
+     "source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members"
     }
    ],
-   "members_source_url": "https://www.fcps.edu/school-board/school-board-members",
+   "members_source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members",
    "members_known": true,
    "announced": [
     {
@@ -695,7 +695,7 @@
     {
      "name": "Melanie K. Meren",
      "party": null,
-     "source_url": "https://www.fcps.edu/school-board/school-board-members",
+     "source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members",
      "finance_committee": {
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/b48d19f2-fd04-e811-8018-984be103f032",
       "committee_name": "Friends of Melanie Meren",
@@ -705,7 +705,7 @@
      }
     }
    ],
-   "members_source_url": "https://www.fcps.edu/school-board/school-board-members",
+   "members_source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members",
    "members_known": true,
    "check": {
     "label": "Check",
@@ -729,7 +729,7 @@
     {
      "name": "Ricardy Anderson",
      "party": null,
-     "source_url": "https://www.fcps.edu/school-board/school-board-members",
+     "source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members",
      "finance_committee": {
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/255b43a7-4323-e911-8236-984be103f032",
       "committee_name": "Ricardy for School Board",
@@ -739,7 +739,7 @@
      }
     }
    ],
-   "members_source_url": "https://www.fcps.edu/school-board/school-board-members",
+   "members_source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members",
    "members_known": true
   },
   {
@@ -782,10 +782,10 @@
     {
      "name": "Mateo Dunne",
      "party": null,
-     "source_url": "https://www.fcps.edu/school-board/school-board-members"
+     "source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members"
     }
    ],
-   "members_source_url": "https://www.fcps.edu/school-board/school-board-members",
+   "members_source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members",
    "members_known": true
   },
   {
@@ -803,7 +803,7 @@
     {
      "name": "Karl Frisch",
      "party": null,
-     "source_url": "https://www.fcps.edu/school-board/school-board-members",
+     "source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members",
      "finance_committee": {
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/4ba6fad3-b2af-4337-bfea-edd5292da2b0",
       "committee_name": "Friends of Karl Frisch 2023",
@@ -813,7 +813,7 @@
      }
     }
    ],
-   "members_source_url": "https://www.fcps.edu/school-board/school-board-members",
+   "members_source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members",
    "members_known": true,
    "check": {
     "label": "Check",
@@ -863,10 +863,10 @@
     {
      "name": "Sandy Anderson",
      "party": null,
-     "source_url": "https://www.fcps.edu/school-board/school-board-members"
+     "source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members"
     }
    ],
-   "members_source_url": "https://www.fcps.edu/school-board/school-board-members",
+   "members_source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members",
    "members_known": true,
    "announced": [
     {
@@ -949,10 +949,10 @@
     {
      "name": "Seema Dixit",
      "party": null,
-     "source_url": "https://www.fcps.edu/school-board/school-board-members"
+     "source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members"
     }
    ],
-   "members_source_url": "https://www.fcps.edu/school-board/school-board-members",
+   "members_source_url": "https://www.fcps.edu/about-fcps/leadership/school-board/school-board-members",
    "members_known": true
   },
   {
@@ -1076,14 +1076,14 @@
      "statement_url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/b049d33f-feb4-48ba-9bf0-da9d89443e3d/pdf/cfreports",
      "residence": "Prince William County",
      "office_sought_record": "Member School Board",
-     "latest_report_filed": "7/29/2026",
+     "latest_report_filed": "12/18/2026",
      "district_record": "Election - Coles District",
      "filed_date": null,
      "filed_date_source_url": null,
      "activity": [
       "registered in 2026",
       "Statement of Organization amended in 2026 naming 2027",
-      "raised $1,100 on 2026 reports"
+      "raised $1,198 on 2026 reports"
      ]
     }
    ],
@@ -1599,7 +1599,7 @@
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/ae80ac4c-6b70-4a74-9176-ad9c30a1791d",
       "committee_name": "Christina Brady for Clover Hill",
       "election_cycle": "11/2026",
-      "latest_report_filed": "2026-12-03",
+      "latest_report_filed": "2026-12-21",
       "do_not_use": false
      }
     }

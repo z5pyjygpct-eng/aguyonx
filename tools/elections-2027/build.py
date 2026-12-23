@@ -201,8 +201,8 @@ def check_filings():
     if page is None:
         raise SystemExit(f"could not read {ELECT_CANDS}")
     lists = [(h, text(t)) for h, t in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', page, re.S) if "candidate-list" in h or "candidatelist" in h]
-    assert any("2026" in t for _, t in lists), "ELECT candidate-list page changed shape"
-    hits = [(h, t) for h, t in lists if "2027" in h + t]
+    assert any(re.search(r"202[6-9]", h + t) for h, t in lists), "ELECT candidate-list page changed shape"
+    hits = [(h, t) for h, t in lists if "2027" in h + t and not re.search(r"referend|special", h + t, re.I)]  # special-election/referendum files are not the Nov. 2027 ballot list
     posted = [{"label": f"Virginia Department of Elections: {t}", "url": h if h.startswith("http") else ELECT + h} for h, t in hits]
     if hits:
         print(f"FLAG: ELECT has posted a 2027 candidate list {hits}: it takes precedence; add its parser so it replaces registrations", file=sys.stderr)
