@@ -599,7 +599,7 @@ for _e in json.loads((Path(__file__).resolve().parent / "announced-candidates.js
     _src = _e["source_label"] + (" (" + _e["date"] + ")" if _e.get("date") else "")
     ANNOUNCED.setdefault((_e["office"], _e["race_id"]), []).append({
         "name": _e["name"], "party": _e.get("party"), "party_label": _PARTY_LABEL.get(_e.get("party")), "basis": "announced",
-        "reported": "2026-11-21", "date": _e.get("date"), "source_url": _e["source_url"], "source_label": _e["source_label"],
+        "reported": _e.get("reported", "2026-11-21"), "date": _e.get("date"), "source_url": _e["source_url"], "source_label": _e["source_label"],
         "note": f"Announced 2027 candidate per {_src}; no counted 2027 committee in the state campaign finance data used here."})
 GA_PARTY = {("house", 20): {"last": "Luna", "party": "D",
                              "party_source_url": "https://enr.elections.virginia.gov/results/public/Virginia/elections/2026-November-General/ballot-items/01000000-f030-c43d-73f4-08df1fee5331",

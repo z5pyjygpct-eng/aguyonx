@@ -290,7 +290,20 @@
     }
    ],
    "members_source_url": "https://www.loudoun.gov/m/directory/department?did=4",
-   "members_known": true
+   "members_known": true,
+   "announced": [
+    {
+     "name": "Andrew Coolen",
+     "party": "D",
+     "party_label": "Democratic",
+     "basis": "announced",
+     "reported": "2026-12-22",
+     "date": null,
+     "source_url": "https://www.loudountimes.com/news/politics_and_government/elections/lcdc-chair-coolen-to-run-for-ashburn-district-supervisor-seat/article_b5c1dad5-d878-4993-b9c1-45dfdadcb9c4.html",
+     "source_label": "Loudoun Times-Mirror",
+     "note": "Announced 2027 candidate per Loudoun Times-Mirror; no counted 2027 committee in the state campaign finance data used here."
+    }
+   ]
   },
   {
    "id": "loudoun-broad-run",

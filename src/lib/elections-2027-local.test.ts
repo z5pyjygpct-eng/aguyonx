@@ -250,3 +250,14 @@ test("announced: Hu (Loudoun Now) and Briskman sit in the Challenger slot data; 
   assert.deepEqual(ash.announced.map((x) => [x.a.name, x.a.party]), [["Zeina Hutchison", null]]);
   assert.equal(ash.challengers.length, 0);
 });
+
+test("announced: Andrew Coolen (Loudoun Times-Mirror, Dec 18, 2026) is on the Loudoun BOS Ashburn seat, not counted; Turner unchanged", () => {
+  const race = files.bos.races.find((r) => r.id === "loudoun-ashburn")!;
+  const row = toLocalRow(race, "bos");
+  assert.deepEqual(row.announced.map((x) => [x.a.name, x.a.party, x.a.party_label, x.a.source_label]), [["Andrew Coolen", "D", "Democratic", "Loudoun Times-Mirror"]]);
+  assert.equal(row.announced[0].a.source_url, "https://www.loudountimes.com/news/politics_and_government/elections/lcdc-chair-coolen-to-run-for-ashburn-district-supervisor-seat/article_b5c1dad5-d878-4993-b9c1-45dfdadcb9c4.html");
+  assert.equal(row.announced[0].a.finance_committee_url ?? null, null);
+  assert.deepEqual(race.candidates.map((c) => c.name), ["Michael R Turner"]);
+  assert.ok(!race.candidates.some((c) => /Coolen|Hayes/.test(c.name)));
+  assert.ok(!(race.announced ?? []).some((a) => /Hayes/.test(a.name)));
+});
