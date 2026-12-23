@@ -57,6 +57,36 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 const NEWS_A: NewsItem[] = [
   {
+    id: "spanberger-unveils-economic-development-plan-focused-on-virginiamercury-2026-12-22",
+    date: "2026-12-22",
+    filed: "2026-12-23",
+    headline: "Spanberger unveils economic development plan focused on business growth, affordability",
+    outlet: "Virginia Mercury",
+    url: "https://virginiamercury.com/2026/12/22/spanberger-unveils-economic-development-plan-focused-on-business-growth-affordability/",
+    people: [{ name: "Abigail Spanberger", office: "Governor" }],
+    scope: "statewide",
+  },
+  {
+    id: "new-report-expected-to-outline-challenges-of-merging-ffxnow-2026-12-22",
+    date: "2026-12-22",
+    filed: "2026-12-23",
+    headline: "New report expected to outline challenges of merging N. Va. bus systems",
+    outlet: "FFXnow",
+    url: "https://www.ffxnow.com/2026/12/22/new-va-report-expected-to-outline-challenges-of-merging-bus-systems/",
+    people: [{ name: "Scott Surovell", office: "State Senator" }],
+    scope: "local",
+  },
+  {
+    id: "plan-to-upgrade-dc-area-bus-corridors-faces-yawning-arlnow-2026-12-22",
+    date: "2026-12-22",
+    filed: "2026-12-23",
+    headline: "Plan to upgrade D.C.-area bus corridors faces yawning budget gap of $1.6B+",
+    outlet: "ARLnow",
+    url: "https://www.arlnow.com/2026/12/22/plan-to-upgrade-d-c-area-bus-corridors-faces-yawning-budget-gap-of-1-6b/",
+    people: [],
+    scope: "local",
+  },
+  {
     id: "home-sellers-may-need-to-reset-expectations-arlnow-2026-12-22",
     date: "2026-12-22",
     filed: "2026-12-23",
