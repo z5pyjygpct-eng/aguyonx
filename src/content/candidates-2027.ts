@@ -313,6 +313,13 @@ export const CANDIDATES_2027: Candidate2027[] = [
     locality: "Prince William County",
     status: "declared",
   },
+  {
+    id: "loree-williams",
+    name: "Loree Williams",
+    officeSought: "Prince William Woodbridge District Supervisor",
+    locality: "Prince William County",
+    status: "declared",
+  },
 ];
 
 export function newsForCandidate(name: string): NewsItem[] {
