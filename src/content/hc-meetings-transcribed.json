@@ -10674,5 +10674,15 @@
     "duration": "39m",
     "provider": "youtube",
     "playerUrl": "https://www.youtube.com/watch?v=-y_zbQFquKg"
+  },
+  {
+    "id": "fxco-sb-KjSMNLXEnJM",
+    "venue": "fairfax-county-schools",
+    "title": "Fairfax County School Board Regular Meeting",
+    "date": "2026-12-17",
+    "dateLabel": "Dec 17, 2026",
+    "duration": "3h 47m",
+    "provider": "youtube",
+    "playerUrl": "https://www.youtube.com/watch?v=KjSMNLXEnJM"
   }
 ]

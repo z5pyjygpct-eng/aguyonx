@@ -109,6 +109,8 @@ const ACTION_NOV12 = doc(2599);
 const ACTION_NOV17 = doc(2683);
 const ACTION_DEC1 = doc(3125);
 const ACTION_DEC9 = doc(3480);
+const ACTION_DEC15 = doc(3549);
+const ACTION_DEC16 = doc(3573);
 const OCT20_AGENDA_HTML = `${ESCRIBE}/Meeting.aspx?Id=22e65f92-8862-46da-afba-f594bd09768a&Agenda=Agenda&lang=English`;
 const OCT14_AGENDA_HTML = `${ESCRIBE}/Meeting.aspx?Id=7960f118-c668-45ef-a975-2362de95de1c&Agenda=Agenda&lang=English`;
 const OCT6_AGENDA_HTML = `${ESCRIBE}/Meeting.aspx?Id=3a6eea40-36a8-49b2-9488-cedd456be4d9&Agenda=Agenda&lang=English`;
@@ -127,6 +129,445 @@ const boarddocsMeeting = (id: string) =>
   `https://go.boarddocs.com/vsba/loudoun/Board.nsf/goto?open&id=${id}`;
 
 const LOUDOUN_RECAPS_RAW: LoudounRecap[] = [
+  {
+    slug: "bos-2026-12-16-committee-of-the-whole-work-session",
+    meetingId: "escribe-4ffdae8c",
+    venue: "loudoun-bos",
+    title: "Board of Supervisors Committee of the Whole Work Session",
+    dateLabel: "Wednesday, December 16, 2026",
+    whenWhere: "5:00 p.m. · Board Room, Loudoun County Government Center · video 5h 11m",
+    official: {
+      votesPosted: true,
+      checkedLabel: "Dec 19, 2026, 7:50 AM ET",
+      note: "All 23 formal votes below are copied from the official Action Report (County Administrator memo dated Dec 18, 2026; eScribe DocumentId 3573). Consensus staff requests (other noise-sensitive uses, noise measurement/low-frequency definitions, co-located substations, Statement 7 rebalancing, retrofitting language, and Environmental Commission opinion on tree conservation) are noted in the Action Report without formal votes.",
+      links: [
+        { label: "Action Report (Dec 16, 2026, PDF)", href: ACTION_DEC16 },
+        { label: "Agenda (eScribe)", href: "https://pub-loudoun.escribemeetings.com/Meeting.aspx?Id=4ffdae8c-d6ca-4aaa-aa41-61447228612e&Agenda=Agenda&lang=English" },
+        { label: "Meeting video (eScribe)", href: "https://pub-loudoun.escribemeetings.com/VideoStream.aspx?MeetingId=4ffdae8c-d6ca-4aaa-aa41-61447228612e" },
+      ],
+    },
+    decisions: [
+      {
+        item: "3.a",
+        action:
+          "Setbacks (ZOAM 4.06.02.G.1.a): Directed staff to require data center buildings, mechanical yards, and associated equipment to be set back at least 1,000 feet from property lines of residential properties/districts and school property boundaries (motion by Supervisor Saines, seconded by Supervisor TeKrony).",
+        tally: "6-1-2 (Supervisor Umstattd opposed; Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Setbacks (ZOAM 4.06.02.G.1.a.1): Directed staff to amend the Modification of Residential Setback first sentence to apply to data centers that received an occupancy permit prior to March 18, 2025 (motion by Vice Chair Turner, seconded by Chair Randall).",
+        tally: "5-2-2 (Supervisors Briskman and Umstattd opposed; Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Setbacks (ZOAM 4.07.09.I.1 & 2): Directed staff to require all electrical substations to be a minimum of 1,000 feet from a residential use (motion by Supervisor Saines, seconded by Chair Randall).",
+        tally: "6-1-2 (Supervisor Umstattd opposed; Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Setbacks (ZOAM 4.07.02.B.2.a.4): Directed staff to require battery energy storage systems (BESS) to be at least 1,000 feet from a residential use (motion by Supervisor TeKrony, seconded by Supervisor Saines).",
+        tally: "4-3-2 (Supervisors Glass, Turner, and Umstattd opposed; Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Setbacks (ZOAM 4.07.12.B.4): Directed staff to require on-site power generation facilities to be at least 1,000 feet from a residential use and from school properties (motion by Supervisor Saines, seconded by Supervisor TeKrony).",
+        tally: "6-1-2 (Supervisor Umstattd opposed; Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Minor Additions and Non-Conformity (ZOAM 1.03.03.B.1.c): Directed that all additions resulting in an expansion to administratively approved data center buildings require Special Exception (SPEX) approval (Alternate motion by Vice Chair Turner, seconded by Chair Randall, as amended).",
+        tally: "6-1-2 (Supervisor Umstattd opposed; Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Minor Additions and Non-Conformity (ZOAM draft 1.03.03.B.2): Directed staff to amend Legislative Review and Approval so improvements or enlargements submitted under Subsection 1.03.03.B.1 require legislative approval by the Board of Supervisors (motion by Vice Chair Turner, seconded by Chair Randall).",
+        tally: "6-1-2 (Supervisor Umstattd opposed; Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Backup Generators and Power Generation (CPAM): Directed staff to draft language preferring a mix of diesel backup generators, fuel cells, energy storage systems, and/or other appropriate alternatives to reduce the total number of required backup diesel generators (Alternate motion by Supervisor Saines, seconded by Supervisor Glass).",
+        tally: "7-0-2 (Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Backup Generators and Power Generation (ZOAM 4.06.02.G.8.a.1): Directed staff to limit routine testing May 1 through September 30 (Monday–Friday, 4:00–8:00 p.m.) to a maximum of two hours (consecutive or nonconsecutive) and prohibit testing on federal, state, and county holidays (motion by Supervisor Saines, seconded by Chair Randall).",
+        tally: "7-0-2 (Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Backup Generators and Power Generation (CPAM Action 6.4.J): Directed staff to monitor the evolution of emerging technologies including regulatory requirements, safety considerations, public acceptance, and feasibility for non-traditional uses (motion by Supervisor TeKrony, seconded by Chair Randall).",
+        tally: "7-0-2 (Supervisors Kershner and Letourneau absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Backup Generators and Power Generation (CPAM): Directed staff to remove the option of natural gas turbines and natural gas reciprocating engines for on-site power generation (motion by Supervisor TeKrony, seconded by Supervisor Saines).",
+        tally: "6-2-1 (Supervisors Turner and Umstattd opposed; Supervisor Kershner absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Backup Generators and Power Generation (ZOAM Ch. 12): Directed staff to amend the definition of Temporary Power Generation and return to the Board with amended language for review (Alternate motion by Chair Randall, seconded by Supervisor TeKrony).",
+        tally: "8-0-1 (Supervisor Kershner absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Battery Energy Storage Systems (ZOAM Table 3.02.05-1): Directed staff to require a Special Exception (SPEX) for energy storage systems above a certain threshold in all districts (motion by Vice Chair Turner, seconded by Supervisor TeKrony).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Substations (ZOAM Ch. 12): Directed staff to amend the Substation, Electrical definition to cover utility- or customer-owned facilities including air-insulated, gas-insulated, hybrid, indoor, outdoor, switching, converter, or collector transition substations (motion by Vice Chair Turner, seconded by Chair Randall).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Substations (ZOAM): Directed staff to research and return to the Board with definitions of a reliability substation and what is not a reliability substation (motion by Supervisor Saines, seconded by Chair Randall).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Substations (ZOAM 4.07.09.K): Directed staff to delete Section 4.07.09.K under electrical substations from the Zoning Ordinance (motion by Supervisor TeKrony, seconded by Vice Chair Turner).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Policy Language (CPAM Ch. 3 Strategy 2.6): Directed staff to add an action under Groundwater Resources stating that no data center development is permitted to rely on groundwater or install wells for any onsite water needs including onsite power generation, backup water, and cooling systems (motion by Supervisor TeKrony, seconded by Chair Randall).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Policy Language (CPAM, divided Motion 1): Directed staff to include a statement that data centers are not envisioned in the rural policy area (motion by Supervisor TeKrony, seconded by Chair Randall).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Policy Language (CPAM, divided Motion 2, as amended): Directed staff to amend the 2019 General Plan to remove the reference to the Leesburg Joint Land Management Area (JLMA) as a growth area for data centers and utility substations, and to hold a discussion with the Leesburg Town Council and staff (motion by Supervisor TeKrony, seconded by Chair Randall; friendly amendment by Chair Randall).",
+        tally: "6-0-2-1 (Supervisors Kershner and Umstattd absent; Supervisor Letourneau abstained)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Other Standards (ZOAM 10.11.11.B.2.g): Directed staff to include transmission lines in the Concept Development Plan (motion by Vice Chair Turner, seconded by Supervisor Letourneau).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Definitions (ZOAM): Directed staff to amend the Data Center definition to remove accessory infrastructure and uses and supporting equipment and infrastructure (motion by Supervisor TeKrony, seconded by Supervisor Briskman).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Definitions (ZOAM, as amended): Directed staff to draft Zoning Ordinance language permitting painted or drawn murals on data center walls and to research lighting options for murals and return with recommendations (motion by Chair Randall, seconded by Supervisor Glass; friendly amendment by Supervisor Letourneau).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+      {
+        item: "3.a",
+        action:
+          "Referral to Planning Commission: Forwarded CPAM-2025-0001 and ZOAM-2025-0002, as amended during the December 16, 2026 Committee of the Whole Work Session, to the Planning Commission for review and recommendation (motion by Chair Randall, seconded by Vice Chair Turner).",
+        tally: "7-0-2 (Supervisors Kershner and Umstattd absent)",
+        source: { label: "Dec 16, 2026 Action Report", href: ACTION_DEC16 },
+      },
+    ],
+    context: [],
+    agenda: [
+      {
+        heading: "Action Items (Committee of the Whole)",
+        dek: "Single work-session item covering Data Center Standards and Locations Phase 2 (CPAM-2025-0001 and ZOAM-2025-0002), forwarded to the Planning Commission.",
+        items: [
+          { num: "3.a", title: "CPAM-2025-0001 & ZOAM-2025-0002, Data Center Standards and Locations Phase 2 (Countywide)", href: doc(3485) },
+        ],
+      },
+    ],
+    transcriptDownloads: {
+      pdfUrl: "/files/find-the-moment/loudoun-bos/transcripts/coraggio-transcript-loudoun-bos-2026-12-16-committee-of-the-whole-work-session.pdf",
+      txtUrl: "/files/find-the-moment/loudoun-bos/transcripts/coraggio-transcript-loudoun-bos-2026-12-16-committee-of-the-whole-work-session.txt",
+      pdfNote: "67 pages",
+    },
+    shareContext: "Loudoun BOS, Dec 16, 2026",
+    moments: [
+      { seconds: 553, item: "1", label: "Remote participation announcements and opening preliminaries." },
+      { seconds: 1104, item: "2", label: "Pledge of Allegiance." },
+      { seconds: 1327, item: "3.a", label: "DPZ staff overview of CPAM-2025-0001 and ZOAM-2025-0002 (Data Center Standards and Locations Phase 2)." },
+      { seconds: 1370, item: "3.a", label: "Topic: Setbacks for data centers, substations, battery storage, and on-site power generation." },
+      { seconds: 4581, item: "3.a", label: "Topic: Minor additions and non-conforming data center structures." },
+      { seconds: 7093, item: "3.a", label: "Topic: Backup generators and on-site power generation." },
+      { seconds: 11026, label: "Board takes a dinner recess." },
+      { seconds: 12952, label: "Board reconvenes from recess." },
+      { seconds: 13248, item: "3.a", label: "Topic: Noise standards and noise-sensitive uses." },
+      { seconds: 13609, item: "3.a", label: "Topic: Battery Energy Storage Systems (BESS)." },
+      { seconds: 14284, item: "3.a", label: "Topic: Electrical substations." },
+      { seconds: 16212, item: "3.a", label: "Topic: Comprehensive Plan policy language (groundwater, rural policy area, Leesburg JLMA)." },
+      { seconds: 17298, item: "3.a", label: "Topic: Other standards (transmission lines on Concept Development Plans and tree conservation)." },
+      { seconds: 17878, item: "3.a", label: "Topic: Definitions and murals on data center walls." },
+      { seconds: 18579, item: "3.a", label: "Referral of CPAM-2025-0001 and ZOAM-2025-0002 to the Planning Commission and adjournment." },
+    ],
+  },
+
+  // --- 2026-12-18 morning: Dec 15 BOS Business Meeting (Whisper transcript + Action Report memo dated Dec 17, eScribe DocumentId 3549) ---
+  {
+    slug: "bos-2026-12-15-business-meeting",
+    shareEnabled: true,
+    shareContext: "Loudoun BOS, Dec 15, 2026",
+    meetingId: "escribe-2a965834",
+    title: "Board of Supervisors Business Meeting",
+    dateLabel: "Tuesday, Dec 15, 2026",
+    whenWhere: "Board Room, Government Center, Leesburg · video 3h 39m",
+    official: {
+      votesPosted: true,
+      checkedLabel: "Dec 18, 2026, 7:55 AM ET",
+      note: "Votes and outcomes below are taken from the county Action Report (memo dated Dec 17, 2026).",
+      links: [
+        { label: "Agenda (eScribe)", href: "https://pub-loudoun.escribemeetings.com/Meeting.aspx?Id=2a965834-12e8-4343-a1cd-dd771a8f5dfc&Agenda=Agenda&lang=English" },
+        { label: "Action Report (PDF)", href: ACTION_DEC15 },
+        { label: "Meeting video (eScribe)", href: "https://pub-loudoun.escribemeetings.com/VideoStream.aspx?MeetingId=2a965834-12e8-4343-a1cd-dd771a8f5dfc" },
+        { label: "County document folder for Board meetings", href: LASERFICHE_BOS },
+      ],
+    },
+    decisions: [
+      {
+        item: "4",
+        action:
+          "Consent Agenda adopted, approving items 7a, 7b, 7c, 7d, 11a, 12a, 13a, 13b (as amended by the Alternate Motion read into the record), 14a, 14c, 14d, 14e, and 14f (motion by Chair Randall, seconded by Vice Chair Turner).",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "7.a",
+        action:
+          "Resolution to Honor the Life and Service of Former Broad Run District Supervisor David G. McWatters approved (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "7.b",
+        action:
+          "Resolution to Recognize ADAMS Scouting America Troop 1576 Eagle Scout Shayaan Ashraf approved (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "7.c",
+        action:
+          "Resolution to Recognize ADAMS Scouting America Troop 1576 Eagle Scout Zayd Ahmed Qidwai approved (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "7.d",
+        action:
+          "Resolution to Recognize ADAMS Scouting America Troop 1576 Eagle Scout Shafi Noor Uddin approved (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "11.a",
+        action:
+          "FY 2027 CIP amended to establish a capital project and move $2,360,000 from IT Contingency to the Capital Projects Fund to replace the Kinship Platform (Family Services Case Management Information System), and Purchasing Agent authorized to increase Carahsoft Technology Corp Software Solutions and Services contract award authority by $1,500,000 to $5,500,000 (FGOEDC recommendation; motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "12.a",
+        action:
+          "Agricultural and Forestal District Program 2026 Annual Report endorsed (TLUC recommendation; motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "13.a",
+        action:
+          "Joint Board of Supervisors and School Board Committee 2027 Schedule of Meetings approved (Joint Committee recommendation; motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "13.b",
+        action:
+          "Revised 2026–2027 Joint Board of Supervisors and School Board Committee Work Plan approved with the amendment that the Repurposing Schools for Other Public Uses topic be removed and remanded back to the Joint Committee for further discussion (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "14.a",
+        action:
+          "Appointments confirmed: Louise Zwicker (Advisory Plans Examiner Board, term expires 12/14/2030), Jacqueline Melton and Anthony Totman (Community Services Board, terms expire 6/30/2029), Thomas Saxon (Leesburg Executive Airport Commission, term expires 12/14/2028), Terrence Allen (Loudoun Water, term expires 12/31/2030), and Tim Cox (Transit Advisory Board, Sterling District, term expires 12/31/2027) (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "14.c",
+        action:
+          "Administrative Items Report of December 15, 2026 approved, including: FY 2027 budget adjustments (+$68,944.54 General Fund, +$1,429,400 Rental Assistance Program Fund, +$515,216.37 State and Federal Grant Fund) (14.c.1); FY 2025 Byrne JAG grant application and acceptance (14.c.2); Albertsons opioid settlement resolution (14.c.3); Fred Dodds reactivated as Designated Plans Examiner (14.c.4); RDAB-2000-0003 Kirk Branch Road VDOT Form AM 4.3 (14.c.5); Deed of Partial Vacation and Boundary Line Adjustment (14.c.6); 108-day timeline extension to April 30, 2027 for Planning Commission action on LEGI-2025-0038 Firehouse Substation (14.c.7); acceptance of estate bequest for Animal Services / Animal Program Trust Fund (14.c.8); amended Resolution of Intent to Amend CPAM-2025-0001 & ZOAM-2025-0002 Data Center Standards and Locations Phase 2 (14.c.9); and Board minutes Attachments 1–6 (14.c.10) (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "14.d",
+        action:
+          "Resolution of Intent to Amend the Loudoun County Zoning Ordinance (ZOAM-2026-0007), Land Subdivision and Development Ordinance (DOAM-2026-0006), and Chapters 1096, 1410, and 1602 of the Codified Ordinances adopted (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "14.e",
+        action:
+          "Response to Board Member Initiative on Addressing Homelessness and Housing Instability: accepted $125,000 grant under MOA with the Community Foundation for Loudoun and Northern Fauquier Counties, appropriated up to $175,000 in County funds, and authorized execution of the MOA (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "14.f",
+        action:
+          "Loudoun County Transit Title VI 2026 Program Update, Service Standards Monitoring Results, and Major Service Change, Disparate Impact, and Disproportionate Burden policies acknowledged and approved (motion by Chair Randall, seconded by Vice Chair Turner). Consent item.",
+        tally: "7-0-2 (Supervisors Briskman and Kershner absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "14.g",
+        action:
+          "FY 2027 CIP amendment endorsed directing staff to execute a budget adjustment of $160,600 from Project Management Consulting Services to a newly established capital account in the Capital Projects Fund for the Richland Forest Cut-Through Traffic Study (motion by Chair Randall, seconded by Supervisor TeKrony).",
+        tally: "6-0-1-2 (Supervisor Briskman absent; Supervisors Letourneau and Randall abstained)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "14.h",
+        action:
+          "LEGI-2026-0008, Old Arcola Residential: ZCPA-2026-0005 deferred to the January 20, 2027 Board Business Meeting at the applicant’s request.",
+        tally: "Deferred (no vote)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "14.i",
+        action:
+          "LEGI-2025-0001, Western Loudoun Recreation Complex: SPEX-2025-0012, SPEX-2025-0013, & SPEX-2026-0033 approved, subject to Conditions of Approval dated November 16, 2026, and based on Findings for Approval (Attachments 1 and 2) (motion by Supervisor Kershner, seconded by Chair Randall).",
+        tally: "8-0-1 (Supervisor Briskman absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "14.j",
+        action:
+          "APPL-2026-0008 denied, and the Planning Commission’s denial of LEGI-2024-0059, NOVEC-Deimos Substation: CMPT-2024-0010 ratified and affirmed, subject to Findings for Denial (Attachment 5) (motion by Supervisor TeKrony, seconded by Chair Randall).",
+        tally: "7-1-1 (Supervisor Umstattd opposed; Supervisor Briskman absent)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        item: "15.a",
+        action:
+          "Closed Session Item 15.a (annual performance review of the County Administrator and County Attorney) deferred to the January 5, 2027 Board Business Meeting.",
+        tally: "Deferred (no vote)",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+    ],
+    context: [
+      {
+        text: "Under Additions/Deletions (Item 3), Chair Randall announced that Closed Session Item 15.a was deferred to January 5, 2027, and Item 14.h (Old Arcola Residential) was deferred to January 20, 2027 at the applicant’s request.",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+      {
+        text: "Under Item 14.b (Nominations), supervisors nominated Tammie Williams (Advisory Commission on Youth), Alisha Reay (Art Advisory Committee), Shantell McKamey (Family Services Advisory Board), Anthony Howard (Housing Advisory Board), and Deborah Rogers (Housing Choice Voucher Resident Advisory Board).",
+        source: { label: "Dec 15, 2026 Action Report", href: ACTION_DEC15 },
+      },
+    ],
+    agenda: [
+      {
+        heading: "Committee reports",
+        dek: "All four committee report items were adopted on the Consent Agenda (13.b with an alternate motion).",
+        items: [
+          { num: "11.a", title: "Award Authority Increase and CIP Amendment — Family Services Case Management Information System (Countywide)", href: doc(3468) },
+          { num: "12.a", title: "Agricultural and Forestal District Program 2026 Annual Report (Countywide)", href: doc(3419) },
+          { num: "13.a", title: "Joint Committee 2027 Schedule of Meetings (Countywide)", href: doc(3447) },
+          { num: "13.b", title: "Revised 2026–2027 Joint Committee Work Plan (Countywide)", href: doc(3443) },
+        ],
+      },
+      {
+        heading: "Action items",
+        dek: "Items 14.a and 14.c–14.f passed on consent; 14.h was deferred; 14.g, 14.i, and 14.j were heard separately.",
+        items: [
+          { num: "14.a", title: "Appointments: Confirmations", href: doc(3408) },
+          { num: "14.b", title: "Appointments: Nominations", href: doc(3410) },
+          { num: "14.c.1", title: "Fiscal Year 2027 Budget Adjustments", href: doc(3445) },
+          { num: "14.c.2", title: "Fiscal Year 2025 Edward Byrne Memorial Justice Assistance Grant Award", href: doc(3466) },
+          { num: "14.c.3", title: "Opioid Settlement Resolution — Albertsons", href: doc(3453) },
+          { num: "14.c.4", title: "Approval of Fred Dodds as a Reactivated Designated Plans Examiner", href: doc(3448) },
+          { num: "14.c.5", title: "RDAB-2000-0003, Kirk Branch Road (Route 754) Abandonment", href: doc(3426) },
+          { num: "14.c.6", title: "Deed for Approval (PLAT-2026-0093)", href: doc(3424) },
+          { num: "14.c.7", title: "Timeline Extension — LEGI-2025-0038, Firehouse Substation: CMPT-2025-0010 & SPEX-2025-0108", href: doc(3441) },
+          { num: "14.c.8", title: "Acceptance and Assignment of Bequeathed Funds to the Department of Animal Services", href: doc(3455) },
+          { num: "14.c.9", title: "Resolution of Intent to Amend: CPAM-2025-0001 & ZOAM-2025-0002, Data Center Standards and Locations Phase 2", href: doc(3476) },
+          { num: "14.c.10", title: "Board of Supervisors’ Minutes for Approval", href: doc(3469) },
+          { num: "14.d", title: "Resolution of Intent to Amend Zoning Ordinance (ZOAM-2026-0007), LSDO (DOAM-2026-0006), and Codified Ordinances Ch. 1096, 1410, 1602", href: doc(3450) },
+          { num: "14.e", title: "Response to Board Member Initiative: Addressing Homelessness and Housing Instability in Loudoun County", href: doc(3417) },
+          { num: "14.f", title: "Loudoun County Transit Title VI 2026 Program Update", href: doc(3421) },
+          { num: "14.g", title: "Proposed Cut-Through Traffic Study in Richland Forest (Algonkian)", href: doc(3412) },
+          { num: "14.h", title: "LEGI-2026-0008, Old Arcola Residential: ZCPA-2026-0005 (Dulles) — deferred", href: doc(3428) },
+          { num: "14.i", title: "LEGI-2025-0001, Western Loudoun Recreation Complex: SPEX-2025-0012, SPEX-2025-0013, & SPEX-2026-0033 (Catoctin)", href: doc(3433) },
+          { num: "14.j", title: "APPL-2026-0008 – LEGI-2024-0059, NOVEC-Deimos Substation: CMPT-2024-0010 (Little River)", href: doc(3456) },
+        ],
+      },
+    ],
+    transcriptDownloads: {
+      pdfUrl: "/files/find-the-moment/loudoun-bos/transcripts/coraggio-transcript-loudoun-bos-2026-12-15-board-of-supervisors-business-meeting.pdf",
+      txtUrl: "/files/find-the-moment/loudoun-bos/transcripts/coraggio-transcript-loudoun-bos-2026-12-15-board-of-supervisors-business-meeting.txt",
+      pdfNote: "46 pages",
+    },
+    moments: [
+      { seconds: 785, item: "1", label: "Meeting called to order." },
+      { seconds: 859, item: "2", label: "Pledge of Allegiance and words of inspiration." },
+      { seconds: 916, item: "3", label: "Agenda additions and deletions announced (items 15.a and 14.h deferred)." },
+      { seconds: 987, item: "4", label: "Consent agenda read, alternate motion for item 13.b entered, and consent motion taken." },
+      { seconds: 2357, item: "5", label: "Voice for a Cause presentation (NOVA Creative Reuse Center)." },
+      { seconds: 2750, item: "6", label: "County Administrator comments." },
+      { seconds: 2990, item: "9", label: "Board disclosures, nominations, and comments." },
+      { seconds: 4151, item: "7.a", label: "Presentation of ceremonial resolution honoring a former Broad Run District supervisor." },
+      { seconds: 4553, label: "Board recesses before the public input session." },
+      { seconds: 6343, item: "8", label: "Public input session opens." },
+      { seconds: 8809, item: "14.g", label: "Proposed Cut-Through Traffic Study in Richland Forest taken up." },
+      { seconds: 9020, item: "14.i", label: "Western Loudoun Recreation Complex taken up." },
+      { seconds: 10259, item: "14.j", label: "NOVEC-Deimos Substation appeal taken up; staff presentation." },
+      { seconds: 13145, item: "16", label: "Meeting adjourned." },
+    ],
+  },
 
   // --- 2026-12-15 morning: Dec 9 BOS Public Hearing (Whisper transcript + Action Report memo dated Dec 11, eScribe DocumentId 3480) ---
   {

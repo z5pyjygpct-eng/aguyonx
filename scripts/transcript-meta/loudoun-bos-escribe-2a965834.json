@@ -1,0 +1,21 @@
+{
+  "windowsFile": "public/files/find-the-moment/loudoun-bos/transcripts/escribe-2a965834.json",
+  "outBase": "public/files/find-the-moment/loudoun-bos/transcripts/coraggio-transcript-loudoun-bos-2026-12-15-board-of-supervisors-business-meeting",
+  "title": "Loudoun County Board of Supervisors Business Meeting, Tuesday, December 15, 2026",
+  "shortTitle": "BOS Business Meeting \u00b7 Dec 15, 2026",
+  "date": "Tuesday, December 15, 2026",
+  "place": "Loudoun County Government Center, Leesburg, Virginia",
+  "length": "3h 39m (video)",
+  "links": [
+    {
+      "label": "Official meeting video (eScribe)",
+      "href": "https://pub-loudoun.escribemeetings.com/VideoStream.aspx?MeetingId=2a965834-12e8-4343-a1cd-dd771a8f5dfc"
+    },
+    {
+      "label": "Meeting page and agenda (eScribe)",
+      "href": "https://pub-loudoun.escribemeetings.com/Meeting.aspx?Id=2a965834-12e8-4343-a1cd-dd771a8f5dfc&Agenda=Agenda&lang=English"
+    }
+  ],
+  "engine": "whisper.cpp, model large-v3-turbo",
+  "generated": "2026-12-17"
+}

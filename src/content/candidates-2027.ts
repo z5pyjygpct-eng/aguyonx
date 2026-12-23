@@ -257,6 +257,62 @@ export const CANDIDATES_2027: Candidate2027[] = [
     locality: "Suffolk, Isle of Wight",
     status: "declared",
   },
+  {
+    id: "marty-martinez",
+    name: "Marty Martinez",
+    officeSought: "House of Delegates, District 29 (reelection)",
+    locality: "Loudoun County",
+    status: "declared",
+  },
+  {
+    id: "jimmy-bierman",
+    name: "Jimmy Bierman",
+    officeSought: "Fairfax Dranesville District Supervisor (reelection)",
+    locality: "Fairfax County",
+    status: "declared",
+  },
+  {
+    id: "jessica-burgess",
+    name: "Jessica Burgess",
+    officeSought: "House of Delegates, District 84 (Democratic nomination to succeed Del. Nadarius Clark)",
+    locality: "Suffolk, Isle of Wight",
+    status: "declared",
+  },
+  {
+    id: "alis-wang",
+    name: "Alis Wang",
+    officeSought: "Virginia Senate, District 35 (Democratic nomination for Sen. Dave Marsden's seat)",
+    locality: "Fairfax County",
+    status: "declared",
+  },
+  {
+    id: "mary-hayes",
+    name: "Mary Hayes",
+    officeSought: "Loudoun Ashburn District Supervisor",
+    locality: "Loudoun County",
+    status: "declared",
+  },
+  {
+    id: "andrew-coolen",
+    name: "Andrew Coolen",
+    officeSought: "Loudoun Ashburn District Supervisor",
+    locality: "Loudoun County",
+    status: "declared",
+  },
+  {
+    id: "oriella-mejia",
+    name: "Oriella Mejia",
+    officeSought: "Prince William Woodbridge District Supervisor",
+    locality: "Prince William County",
+    status: "declared",
+  },
+  {
+    id: "carylee-carrington",
+    name: "Carylee Carrington",
+    officeSought: "Prince William Brentsville District Supervisor",
+    locality: "Prince William County",
+    status: "declared",
+  },
 ];
 
 export function newsForCandidate(name: string): NewsItem[] {

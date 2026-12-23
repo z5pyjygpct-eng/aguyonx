@@ -1,0 +1,21 @@
+{
+  "windowsFile": "public/files/find-the-moment/fairfax-county-schools/transcripts/fxco-sb-KjSMNLXEnJM.json",
+  "outBase": "public/files/find-the-moment/fairfax-county-schools/transcripts/coraggio-transcript-fairfax-county-schools-2026-12-17-fairfax-county-school-board-regular-meeting",
+  "title": "Fairfax County School Board Regular Meeting, December 17, 2026",
+  "shortTitle": "School Board Regular Meeting \u00b7 Dec 17, 2026",
+  "date": "December 17, 2026",
+  "place": "Fairfax County School Board, Virginia",
+  "length": "3h 47m (video)",
+  "links": [
+    {
+      "label": "Official meeting video (YouTube)",
+      "href": "https://www.youtube.com/watch?v=KjSMNLXEnJM"
+    },
+    {
+      "label": "School Board page (FCPS)",
+      "href": "https://www.fcps.edu/about-fcps/leadership/school-board"
+    }
+  ],
+  "engine": "whisper.cpp, model large-v3-turbo",
+  "generated": "2026-12-18"
+}
