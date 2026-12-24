@@ -4,14 +4,15 @@ import { ListV4Page, fmtIso, type V4Row } from "@/components/site/list-v4";
 import data from "@/content/nova-briefing.json";
 
 type BriefingItem = { id: string; county: string; headline: string; outlet: string; url: string; published: string; tier?: string };
-type Edition = { date: string; status: "ok" | "gap" | "failed"; note?: string; items: BriefingItem[]; gaps: string[] };
+// Some editions were saved without a "gaps" list (and older ones may lack "items"), so both are optional here.
+type Edition = { date: string; status: "ok" | "gap" | "failed"; note?: string; items?: BriefingItem[]; gaps?: string[] };
 
 const EDITIONS = [...(data.editions as Edition[])].sort((a, b) => b.date.localeCompare(a.date));
 const ROWS: V4Row[] = EDITIONS.flatMap((ed) =>
-  ed.items.map((i) => ({ key: `${ed.date}-${i.id}`, loc: i.county, headline: i.headline, outlet: i.outlet, url: i.url, date: i.published, group: ed.date, sub: `${fmtIso(ed.date)} edition` })),
+  (ed.items ?? []).map((i) => ({ key: `${ed.date}-${i.id}`, loc: i.county, headline: i.headline, outlet: i.outlet, url: i.url, date: i.published, group: ed.date, sub: `${fmtIso(ed.date)} edition` })),
 );
-const GROUPS = EDITIONS.map((e) => ({ value: e.date, label: `${fmtIso(e.date)} · ${e.items.length ? `${e.items.length} items` : "gap"}` }));
-const GAP = Object.fromEntries(EDITIONS.map((e) => [e.date, e.gaps[0] ?? e.note ?? "Nothing verified for this day."]));
+const GROUPS = EDITIONS.map((e) => ({ value: e.date, label: `${fmtIso(e.date)} · ${e.items?.length ? `${e.items.length} items` : "gap"}` }));
+const GAP = Object.fromEntries(EDITIONS.map((e) => [e.date, e.gaps?.[0] ?? e.note ?? "Nothing verified for this day."]));
 
 export const Route = createFileRoute("/nova-briefing")({
   validateSearch: (s: Record<string, unknown>): { page?: number } => (Number(s.page) > 1 ? { page: Math.floor(Number(s.page)) } : {}),
