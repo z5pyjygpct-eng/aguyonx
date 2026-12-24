@@ -6952,6 +6952,58 @@
         "full_text_doc1": "SB883",
         "full_text_date1": "12/22/2026"
       }
+    },
+    "HB1564": {
+      "summary": "This bill is about property tax relief for surviving spouses of members of the armed forces who died in the line of duty. It would let localities, by ordinance, give those surviving spouses a total exemption from real property taxes, no matter the assessed value, beginning in taxable year 2027. Under current law, a total exemption is only allowed for such surviving spouses for dwellings in the locality whose assessed values in the most recently ended tax year are not more than the average assessed value for that year of a dwelling on property zoned as single family residential.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-24",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Real property tax exemption; surviving spouses of members of the armed forces who died in the line of duty. Authorizes localities by ordinance to provide a total exemption from real property taxes regardless of assessed value beginning in taxable year 2027 for surviving spouses of members of the armed forces who died in the line of duty. Under current law, a total exemption is only allowed for such surviving spouses for those dwellings in the locality with assessed values in the most recently ended tax year that are not in excess of the average assessed value for such year of a dwelling situated on property that is zoned as single family residential.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1564/text/HB1564",
+        "full_text_doc1": "HB1564",
+        "full_text_date1": "12/23/2026"
+      }
+    },
+    "HB1565": {
+      "summary": "This bill is about giving preference to Virginia goods in public buying, including food for school nutrition programs. It would provide that, when manufacturers' goods are bought, if the lowest responsive and responsible bidder is not a resident of Virginia and a Virginia resident's bid is within 10 percent of that bid, the lowest responsive and responsible bidder who is a Virginia resident would be given the option to match the price of the lowest responsive and responsible bidder. It would also provide that, when agricultural products meant for school nutrition programs are bought, if the bid of any responsive and responsible bidder offering agricultural products produced or processed in Virginia is within 20 percent of the lowest responsive and responsible bid, the lowest responsive and responsible bidder offering those Virginia agricultural products would be given the option to match the price of the lowest responsive and responsible bidder. The bill would repeal the sunset on the laws that give preference to Virginia goods in procurement, which are set to expire on July 1, 2028.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-24",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Virginia Public Procurement Act; preference for Virginia goods; school nutrition programs; repeals sunset. Provides that, in the case of procurement of goods by manufacturers, if the lowest responsive and responsible bidder is not a resident of Virginia and the bid of any Virginia resident is within 10 percent of such bid, the lowest responsive and responsible bidder that is a Virginia resident shall be granted the option to match the price of the lowest responsive and responsible bidder. The bill also provides that, in the case of procurement of agricultural products intended for school nutrition programs, if the bid of any responsive and responsible bidder offering agricultural products produced or processed in Virginia is within 20 percent of the lowest responsive and responsible bid, the lowest responsive and responsible bidder offering such Virginia agricultural products shall be granted the option to match the price of the lowest responsive and responsible bidder. The bill repeals the sunset on provisions of law providing preference for Virginia goods in procurement that are set to expire on July 1, 2028.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1565/text/HB1565",
+        "full_text_doc1": "HB1565",
+        "full_text_date1": "12/23/2026"
+      }
+    },
+    "HB1566": {
+      "summary": "This bill is about how artificial intelligence may affect the jobs of state workers. It would set up reporting rules for each state agency in the Commonwealth about the impact of artificial intelligence on the workforce, and each agency would have to figure out the expected workforce impacts of artificial intelligence before putting any artificial intelligence system in place and, beginning on September 1, 2028, send yearly reports to the Department of Human Resource Management listing the workforce impacts from the previous fiscal year. If an agency reasonably expects or finds 10 or more workforce impacts within a fiscal year, it would have to send the Department an Artificial Intelligence Workforce Transition Plan, due within 90 days of putting the system in place, if based on expected impacts, and within 180 days of the date the impacts were found, if based on actual impacts. A state employee whose job is eliminated, materially changed, or restructured because of one or more artificial intelligence systems would be eligible for retraining or upskilling programs coordinated through the Department and the Virginia Community College System; benefits under the Virginia Department of Human Resource Management Policy 1.30, Layoff, and the Workforce Transition Act; career transition services offered through the Virginia Employment Commission; and any additional support measures offered by the Department. The bill would require the Department to review the information it receives from agencies and send a yearly report to the Governor, the Secretary of Administration, the Joint Legislative Audit and Review Commission, and the Chairs of the House Committees on Appropriations and Communications, Technology and Innovation and the Senate Committees on Finance and Appropriations and General Laws and Technology by November 1 of each year.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-24",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Artificial Intelligence Workforce Impact Act established; workforce planning; report. Establishes reporting requirements for each state agency in the Commonwealth relating to the impact of artificial intelligence on the workforce. The bill requires each agency to determine anticipated artificial intelligence-related workforce impacts prior to deployment of any artificial intelligence system and, beginning on September 1, 2028, submit annual reports to the Department of Human Resource Management detailing workforce impacts that occurred during the preceding fiscal year. If an agency reasonably anticipates or identifies 10 or more workforce impacts within a fiscal year, the bill requires such agency to submit an Artificial Intelligence Workforce Transition Plan to the Department. Such plan shall be submitted within 90 days of deployment, if based on anticipated impacts, and within 180 days of the date of identification, if based on actual impacts. The bill provides that a state employee whose job is eliminated, materially changed, or restructured due to the use of one or more artificial intelligence systems shall be eligible for (i) retraining or upskilling programs coordinated through the Department and the Virginia Community College System; (ii) benefits provided under the Virginia Department of Human Resource Management Policy 1.30, Layoff, and the Workforce Transition Act; (iii) career transition services offered through the Virginia Employment Commission; and (iv) any additional support measures offered by the Department. The bill requires the Department to review the information received by agencies under the bill and submit an annual report to the Governor, the Secretary of Administration, the Joint Legislative Audit and Review Commission, and the Chairs of the House Committees on Appropriations and Communications, Technology and Innovation and the Senate Committees on Finance and Appropriations and General Laws and Technology by November 1 of each year.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1566/text/HB1566",
+        "full_text_doc1": "HB1566",
+        "full_text_date1": "12/23/2026"
+      }
+    },
+    "HJ323": {
+      "summary": "This resolution is about studying whether state-owned military installations could be used for advanced nuclear energy. It would ask the Department of Energy, working with the Department of Military Affairs and the Virginia Nuclear Energy Consortium Authority, to study the feasibility of using state-owned or state-controlled military installations for advanced nuclear energy development, including small modular reactors, microreactors, or other advanced nuclear energy technologies. It would direct the Department to ask Phase I and Phase II Utilities and electric cooperatives to take part in the study, to finish its meetings by November 30, 2027, and to send a report of its findings and recommendations to the Governor and General Assembly no later than the first day of the 2028 Regular Session of the General Assembly.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-24",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Study; Department of Energy; feasibility of utilizing state-owned military installations for advanced nuclear energy development; report. Requests the Department of Energy (the Department), in collaboration with the Department of Military Affairs and the Virginia Nuclear Energy Consortium Authority, to study the feasibility of utilizing state-owned or state-controlled military installations for advanced nuclear energy development, including small modular reactors, microreactors, or other advanced nuclear energy technologies. The resolution directs the Department to request participation of Phase I and Phase II Utilities and electric cooperatives in conducting the study, to complete its meetings by November 30, 2027, and to prepare and submit a report on its findings and recommendations to the Governor and General Assembly no later than the first day of the 2028 Regular Session of the General Assembly.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HJ323/text/HJ323",
+        "full_text_doc1": "HJ323",
+        "full_text_date1": "12/23/2026"
+      }
     }
   }
 }
