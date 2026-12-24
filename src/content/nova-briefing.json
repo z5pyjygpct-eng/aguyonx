@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,240 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-24",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Wednesday, Dec 23) local stories checked across ARLnow, FFXnow, Annandale Today, Blue Ridge Leader, WTOP Virginia (feeds), Loudoun Now, Loudoun Times-Mirror and Prince William Times (feeds and site pages), Potomac Local News (feed and date archive), InsideNoVA (home page), Patch (Leesburg, Ashburn, Arlington, Reston, Woodbridge, Manassas, Fairfax City), WJLA, FOX 5 DC, NBC4 Washington, WUSA9, Fairfax County Times, the Loudoun, Fairfax and Prince William county news pages, and News page entries dated Dec 23. The InsideNoVA news sitemap and Prince William page, the Alexandria Brief feed and the second Loudoun Now feed returned 404, and some WUSA9 article pages returned 403. 25 items verified (HTTP 200, outlet headline on live page, published Dec 23 ET). Left out: sponsored posts and press releases, daily debriefs, morning notes and Patch AM roundups, business openings and closings, features, sports, opinion and letters, holiday closure notices, statewide and regional stories, independent-city stories (Falls Church, Alexandria, Fredericksburg), and duplicate accounts of the same events (the Reston Hospital shooting, the Horizon Elementary assault charges, the Leesburg robbery charges, and the Loudoun data center pause lawsuit already covered Dec 22). Merged Loudoun News Monitor: 5 Loudoun items verified.",
+      "items": [
+        {
+          "id": "arlington-loses-appeal-seeking-money-for-arlnow-2026-12-23",
+          "county": "Arlington",
+          "headline": "Arlington loses appeal seeking money for National Cemetery expansion",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/23/arlington-loses-appeal-seeking-money-for-national-cemetery-expansion/",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "community-leader-proposes-referendum-on--arlnow-2026-12-23",
+          "county": "Arlington",
+          "headline": "Community leader proposes referendum on adding two more County Board seats",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/23/community-leader-proposes-referendum-on-adding-two-more-county-board-seats/",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "two-taken-to-hospital-after-i-66-vehicle-patch-2026-12-23",
+          "county": "Arlington",
+          "headline": "Two Taken To Hospital After I-66 Vehicle Fire In Arlington",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/arlington-va/two-hurt-i-66-vehicle-fire-arlington-fire-officials-say",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "updated-doctor-shot-in-reston-hospital-p-ffxnow-2026-12-23",
+          "county": "Fairfax",
+          "headline": "UPDATED: Doctor shot in Reston Hospital parking lot",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/23/developing-man-shot-in-reston-hospital-parking-lot/",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "developer-breaks-ground-on-over-450-home-ffxnow-2026-12-23",
+          "county": "Fairfax",
+          "headline": "Developer breaks ground on over 450 homes along Worldgate Drive in Herndon",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/23/developer-breaks-ground-on-worldgate-drive-residences-in-herndon/",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fcps-approves-advanced-academics-for-fiv-ffxnow-2026-12-23",
+          "county": "Fairfax",
+          "headline": "FCPS approves advanced academics for five middle schools in first wave of expansion",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/23/fcps-approves-advanced-academics-for-five-middle-schools-in-first-wave-of-expansion/",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "ice-raids-are-traumatizing-local-familie-annandaletoday-2026-12-23",
+          "county": "Fairfax",
+          "headline": "ICE raids are traumatizing local families",
+          "outlet": "Annandale Today",
+          "url": "https://annandaletoday.com/ice-raids-are-traumatizing-local-families/",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-county-plan-update-adds-9-histor-patch-2026-12-23",
+          "county": "Fairfax",
+          "headline": "Fairfax County Plan Update Adds 9 Historic Sites, Removes 16",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/reston/fairfax-county-historic-sites-9-added-16-removed-plan-update",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "woman-taken-into-custody-minutes-after-m-wjla-2026-12-23",
+          "county": "Fairfax",
+          "headline": "Woman taken into custody minutes after Merrifield robbery",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/woman-in-custody-robbery-fairfax-county-merrifield-suspect-arrested-police-investigation-mclean-stolen-money-northern-virginia-crime",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "collective-bargaining-is-scrutinized-fct-2026-12-23",
+          "county": "Fairfax",
+          "headline": "Collective bargaining is scrutinized",
+          "outlet": "Fairfax County Times",
+          "url": "https://www.fairfaxtimes.com/articles/collective-bargaining-is-scrutinized/article_406a69bb-dfd2-4c39-bd0d-d6feee1e486c.html",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "lcps-employee-seeks-ashburn-district-sup-ltm-2026-12-23",
+          "county": "Loudoun",
+          "headline": "LCPS employee seeks Ashburn District supervisor seat",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/politics_and_government/elections/lcps-employee-seeks-ashburn-district-supervisor-seat/article_2fdf8de5-9840-4dcd-9a0b-5b5149b471e4.html",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "2-juveniles-arrested-for-leesburg-robber-loudounnow-2026-12-23",
+          "county": "Loudoun",
+          "headline": "2 Juveniles Arrested for Leesburg Robbery",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/public_safety/2-juveniles-arrested-for-leesburg-robbery/article_7f57cb39-f44d-476b-a5ae-df2e8f87bb9e.html",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "4-charged-in-shooting-mob-assault-on-hor-loudounnow-2026-12-23",
+          "county": "Loudoun",
+          "headline": "4 Charged in Shooting, Mob Assault on Horizon Elementary Grounds",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/4-charged-in-shooting-mob-assault-on-horizon-elementary-grounds/article_da7866d4-f8f6-4a42-b69f-9cc26ed9a139.html",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "suspected-fentanyl-found-after-leesburg--patch-2026-12-23",
+          "county": "Loudoun",
+          "headline": "Suspected Fentanyl Found After Leesburg Traffic Stop Arrest: Police",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/leesburg/suspected-fentanyl-found-after-leesburg-traffic-stop-arrest-police",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "upper-loudoun-little-league-eyes-formal--loudounnow-2026-12-23",
+          "county": "Loudoun",
+          "headline": "Upper Loudoun Little League Eyes Formal Agreement with Purcellville",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/upper-loudoun-little-league-eyes-formal-agreement-with-purcellville/article_ef10dd8e-d047-40dc-a145-5098eefc990a.html",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "school-board-member-loree-williams-joins-potomaclocal-2026-12-23",
+          "county": "Prince William",
+          "headline": "School Board member Loree Williams joins Oriella Mejia in Democratic race for Woodbridge supervisor",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/12/23/school-board-member-loree-williams-joins-oriella-mejia-in-democratic-race-for-woodbridge-supervisor/",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "firefighters-study-questions-proposed-mo-potomaclocal-2026-12-23",
+          "county": "Prince William",
+          "headline": "Firefighters’ study questions proposed move of Manassas Fire Station 1 to former Marsteller school site",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/12/23/firefighters-study-questions-proposed-move-of-manassas-fire-station-1-to-former-marsteller-school-site/",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "manassas-parks-fy2025-financial-audit-st-potomaclocal-2026-12-23",
+          "county": "Prince William",
+          "headline": "Manassas Park’s FY2025 financial audit still unavailable more than a year after state deadline",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/12/23/manassas-parks-fy2025-financial-audit-still-unavailable-more-than-a-year-after-state-deadline/",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-awards-24-6-million-contr-potomaclocal-2026-12-23",
+          "county": "Prince William",
+          "headline": "Prince William awards $24.6 million contract to expand Nokesville public safety training center",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/12/23/prince-william-awards-24-6-million-contract-to-expand-nokesville-public-safety-training-center/",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "devlin-road-drivers-beware-countys-first-potomaclocal-2026-12-23",
+          "county": "Prince William",
+          "headline": "DEVLIN ROAD DRIVERS BEWARE: County’s first work zone speed camera started 30-day warning period Dec. 11",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/12/23/prince-william-devlin-road-first-work-zone-speed-camera-warning-period/",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "contractor-to-serve-1-year-in-jail-for-c-pwtimes-2026-12-23",
+          "county": "Prince William",
+          "headline": "Contractor to serve 1 year in jail for cross-county construction scams",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/localnews/contractor-to-serve-1-year-in-jail-for-cross-county-construction-scams/article_43ad2b73-7c1f-5c94-b99d-8aca09c22758.html",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "manassas-man-charged-after-gun-discharge-patch-2026-12-23",
+          "county": "Prince William",
+          "headline": "Manassas Man Charged After Gun Discharges, Injuring His Hand",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/manassas/manassas-man-charged-after-gun-discharges-injuring-his-hand",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "police-seeking-man-accused-of-glass-bott-patch-2026-12-23",
+          "county": "Prince William",
+          "headline": "Police Seeking Man Accused Of Glass Bottle Attack At Islita Restaurant",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/manassas/police-seeking-man-accused-glass-bottle-attack-islita-restaurant",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "three-girls-accused-of-assaulting-office-patch-2026-12-23",
+          "county": "Prince William",
+          "headline": "Three Girls Accused Of Assaulting Officers After Potomac Mills Theft Reports",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/woodbridge-va/three-girls-accused-assaulting-officers-after-potomac-mills-theft-reports",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-human-rights-ceremony-to--patch-2026-12-23",
+          "county": "Prince William",
+          "headline": "Prince William Human Rights Ceremony To Mark 60 Years Of Integrated Schools",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/woodbridge-va/prince-william-human-rights-ceremony-mark-60-years-integrated-schools",
+          "published": "2026-12-23",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": []
+    },
     {
       "date": "2026-12-23",
       "status": "ok",
