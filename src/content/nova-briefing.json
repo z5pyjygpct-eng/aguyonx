@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,150 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-25",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Thursday, Dec 24) local stories checked across ARLnow, FFXnow, Annandale Today, Blue Ridge Leader, WTOP Virginia, Loudoun Now, Loudoun Times-Mirror, Prince William Times, Potomac Local, Fairfax County Times feed, WJLA, FOX 5 DC, NBC4 Washington, WUSA9, Patch local pages, and News page entries dated Dec 24. InsideNoVA returned no datable stories (empty feed and unreadable listing pages), so it is not covered. 15 items verified (HTTP 200, outlet headline on live page, published Dec 24 ET). Left out: items already in an earlier edition, sports, obituaries, press releases, holiday and weather notices, statewide and regional stories, independent-city stories, and duplicate accounts of the same events.",
+      "items": [
+        {
+          "id": "edgecore-launches-data-center-apprentice-loudounnow-2026-12-24",
+          "county": "Loudoun",
+          "headline": "EdgeCore Launches Data Center Apprenticeship Program with NVCC",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/edgecore-launches-data-center-apprenticeship-program-with-nvcc/article_763adb7f-b790-448c-8572-522130384d06.html",
+          "published": "2026-12-24",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "school-board-supervisors-eye-alternate-p-loudounnow-2026-12-24",
+          "county": "Loudoun",
+          "headline": "School Board, Supervisors Eye Alternate Paths for 2027 Joint Committee",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/school-board-supervisors-eye-alternate-paths-for-2027-joint-committee/article_1bec2810-aef8-42c7-8e53-40f526fe6cef.html",
+          "published": "2026-12-24",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "updated-state-police-shift-loudoun-based-loudounnow-2026-12-24",
+          "county": "Loudoun",
+          "headline": "Updated: State Police Shift Loudoun-based Troopers to Fairfax Command",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/updated-state-police-shift-loudoun-based-troopers-to-fairfax-command/article_4e087b03-1cd6-427f-9a75-fa0ff48d8845.html",
+          "published": "2026-12-24",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "lovettsville-co-op-joins-va-fresh-match--loudounnow-2026-12-24",
+          "county": "Loudoun",
+          "headline": "Lovettsville Co-Op Joins VA Fresh Match Program",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/lovettsville-co-op-joins-va-fresh-match-program/article_68583b80-5b8c-4ac8-b458-a87abd5b176b.html",
+          "published": "2026-12-24",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "cocaine-ring-suspects-face-charges-ltm-2026-12-24",
+          "county": "Loudoun",
+          "headline": "Cocaine ring suspects face charges",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/public_safety/cocaine-ring-suspects-face-charges/article_7986f222-dd6b-444e-9926-3b266b95c7e1.html",
+          "published": "2026-12-24",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "suspect-arrested-in-leesburg-shots-fired-ltm-2026-12-24",
+          "county": "Loudoun",
+          "headline": "Suspect arrested in Leesburg shots-fired incident",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/public_safety/crime_and_courts/suspect-arrested-in-leesburg-shots-fired-incident/article_9aafd3a4-561b-4e10-b912-8cea3755cebe.html",
+          "published": "2026-12-24",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "leesburg-movement-earns-full-main-street-brl-2026-12-24",
+          "county": "Loudoun",
+          "headline": "Leesburg Movement Earns Full Main Street Accreditation",
+          "outlet": "Blue Ridge Leader",
+          "url": "https://blueridgeleader.com/leesburg-movement-earns-full-main-street-accreditation/",
+          "published": "2026-12-24",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "new-man-who-shot-reston-hospital-doctor--ffxnow-2026-12-24",
+          "county": "Fairfax",
+          "headline": "NEW: Man who shot Reston Hospital doctor lay in wait, left ‘manifesto,’ FCPD says",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/24/new-man-who-shot-reston-hospital-doctor-lay-in-wait-left-manifesto-fcpd-says/",
+          "published": "2026-12-24",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "plans-for-525-affordable-homes-near-gree-patch-2026-12-24",
+          "county": "Fairfax",
+          "headline": "Plans For 525 Affordable Homes Near Greensboro Metro Advance In Tysons",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/mclean/525-affordable-homes-proposed-2-tysons-towers-advance-county-review",
+          "published": "2026-12-24",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "7-reston-schools-receive-grants-to-fund--patch-2026-12-24",
+          "county": "Fairfax",
+          "headline": "7 Reston Schools Receive Grants To Fund Innovative Student Projects",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/reston/reston-elementary-students-launch-clothing-brands-innovation-grant",
+          "published": "2026-12-24",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-co-considers-tuition-plan-for-pr-wtop-2026-12-24",
+          "county": "Fairfax",
+          "headline": "Fairfax Co. considers tuition plan for pre-K Montessori program, as some parents fear getting priced out",
+          "outlet": "WTOP",
+          "url": "https://wtop.com/virginia/2026/12/fairfax-co-considers-tuition-plan-for-pre-k-montessori-program-as-some-parents-fear-getting-priced-out/",
+          "published": "2026-12-24",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "son-charged-in-his-mom-s-murder-told-pol-pwtimes-2026-12-24",
+          "county": "Prince William",
+          "headline": "Son charged in his mom’s murder told police he had ‘a mental break’",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/son-charged-in-his-mom-s-murder-told-police-he-had-a-mental-break/article_7e4df707-1e6e-4d15-a003-bd1bacbd8f02.html",
+          "published": "2026-12-24",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "police-seek-help-finding-missing-prince--patch-2026-12-24",
+          "county": "Prince William",
+          "headline": "Police Seek Help Finding Missing Prince William County Woman",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/manassas/29-year-old-woman-reported-missing-prince-william-county",
+          "published": "2026-12-24",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "manassas-resident-rallies-community-to-p-wjla-2026-12-24",
+          "county": "Prince William",
+          "headline": "Manassas resident rallies community to preserve historic building",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/manassas-resident-rallies-community-to-preserve-historic-building",
+          "published": "2026-12-24",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "arlington-ymca-wellness-center-to-close--patch-2026-12-24",
+          "county": "Arlington",
+          "headline": "Arlington YMCA Wellness Center To Close As Programs Move To Marymount",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/arlington-va/arlington-ymca-close-wellness-center-reopen-marymount",
+          "published": "2026-12-24",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": []
+    },
     {
       "date": "2026-12-24",
       "status": "ok",
