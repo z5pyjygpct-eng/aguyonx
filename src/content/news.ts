@@ -57,6 +57,17 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 const NEWS_A: NewsItem[] = [
   {
+    id: "loudoun-countys-data-center-pause-holds-up-28-datacenternewsusa-2026-12-24",
+    date: "2026-12-24",
+    filed: "2026-12-25",
+    headline: "Loudoun County's Data Center Pause Holds Up 28 Legislative Applications, With Prologis, Equinix And Digital Realty Projects Among Those Caught",
+    outlet: "U.S. Data Center News",
+    url: "https://datacenternewsusa.com/news/d24-loudoun-pause-holds-28-applications-prologis-equinix",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+  {
     id: "edgecore-launches-data-center-apprentice-loudounnow-2026-12-24",
     date: "2026-12-24",
     filed: "2026-12-25",
