@@ -57,6 +57,17 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 const NEWS_A: NewsItem[] = [
   {
+    id: "prince-william-identifies-properties-remaining-data-center-overlay-manassasjournal-2026-12-26",
+    date: "2026-12-26",
+    filed: "2026-12-27",
+    headline: "Prince William County Identifies Properties Remaining in Revised Data Center Overlay",
+    outlet: "Manassas Journal",
+    url: "https://manassasjournal.com/prince-william-county-identifies-properties-remaining-in-revised-data-center-overlay/",
+    people: [],
+    scope: "local",
+    locations: ["prince-william"],
+  },
+  {
     id: "updated-high-wind-watch-flood-watch-issu-arlnow-2026-12-26",
     date: "2026-12-26",
     filed: "2026-12-27",
