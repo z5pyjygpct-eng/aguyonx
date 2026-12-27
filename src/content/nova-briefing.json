@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,96 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-27",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Saturday, Dec 26) local stories checked across ARLnow, FFXnow, Annandale Today, Blue Ridge Leader, WTOP, Loudoun Now, Loudoun Times-Mirror, Prince William Times, Potomac Local, Fairfax County Times, WJLA, FOX 5 DC, NBC4 Washington, WUSA9, DC News Now, Patch local pages, and News page entries dated Dec 26. InsideNoVA returned no datable stories, so it is not covered. 9 items verified (outlet headline on live page, published Dec 26 ET). Left out: repeat coverage of the same event or of an earlier story, roundups and newsletters, sports, obituaries, press releases, letters, and statewide and regional stories.",
+      "items": [
+        {
+          "id": "updated-high-wind-watch-flood-watch-issu-arlnow-2026-12-26",
+          "county": "Arlington",
+          "headline": "UPDATED: High Wind Watch, Flood Watch issued for Arlington ahead of nor’easter",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/26/flood-watch-issued-for-arlington-ahead-of-noreaster-sunday-night-into-monday/",
+          "published": "2026-12-26",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "man-sentenced-for-prescription-drug-sche-annandale-2026-12-26",
+          "county": "Fairfax",
+          "headline": "Man sentenced for prescription drug scheme",
+          "outlet": "Annandale Today",
+          "url": "https://annandaletoday.com/man-sentenced-for-prescription-drug-scheme/",
+          "published": "2026-12-26",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "police-cruiser-hits-pedestrian-in-vienna-wtop-2026-12-26",
+          "county": "Fairfax",
+          "headline": "Police cruiser hits pedestrian in Vienna on Christmas night",
+          "outlet": "WTOP",
+          "url": "https://wtop.com/virginia/2026/12/police-cruiser-hits-pedestrian-in-vienna-on-christmas-night/",
+          "published": "2026-12-26",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "loudoun-co-high-school-ramps-up-security-wtop-2026-12-26",
+          "county": "Loudoun",
+          "headline": "Loudoun Co. high school ramps up security following brawl",
+          "outlet": "WTOP",
+          "url": "https://wtop.com/virginia/2026/12/loudoun-co-high-school-ramps-up-security-following-brawl/",
+          "published": "2026-12-26",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-gang-intervention-team-ho-potomaclocal-2026-12-26",
+          "county": "Prince William",
+          "headline": "Prince William gang intervention team holds Dec. 8 training for 60 professionals",
+          "outlet": "Potomac Local",
+          "url": "https://www.potomaclocal.com/2026/12/26/prince-william-gang-intervention-team-holds-dec-8-training-for-60-professionals/",
+          "published": "2026-12-26",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-libraries-add-comics-plus-potomaclocal-2026-12-26",
+          "county": "Prince William",
+          "headline": "Prince William libraries add Comics Plus digital collection for cardholders",
+          "outlet": "Potomac Local",
+          "url": "https://www.potomaclocal.com/2026/12/26/prince-william-libraries-add-comics-plus-digital-collection-for-cardholders/",
+          "published": "2026-12-26",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-libraries-list-the-top-10-potomaclocal-2026-12-26",
+          "county": "Prince William",
+          "headline": "Prince William libraries list the top 10 checkouts of 2026",
+          "outlet": "Potomac Local",
+          "url": "https://www.potomaclocal.com/2026/12/26/prince-william-libraries-list-the-top-10-checkouts-of-2026/",
+          "published": "2026-12-26",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-innovator-launches-free-f-potomaclocal-2026-12-26",
+          "county": "Prince William",
+          "headline": "Prince William innovator launches free FindBack app to help return lost items",
+          "outlet": "Potomac Local",
+          "url": "https://www.potomaclocal.com/2026/12/26/prince-william-innovator-launches-free-findback-app-to-help-return-lost-items/",
+          "published": "2026-12-26",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "proposed-old-town-manassas-boutique-hote-potomaclocal-2026-12-26",
+          "county": "Prince William",
+          "headline": "Proposed Old Town Manassas boutique hotel expands to 130 guest rooms",
+          "outlet": "Potomac Local",
+          "url": "https://www.potomaclocal.com/2026/12/26/proposed-old-town-manassas-boutique-hotel-expands-to-130-guest-rooms/",
+          "published": "2026-12-26",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": []
+    },
     {
       "date": "2026-12-26",
       "status": "ok",
