@@ -327,6 +327,13 @@ export const CANDIDATES_2027: Candidate2027[] = [
     locality: "Fairfax County",
     status: "declared",
   },
+  {
+    id: "vicky-hu",
+    name: "Vicky Hu",
+    officeSought: "Loudoun Sterling District Supervisor (Democratic nomination vs. Supervisor Koran Saines)",
+    locality: "Loudoun County",
+    status: "declared",
+  },
 ];
 
 export function newsForCandidate(name: string): NewsItem[] {

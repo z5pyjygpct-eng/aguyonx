@@ -62,8 +62,9 @@ const NEWS_A: NewsItem[] = [
     headline: "Virginia lawmakers push to crack down on ‘surveillance pricing’",
     outlet: "Virginia Mercury",
     url: "https://virginiamercury.com/2026/12/28/virginia-lawmakers-push-to-crack-down-on-surveillance-pricing/",
-    people: [],
+    people: [{ name: "Russet Perry", office: "State Senator" }, { name: "Eugene Vindman", office: "U.S. Representative" }],
     scope: "statewide",
+    locations: ["senate"],
   },
   {
     id: "first-look-what-alexandria-area-state-lawmakers-are-proposing-alexandrialiving-2026-12-27",
@@ -72,8 +73,9 @@ const NEWS_A: NewsItem[] = [
     headline: "First Look: What Alexandria-Area State Lawmakers Are Proposing for 2027",
     outlet: "Alexandria Living Magazine",
     url: "https://alexandrialivingmagazine.com/news/first-look-what-alexandria-area-state-lawmakers-are-proposin/",
-    people: [],
+    people: [{ name: "Jennifer Carroll Foy", office: "State Senator" }, { name: "Charniele Herring", office: "State Delegate" }, { name: "Scott Surovell", office: "State Senator" }, { name: "Elizabeth Bennett-Parker", office: "State Senator" }],
     scope: "local",
+    locations: ["house", "senate"],
   },
   {
     id: "virginia-weighs-school-funding-protections-as-enrollment-declines-virginiamercury-2026-12-28",
@@ -100,7 +102,7 @@ const NEWS_A: NewsItem[] = [
     headline: "Juli Briskman's 2021 call for a Loudoun pastor to recant his sermon draws fresh attention as she runs for county chair",
     outlet: "All Virginia News",
     url: "https://allvirginia.news/news/juli-briskmans-2021-call-for-a-loudoun-pastor-to-recant-his-sermon-draws-fresh-a",
-    people: [],
+    people: [{ name: "Juli Briskman", office: "Loudoun Supervisor" }, { name: "Phyllis Randall", office: "Loudoun Chair" }],
     scope: "local",
     locations: ["loudoun"],
   },
@@ -9899,8 +9901,9 @@ const NEWS_A: NewsItem[] = [
     headline: "From Protecting Her Home to Seeking a Seat at the Table, Vicky Hu Announces Run for Sterling Supervisor",
     outlet: "Blue Ridge Leader",
     url: "https://blueridgeleader.com/from-protecting-her-home-to-seeking-a-seat-at-the-table-vicky-hu-announces-run-for-sterling-supervisor/",
-    people: [],
+    people: [{ name: "Vicky Hu", office: "Loudoun Supervisor" }],
     scope: "local",
+    locations: ["loudoun"],
   },
 
   {
