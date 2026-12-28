@@ -338,11 +338,11 @@ function buildIndex(): SearchDoc[] {
   docs.push({
     id: "page-emergency-monitor",
     title: "Emergency Monitor – Live Log",
-    snippet: "A live log of world events by region, updated about every hour.",
+    snippet: "A live log of world events by region, updated once a day.",
     shelf: "Page",
     href: "/emergency-monitor",
     titleFields: "Emergency Monitor Live Log",
-    body: "Emergency monitor live log updated about every hour.",
+    body: "Emergency monitor live log updated once a day.",
     districtNumber: null,
   });
 

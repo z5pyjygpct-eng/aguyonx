@@ -29,6 +29,7 @@ for i, a in enumerate(args):
     if a == "--cache": cache = args[i + 1]
 os.makedirs(cache, exist_ok=True)
 JAR = os.path.join(cache, "cj.txt")
+HTTP_STATUS = {}  # cache file name -> last HTTP status seen by curl()
 
 
 def curl(url, out, post=None, referer=None, keep=True):
@@ -43,6 +44,7 @@ def curl(url, out, post=None, referer=None, keep=True):
         code = subprocess.run(cmd + [url], capture_output=True, text=True).stdout.strip()
         if code == "200": break
         time.sleep(3)
+    HTTP_STATUS[out] = code  # last status, so a caller can say why a download was skipped
     if code != "200" and os.path.exists(p): os.remove(p)
     time.sleep(0.3)
     return p if code == "200" else None
@@ -187,11 +189,30 @@ BD = {"fairfax-county-schools": ("vsba/fairfax", "A9HDX937D70D", "FCPS BoardDocs
 
 
 def bd_list(venue):
-    site, cid, _ = BD[venue]
+    site, cid, label = BD[venue]
     base = f"https://go.boarddocs.com/{site}/Board.nsf"
     curl(f"{base}/Public", f"bd-{cid}-public.html", keep=False)
-    p = curl(f"{base}/BD-GetMeetingsList?open", f"bd-{cid}-list.json", post=f"current_committee_id={cid}", referer=f"{base}/Public", keep=False)
-    return json.load(open(p)) if p else []
+    out = f"bd-{cid}-list.json"
+    p = curl(f"{base}/BD-GetMeetingsList?open", out, post=f"current_committee_id={cid}", referer=f"{base}/Public", keep=False)
+    status = HTTP_STATUS.get(out) or "unknown"
+    # BoardDocs can refuse the request (HTTP 403) or answer HTTP 200 with an empty body.
+    # Either way, skip only this BoardDocs source and let the other vote sources run.
+    if not p or not os.path.exists(p):
+        why = f"HTTP {status}" + (" (blocked)" if status == "403" else "")
+    else:
+        raw = open(p, "rb").read().strip()
+        if not raw:
+            why = f"empty response (HTTP {status})"
+        else:
+            try:
+                meetings = json.loads(raw)
+                if isinstance(meetings, list): return meetings
+                why = f"unexpected response, not a meeting list (HTTP {status})"
+            except ValueError:
+                why = f"response was not meeting-list JSON (HTTP {status})"
+        os.remove(p)
+    print(f"WARNING: skipped {label} meeting list: {why}. {label} votes stay as they were; other vote sources continue.", file=sys.stderr)
+    return []
 
 
 def bd_minutes(venue, uid, refresh):

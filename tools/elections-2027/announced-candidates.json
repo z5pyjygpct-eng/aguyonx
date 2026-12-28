@@ -396,6 +396,16 @@
    "date": null,
    "source_url": "https://www.vpap.org/offices/fairfax-county-commonwealths-attorney/elections/",
    "source_label": "VPAP"
+  },
+  {
+   "office": "bos",
+   "race_id": "loudoun-ashburn",
+   "name": "Andrew Coolen",
+   "party": "D",
+   "date": null,
+   "reported": "2026-12-22",
+   "source_url": "https://www.loudountimes.com/news/politics_and_government/elections/lcdc-chair-coolen-to-run-for-ashburn-district-supervisor-seat/article_b5c1dad5-d878-4993-b9c1-45dfdadcb9c4.html",
+   "source_label": "Loudoun Times-Mirror"
   }
  ]
 }

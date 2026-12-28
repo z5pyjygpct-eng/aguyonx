@@ -152,7 +152,7 @@ const EM_TITLE = "Emergency Monitor – Live Log | aguyonx.com";
 const EM_DESC = "A live log of emergencies and threats worldwide — cyber, power outages, unrest, terror, infrastructure and elections — sorted by region and updated regularly, with sources on X.";
 const EM_URL = "https://aguyonx.com/emergency-monitor";
 const PAGE_SHARE_TEXT = "Emergency Monitor: current alerts in one place.";
-const STALE_MS = 3 * 60 * 60 * 1000;
+const STALE_MS = 26 * 60 * 60 * 1000;
 
 function xIntentUrl(text: string, url = EM_URL) {
   return `https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`;
@@ -446,7 +446,7 @@ const btnSm = "inline-flex min-h-9 items-center rounded-md border border-gold px
 
 
 const HOWTO_BULLETS = [
-  "This page is a live log of emergency alerts. It is updated about every hour. The “Last updated” line shows when the newest alert was added.",
+  "This page is a live log of emergency alerts. It is updated once a day, and more often when big events happen. The “Last updated” line shows when the newest alert was added.",
   "Newest alerts are at the top.",
   "Use the time buttons to show the last 2 hours, the last 24 hours, the last 7 days, or all alerts. The last 24 hours is the usual starting view. These ranges are counted back from the newest alert, not from the clock on your phone.",
   "Use the region pills to focus on one area, or on Trending or Threats. “All” includes every region. Tap More filters to narrow by threat, type, status, source, state, or country. The red Top Alerts button lists the 10 most recent HIGH alerts from every region.",
@@ -1344,7 +1344,7 @@ a .em-mark { cursor: inherit; color: inherit; text-decoration: none; }
         <div className="em-log mx-auto w-full max-w-4xl px-5 py-2 sm:px-8 sm:py-4">
           {stale && (
             <p role="status" className="em-noprint mb-3 rounded-md border-2 border-[#ff6b7f] bg-[#C8102E] px-4 py-2 text-sm font-semibold text-white">
-              Heads up: this log may be stale. The newest entry is more than 3 hours old.
+              Heads up: this log may be stale. The newest entry is more than a day old.
             </p>
           )}
 
