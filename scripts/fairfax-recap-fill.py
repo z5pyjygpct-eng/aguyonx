@@ -13,7 +13,7 @@ Never invents a vote: a recap gets decisions only if a recorded action is parsed
 Usage: python3 scripts/fairfax-recap-fill.py [--only slug,slug] [--cache /tmp/fx]
 Run after a new Fairfax recap is added (the recap + transcript ingest routines call it).
 """
-import html, json, os, re, subprocess, sys, urllib.request
+import html, http.client, json, os, re, subprocess, sys, time, urllib.error, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from recap_moments import find_item_times, label_of
 
@@ -32,12 +32,42 @@ for i, a in enumerate(args):
 os.makedirs(cache, exist_ok=True)
 
 
+FETCH_ATTEMPTS = 4  # total tries per download
+
+
+def _transient(e):
+    """True for errors worth retrying: timeouts, dropped connections, SSL EOF, other network errors, HTTP 5xx/408/429.
+    Other HTTP 4xx (404, 403, ...) are not retried."""
+    if isinstance(e, urllib.error.HTTPError):
+        return e.code >= 500 or e.code in (408, 429)
+    return isinstance(e, (urllib.error.URLError, OSError, http.client.HTTPException))
+
+
 def fetch(url, name):
     p = os.path.join(cache, name)
     if not os.path.exists(p) or os.path.getsize(p) < 200:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 aguyonx-recap-fill"})
-        with urllib.request.urlopen(req, timeout=60) as r, open(p, "wb") as f:
-            f.write(r.read())
+        tmp = p + ".part"
+        for attempt in range(1, FETCH_ATTEMPTS + 1):
+            try:
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    data = r.read()
+                # write only after the whole download arrived, so a dropped connection never leaves a partial cache file
+                with open(tmp, "wb") as f:
+                    f.write(data)
+                os.replace(tmp, p)
+                if attempt > 1:
+                    print(f"fetch: {name} succeeded on attempt {attempt}/{FETCH_ATTEMPTS}", file=sys.stderr)
+                break
+            except Exception as e:
+                if os.path.exists(tmp): os.remove(tmp)
+                if not _transient(e) or attempt == FETCH_ATTEMPTS:
+                    why = "not retryable" if not _transient(e) else f"gave up after {attempt} attempts"
+                    print(f"fetch: {name} failed ({why}): {type(e).__name__}: {e}", file=sys.stderr)
+                    raise
+                delay = 2 ** attempt  # 2s, 4s, 8s
+                print(f"fetch: {name} attempt {attempt}/{FETCH_ATTEMPTS} failed ({type(e).__name__}: {e}); retrying in {delay}s", file=sys.stderr)
+                time.sleep(delay)
     return p
 
 
