@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,78 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-28",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Sunday, Dec 27) local stories checked across ARLnow, FFXnow, Annandale Today, Blue Ridge Leader, WTOP, Loudoun Now, Loudoun Times-Mirror, Prince William Times, Potomac Local, Fairfax County Times, WJLA, FOX 5 DC, NBC4 Washington, WUSA9, Patch local pages, InsideNoVA, and News page entries dated Dec 27. 7 items verified (outlet headline on live page, published Dec 27 ET). Left out: repeat coverage of an earlier story, roundups and newsletters, sports, letters, press releases, and statewide, national, regional, and independent-city stories.",
+      "items": [
+        {
+          "id": "dhs-to-investigate-after-fight-at-potoma-wjla-2026-12-27",
+          "county": "Loudoun",
+          "headline": "DHS to investigate after fight at Potomac Falls High School in Loudoun County",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/potomac-falls-high-school-loudoun-county-sterling-virginia-department-of-homeland-security-dhs-markwayne-mullin-naweed-sultani-ahmad-bakhshi-mike-chapman-sheriff-school-safety-assault-battery-students-federal-investigation-criminal-charges",
+          "published": "2026-12-27",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "loudoun-schools-to-ban-spotify-youtube-o-loudounnow-2026-12-27",
+          "county": "Loudoun",
+          "headline": "Loudoun Schools to Ban Spotify, YouTube on Student Devices",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/loudoun-schools-to-ban-spotify-youtube-on-student-devices/article_dc126199-d45e-4826-b457-26f42cc983ff.html",
+          "published": "2026-12-27",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "updated-winter-weather-advisory-issued-f-insidenova-2026-12-27",
+          "county": "Loudoun",
+          "headline": "UPDATED: Winter weather advisory issued for western Loudoun, northern Fauquier",
+          "outlet": "InsideNoVA",
+          "url": "https://www.insidenova.com/news/noreaster-could-bring-60-mph-gusts-flooding-to-northern-virginia-d4b2d2bb",
+          "published": "2026-12-27",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "23-rescued-from-stalled-elevator-at-smit-wjla-2026-12-27",
+          "county": "Fairfax",
+          "headline": "23 rescued from stalled elevator at Smithsonian's Udvar-Hazy Center in Virginia",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/smithsonian-steven-f-udvar-hazy-center-elevator-malfunction-rescue-chantilly-fairfax-county-virginia-mwaa-firefighters-museum-visitors-trapped-emergency-dulles-aviation-national-air-and-space-museum",
+          "published": "2026-12-27",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "springfield-volunteers-pack-care-package-wjla-2026-12-27",
+          "county": "Fairfax",
+          "headline": "Springfield volunteers pack care packages for deployed troops on Christmas Day",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/springfield-fairfax-county-virginia-christmas-military-troops-volunteers-americas-adopt-a-soldier-american-legion-care-packages-veterans-walter-reed-donations-holiday-community",
+          "published": "2026-12-27",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "winter-storm-will-bring-mostly-rain-to-f-pwtimes-2026-12-27",
+          "county": "Prince William",
+          "headline": "Winter storm will bring mostly rain to Fauquier, Prince William counties",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/localnews/winter-storm-will-bring-mostly-rain-to-fauquier-prince-william-counties/article_c03b3037-904e-5ae4-9313-fb857f1635e3.html",
+          "published": "2026-12-27",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "arlington-pizza-shop-hosts-blood-drive-b-wusa-2026-12-27",
+          "county": "Arlington",
+          "headline": "Arlington pizza shop hosts blood drive between Christmas and New Year’s",
+          "outlet": "WUSA9",
+          "url": "https://www.wusa9.com/article/news/community/arlington-pizza-shop-hosts-blood-drive-between-christmas-and-new-years/65-f9f0027e-7755-4f78-8942-efc2a5f6ac87",
+          "published": "2026-12-27",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": []
+    },
     {
       "date": "2026-12-27",
       "status": "ok",
