@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,240 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-29",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Monday, Dec 28) local stories checked across ARLnow, FFXnow, Annandale Today, Blue Ridge Leader, WTOP, Loudoun Now, Loudoun Times-Mirror, Prince William Times, Potomac Local, Fairfax County Times, WJLA, FOX 5 DC, NBC4 Washington, WUSA9, Patch local pages, InsideNoVA, All Virginia News, and News page entries dated Dec 28. 25 items kept, capped from a larger set of verified Dec 28 local stories (outlet headline on live page, published Dec 28 ET). Left out: repeat coverage of an earlier story, roundups and newsletters, sports, letters, press releases, community features, business openings, event listings, and statewide, national, regional, and independent-city stories. Also left out after the cap: other verified Dec 28 local items including Loudoun parking-decal, transit, and Purcellville finance stories, Fairfax home-sales and Boysko reelection stories, an Arlington pickleball story, and Patch Leesburg event and waterpark items.",
+      "items": [
+        {
+          "id": "sheriffs-office-investigating-sterling-shootin-loudounnow-2026-12-28",
+          "county": "Loudoun",
+          "headline": "Sheriff’s Office Investigating Sterling Shooting",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/sheriff-s-office-investigating-sterling-shooting/article_37b02769-ee81-4396-9df8-c9d23d8d1c96.html",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "lcps-restraint-incidents-rise-absenteeism-an-loudounnow-2026-12-28",
+          "county": "Loudoun",
+          "headline": "LCPS Restraint Incidents Rise, Absenteeism and Truancy Fall",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/education/lcps-restraint-incidents-rise-absenteeism-and-truancy-fall/article_6004e528-7f27-495f-9d4c-af23ecef2cb8.html",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "lcps-supports-free-school-meals-proposal-if-ltm-2026-12-28",
+          "county": "Loudoun",
+          "headline": "LCPS supports free school meals proposal if adequately funded",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/education/lcps-supports-free-school-meals-proposal-if-adequately-funded/article_089e22c4-6679-4a21-9394-c9ee270960a4.html",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "man-accused-of-sexual-assault-in-countryside-ltm-2026-12-28",
+          "county": "Loudoun",
+          "headline": "Man accused of sexual assault in Countryside",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/public_safety/crime_and_courts/man-accused-of-sexual-assault-in-countryside/article_65f4408a-29a8-4537-bc0f-aa1bd1367dce.html",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "leesburg-man-accused-of-sexual-assault-ltm-2026-12-28",
+          "county": "Loudoun",
+          "headline": "Leesburg man accused of sexual assault",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/public_safety/crime_and_courts/leesburg-man-accused-of-sexual-assault/article_776fed2b-0326-4f9c-8468-bd9bf8becc89.html",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "juli-briskmans-2021-call-for-a-loudoun-pastor-to-recant-allvirginia-2026-12-28",
+          "county": "Loudoun",
+          "headline": "Juli Briskman's 2021 call for a Loudoun pastor to recant his sermon draws fresh attention as she runs for county chair",
+          "outlet": "All Virginia News",
+          "url": "https://allvirginia.news/news/juli-briskmans-2021-call-for-a-loudoun-pastor-to-recant-his-sermon-draws-fresh-a",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "heavy-rains-mean-flooded-roads-annandale-2026-12-28",
+          "county": "Fairfax",
+          "headline": "Heavy rains mean flooded roads",
+          "outlet": "Annandale Today",
+          "url": "https://annandaletoday.com/heavy-rains-mean-flooded-roads/",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "police-investigate-homicide-in-annandale-annandale-2026-12-28",
+          "county": "Fairfax",
+          "headline": "Police investigate homicide in Annandale",
+          "outlet": "Annandale Today",
+          "url": "https://annandaletoday.com/police-investigate-death-in-annandale/",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "power-outages-flooded-roads-reported-in-fair-ffxnow-2026-12-28",
+          "county": "Fairfax",
+          "headline": "Power outages, flooded roads reported in Fairfax as nor’easter storm hits D.C. region",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/28/power-outages-flooded-roads-reported-in-fairfax-as-noreaster-storm-hits-d-c-region/",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "man-arrested-after-woodlawn-carjacking-spark-wjla-2026-12-28",
+          "county": "Fairfax",
+          "headline": "Man arrested after Woodlawn carjacking sparks pursuit in Fairfax County",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/man-arrested-after-woodlawn-carjacking-sparks-pursuit-in-fairfax-county",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "teen-survives-with-just-scratches-after-tree-nbc4-2026-12-28",
+          "county": "Fairfax",
+          "headline": "Teen survives with just scratches after tree crashes onto his bed in Springfield",
+          "outlet": "NBC4 Washington",
+          "url": "https://www.nbcwashington.com/news/local/northern-virginia/teen-survives-with-just-scratches-after-tree-crashes-onto-his-bed-in-springfield/4200511/",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "hillside-road-at-cameo-square-in-fairfax-cou-wjla-2026-12-28",
+          "county": "Fairfax",
+          "headline": "Hillside Road at Cameo Square in Fairfax County shut down amid collapse threat",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/hillside-road-at-cameo-square-in-fairfax-county-shut-down-amid-collapse-threat",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "driver-rescued-from-flooded-vehicle-on-old-c-wjla-2026-12-28",
+          "county": "Fairfax",
+          "headline": "Driver rescued from flooded vehicle on Old Courthouse Road in Fairfax County",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/driver-rescued-from-flooded-vehicle-on-old-courthouse-road-in-fairfax-county",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "adc-says-reston-journalists-lawsuit-over-sei-patch-2026-12-28",
+          "county": "Fairfax",
+          "headline": "ADC Says Reston Journalist’s Lawsuit Over Seized Phones Should Move Forward",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/reston/reston-journalist-fights-dhs-bid-dismiss-lawsuit-over-phone-seizure",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "developing-prolonged-power-outage-underway-i-arlnow-2026-12-28",
+          "county": "Arlington",
+          "headline": "DEVELOPING: Prolonged power outage underway in Ballston",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/28/developing-prolonged-power-outage-underway-in-ballston/",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "county-ends-2026-with-highest-apartment-rent-arlnow-2026-12-28",
+          "county": "Arlington",
+          "headline": "County ends 2026 with highest apartment rents in metro region",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/28/county-ends-2026-with-highest-apartment-rents-in-metro-region/",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "now-group-with-hammers-fails-to-smash-way-in-arlnow-2026-12-28",
+          "county": "Arlington",
+          "headline": "NOW: Group with hammers fails to smash way into Langston Blvd jewelry store",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/28/now-group-with-hammers-fails-to-smash-way-into-langston-blvd-jewelry-store/",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "downed-wires-close-n-glebe-road-near-chain-b-arlnow-2026-12-28",
+          "county": "Arlington",
+          "headline": "Downed wires close N. Glebe Road near Chain Bridge, more than 1,200 without power",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/28/downed-wires-close-n-glebe-road-near-chain-bridge-more-than-1200-without-power/",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "flood-warning-wind-advisory-in-effect-as-nor-arlnow-2026-12-28",
+          "county": "Arlington",
+          "headline": "Flood Warning, Wind Advisory in effect as nor’easter topples trees in Arlington",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/28/flood-warning-wind-advisory-in-effect-as-noreaster-topples-trees-in-arlington/",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "human-rights-panel-may-seek-to-regain-some-o-arlnow-2026-12-28",
+          "county": "Arlington",
+          "headline": "Human-rights panel may seek to regain some of its stripped powers",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/28/human-rights-panel-may-seek-to-regain-some-of-its-stripped-powers/",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "woman-assaulted-man-with-metal-object-in-arl-patch-2026-12-28",
+          "county": "Arlington",
+          "headline": "Woman Assaulted Man With Metal Object In Arlington, Police Say",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/arlington-va/arlington-woman-charged-after-metal-object-assault-police",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "noreaster-downs-dozens-of-trees-leaves-4300-pwtimes-2026-12-28",
+          "county": "Prince William",
+          "headline": "Nor'easter downs dozens of trees, leaves 4,300 without power in Prince William",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/localnews/noreaster-downs-dozens-of-trees-leaves-4-300-without-power-in-prince-william/article_de7d3fc9-ee3c-40a9-ae45-8e4a06df89b7.html",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "2-wanted-after-armed-robbery-in-woodbridge-wjla-2026-12-28",
+          "county": "Prince William",
+          "headline": "2 wanted after armed robbery in Woodbridge",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/2-suspects-wanted-by-prince-william-county-police-after-armed-robbery-in-woodbridge-richmond-highway-firearms",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "flood-warning-wind-advisory-in-effect-for-pr-patch-2026-12-28",
+          "county": "Prince William",
+          "headline": "Flood Warning, Wind Advisory In Effect For Prince William County",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/woodbridge-va/flood-warning-wind-advisory-effect-prince-william-county",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "85-year-old-man-charged-with-brandishing-fir-patch-2026-12-28",
+          "county": "Prince William",
+          "headline": "85-Year-Old Man Charged With Brandishing Firearm During Road Rage Incident: Police",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/manassas/85-year-old-man-charged-brandishing-firearm-during-road-rage-incident-police",
+          "published": "2026-12-28",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": []
+    },
     {
       "date": "2026-12-28",
       "status": "ok",
