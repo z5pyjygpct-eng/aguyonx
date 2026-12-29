@@ -1,7 +1,7 @@
 {
  "office": "co",
  "election": "2027-11-02",
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "source_url": "https://www.elections.virginia.gov/casting-a-ballot/candidate-list/",
  "filings_checked": [
   {
@@ -795,13 +795,19 @@
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/128dd92a-c9c9-e111-b0b8-984be103f032",
       "committee_name": "Taylor For VA",
       "election_cycle": "11/2019",
-      "latest_report_filed": "2026-07-15",
+      "latest_report_filed": "2026-12-28",
       "do_not_use": false
      }
     }
    ],
    "members_source_url": "https://henrico.gov/registrar/elected-officials/",
-   "members_known": true
+   "members_known": true,
+   "check": {
+    "label": "Check",
+    "member": "Shannon L. Taylor",
+    "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/128dd92a-c9c9-e111-b0b8-984be103f032",
+    "note": "Shannon L. Taylor raised $22,635 on 2026 reports, but the latest report is marked final in the Virginia Department of Elections record, so it is not counted."
+   }
   },
   {
    "id": "chesterfield-sheriff",
