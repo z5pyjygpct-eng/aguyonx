@@ -57,12 +57,33 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 const NEWS_A: NewsItem[] = [
   {
+    id: "jennifer-boysko-announces-2027-reelection-bid-patch-2026-12-28",
+    date: "2026-12-28",
+    filed: "2026-12-29",
+    headline: "Jennifer Boysko Announces 2027 Reelection Bid",
+    outlet: "Patch",
+    url: "https://patch.com/virginia/reston/jennifer-boysko-announces-2027-reelection-bid",
+    people: [{ name: "Jennifer Boysko", office: "State Senator" }],
+    scope: "statewide",
+  },
+  {
+    id: "2027-legislative-preview-stacey-carroll-fredericksburgfreepress-2026-12-27",
+    date: "2026-12-27",
+    filed: "2026-12-29",
+    headline: "2027 Legislative Preview: Stacey Carroll",
+    outlet: "Fredericksburg Free Press",
+    url: "https://www.fredericksburgfreepress.com/2026/12/27/legislative-preview-stacey-carroll/",
+    people: [{ name: "Stacey Carroll", office: "State Delegate" }],
+    scope: "statewide",
+    locations: ["house"],
+  },
+  {
     id: "virginia-democrats-slam-trumps-cuba-strike-vow-to-rein-in-presidents-war-powers-virginiamercury-2026-12-29",
     date: "2026-12-29",
     headline: "Virginia Democrats slam Trump’s Cuba strike, vow to rein in president’s war powers",
     outlet: "Virginia Mercury",
     url: "https://virginiamercury.com/2026/12/29/virginia-democrats-slam-trumps-cuba-strike-vow-to-rein-in-presidents-war-powers/",
-    people: [],
+    people: [{ name: "Tim Kaine", office: "U.S. Senator" }, { name: "Mark Warner", office: "U.S. Senator" }, { name: "Suhas Subramanyam", office: "U.S. Representative" }, { name: "Don Beyer", office: "U.S. Representative" }, { name: "Jennifer McClellan", office: "U.S. Representative" }, { name: "Shannon Taylor", office: "U.S. House candidate (VA-01)" }],
     scope: "statewide",
   },
   {

@@ -334,6 +334,13 @@ export const CANDIDATES_2027: Candidate2027[] = [
     locality: "Loudoun County",
     status: "declared",
   },
+  {
+    id: "jennifer-boysko",
+    name: "Jennifer Boysko",
+    officeSought: "Virginia Senate, District 38 (reelection)",
+    locality: "Fairfax County",
+    status: "declared",
+  },
 ];
 
 export function newsForCandidate(name: string): NewsItem[] {
