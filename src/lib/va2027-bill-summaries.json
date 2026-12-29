@@ -7004,6 +7004,84 @@
         "full_text_doc1": "HJ323",
         "full_text_date1": "12/23/2026"
       }
+    },
+    "SB884": {
+      "summary": "This bill is about keeping tenant records private and stopping landlords from asking about immigration or citizenship status. It would prohibit any landlord from asking about the immigration or citizenship status of a tenant, prospective tenant, authorized occupant, guest, invitee, or former tenant, or from requiring any such person to make any statement, representation, or certification about that status before, at the start of, or during a tenancy. The bill would also prohibit any landlord or managing agent from releasing confidential information, as the bill defines it, and non-confidential information about a tenant, prospective tenant, authorized occupant, guest, invitee, or former tenant without meeting certain conditions, and it would prohibit any public body, as the bill defines it, from forcing a landlord or managing agent to ask about, compile, disclose, report, or provide any information about the immigration or citizenship status of a tenant, prospective tenant, authorized occupant, guest, invitee, or former tenant. If a landlord or managing agent releases confidential information without authorization, a tenant, prospective tenant, authorized occupant, guest, invitee, or former tenant would be entitled to recover statutory damages equal to twice the monthly rent of the tenancy or prospective tenancy and reasonable attorney fees.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-29",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Virginia Residential Landlord and Tenant Act; confidentiality of tenant records; confidential information. Prohibits any landlord from inquiring about the immigration or citizenship status of a tenant, prospective tenant, authorized occupant, guest, invitee, or former tenant or from requiring any such individual to make any statement, representation, or certification concerning such status prior to, at the commencement of, or for the duration of a tenancy. The bill further prohibits any landlord or managing agent from releasing confidential information, as defined in the bill, and non-confidential information about a tenant, prospective tenant, authorized occupant, guest, invitee, or former tenant without meeting certain conditions. The bill prohibits any public body, as defined in the bill, from compelling a landlord or managing agent to inquire about, compile, disclose, report, or provide any information regarding the immigration or citizenship status of a tenant, prospective tenant, authorized occupant, guest, invitee, or former tenant. Finally, the bill provides that, in the case of a landlord's or managing agent's unauthorized release of confidential information, a tenant, prospective tenant, authorized occupant, guest, invitee, or former tenant shall be entitled to recover statutory damages equal to twice the monthly rent of the tenancy or prospective tenancy and reasonable attorney fees.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB884/text/SB884",
+        "full_text_doc1": "SB884",
+        "full_text_date1": "12/23/2026"
+      }
+    },
+    "SB885": {
+      "summary": "This bill is about which apps and websites government workers and contractors are barred from using. It would exclude any application or website run by an entity that has been the subject of, or covered by, a qualified divestiture under the federal Protecting Americans from Foreign Adversary Controlled Applications Act (P.L. 118-50, Division H), including any entity referenced by the President of the United States in Executive Order 14352, published on September 25, 2025, from the ban on certain apps and websites. That ban covers any employee or agent of any public body, or any person or entity contracting with any public body, downloading or using any application or accessing any website developed by ByteDance Ltd. or Tencent Holdings Ltd., including TikTok or WeChat, on any government-issued device or government-owned or government-leased equipment, or while connected to any wired or wireless internet network owned, operated, or maintained by the Commonwealth.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-29",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Administration of state government; prohibited applications and websites. Excludes any application or website operated by any entity that has been the subject of, or covered by, a qualified divestiture under the federal Protecting Americans from Foreign Adversary Controlled Applications Act (P.L. 118-50, Division H), including any entity referenced by the President of the United States in Executive Order 14352, published on September 25, 2025, from the provision prohibiting any (i) employee or agent of any public body or (ii) person or entity contracting with any public body from downloading or using any application or accessing any website developed by ByteDance Ltd. or Tencent Holdings Ltd., including TikTok or WeChat, (a) on any government-issued device or government-owned or government-leased equipment or (b) while connected to any wired or wireless internet network owned, operated, or maintained by the Commonwealth.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB885/text/SB885",
+        "full_text_doc1": "SB885",
+        "full_text_date1": "12/23/2026"
+      }
+    },
+    "SB886": {
+      "summary": "This bill is about how much people with health insurance pay for epinephrine injectors. It would prohibit health insurance companies and other carriers from setting an amount over $60 for a two-pack of covered epinephrine injectors that a covered person has to pay at the point of sale. The bill would also prohibit a provider contract between a carrier or its pharmacy benefits manager and a pharmacy from containing a provision that lets the carrier's pharmacy benefits manager or the pharmacy charge, requires the pharmacy to collect, or requires a covered person to make a cost-sharing payment for a covered two-pack of epinephrine injectors in an amount over that limit. This bill is a recommendation of the Health Insurance Reform Commission.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-29",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Health insurance; limit on cost-sharing payments for epinephrine injectors. Prohibits health insurance companies and other carriers from setting an amount exceeding $60 for a two-pack of covered epinephrine injectors that a covered person is required to pay at the point of sale. The bill also prohibits a provider contract between a carrier or its pharmacy benefits manager and a pharmacy from containing a provision (i) authorizing the carrier's pharmacy benefits manager or the pharmacy to charge, (ii) requiring the pharmacy to collect, or (iii) requiring a covered person to make a cost-sharing payment for a covered two-pack of epinephrine injectors in an amount that exceeds such limitation. This bill is a recommendation of the Health Insurance Reform Commission.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB886/text/SB886",
+        "full_text_doc1": "SB886",
+        "full_text_date1": "12/23/2026"
+      }
+    },
+    "SB887": {
+      "summary": "This bill is about where children under 18 are not allowed to work. It would prohibit children under the age of 18 from working in or about an establishment whose primary business is the retail sale of electronic smoking devices or cannabis. The ban would also cover establishments whose primary business is entertainment of an obscene nature or casino gaming.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-29",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Child labor; employment prohibited; retailers of electronic smoking devices or cannabis; obscene entertainment; casinos. Prohibits children under the age of 18 from working in or about an establishment whose primary business is (i) the retail sale of electronic smoking devices or cannabis, (ii) entertainment of an obscene nature, or (iii) casino gaming.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB887/text/SB887",
+        "full_text_doc1": "SB887",
+        "full_text_date1": "12/23/2026"
+      }
+    },
+    "SB888": {
+      "summary": "This bill is about wearable electroshock devices used by law-enforcement officers. It would prohibit a law-enforcement officer from using a wearable electroshock device during an arrest or detention. The bill defines that device as a weapon worn as a glove that is designed to temporarily incapacitate a person through the controlled delivery of an electric shock.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-29",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Law-enforcement officers; use of wearable electroshock devices prohibited. Prohibits a law-enforcement officer from using a wearable electroshock device, defined in the bill as a weapon worn as a glove that is designed to temporarily incapacitate a person through the controlled delivery of an electric shock, during an arrest or detention.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB888/text/SB888",
+        "full_text_doc1": "SB888",
+        "full_text_date1": "12/23/2026"
+      }
+    },
+    "SB889": {
+      "summary": "This bill is about health insurance coverage for immunizations and who may give them. It would change the definition of 'preventive services' to include immunizations on the immunization schedule developed and published by the American Academy of Pediatrics or the American Academy of Family Physicians, and under current law, health insurance carriers must cover preventive services without cost-sharing requirements. The bill would also let pharmacists and pharmacy technicians, under the supervision of a pharmacist, give immunizations on the immunization schedule developed and published by the Advisory Committee on Immunization Practices, the American Academy of Pediatrics, or the American Academy of Family Physicians. Under current law, that permission is limited to immunizations on the immunization schedule published by the Centers for Disease Control and Prevention and the COVID-19 vaccine.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-29",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Coverage for and administration of immunizations. Amends the definition of 'preventive services' to include immunizations included on the immunization schedule developed and published by the American Academy of Pediatrics or the American Academy of Family Physicians. Under current law, preventive services are required to be covered by health insurance carriers without cost-sharing requirements. Additionally, the bill authorizes pharmacists and pharmacy technicians, under the supervision of a pharmacist, to administer immunizations included on the immunization schedule developed and published by the Advisory Committee on Immunization Practices, the American Academy of Pediatrics, or the American Academy of Family Physicians. Under current law, such authorization is limited to immunizations included on the immunization schedule published by the Centers for Disease Control and Prevention and the COVID-19 vaccine.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB889/text/SB889",
+        "full_text_doc1": "SB889",
+        "full_text_date1": "12/28/2026"
+      }
     }
   }
 }
