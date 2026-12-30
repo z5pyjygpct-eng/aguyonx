@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,240 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-30",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Tuesday, Dec 29) local stories checked across ARLnow, FFXnow, Annandale Today, Blue Ridge Leader, WTOP, Loudoun Now, Loudoun Times-Mirror, Prince William Times, Potomac Local, Fairfax County Times, WJLA, NBC4 Washington, WUSA9, Patch local pages, InsideNoVA, All Virginia News, and News page entries dated Dec 29. 25 items kept, capped from a larger set of verified Dec 29 local stories (outlet headline on live page, published Dec 29 ET). Left out: repeat coverage of an earlier story, roundups and newsletters, sports, letters, opinion, press releases, community features, business openings, event listings, and statewide, national, regional, and independent-city stories. Also left out after the cap: other verified Dec 29 local items including a Prince William Times storm-warning update and a Patch Arlington restaurant-inspection roundup.",
+      "items": [
+        {
+          "id": "updated-missing-round-hill-teen-located-loudounnow-2026-12-29",
+          "county": "Loudoun",
+          "headline": "Updated: Missing Round Hill Teen Located",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/updated-missing-round-hill-teen-located/article_85507eab-c78d-4603-a023-d983fccb8729.html",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "bond-denied-for-suspect-in-fatal-july-4-shooting-loudounnow-2026-12-29",
+          "county": "Loudoun",
+          "headline": "Bond Denied for Suspect in Fatal July 4 Shooting",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/bond-denied-for-suspect-in-fatal-july-4-shooting/article_45d9c512-b448-44b4-8fc0-580d0ad4c2ac.html",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "lawmakers-continue-work-on-e-bike-laws-after-u-loudounnow-2026-12-29",
+          "county": "Loudoun",
+          "headline": "Lawmakers Continue Work on E-Bike Laws After Use, Injuries Increase in 2026",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/lawmakers-continue-work-on-e-bike-laws-after-use-injuries-increase-in-2026/article_6853774f-ce2b-4268-a18f-7cb01f649e47.html",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "courts-some-downtown-businesses-closed-after-p-loudounnow-2026-12-29",
+          "county": "Loudoun",
+          "headline": "Courts, Some Downtown Businesses Closed After Power Line Fire Causes Outage",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/courts-some-downtown-businesses-closed-after-power-line-fire-causes-outage/article_d4f8b890-4d1a-482d-847f-68369602b746.html",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "8-people-displaced-by-christmas-fire-loudounnow-2026-12-29",
+          "county": "Loudoun",
+          "headline": "8 People Displaced by Christmas Fire",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/public_safety/8-people-displaced-by-christmas-fire/article_a2f6cdfb-e33f-483e-8900-a581d650fe2d.html",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "committee-recommends-lcps-receive-2m-for-panic-brl-2026-12-29",
+          "county": "Loudoun",
+          "headline": "Committee Recommends LCPS Receive $2M for Panic Buttons",
+          "outlet": "Blue Ridge Leader",
+          "url": "https://blueridgeleader.com/committee-recommends-lcps-receive-2m-for-panic-buttons/",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "sterling-residents-sue-vantage-alleging-decept-brl-2026-12-29",
+          "county": "Loudoun",
+          "headline": "Sterling Residents Sue Vantage, Alleging Deception in Data Center Approval",
+          "outlet": "Blue Ridge Leader",
+          "url": "https://blueridgeleader.com/sterling-residents-sue-vantage-alleging-deception-in-data-center-approval/",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "lcps-resource-hub-projected-to-cost-more-than-brl-2026-12-29",
+          "county": "Loudoun",
+          "headline": "LCPS Resource Hub Projected to Cost More Than $7 Million Over Five Years",
+          "outlet": "Blue Ridge Leader",
+          "url": "https://blueridgeleader.com/lcps-resource-hub-projected-to-cost-more-than-7-million-over-five-years/",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "supervisors-seek-1000-foot-setbacks-for-data-c-brl-2026-12-29",
+          "county": "Loudoun",
+          "headline": "Supervisors Seek 1,000-Foot Setbacks for Data Centers and Substations",
+          "outlet": "Blue Ridge Leader",
+          "url": "https://blueridgeleader.com/supervisors-seek-1000-foot-setbacks-for-data-centers-and-substations/",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "loudoun-county-courthouses-closed-tuesday-due-wjla-2026-12-29",
+          "county": "Loudoun",
+          "headline": "Loudoun County courthouses closed Tuesday due to power outage",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/loudoun-county-courthouses-closed-tuesday-due-to-power-outage-court-cases-moved-to-later-date",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "loudoun-rental-scam-suspect-accused-of-committ-wjla-2026-12-29",
+          "county": "Loudoun",
+          "headline": "Loudoun rental scam suspect accused of committing same crime while out on bond",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/loudoun-rental-scam-suspect-accused-of-committing-same-crime-while-out-on-bond",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "pedestrian-killed-in-hit-and-run-crash-in-anna-annandale-2026-12-29",
+          "county": "Fairfax",
+          "headline": "Pedestrian killed in hit-and-run crash in Annandale",
+          "outlet": "Annandale Today",
+          "url": "https://annandaletoday.com/pedestrian-killed-in-hit-and-run-crash-in-annandale/",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "annandale-woman-charged-with-murdering-her-gra-annandale-2026-12-29",
+          "county": "Fairfax",
+          "headline": "Annandale woman charged with murdering her grandmother",
+          "outlet": "Annandale Today",
+          "url": "https://annandaletoday.com/annandale-woman-charged-with-murdering-her-grandmother/",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "mount-vernon-country-clubs-pool-golf-upgrades-ffxnow-2026-12-29",
+          "county": "Fairfax",
+          "headline": "Mount Vernon Country Club’s pool, golf upgrades win support of planning commission",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/29/mount-vernon-country-clubs-pool-golf-upgrades-win-support-of-planning-commission/",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "planned-conversion-of-dulles-area-extended-sta-ffxnow-2026-12-29",
+          "county": "Fairfax",
+          "headline": "Planned conversion of Dulles-area extended stay hotel advances, as workers share concerns",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/29/planning-commission-supports-converting-dulles-area-extended-stay-hotel-into-apartments/",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-county-judge-adjusts-sentences-in-atm-allvirginia-2026-12-29",
+          "county": "Fairfax",
+          "headline": "Fairfax County Judge Adjusts Sentences in ATM Shooting Case",
+          "outlet": "All Virginia News",
+          "url": "https://allvirginia.news/news/fairfax-county-judge-adjusts-sentences-in-atm-shooting-case",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-county-police-seek-missing-59-year-old-patch-2026-12-29",
+          "county": "Fairfax",
+          "headline": "Fairfax County Police Seek Missing 59-Year-Old Woman Last Seen In McLean",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/mclean/missing-59-year-old-woman-last-seen-mclean",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-county-man-faces-federal-illegal-reent-patch-2026-12-29",
+          "county": "Fairfax",
+          "headline": "Fairfax County Man Faces Federal Illegal Reentry Charge",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/fairfaxcity/fairfax-county-man-charged-illegal-reentry-after-felony-conviction",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "reston-lake-anne-office-site-marketed-for-resi-patch-2026-12-29",
+          "county": "Fairfax",
+          "headline": "Reston Lake Anne Office Site Marketed For Residential Redevelopment",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/reston/lake-anne-office-building-pitched-townhomes-condos-reston",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "teachers-union-seeks-sales-tax-referendum-to-f-arlnow-2026-12-29",
+          "county": "Arlington",
+          "headline": "Teachers’ union seeks sales-tax referendum to fund APS projects",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/29/teachers-union-seeks-sales-tax-referendum-to-fund-aps-projects/",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "county-pivots-to-implement-new-transportation-arlnow-2026-12-29",
+          "county": "Arlington",
+          "headline": "County pivots to implement new transportation-planning policy",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/29/county-pivots-to-implement-new-transportation-planning-policy/",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "arlington-panel-to-hear-faith-in-housing-zonin-patch-2026-12-29",
+          "county": "Arlington",
+          "headline": "Arlington Panel To Hear Faith In Housing Zoning Proposal",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/arlington-va/arlington-planning-commission-review-faith-housing-zoning-changes",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "police-19-year-old-killed-in-single-vehicle-cr-pwtimes-2026-12-29",
+          "county": "Prince William",
+          "headline": "Police: 19-year-old killed in single-vehicle crash on PW Parkway",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/localnews/police-19-year-old-killed-in-single-vehicle-crash-on-pw-parkway/article_96624089-77c6-49e8-b261-4b5c24c10b84.html",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-commonwealths-attorney-seeks-15-insidenova-2026-12-29",
+          "county": "Prince William",
+          "headline": "Prince William commonwealth's attorney seeks $1.5 million to bolster staffing in next fiscal year",
+          "outlet": "InsideNoVA",
+          "url": "https://www.insidenova.com/news/prince-william-commonwealth-attorney-seeks-15-million-to-bolster-staffing-in-next-fiscal-years-12ee5587",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "thieves-break-into-manassas-gun-shop-make-off-patch-2026-12-29",
+          "county": "Prince William",
+          "headline": "Thieves Break Into Manassas Gun Shop, Make Off With Handguns, Rifles: Police",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/manassas/thieves-break-manassas-gun-shop-make-handguns-rifles-police",
+          "published": "2026-12-29",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": []
+    },
     {
       "date": "2026-12-29",
       "status": "ok",
