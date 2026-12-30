@@ -57,6 +57,37 @@ export function peopleSearchText(people: NewsPerson[]): string {
 /** Public-outlet headlines only. Never invent stories. Fairfax GOP would be advocacy if used. */
 const NEWS_A: NewsItem[] = [
   {
+    id: "loudoun-sells-property-assessed-at-1-13m-for-700k-without-competitive-bidding-brl-2026-12-29",
+    date: "2026-12-29",
+    filed: "2026-12-30",
+    headline: "Loudoun Sells Property Assessed at $1.13M for $700K Without Competitive Bidding",
+    outlet: "Blue Ridge Leader",
+    url: "https://blueridgeleader.com/loudoun-sells-property-assessed-at-1-13m-for-700k-without-competitive-bidding/",
+    people: [],
+    scope: "local",
+    locations: ["loudoun"],
+  },
+  {
+    id: "report-flags-rising-cost-of-virginias-disabled-veteran-tax-exemption-offers-recommendations-pilotonline-2026-12-29",
+    date: "2026-12-29",
+    filed: "2026-12-30",
+    headline: "Report flags rising cost of Virginia’s disabled veteran tax exemption, offers recommendations",
+    outlet: "The Virginian-Pilot",
+    url: "https://www.pilotonline.com/2026/12/29/report-flags-rising-cost-of-virginias-disabled-veteran-tax-exemption-offers-recommendations/",
+    people: [],
+    scope: "statewide",
+  },
+  {
+    id: "potomac-falls-violence-draws-attention-to-adult-student-enrollment-policies-brl-2026-12-29",
+    date: "2026-12-29",
+    filed: "2026-12-30",
+    headline: "Potomac Falls Violence Draws Attention to Adult Student Enrollment Policies",
+    outlet: "Blue Ridge Leader",
+    url: "https://blueridgeleader.com/potomac-falls-violence-draws-attention-to-adult-student-enrollment-policies/",
+    people: [],
+    scope: "local",
+  },
+  {
     id: "attorney-general-jones-announces-80-million-hyundai-kia-settlement-oag-2026-12-29",
     date: "2026-12-29",
     filed: "2026-12-30",
