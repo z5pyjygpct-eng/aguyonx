@@ -7303,6 +7303,214 @@
         "full_text_doc1": "SB894",
         "full_text_date1": "12/29/2026"
       }
+    },
+    "HB1578": {
+      "summary": "This bill is about who must approve new electrical transmission lines. It would require a public utility proposing to build an electrical transmission line of 138 kilovolts or more, or any associated facility of such a line, to get approval from the State Corporation Commission and also from the governing body of each county, city, or town where any part of the proposed construction is located. The bill outlines specific procedures for a public utility to follow when asking for that local approval and sets certain limits to make sure the local governing body reviews the request in a timely way. It also provides that a public utility can skip getting a certificate of public convenience and public necessity from the Commission for a transmission line of exactly 138 kilovolts if it gets local governing body approval as the bill describes. The bill contains an emergency clause.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-31",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Electrical transmission lines; local governing body approval; emergency. Requires a public utility proposing to construct an electrical transmission line of 138 kilovolts or more, or any associated facility of such a line, to obtain, along with approval from the State Corporation Commission, approval from the governing body of each county, city, or town in which any portion of the proposed construction is located. The bill outlines specific procedures for a public utility to follow in requesting such approval and provides certain limitations to ensure timely review by a local governing body. The bill also provides that a public utility can forego obtaining a certificate of public convenience and public necessity for a transmission line of exactly 138 kilovolts from the Commission if the public utility obtains local governing body approval as prescribed by the bill. The bill contains an emergency clause.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1578/text/HB1578",
+        "full_text_doc1": "HB1578",
+        "full_text_date1": "12/29/2026"
+      }
+    },
+    "HB1579": {
+      "summary": "This bill is about hearings and first visits when a child is removed from home. It would provide that at the removal hearing of a child alleged to have been abused or neglected, or before any later hearings, a parent, guardian, legal custodian, or other person standing in loco parentis, or counsel or guardian ad litem for the child or a party, may make a motion for the production of evidence or discovery. The bill also requires that a first visit between a removed child and the child's parent, siblings, guardian, legal custodian, or other person standing in loco parentis happen as soon as possible, and no later than 14 days after the child is placed, unless the court decides that the visit would not be in the best interests of the child.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-31",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Preliminary removal hearings; motions for production of evidence; initial visitation between a parent and a removed child. Provides that at the removal hearing of a child alleged to have been abused or neglected, or prior to any subsequent hearings, a parent, guardian, legal custodian, or other person standing in loco parentis, or counsel or guardian ad litem for the child or a party, may make a motion for the production of evidence or discovery. The bill further requires that an initial visit between a child who is removed and such child's parent, siblings, guardian, legal custodian, or other person standing in loco parentis shall occur as soon as possible but in no case later than within 14 days of the placement of such child unless the court determines that such visitation would not be in the best interests of the child.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1579/text/HB1579",
+        "full_text_doc1": "HB1579",
+        "full_text_date1": "12/29/2026"
+      }
+    },
+    "HB1580": {
+      "summary": "This bill is about keeping the personal information of social services employees off the internet. It would add employees of a local department of social services or the State Department of Social Services to the definition of \"public official\" for the purpose of stopping the Commonwealth from publishing a public official's personal information on the internet. The bill provides that the written demand needed to stop that publication would be effective for four years, as long as the employee stays continuously employed at a local department of social services or the State Department of Social Services throughout those four years.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-31",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Internet publication of personal information of employees of state or local department of social services. Adds employees of a local department of social services or the State Department of Social Services to the definition of 'public official' for the purposes of prohibiting the Commonwealth from publishing a public official's personal information on the internet. The bill provides that the demand in writing required to prohibit the publication of such personal information shall be effective for a period of four years, provided that such employee remains continuously employed at a local department of social services or the State Department of Social Services throughout the four-year period.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1580/text/HB1580",
+        "full_text_doc1": "HB1580",
+        "full_text_date1": "12/29/2026"
+      }
+    },
+    "HB1581": {
+      "summary": "This bill is about personal data used to train artificial intelligence systems. It would allow a consumer, as defined in the Consumer Data Protection Act, to opt out of having their personal data processed for use as training data for an artificial intelligence system, as those terms are defined in the bill. The bill also requires a controller not to process personal data for longer than is reasonably necessary to provide an online service, product, or feature to any consumer. Under existing law, this requirement only applies to any known child.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-31",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Consumer Data Protection Act; artificial intelligence systems; training data; data retention. Allows a consumer, as defined in the Consumer Data Protection Act, to exercise the right to opt out of the processing of the consumer's personal data for purposes of use as training data for an artificial intelligence system, as those terms are defined in the bill. The bill also requires a controller to not process personal data for longer than is reasonably necessary for a controller to provide an online service, product, or feature to any consumer. Existing law only applies this requirement to any known child.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1581/text/HB1581",
+        "full_text_doc1": "HB1581",
+        "full_text_date1": "12/29/2026"
+      }
+    },
+    "HB1582": {
+      "summary": "This bill is about state income tax deductions for tips and overtime pay. It would provide, for taxable years beginning on and after January 1, 2028, an income tax deduction for tips received during the taxable year that are included on statements furnished to the employer for federal tax purposes. The bill also establishes, for taxable years beginning on and after January 1, 2028, an income tax deduction for overtime compensation, defined in the bill, received by an employee who is not exempt from overtime compensation rules under the federal Fair Labor Standards Act.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-31",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Individual income tax deduction; tips and overtime compensation. Provides, for taxable years beginning on and after January 1, 2028, an income tax deduction for the amount of tips received during the taxable year that are included on statements furnished to the employer for federal tax purposes. The bill also establishes, for taxable years beginning on and after January 1, 2028, an income tax deduction for any overtime compensation, defined in the bill, received by an employee who is not exempt from overtime compensation rules pursuant to the federal Fair Labor Standards Act.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1582/text/HB1582",
+        "full_text_doc1": "HB1582",
+        "full_text_date1": "12/30/2026"
+      }
+    },
+    "HB1583": {
+      "summary": "This bill is about how people enforce their rights under the Virginia Freedom of Information Act (FOIA) in court. It would specify that a petitioner does not have to serve process when filing a petition for mandamus or injunction to enforce FOIA rights; instead, the clerk of court would issue a summons to each party the petition is brought against and have it served along with a copy of the petition. The bill says such a petition would be heard within seven days of filing, as long as the public body's designated FOIA officer, its legal counsel if it has one, or its chief executive or chief administrative officer received a copy of the petition at least three working days before filing, and it extends that same notice to an officer, employee, or member of a public body accused of a knowing and willful FOIA violation in their individual capacity. It also says civil penalties may only be imposed on such an officer, employee, or member for certain FOIA violations. When deciding whether such a person committed certain FOIA violations willfully and knowingly, the court would have to consider certain mitigating factors, including good faith reliance on opinions of the Attorney General, court cases substantially supporting the person's actions, or written opinions of the FOIA Council, as evidence that the violation was not willful and knowing.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-31",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Virginia Freedom of Information Act; proceedings for enforcement; petition for mandamus or injunction; violations and penalties; alleged willful and knowing violations; mitigating factors to be considered. Specifies that service of process shall not be required by a petitioner when a petition for mandamus or injunction to enforce rights granted under the Virginia Freedom of Information Act (FOIA) has been filed, but that instead the clerk of court shall issue a summons to each party against whom the petition is brought and cause it to be served on each such party along with a copy of the petition. The bill also specifies that such petition shall be heard within seven days of its filing, provided that the FOIA officer designated by the public body, legal counsel for the public body, if it has legal counsel, or the chief executive officer or chief administrative officer for the public body has received a copy of the petition at least three working days prior to filing. Current law requires that only the party against whom the petition is brought receive such a copy at least three working days prior to filing. The bill also specifies that an individual who is alleged to have committed a knowing and willful violation of FOIA in his individual capacity as an officer, employee, or member of a public body shall also receive such a copy at least three working days prior to filing and that civil penalties may only be imposed on any such officer, employee, or member for certain violations of FOIA. The bill further requires a court, when determining whether such officer, employee, or member has committed certain violations of FOIA willfully and knowingly, to consider certain mitigating factors, including good faith reliance on (i) opinions of the Attorney General; (ii) court cases substantially supporting such officer's, employee's, or member's actions; or (iii) written opinions of the FOIA Council, as evidence that such officer, employee, or member did not willfully and knowingly commit such violation. Current law provides any such officer, employee, or member the right to introduce at any proceeding regarding such willful and knowing violation a copy of a relevant advisory opinion issued by the FOIA Council.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1583/text/HB1583",
+        "full_text_doc1": "HB1583",
+        "full_text_date1": "12/30/2026"
+      }
+    },
+    "HB1584": {
+      "summary": "This bill is about who can hold a conservation easement under the Virginia Conservation Easement Act. It would provide that a federally recognized tribe, as defined in the bill, can be a conservation easement holder. It also provides that such a tribe is not bound by the same restrictions placed on other types of easement holders regarding the location of a principal office or how long the holder has existed.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-31",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Virginia Conservation Easement Act; definitions; federally recognized tribes. Provides that a federally recognized tribe, as defined in the bill, can be a conservation easement holder and that such a tribe is not bound by the same restrictions placed on other types of easement holders regarding the location of a principal office or the duration of existence.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1584/text/HB1584",
+        "full_text_doc1": "HB1584",
+        "full_text_date1": "12/30/2026"
+      }
+    },
+    "HB1585": {
+      "summary": "This bill is about protecting people at places of worship. It would create a Class 1 misdemeanor for any person who, by force or threat of force or by physical obstruction, intentionally injures, intimidates, or interferes with another person, or tries to, because that person is or has been attending a place of worship, or in order to intimidate that person or others from attending. It would also be a Class 1 misdemeanor to knowingly or intentionally engage, within 50 feet of a place of worship, in a course of conduct that places another person in reasonable fear for their safety. The bill defines \"place of worship\" as any church, synagogue, mosque, or other building or place used for religious worship, including any school, educational facility, or community center owned or operated by a church or religious body. The bill says it shall not be read to restrict the content of any message anyone may wish to communicate or to infringe on protections for religious freedom, and it does not prevent prosecution under any other law.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-31",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Obstructing places of worship; penalty. Creates a Class 1 misdemeanor for any person who (i) by force or threat of force, or by physical obstruction, intentionally injures, intimidates, or interferes with, or attempts to injure, intimidate, or interfere with, another person because such other person is or has been, or in order to intimidate such person or any other person or any class of persons from, attending a place of worship or (ii) within 50 feet from a place of worship, knowingly or intentionally engages in a course of conduct that places another person in reasonable fear for his safety. The bill defines 'place of worship' as any church, synagogue, mosque, or other building or place used for religious worship and includes any school, educational facility, or community center owned or operated by a church or religious body. The bill also provides that (a) the provisions of the bill shall not be construed to (1) place any restriction on the content of any message that anyone may wish to communicate to anyone else, either inside or outside a place of worship, or (2) infringe on any protections for religious freedom pursuant to relevant law and (b) such provisions shall not preclude prosecution under any other statute.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1585/text/HB1585",
+        "full_text_doc1": "HB1585",
+        "full_text_date1": "12/30/2026"
+      }
+    },
+    "HB1586": {
+      "summary": "This bill is about names after a divorce. It would remove the requirement that a party who changed their name because of a marriage restore or resume use of their former name or maiden name through a court order in a divorce. Under the bill, a court order in the divorce would no longer be required for that person to go back to using their former or maiden name.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-31",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Divorce; restoration or resumption of use of former or maiden name. Removes the requirement that a party who changed his name by reason of a marriage restore or resume use of such party's former name or maiden name pursuant to a divorce by a court order.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1586/text/HB1586",
+        "full_text_doc1": "HB1586",
+        "full_text_date1": "12/30/2026"
+      }
+    },
+    "HB1587": {
+      "summary": "This bill is about when a school board may hire or contract with a person who has certain past convictions. It would permit any school board to employ or contract for the services of an individual convicted of a certain listed felony or crime of moral turpitude if that person has completed all terms of supervision, has been released from supervision for more than 10 years, and meets several other listed requirements. Under current law, such a person must have been released from supervision for more than 20 years, in addition to meeting those other listed requirements.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-31",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "School boards; prohibition against employing or contracting with individuals with certain convictions; exception. Permits any school board to employ or contract for the services of an individual who has been convicted of a certain enumerated felony or crime of moral turpitude if such individual has completed all terms of supervision, has been released from supervision for more than 10 years, and meets several other enumerated requirements. Under current law, such an individual is required to have been released from supervision for more than 20 years in addition to meeting such other enumerated requirements.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1587/text/HB1587",
+        "full_text_doc1": "HB1587",
+        "full_text_date1": "12/30/2026"
+      }
+    },
+    "HB1588": {
+      "summary": "This bill is about teaching the history of organized labor in Virginia schools. It would require the Board of Education to include the study of the history of organized labor in the Commonwealth and the United States in the Standards of Learning for history and social science. The bill also requires the Board, during its next regularly scheduled revision of those Standards of Learning, to add this content to the Standards of Learning for the Virginia and United States History course, to any other courses it finds appropriate, and to any related instructional guides.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-31",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Standards of Learning for history and social science; history of organized labor in the Commonwealth and the United States. Requires the Board of Education to include in the Standards of Learning for history and social science the study of the history of organized labor in the Commonwealth and the United States. The bill further requires the Board, during its next regularly scheduled revision of the Standards of Learning for history and social science, to incorporate such content into the Standards of Learning for the Virginia and United States History course and such other courses as it deems appropriate and any associated instructional guides.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1588/text/HB1588",
+        "full_text_doc1": "HB1588",
+        "full_text_date1": "12/30/2026"
+      }
+    },
+    "HB1589": {
+      "summary": "This bill is about helping people who are released from custody. It would require the Department of Corrections to give each person released from custody a referral to mental health support services. That referral would be given when the person is released.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-31",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Reentry planning; referral to mental health support services. Requires the Department of Corrections to provide to each person released from custody a referral to mental health support services upon such person's release.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1589/text/HB1589",
+        "full_text_doc1": "HB1589",
+        "full_text_date1": "12/30/2026"
+      }
+    },
+    "HB1590": {
+      "summary": "This bill is about creating a way for people with certain past convictions, called barrier crimes, to ask for a waiver. It would require state government entities that screen for barrier crimes that prohibit or limit employment, licensure, certification, registration, or volunteer services to set up a process, by regulation, for people to apply for a waiver so they can serve in a position with a qualified entity despite those convictions. The bill sets rules for sharing information about the process and for handling approvals or denials, says which privacy rules apply to application information, and bars qualified entities from discriminating against waiver recipients because of their barrier crime. A business screening service could not share information about a barrier crime conviction for which a waiver was issued unless it clearly shows that a waiver was issued and which screening entity issued it, and these provisions would take effect on July 1, 2028. The bill also directs the Department of Professional and Occupational Regulation to convene a work group to review and make recommendations on state barrier crime laws, with a report to the General Assembly by November 1, 2027.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-31",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Barrier crimes; waiver process established; regulations; work group; report. Requires state government entities that screen for barrier crimes that prohibit or limit employment, licensure, certification, registration, or volunteer services to establish a process whereby individuals may apply for a waiver to permit such individual to serve in a position with a qualified entity, as defined in current law, despite any barrier crime convictions. The bill requires such state government entities to create such waiver process by regulation and establishes requirements for dissemination and transfer of information related to such process and notification and handling of approval or denial of applications. The bill specifies which privacy provisions apply to application information and prohibits qualified entities from discriminating against waiver recipients on the basis of their barrier crime. The bill prohibits a business screening service from disseminating information regarding an individual's barrier crime conviction for which a waiver was issued unless it clearly indicates that a waiver was issued for such conviction and which screening entity issued the waiver. These provisions of the bill have a delayed effective date of July 1, 2028. Finally, the bill directs the Department of Professional and Occupational Regulation to convene a work group to review and make recommendations on state barrier crime statutes and directs such work group to submit a report on its findings and recommendations to the General Assembly by November 1, 2027.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1590/text/HB1590",
+        "full_text_doc1": "HB1590",
+        "full_text_date1": "12/30/2026"
+      }
+    },
+    "SB895": {
+      "summary": "This bill is about financial help and payment plans at hospitals. It would require every hospital's financial assistance policy to include financial assistance for patients whose income is at or below 300 percent of the federal poverty level, regardless of whether they have insurance. Under the bill, hospitals would have to post their financial assistance policies on the hospital's website and in public areas of the hospital.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-31",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Hospitals; financial assistance; payment plans. Requires every hospital's financial assistance policy to contain provisions for financial assistance for patients whose income is at or below 300 percent of the federal poverty level, regardless of insurance status. Under the bill, financial assistance policies shall be posted on the hospital's website as well as in public areas of the hospital.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB895/text/SB895",
+        "full_text_doc1": "SB895",
+        "full_text_date1": "12/30/2026"
+      }
+    },
+    "SB896": {
+      "summary": "This bill is about a shared savings framework for electric utilities, where a utility earns a share of the savings from lower transmission and distribution charges, lower wholesale energy and capacity costs, and better use of the grid through non-wires solutions. It would direct the State Corporation Commission to start a proceeding to adopt regulations setting up that framework, a minimum yearly shared savings goal, and penalties for missing the goal, and to set the utility's starting share of net savings somewhere between 20 and 40 percent, subject to later review. The bill would also require utilities to share certain system and demand data with competitive service providers, hold competitively neutral purchases at least twice a year to meet targets for lowering or avoiding increases in customer bills through non-wires solutions, work with PJM Interconnection to help distributed energy resources take part in its markets, seek power purchase agreements of at least 15 years with renewable or zero-carbon energy resources, and adopt grid utilization metrics with yearly reports to the Commission. The Commission would set criteria for judging whether each utility has done enough on these non-wires solutions and whether a proposed investment in generation, transmission, or distribution could be avoided by using them. If a utility does not comply with the Commission's regulations under the bill, the Commission would apply a downward adjustment to the return-on-equity calculation for capital investments.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-31",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Electric utilities; shared savings framework. Directs the State Corporation Commission to initiate a proceeding to adopt regulations to establish a shared savings framework for electric utilities, a minimum annual goal of shared savings to be achieved under the shared savings framework, and penalties for failing to meet such goal. The bill defines a 'a shared savings framework' as a financial framework in which the utility earns a share of the economic savings achieved through (i) reduced transmission and distribution charges, including where charges are not raised because distribution and transmission infrastructure have been deferred or avoided; (ii) reduced wholesale energy costs and capacity charges; and (iii) improved grid utilization by implementing non-wires solutions. The bill requires the Commission to establish an initial utility share of net savings within a range of 20 to 40 percent, subject to periodic review and adjustment by the Commission. Additionally, the bill requires the Commission to adopt regulations that require an electric utility to (a) provide timely, standardized, machine-readable aggregated system, customer, and anticipated demand data to competitive service providers; (b) conduct, at least twice annually, competitively neutral procurements at a scale sufficient to achieve Commission-established targets for measurable reductions or avoided increases in total customer bill charges achieved through non-wires solutions, including the deployment of load management devices, energy storage, energy efficiency, load flexibility, and other demand-side resources; (c) cooperate with PJM Interconnection, LLC, and take all actions within their control, including tariff revisions and participation in stakeholder processes, to ensure greater participation of distributed energy resources in PJM-administered markets; (d) negotiate, including on a bilateral basis or through competitive solicitation, power purchase agreements with renewable or zero-carbon energy resources that have terms of at least 15 years; and (e) develop and adopt electric grid utilization metrics and annual reporting requirements for electric utilities to the Commission of their performance against such metrics. The bill requires the Commission to establish criteria for determining whether each electric utility has sufficiently revised its tariff and undertaken the procurement and implementation of non-wires solutions and for evaluating whether an electric utility's proposed capital investment in generation, transmission, and distribution infrastructure is avoidable by the procurement and implementation of non-wires solutions. The bill requires the Commission to establish criteria for determining whether each electric utility has sufficiently revised its tariff and undertaken the procurement and implementation of non-wires solutions and for evaluating whether an electric utility's proposed capital investment in generation, transmission, and distribution infrastructure is avoidable by the procurement and implementation of non-wires solutions. The bill requires the Commission to apply a downward adjustment to the return-on-equity calculation for capital investments when an electric utility does not comply with Commission regulations adopted pursuant to the bill.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB896/text/SB896",
+        "full_text_doc1": "SB896",
+        "full_text_date1": "12/30/2026"
+      }
+    },
+    "SB897": {
+      "summary": "This bill is about when a report must be made to the Department of Social Services for an infant born affected by a parent's use of a controlled substance. It would provide that the findings of a toxicology report alone are not enough reason to make such a report or to suspect or find that a child is abused or neglected, and that a finding that an infant was exposed to a parent's use of a controlled substance is not enough reason alone to remove the infant from parental care. The bill also specifies that current law protecting a pregnant woman's use of medication prescribed for opioid addiction recovery includes medications prescribed for treatment of opioid or other substance use disorders or given during labor and delivery. Licensed hospitals would have to develop and carry out a protocol for a written Plan of Safe Care, as required by the federal Child Abuse Prevention and Treatment Act, replacing the current written discharge plan requirement. That plan would be developed with the local community services board or behavioral health authority or the patient's own licensed treatment provider, and would prioritize keeping the mother and infant together and access to evidence-based treatments.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2026-12-31",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Prenatal substance use; report to the Department of Social Services; protocol for hospital discharge. Revises the specified circumstances for when a mandatory report is required to be made to the Department of Social Services for an infant born affected by exposure to parental use of a controlled substance. The bill also provides that the findings of a toxicology report alone shall not solely be a reason to make such report or to suspect or find that a child is abused or neglected and that a finding or diagnosis that an infant is affected by exposure to parental use of a controlled substance shall not constitute sufficient reason alone to remove an infant from parental care. Current law provides that a pregnant woman's prenatal use of a controlled substance or drug as prescribed by such woman's health care provider for opioid addiction recovery shall not solely be a reason to suspect that a child is abused or neglected, but the bill further specifies that this includes medications prescribed for treatment of opioid or other substance use disorders or administered during the parent's labor and delivery of the infant. The bill also replaces the current requirement for a written discharge plan for identified, substance-using postpartum women and their infants with a requirement that licensed hospitals develop and implement a protocol for a written Plan of Safe Care (POSC), as required by the federal Child Abuse Prevention and Treatment Act. The bill requires that such POSC be developed in coordination with the local community services board or behavioral health authority or the patient's own appropriately licensed treatment provider and prioritize the co-location of the mother-infant dyad and access to evidence-based treatments.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB897/text/SB897",
+        "full_text_doc1": "SB897",
+        "full_text_date1": "12/30/2026"
+      }
     }
   }
 }
