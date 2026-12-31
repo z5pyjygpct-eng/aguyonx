@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,213 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2026-12-31",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Wednesday, Dec 30) local stories checked across ARLnow, FFXnow, Annandale Today, Blue Ridge Leader, WTOP, Loudoun Now, Loudoun Times-Mirror, Prince William Times, Potomac Local, Fairfax County Times, WJLA, NBC4 Washington, WUSA9, Patch local pages, InsideNoVA, All Virginia News, and News page entries dated Dec 30. 22 items kept (outlet headline on live page, published Dec 30 ET). Left out: repeat or follow-up coverage of earlier stories, roundups and newsletters, sports, opinion, press releases, community features, business openings and closings, event listings, year-in-review pieces, and statewide, national, regional, and independent-city stories. WUSA9 article pages returned HTTP 403, so those items were not verified live and were not kept.",
+      "items": [
+        {
+          "id": "randall-announces-leadership-shifts-for-2027-loudounnow-2026-12-30",
+          "county": "Loudoun",
+          "headline": "Randall Announces Leadership Shifts for 2027",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/randall-announces-leadership-shifts-for-2027/article_a731e462-9deb-49d2-aa9e-f3258a64cb1c.html",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "school-board-monitoring-data-centers-impact-loudounnow-2026-12-30",
+          "county": "Loudoun",
+          "headline": "School Board Monitoring Data Centers’ Impact on Discovery Elementary",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/school-board-monitoring-data-centers-impact-on-discovery-elementary/article_8dce740b-484a-43a6-a389-39bbbf1e37ab.html",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "purcellville-man-petitions-for-dismissal-of-loudounnow-2026-12-30",
+          "county": "Loudoun",
+          "headline": "Purcellville Man Petitions for Dismissal of Defamation Suit by Mayor, Council Members",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/purcellville-man-petitions-for-dismissal-of-defamation-suit-by-mayor-council-members/article_891fe766-a5a6-4588-b986-5a098f18ce32.html",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "5-residents-apply-for-open-purcellville-town-ltm-2026-12-30",
+          "county": "Loudoun",
+          "headline": "5 residents apply for open Purcellville Town Council seat",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/politics_and_government/levels_of_government/municipal/5-residents-apply-for-open-purcellville-town-council-seat/article_233bfc6f-356e-4891-b578-e70b0df402c2.html",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "suspect-denied-bond-after-gang-related-shoot-ltm-2026-12-30",
+          "county": "Loudoun",
+          "headline": "Suspect denied bond after gang-related shooting in Leesburg",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/public_safety/crime_and_courts/suspect-denied-bond-after-gang-related-shooting-in-leesburg/article_555b745f-6d53-4f00-8576-3051f9575dc1.html",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "willowsford-homicide-suspect-waives-prelimin-ltm-2026-12-30",
+          "county": "Loudoun",
+          "headline": "Willowsford homicide suspect waives preliminary hearing",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/public_safety/willowsford-homicide-suspect-waives-preliminary-hearing/article_a3ffedb2-40c4-4192-9e4a-26ae183674de.html",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "county-led-classes-on-fair-housing-law-comin-ltm-2026-12-30",
+          "county": "Loudoun",
+          "headline": "County-led classes on fair housing law coming in the new year",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/business_and_economy/real_estate_and_development/county-led-classes-on-fair-housing-law-coming-in-the-new-year/article_1c668bea-66d2-4b8d-bb0f-56bcb0256119.html",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "loudoun-county-faces-lawsuit-looking-to-over-wjla-2026-12-30",
+          "county": "Loudoun",
+          "headline": "Loudoun County faces lawsuit looking to overturn data center pause",
+          "outlet": "WJLA",
+          "url": "https://wjla.com/news/local/loudoun-county-faces-lawsuit-looking-to-overturn-data-center-pause",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "ice-presence-divides-fairfax-county-fairfaxcountytimes-2026-12-30",
+          "county": "Fairfax",
+          "headline": "ICE presence divides Fairfax County",
+          "outlet": "Fairfax County Times",
+          "url": "https://www.fairfaxtimes.com/articles/ice-presence-divides-fairfax-county/article_b017d393-9c64-4756-9385-2d94d5579d7a.html",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "proposed-plan-amendment-aims-for-right-balan-ffxnow-2026-12-30",
+          "county": "Fairfax",
+          "headline": "Proposed plan amendment aims for ‘right balance’ between housing and office in Tysons",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2026/12/30/proposed-plan-amendment-aims-for-right-balance-between-housing-and-office-in-tysons/",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-county-violent-crime-rose-7-8-in-202-allvirginia-2026-12-30",
+          "county": "Fairfax",
+          "headline": "Fairfax County violent crime rose 7.8% in 2025 as burglary and drug offenses fell",
+          "outlet": "All Virginia News",
+          "url": "https://allvirginia.news/news/fairfax-county-violent-crime-rose-7-8-in-2025-under-sheriff-stacey-kincaid-and-p",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-county-hate-incidents-fell-62-7-in-2-allvirginia-2026-12-30",
+          "county": "Fairfax",
+          "headline": "Fairfax County hate incidents fell 62.7% in 2025 as violent crime rose 7.8%",
+          "outlet": "All Virginia News",
+          "url": "https://allvirginia.news/news/fairfax-county-hate-incidents-fall-62-7-in-2025-under-sheriff-stacey-kincaid-and",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "warrant-executed-for-parcel-headed-to-burke-patch-2026-12-30",
+          "county": "Fairfax",
+          "headline": "Warrant Executed For Parcel Headed To Burke; No Charges Filed",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/burke/postal-inspectors-police-execute-warrant-burke-bound-parcel",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-county-schools-consider-specialized-patch-2026-12-30",
+          "county": "Fairfax",
+          "headline": "Fairfax County Schools Consider Specialized Preschool Tuition Of Up To $15,000 Per Year",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/vienna/fairfax-county-schools-consider-specialized-preschool-tuition-15-000-year",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "herndons-new-council-could-change-course-on-patch-2026-12-30",
+          "county": "Fairfax",
+          "headline": "Herndon's New Council Could Change Course On Flock Cameras",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/herndon/herndons-new-council-could-change-course-flock-cameras",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "arlington-crime-fell-in-2025-under-sheriff-j-allvirginia-2026-12-30",
+          "county": "Arlington",
+          "headline": "Arlington crime fell in 2025 under Sheriff Jose Quiroz and prosecutor Parisa Dehghani-Tafti",
+          "outlet": "All Virginia News",
+          "url": "https://allvirginia.news/news/arlington-crime-fell-in-2025-under-sheriff-jose-quiroz-and-prosecutor-parisa-deh",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "arlington-man-charged-after-water-bottle-str-patch-2026-12-30",
+          "county": "Arlington",
+          "headline": "Arlington Man Charged After Water Bottle Strikes Vehicle, Police Say",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/arlington-va/arlington-man-charged-after-water-bottle-strikes-vehicle-police-say",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "police-recover-bb-gun-after-teen-displays-ap-patch-2026-12-30",
+          "county": "Arlington",
+          "headline": "Police Recover BB Gun After Teen Displays Apparent Firearm At Pentagon City Metro",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/arlington-va/bb-gun-recovered-after-teen-displays-it-pentagon-city-metro-station",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "forecast-county-home-prices-to-rise-sales-to-arlnow-2026-12-30",
+          "county": "Arlington",
+          "headline": "Forecast: County home prices to rise, sales to drop slightly in 2027",
+          "outlet": "ARLnow",
+          "url": "https://www.arlnow.com/2026/12/30/forecast-county-home-prices-to-rise-sales-to-drop-slightly-in-2027/",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "pw-puts-hunger-on-the-books-supervisors-add-food-insecurity-potomaclocal-2026-12-30",
+          "county": "Prince William",
+          "headline": "PW Puts Hunger on the Books: Supervisors Add Food Insecurity to Plan After 47% Rate Shock",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/12/30/prince-william-adds-food-insecurity-to-strategic-plan-after-47-percent-rate/",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "police-blotter-prince-william-police-seek-mi-potomaclocal-2026-12-30",
+          "county": "Prince William",
+          "headline": "Police Blotter: Prince William Police Seek Missing Endangered 14-Year-Old Margareth Conteras",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/12/30/police-blotter-prince-william-police-seek-missing-endangered-14-year-old-margareth-conteras/",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "school-board-member-williams-launches-campai-insidenova-2026-12-30",
+          "county": "Prince William",
+          "headline": "School Board member Williams launches campaign for Prince William Board of County Supervisors",
+          "outlet": "InsideNoVA",
+          "url": "https://www.insidenova.com/news/we-are-massively-below-it-amy-ashworth-voices-heightened-needs-in-prince-william-commonwealths-attorneys-office-4ba86d5a",
+          "published": "2026-12-30",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": []
+    },
     {
       "date": "2026-12-30",
       "status": "ok",
