@@ -1,4 +1,4 @@
-import { useEffect, useId } from "react";
+import { type ReactNode, useEffect, useId } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { ExternalLink, X } from "lucide-react";
 
@@ -24,6 +24,7 @@ const DEFAULT_PENDING_MESSAGE = "A summary isn't available yet. Check the offici
 
 type PlainSummaryModalProps = PlainSummaryContent & {
   buttonLabel?: string;
+  afterSummary?: ReactNode;
 };
 
 /**
@@ -38,6 +39,7 @@ export function PlainSummaryModal({
   sourceLinks,
   pendingMessage = DEFAULT_PENDING_MESSAGE,
   buttonLabel = DEFAULT_BUTTON_LABEL,
+  afterSummary,
 }: PlainSummaryModalProps) {
   const titleId = useId();
   const labelId = useId();
@@ -88,6 +90,7 @@ export function PlainSummaryModal({
           </p>
           <div className="plain-summary-scroll mt-3 min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-3 sm:px-6">
             <p className="text-base leading-relaxed text-[#F6F3EA]">{body}</p>
+            {afterSummary}
           </div>
           {sourceLinks.length > 0 ? (
             <p className="mt-3 flex shrink-0 flex-wrap gap-x-4 gap-y-2 border-t border-gold/30 px-5 pt-2 pb-5 text-sm sm:px-6 sm:pb-6">

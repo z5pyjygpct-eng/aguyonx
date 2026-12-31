@@ -165,3 +165,19 @@ When writing or updating a summary by hand:
 3. Run `node scripts/check-bill-summaries.mjs` again, and include the summaries file (and any new bill-text source copies) in the same preview/production change as the ledger only after the validator is clean.
 
 The install script itself prints `summaries_missing` and `summaries_missing_ids` so a missing entry is visible in the daily log. It does not fail the install, because a new filing should still go on the tracker as pending rather than block the update. The 8 AM update script then creates the pending stub and surfaces the gap.
+
+## "Who it helps / Who pays" notes
+
+`src/lib/va2027-bill-helps-pays.json` holds reviewed "Who it helps" and "Who pays" lines for Virginia 2027 bills, keyed by bill number. Missing or `pending` entries are never displayed on the site.
+
+- **Sourcing rule (strict):** Every line must come only from official records — the official LIS summary, the official bill text, or the latest official Fiscal Impact Statement (FIS) from `lis.virginia.gov` / `lis.blob.core.windows.net`. Save the official source text used under `/workspace/research/va2027-helps-pays-sources/` (outside the repo). Never guess, editorialize, or include unverified numbers.
+- **When a bill has no FIS yet:** Set `pays.text` to `"Not stated in the official record."` with `pays.notStated: true` and `pays.sourceLabel: "No fiscal impact statement is posted for this bill yet."`.
+- **When multiple versions or FIS documents exist:** Use the latest version and its latest FIS, and name the version and date in `sourceLabel` / `date`.
+- **Daily update:** The ledger installer never wipes `src/lib/va2027-bill-helps-pays.json`. Right after installing a new ledger, run:
+
+```bash
+node scripts/update-va2027-bill-helps-pays.mjs
+node scripts/check-bill-helps-pays.mjs
+```
+
+The update script adds any newly appearing bills as `status: "pending"` without overwriting `reviewed` entries. Fill in the pending entries from the official record and re-run `node scripts/check-bill-helps-pays.mjs` to confirm schema, official LIS URLs, neutral language, and that every number appears in the saved official source text.
