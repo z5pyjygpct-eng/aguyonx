@@ -18,6 +18,7 @@ describe("va2027-bill-helps-pays catalog", () => {
     assert.equal(report.url_issues.length, 0);
     assert.equal(report.opinion_issues.length, 0);
     assert.equal(report.unsourced_digits.length, 0);
+    assert.equal(report.version_issues.length, 0);
   });
 
   it("includes reviewed entries for HB92, HB1574, and SB895 with official LIS links", () => {
@@ -56,7 +57,7 @@ describe("validateHelpsPays rules", () => {
           updatedAt: "2026-12-31",
           helps: {
             text: "Families earning up to $250,000 receive a $500 credit.",
-            sourceLabel: "Official LIS summary",
+            sourceLabel: "Official LIS summary, as introduced",
             sourceUrl: "https://lis.virginia.gov/bill-details/20271/HB9999",
             date: "Dec 31, 2026",
           },
@@ -103,6 +104,66 @@ describe("validateHelpsPays rules", () => {
     assert.equal(report.ok, false);
     assert.equal(report.url_issues.length, 2);
     assert.ok(report.opinion_issues.length >= 2);
+  });
+
+  it("flags version mismatches between helps and pays sources", () => {
+    const badCatalog = {
+      generatedAt: "2026-12-31",
+      note: "test",
+      bills: {
+        HB9999: {
+          status: "reviewed",
+          updatedAt: "2026-12-31",
+          helps: {
+            text: "Families earning up to $100,000 receive a $500 credit.",
+            sourceLabel: "Official LIS summary, as introduced",
+            sourceUrl: "https://lis.virginia.gov/bill-details/20271/HB9999",
+            date: "Dec 31, 2026",
+          },
+          pays: {
+            text: "The state general fund.",
+            sourceLabel: "Fiscal Impact Statement (HB9999H1, House substitute)",
+            sourceUrl: "https://lis.blob.core.windows.net/files/example.PDF",
+            date: "Feb 19, 2026",
+          },
+        },
+      },
+    };
+    const report = validateHelpsPays({ ledger: miniLedger, catalog: badCatalog, sourcesDir: "" });
+    assert.equal(report.ok, false);
+    assert.equal(report.version_issues.length, 1);
+    assert.equal(report.version_issues[0].helpsVersion, "INTRODUCED");
+    assert.equal(report.version_issues[0].paysVersion, "H1");
+  });
+
+  it("flags reviewed entries where both helps and pays are not stated", () => {
+    const badCatalog = {
+      generatedAt: "2026-12-31",
+      note: "test",
+      bills: {
+        HB9999: {
+          status: "reviewed",
+          updatedAt: "2026-12-31",
+          helps: {
+            text: "Not stated in the official record.",
+            notStated: true,
+            sourceLabel: "Official LIS summary, as introduced",
+            sourceUrl: "https://lis.virginia.gov/bill-details/20271/HB9999",
+            date: "Dec 31, 2026",
+          },
+          pays: {
+            text: "Not stated in the official record.",
+            notStated: true,
+            sourceLabel: "No fiscal impact statement is posted for this bill yet.",
+            sourceUrl: "",
+            date: "",
+          },
+        },
+      },
+    };
+    const report = validateHelpsPays({ ledger: miniLedger, catalog: badCatalog, sourcesDir: "" });
+    assert.equal(report.ok, false);
+    assert.ok(report.schema_issues.some((x) => x.side === "both"));
   });
 
   it("allows pending entries without displaying or flagging them", () => {

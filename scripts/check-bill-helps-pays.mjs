@@ -29,6 +29,27 @@ export function extractNumberTokens(text) {
   return new Set(raw.map((x) => x.replace(/,/g, "")));
 }
 
+export function extractSourceVersion(sourceLabel) {
+  const s = String(sourceLabel || "").trim();
+  if (!s) return null;
+  if (/^no (?:matching )?fiscal impact statement/i.test(s)) return null;
+  const docSub = s.match(/\b(?:HB|SB|HJ|SJ)\d+(H\d+|S\d+|E|ER)\b/i);
+  if (docSub) return docSub[1].toUpperCase();
+  if (/house substitute/i.test(s)) return "H_SUB";
+  if (/senate substitute/i.test(s)) return "S_SUB";
+  if (/\bengrossed\b/i.test(s)) return "E";
+  if (/as passed house/i.test(s)) return "PASSED_HOUSE";
+  if (/as passed senate/i.test(s)) return "PASSED_SENATE";
+  if (/as introduced|introduced\s*\(|\bVCSC\b/i.test(s)) return "INTRODUCED";
+  return null;
+}
+
+function isNotStatedLine(line) {
+  if (!line || typeof line !== "object") return true;
+  if (line.notStated === true) return true;
+  return /^not stated in the official record/i.test(String(line.text || "").trim());
+}
+
 function normalizeForNumberMatch(s) {
   return String(s || "").replace(/,/g, "");
 }
@@ -38,10 +59,8 @@ function numberAppearsInSource(tok, sourceText, sourceTokens) {
   const bare = tok.replace(/^\$/, "");
   if (sourceTokens.has(bare)) return true;
   if ([...sourceTokens].some((s) => s === tok || s === bare || s.replace(/^\$/, "") === bare)) return true;
-  // Also allow e.g. "$5 million" matching "$5,000,000" or "5 million" in source
   const norm = normalizeForNumberMatch(sourceText);
   if (norm.includes(tok) || norm.includes(bare)) return true;
-  // Check million/billion equivalence (e.g. $5 million <-> $5000000)
   const numVal = Number(bare);
   if (Number.isFinite(numVal) && numVal > 0 && numVal < 1000) {
     const asMillion = String(numVal * 1_000_000);
@@ -68,6 +87,7 @@ export function validateHelpsPays({
   const urlIssues = [];
   const opinionIssues = [];
   const digitIssues = [];
+  const versionIssues = [];
 
   const counts = {
     new: { total: newBills.length, reviewed: 0, pending: 0 },
@@ -104,6 +124,9 @@ export function validateHelpsPays({
       if (!String(line.sourceLabel || "").trim()) {
         schemaIssues.push({ id, side, issue: "empty sourceLabel on reviewed entry" });
       }
+      if (!line.notStated && !String(line.date || "").trim()) {
+        schemaIssues.push({ id, side, issue: "missing date on stated line" });
+      }
       const url = String(line.sourceUrl || "").trim();
       if (!line.notStated && !url) {
         urlIssues.push({ id, side, issue: "missing sourceUrl on stated line" });
@@ -118,7 +141,26 @@ export function validateHelpsPays({
       }
     }
 
-    // Build official source text for number verification
+    if (isNotStatedLine(row.helps) && isNotStatedLine(row.pays)) {
+      schemaIssues.push({
+        id,
+        side: "both",
+        issue: "both helps and pays are not stated; set status to pending",
+      });
+    }
+
+    const helpsVer = extractSourceVersion(row.helps?.sourceLabel);
+    const paysVer = extractSourceVersion(row.pays?.sourceLabel);
+    if (helpsVer && paysVer && helpsVer !== paysVer) {
+      versionIssues.push({
+        id,
+        helpsVersion: helpsVer,
+        paysVersion: paysVer,
+        helpsSourceLabel: row.helps?.sourceLabel,
+        paysSourceLabel: row.pays?.sourceLabel,
+      });
+    }
+
     const parts = [
       bill.title,
       bill.summary_plain,
@@ -129,13 +171,11 @@ export function validateHelpsPays({
       bill.introduction_date,
     ].filter(Boolean);
 
-    // Include repo bill-text source if present
     const repoTextPath = path.join(repoRoot, "src/lib/va2027-bill-text-sources", `${id}.txt`);
     if (fs.existsSync(repoTextPath)) {
       parts.push(fs.readFileSync(repoTextPath, "utf8"));
     }
 
-    // Include saved research source files if present
     if (hasSourcesDir && Array.isArray(row.sourceFiles)) {
       for (const rel of row.sourceFiles) {
         const full = path.join(sourcesDir, rel);
@@ -150,7 +190,6 @@ export function validateHelpsPays({
     const combinedSource = parts.join("\n");
     const sourceTokens = extractNumberTokens(combinedSource);
 
-    // Only enforce external-FIS number checks if sourcesDir exists or no FIS sourceFiles were declared
     const needsExternalSources = Array.isArray(row.sourceFiles) && row.sourceFiles.length > 0;
     if (!needsExternalSources || hasSourcesDir) {
       for (const side of ["helps", "pays"]) {
@@ -173,7 +212,8 @@ export function validateHelpsPays({
     schemaIssues.length === 0 &&
     urlIssues.length === 0 &&
     opinionIssues.length === 0 &&
-    digitIssues.length === 0;
+    digitIssues.length === 0 &&
+    versionIssues.length === 0;
 
   return {
     ok,
@@ -189,6 +229,7 @@ export function validateHelpsPays({
     url_issues: urlIssues,
     opinion_issues: opinionIssues,
     unsourced_digits: digitIssues,
+    version_issues: versionIssues,
     extra_ids: extra,
   };
 }

@@ -54,69 +54,65 @@
       }
     },
     "SB838": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Consumers. The official summary says the bill prohibits entities and service providers from using surveillance pricing practices in consumer transactions, enforced by the Office of the Attorney General.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB838",
-        "date": "Oct 2, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
     },
     "SB839": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Members of local governing bodies and the public. The official summary says local governing body members would be prohibited from signing nondisclosure agreements that stop them from discussing matters of public concern related to their official duties.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB839",
-        "date": "Oct 8, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
     },
     "SB840": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Out-of-state inmates transferred under the Interstate Corrections Compact, who could not be placed at Red Onion State Prison unless reauthorized by the General Assembly.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB840",
-        "date": "Oct 8, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
     },
     "SB841": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Local residents and members of the public following data center zoning decisions, who would receive additional public hearing and notice requirements for proposed data center zoning changes or special exceptions.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB841",
-        "date": "Oct 8, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -206,18 +202,17 @@
       }
     },
     "SB845": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Pregnant and postpartum inmates in state, regional, and local correctional facilities, whose care and pregnancy identification data facilities would be required to collect and report.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB845",
-        "date": "Oct 26, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -249,14 +244,12 @@
         "date": "Oct 26, 2026"
       },
       "pays": {
-        "text": "The state prison system. The Virginia Criminal Sentencing Commission sets the minimum required state adult correctional appropriation at $50,000 because the exact impact cannot be determined. Local adult correctional and community corrections costs cannot be determined and are likely to be small, and juvenile impacts cannot be determined.",
-        "sourceLabel": "Fiscal Impact Statement (SB847, VCSC)",
-        "sourceUrl": "https://lis.blob.core.windows.net/files/1232597.PDF",
-        "date": "Oct 19, 2026"
-      },
-      "sourceFiles": [
-        "fis/SB847-SB847F160.txt"
-      ]
+        "text": "Not stated in the official record.",
+        "notStated": true,
+        "sourceLabel": "No matching fiscal impact statement is posted for this bill yet.",
+        "sourceUrl": "",
+        "date": ""
+      }
     },
     "SB848": {
       "status": "reviewed",
@@ -279,8 +272,7 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Not stated in the official record (the summary notes 40 percent of revenues from the new bracket would be dedicated to additional funding, with details in the full bill text).",
-        "notStated": true,
+        "text": "Public schools (40 percent of revenue from the new bracket dedicated to additional basic aid funding), the Child Care Subsidy Program (35 percent), and the Virginia Housing Trust Fund (25 percent).",
         "sourceLabel": "Official LIS summary, as introduced",
         "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB849",
         "date": "Oct 26, 2026"
@@ -444,18 +436,17 @@
       }
     },
     "SB858": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Labor unions and labor organizations, by repealing Virginia's right-to-work restrictions on union security agreements with employers.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB858",
-        "date": "Nov 17, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -481,10 +472,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Victims and law enforcement seeking to recover virtual currency tied to certain criminal offenses, through a new recovery process.",
+        "text": "Not stated in the official record.",
         "sourceLabel": "Official LIS summary, as introduced",
         "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB860",
-        "date": "Nov 18, 2026"
+        "date": "Nov 18, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "The state prison system. The Virginia Criminal Sentencing Commission sets the minimum required state adult correctional appropriation at $50,000 because the exact impact cannot be determined. Local adult correctional and community corrections costs cannot be determined and are likely to be small, and juvenile impacts are $0.",
@@ -514,35 +506,33 @@
       }
     },
     "SB862": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Electric utility customers and regulators reviewing transmission lines of 138 kilovolts or more, by requiring applicants to explain why grid-enhancing technologies cannot meet the need instead.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB862",
-        "date": "Nov 19, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
     },
     "SB863": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Children in public and nonpublic schools, childcare programs, and youth athletics, through expanded background checks and Virginia Rap Back Service criminal history monitoring for employees and volunteers.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB863",
-        "date": "Nov 19, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -631,18 +621,17 @@
       }
     },
     "SB867": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Travelers carrying a firearm at state rest areas, by exempting rest areas from the ban on carrying firearms or explosive material into state-owned or leased buildings.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB867",
-        "date": "Nov 30, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -664,52 +653,49 @@
       }
     },
     "SB869": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Public school students, by updating Standards of Quality staffing ratios for specialized student support positions and requiring licensed school nurses.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB869",
-        "date": "Nov 30, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
     },
     "SB870": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Public elementary and secondary school students, by requiring Virginia Rap Back Service criminal history monitoring for employees and volunteers who undergo fingerprint background checks.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB870",
-        "date": "Nov 30, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
     },
     "SB871": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Dominion Energy and Appalachian Power (and their customers paying compliance charges), by repealing the renewable energy portfolio standard program and its associated cost-recovery provisions.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB871",
-        "date": "Nov 30, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -748,18 +734,17 @@
       }
     },
     "SB873": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Court users and the Thirty-first Judicial District, by increasing the maximum number of authorized general district court judges from six to seven.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB873",
-        "date": "Dec 2, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -782,18 +767,17 @@
       }
     },
     "HB1537": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Consumers, by prohibiting the knowing manufacture, sale, or distribution of kratom under the Virginia Consumer Protection Act.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1537",
-        "date": "Dec 4, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -881,18 +865,17 @@
       }
     },
     "SB877": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Mental health therapy and counseling clients, by prohibiting mental health service providers from using artificial intelligence in recorded or transcribed sessions without disclosure and client consent.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB877",
-        "date": "Dec 10, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -915,18 +898,17 @@
       }
     },
     "SB879": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Localities managing abandoned and neglected cemeteries, by allowing them to set and enforce operating hours and making nighttime trespass a Class 4 misdemeanor.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB879",
-        "date": "Dec 11, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -967,18 +949,17 @@
       }
     },
     "SB882": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Pedestrians in high pedestrian traffic corridors, by letting localities lower speed limits by up to 15 miles per hour during periods of concentrated pedestrian crossing.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB882",
-        "date": "Dec 11, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -1051,10 +1032,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Children who are 13 or 14 years old. The official summary says the bill raises the penalty for sexual abuse of a 13- or 14-year-old child from a Class 1 misdemeanor to a Class 6 felony for offenses on or after July 1, 2027.",
+        "text": "Not stated in the official record.",
         "sourceLabel": "Official LIS summary, as introduced",
         "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1538",
-        "date": "Dec 18, 2026"
+        "date": "Dec 18, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "The state prison system. The Virginia Criminal Sentencing Commission estimates at least $1,070,651 (18 beds) in state adult correctional facility costs, with at least -$21,208 (-1 bed) for local adult correctional facilities and $0 for juvenile facilities. Adult community corrections impact cannot be determined.",
@@ -1101,18 +1083,17 @@
       }
     },
     "HB1541": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Prosecutors representing the Commonwealth, by expanding when the Commonwealth may appeal a circuit court order suppressing evidence.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1541",
-        "date": "Dec 18, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -1184,18 +1165,17 @@
       }
     },
     "HB1545": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Owners of lost cats and dogs, by directing the Department of Transportation and highway contractors to scan microchips of deceased cats and dogs found on highways when safe and practicable.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1545",
-        "date": "Dec 19, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -1254,18 +1234,17 @@
       ]
     },
     "HB1549": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Public school boards and students, by directing the Department of Education to develop and post model policies on the intentional use of instructional technology by June 30, 2028.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1549",
-        "date": "Dec 21, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -1319,18 +1298,17 @@
       }
     },
     "HB1553": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Employees at workplaces with 100 or more employees, by requiring those employers to maintain a workplace violence policy no later than January 1, 2028.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1553",
-        "date": "Dec 21, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -1353,18 +1331,17 @@
       }
     },
     "HB1555": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "High school students entering ninth grade in or after the 2027-2028 school year, by adding hands-on bleeding control training to graduation requirements.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1555",
-        "date": "Dec 21, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -1457,8 +1434,7 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Not stated in the official record (the summary notes 40 percent of revenues from the new bracket would be dedicated to additional funding, with details in the full bill text).",
-        "notStated": true,
+        "text": "Public schools (40 percent of revenue from the new bracket dedicated to additional basic aid funding), the Child Care Subsidy Program (35 percent), and the Virginia Housing Trust Fund (25 percent).",
         "sourceLabel": "Official LIS summary, as introduced",
         "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1561",
         "date": "Dec 21, 2026"
@@ -1520,18 +1496,17 @@
       }
     },
     "SB883": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "App store users and parents, by requiring app developers and app store providers with at least 5,000 apps to assign and provide age ratings.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB883",
-        "date": "Dec 22, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -1653,52 +1628,49 @@
       }
     },
     "SB887": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Children under 18, by prohibiting them from working in or about establishments primarily selling electronic smoking devices or cannabis, obscene entertainment venues, or casinos.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB887",
-        "date": "Dec 23, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
     },
     "SB888": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Members of the public interacting with law enforcement, by prohibiting law-enforcement officers from using wearable electroshock glove devices.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB888",
-        "date": "Dec 23, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
     },
     "HB1567": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "The Town of Herndon, by authorizing it to tax real property improvements at a different rate than the underlying land.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1567",
-        "date": "Dec 24, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -1721,35 +1693,33 @@
       }
     },
     "HB1569": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Electric utility customers of Phase II utilities, by capping beginning July 1, 2027, how much carbon-emitting fuel cost a Phase II utility may recover.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1569",
-        "date": "Dec 25, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
     },
     "HB1570": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Communities served by covered waterworks and sewage treatment works, by requiring those facilities to maintain cybersecurity programs for their IT and operational technology.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1570",
-        "date": "Dec 25, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -1859,35 +1829,33 @@
       ]
     },
     "HB1575": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Youth in Virginia, by establishing the Youth Well-Being and Digital Accountability Fund, Authority, and Board to administer funds received from related legal claims.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1575",
-        "date": "Dec 29, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
     },
     "HB1576": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Voters in local elections, by placing political party labels on the ballot for party-nominated candidates running for constitutional offices.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1576",
-        "date": "Dec 29, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -1909,18 +1877,17 @@
       }
     },
     "HB1578": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Local governing bodies and residents affected by proposed 138-kilovolt or larger electrical transmission lines, by requiring local governing body approval in addition to State Corporation Commission approval.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1578",
-        "date": "Dec 29, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -1977,18 +1944,17 @@
       }
     },
     "SB890": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Local voters, by requiring a local referendum to pass before a locality may approve a rezoning, special exception, or special use permit for siting a data center.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB890",
-        "date": "Dec 29, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -2044,18 +2010,17 @@
       }
     },
     "SB894": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Registered motor vehicle owners, by allowing vehicles to display a single rear license plate (or front plate for tractor trucks) instead of two plates.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB894",
-        "date": "Dec 29, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -2112,18 +2077,17 @@
       }
     },
     "HB1585": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "People attending or accessing places of worship, by making intentional obstruction, intimidation, or interference by force or threat a Class 1 misdemeanor.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1585",
-        "date": "Dec 30, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -2230,18 +2194,17 @@
       }
     },
     "SB896": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Electric utility customers and utilities, by directing the State Corporation Commission to adopt a shared savings framework with minimum annual savings goals.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB896",
-        "date": "Dec 30, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "No fiscal impact statement is posted for this bill yet.",
+        "text": "",
+        "sourceLabel": "",
         "sourceUrl": "",
         "date": ""
       }
@@ -2282,10 +2245,10 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "New Virginia residents registering an electric vehicle they bought in another state within the last 12 months, by exempting or crediting motor vehicle sales and use tax.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1008",
-        "date": "Jan 14, 2026"
+        "text": "Applicants registering an electric vehicle for the first time in Virginia who have owned it for less than 12 months and provide evidence of purchasing it while a resident of another state, by exempting the vehicle from motor vehicle sales and use tax.",
+        "sourceLabel": "Fiscal Impact Statement (HB1008H1, House substitute)",
+        "sourceUrl": "https://lis.blob.core.windows.net/files/1169659.PDF",
+        "date": "Feb 18, 2026"
       },
       "pays": {
         "text": "The Commonwealth Transportation Fund (nongeneral fund revenue). The Department of Planning and Budget says DMV cannot determine how many electric vehicles would qualify, so any reduction in nongeneral fund revenue is indeterminate.",
@@ -2301,10 +2264,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Cat and dog owners, by directing the Virginia Cooperative Extension Service to create a list of common houseplants toxic to cats and dogs.",
+        "text": "Not stated in the official record.",
         "sourceLabel": "Official LIS summary, as introduced",
         "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1016",
-        "date": "Jan 14, 2026"
+        "date": "Jan 14, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "The state. The Department of Planning and Budget notes the Virginia Cooperative Extension Service anticipates needing a budget amendment to Item 216 of HB30, as introduced.",
@@ -2407,10 +2371,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Public school students and school security officers, by updating training requirements for school security officers.",
+        "text": "Not stated in the official record.",
         "sourceLabel": "Official LIS summary, as introduced",
         "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1035",
-        "date": "Jan 14, 2026"
+        "date": "Jan 14, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "No material fiscal impact expected on state agencies, according to the Department of Planning and Budget.",
@@ -2426,10 +2391,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Public bodies procuring non-structural re-roofing projects, by allowing cooperative procurement for those projects.",
+        "text": "Not stated in the official record.",
         "sourceLabel": "Official LIS summary, as introduced",
         "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1044",
-        "date": "Jan 14, 2026"
+        "date": "Jan 14, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "The Department of General Services indicates the fiscal impact is indeterminate and depends on state agencies' procurement choices for re-roofing projects.",
@@ -2458,24 +2424,20 @@
       }
     },
     "HB1070": {
-      "status": "reviewed",
+      "status": "pending",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Not stated in the official record.",
-        "notStated": true,
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1070",
-        "date": "Jan 14, 2026"
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
       },
       "pays": {
-        "text": "No anticipated fiscal impact on the Office of the Executive Secretary of the Supreme Court of Virginia, according to the Department of Planning and Budget.",
-        "sourceLabel": "Fiscal Impact Statement (HB1070, as introduced)",
-        "sourceUrl": "https://lis.blob.core.windows.net/files/1105637.PDF",
-        "date": "Feb 2, 2026"
-      },
-      "sourceFiles": [
-        "fis/HB1070-HB1070F122.txt"
-      ]
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
+      }
     },
     "HB1074": {
       "status": "pending",
@@ -2513,7 +2475,7 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Farmers operating solar panels alongside bona fide crop, animal, or fowl production, by including those operations under Virginia's Right to Farm definition.",
+        "text": "Operations producing electricity from solar panels concurrent with the bona fide production of crops, animals, or fowl, by adding them to the definition of 'agricultural operation' under Virginia's Right to Farm Act.",
         "sourceLabel": "Official LIS summary, as introduced",
         "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1091",
         "date": "Jan 14, 2026"
@@ -2532,10 +2494,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "College student-athletes, by directing the State Council of Higher Education for Virginia to convene a work group on name, image, and likeness deal transparency.",
+        "text": "Not stated in the official record.",
         "sourceLabel": "Official LIS summary, as introduced",
         "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1099",
-        "date": "Jan 14, 2026"
+        "date": "Jan 14, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "No additional funding expected. The Department of Planning and Budget says any added workload for the State Council of Higher Education for Virginia can be absorbed within existing resources.",
@@ -2567,10 +2530,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Blue catfish harvesters and seafood sellers participating voluntarily in the new Chesapeake Wild Harvest certification and labeling program.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1110",
-        "date": "Jan 14, 2026"
+        "text": "Not stated in the official record.",
+        "sourceLabel": "Fiscal Impact Statement (HB1110H1, House substitute)",
+        "sourceUrl": "https://lis.blob.core.windows.net/files/1132314.PDF",
+        "date": "Feb 6, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "The state general fund. The Department of Planning and Budget estimates $45,000 per year in general fund expenditures for VDACS from FY2027 through FY2031.",
@@ -2602,7 +2566,7 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "State and local government employees and law-enforcement officers taking military leaves of absence.",
+        "text": "Law-enforcement officers employed by the Commonwealth or a political subdivision, who would receive paid military leaves of absence for up to 388 hours.",
         "sourceLabel": "Official LIS summary, as introduced",
         "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1114",
         "date": "Jan 14, 2026"
@@ -2669,10 +2633,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Electric utility customers and planners, by directing the State Corporation Commission to analyze existing electric utility infrastructure and report findings.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB114",
-        "date": "Jan 5, 2026"
+        "text": "Not stated in the official record.",
+        "sourceLabel": "Fiscal Impact Statement (HB114S1, Senate substitute)",
+        "sourceUrl": "https://lis.blob.core.windows.net/files/1181316.PDF",
+        "date": "Feb 25, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "The Department of Energy. The Department of Planning and Budget says the bill may create additional expenses for the Department of Energy.",
@@ -2704,10 +2669,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Registered motor vehicle owners, by discontinuing the requirement to display registration expiration decals on license plates.",
+        "text": "Not stated in the official record.",
         "sourceLabel": "Official LIS summary, as introduced",
         "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1143",
-        "date": "Jan 14, 2026"
+        "date": "Jan 14, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "No new state cost anticipated. The Department of Planning and Budget says potential DMV savings would be redeployed within the agency, and the Virginia State Police anticipates no fiscal impact.",
@@ -2723,10 +2689,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Prisoners in state correctional facilities, by tying required education or vocational training in reentry plans to earned sentence credit levels.",
+        "text": "Not stated in the official record.",
         "sourceLabel": "Official LIS summary, as introduced",
         "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1162",
-        "date": "Jan 14, 2026"
+        "date": "Jan 14, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "The Department of Corrections (state). The fiscal impact statement says DOC would need additional staffing and IT infrastructure, and facility space limits would also add to costs, making the total fiscal impact indeterminate.",
@@ -2742,10 +2709,10 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Public high school students, by directing the Board of Education to develop and implement alternative graduation pathways to earn a Standard Diploma.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1171",
-        "date": "Jan 14, 2026"
+        "text": "Students working toward a Standard Diploma, including English language learners and Students with Limited or Interrupted Formal Education, by directing the Board of Education to develop alternative graduation pathways that expand opportunities to complete verified credit requirements without passing Standards of Learning assessments.",
+        "sourceLabel": "Fiscal Impact Statement (HB1171H1, House substitute)",
+        "sourceUrl": "https://lis.blob.core.windows.net/files/1138651.PDF",
+        "date": "Feb 10, 2026"
       },
       "pays": {
         "text": "No anticipated state fiscal impact. The Department of Planning and Budget says any impact to local school divisions is indeterminate.",
@@ -2828,10 +2795,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Public school students, by requiring school boards and independent contractors to conduct employment history reviews for applicants who will have direct contact with children.",
+        "text": "Not stated in the official record.",
         "sourceLabel": "Official LIS summary, as introduced",
         "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1195",
-        "date": "Jan 14, 2026"
+        "date": "Jan 14, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "The state and possibly local school divisions. The Department of Planning and Budget says the Department of Education would require funding for an additional position, and any impact to local school divisions is indeterminate.",
@@ -2847,10 +2815,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Property owners' associations facing condemnation of common area land, by requiring consideration of the land's physical characteristics.",
+        "text": "Not stated in the official record.",
         "sourceLabel": "Official LIS summary, as introduced",
         "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1196",
-        "date": "Jan 14, 2026"
+        "date": "Jan 14, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "No fiscal impact anticipated for DPOR. The Department of Planning and Budget says the bill may result in an indeterminate reduction in expenses for VDOT.",
@@ -2946,10 +2915,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Virginia's creative economy stakeholders, by establishing a Creative Economy Task Force within the Virginia Economic Development Partnership Authority to develop a strategic plan.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1249",
-        "date": "Jan 14, 2026"
+        "text": "Not stated in the official record.",
+        "sourceLabel": "Fiscal Impact Statement (HB1249H1, House substitute)",
+        "sourceUrl": "https://lis.blob.core.windows.net/files/1186617.PDF",
+        "date": "Feb 27, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "No new state funding expected. The Department of Planning and Budget says any costs to implement the bill are anticipated to be absorbed by VIPA.",
@@ -3365,10 +3335,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Public schools and indoor air quality inspectors, by adjusting who may perform uniform indoor air quality inspections and evaluations in public schools.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1345",
-        "date": "Jan 19, 2026"
+        "text": "Not stated in the official record.",
+        "sourceLabel": "Fiscal Impact Statement (HB1345E, engrossed)",
+        "sourceUrl": "https://lis.blob.core.windows.net/files/1169151.PDF",
+        "date": "Feb 18, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "No state general fund cost ($0 estimated from FY2026 through FY2031), according to the Department of Planning and Budget.",
@@ -3630,10 +3601,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Hunters using dogs to hunt game, fur-bearing, or nuisance animals, by directing the Department of Wildlife Resources to establish a dedicated permit.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1396",
-        "date": "Jan 22, 2026"
+        "text": "Not stated in the official record.",
+        "sourceLabel": "Fiscal Impact Statement (HB1396S1, Senate substitute)",
+        "sourceUrl": "https://lis.blob.core.windows.net/files/1190419.PDF",
+        "date": "Mar 3, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "Permit applicants and the Department of Wildlife Resources (nongeneral fund). The Department of Planning and Budget anticipates an indeterminate increase to both nongeneral fund revenue and nongeneral fund expenditures.",
@@ -3969,10 +3941,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Communities near data centers, by requiring the State Air Pollution Control Board to adopt emissions standards for data center standby generators.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1502",
-        "date": "Jan 23, 2026"
+        "text": "Not stated in the official record.",
+        "sourceLabel": "Fiscal Impact Statement (HB1502H1, House substitute)",
+        "sourceUrl": "https://lis.blob.core.windows.net/files/1169917.PDF",
+        "date": "Feb 19, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "The state general fund. The Department of Planning and Budget estimates the Department of Environmental Quality (DEQ) will require a one-time general fund appropriation of $250,000 in FY 2027 under Item 367, HB30/SB30.",
@@ -4020,10 +3993,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Inmates and correctional officers at Department of Corrections facilities, by designating the Department of State Police to investigate alleged serious violent incidents.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB1508",
-        "date": "Jan 23, 2026"
+        "text": "Not stated in the official record.",
+        "sourceLabel": "Fiscal Impact Statement (HB1508E, engrossed)",
+        "sourceUrl": "https://lis.blob.core.windows.net/files/1169255.PDF",
+        "date": "Feb 18, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "The state (Virginia State Police). The fiscal impact statement says VSP would need additional Special Agents to investigate serious violent incidents resulting in a death at DOC, though the exact number needed is unknown.",
@@ -4151,10 +4125,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Counties, cities, and local candidates in participating localities, by allowing counties and cities to establish a local public campaign financing system by ordinance.",
+        "text": "Not stated in the official record.",
         "sourceLabel": "Official LIS summary, as introduced",
         "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB162",
-        "date": "Jan 6, 2026"
+        "date": "Jan 6, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "Participating localities and the state. The Department of Planning and Budget reports an indeterminate fiscal impact.",
@@ -4218,10 +4193,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Public school students in grades seven through 12, by repealing the requirement that Standards of Learning test scores count toward final course grades.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB189",
-        "date": "Jan 7, 2026"
+        "text": "Not stated in the official record.",
+        "sourceLabel": "Fiscal Impact Statement (HB189E, engrossed)",
+        "sourceUrl": "https://lis.blob.core.windows.net/files/1146805.PDF",
+        "date": "Feb 13, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "No state general fund cost ($0 estimated from FY2026 through FY2031), according to the Department of Planning and Budget.",
@@ -4237,10 +4213,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Parties in motor vehicle accident injury or death lawsuits, by expanding general district court jurisdiction over those actions.",
+        "text": "Not stated in the official record.",
         "sourceLabel": "Official LIS summary, as introduced",
         "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB192",
-        "date": "Jan 7, 2026"
+        "date": "Jan 7, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "No new state funding expected. The Office of the Executive Secretary of the Supreme Court expects to cover any fiscal impact using existing resources.",
@@ -4354,9 +4331,9 @@
       "helps": {
         "text": "Not stated in the official record.",
         "notStated": true,
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB244",
-        "date": "Jan 8, 2026"
+        "sourceLabel": "Fiscal Impact Statement (HB244S1, Senate substitute)",
+        "sourceUrl": "https://lis.blob.core.windows.net/files/1196667.PDF",
+        "date": "Mar 5, 2026"
       },
       "pays": {
         "text": "The Department of Corrections (state). The fiscal impact statement says DOC reports needing additional Time Computation Specialists, though the number of affected inmates is uncertain; no fiscal impact is expected for the Virginia Parole Board.",
@@ -5140,10 +5117,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Loudoun County residents and park visitors, by allowing the Department of Conservation and Recreation to acquire property from the Conservation Fund to establish a new state park in Loudoun County.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB500",
-        "date": "Jan 12, 2026"
+        "text": "Not stated in the official record.",
+        "sourceLabel": "Fiscal Impact Statement (HB500S1, Senate substitute)",
+        "sourceUrl": "https://lis.blob.core.windows.net/files/1186610.PDF",
+        "date": "Feb 27, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "The introduced budget bill (HB30/SB30) includes a language-only capital item authorizing the acquisition upon meeting certain conditions, according to the Department of Planning and Budget.",
@@ -5719,10 +5697,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Privately owned commercial ocean-shipping vessel operators, by requiring state agencies to prefer them when procuring ocean-transported goods.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB777",
-        "date": "Jan 13, 2026"
+        "text": "Not stated in the official record.",
+        "sourceLabel": "Fiscal Impact Statement (HB777H1, House substitute)",
+        "sourceUrl": "https://lis.blob.core.windows.net/files/1143199.PDF",
+        "date": "Feb 12, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "State agencies. The Department of Planning and Budget says the fiscal impact is indeterminate, noting potentially higher freight costs and administrative burden for state procurement teams.",
@@ -5770,10 +5749,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Public transparency regarding civilian deaths in custody, by allowing the Governor to withhold funding from local and regional jails that fail to comply with annual reporting.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB80",
-        "date": "Dec 31, 2025"
+        "text": "Not stated in the official record.",
+        "sourceLabel": "Fiscal Impact Statement (HB80E, engrossed)",
+        "sourceUrl": "https://lis.blob.core.windows.net/files/1133705.PDF",
+        "date": "Feb 6, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "No anticipated fiscal impact on the Board of Local and Regional Jails; the Department of Planning and Budget says the fiscal impact on localities is indeterminate.",
@@ -5997,10 +5977,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Voters, by prohibiting political campaign advertisements containing undisclosed or prohibited synthetic media.",
+        "text": "Not stated in the official record.",
         "sourceLabel": "Official LIS summary, as introduced",
         "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB868",
-        "date": "Jan 13, 2026"
+        "date": "Jan 13, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "Indeterminate state fiscal impact from establishing a Class 1 misdemeanor; the Department of Elections does not expect a fiscal impact.",
@@ -6227,10 +6208,10 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Students who are educationally at-risk, students with disabilities, and English language learner students. The official summary says the programs are meant to support these students and better meet their educational needs.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB92",
-        "date": "Jan 2, 2026"
+        "text": "At-risk students and special education students in public schools. The Senate substitute establishes the At-Risk Program and a state-supported add-on to support each special education student in Standard of Quality 2.",
+        "sourceLabel": "Fiscal Impact Statement (HB92S1, Senate substitute)",
+        "sourceUrl": "https://lis.blob.core.windows.net/files/1185872.PDF",
+        "date": "Feb 27, 2026"
       },
       "pays": {
         "text": "Local school divisions and the state. The fiscal impact statement says moving the At-Risk Add-On and Special Education Add-On to the Standards of Quality would make participation and local matching funds mandatory for all school divisions, and calls the actual fiscal impact to local school divisions \"indeterminate at this time.\" State funding for the two add-on programs is currently provided in HB/SB30.",
@@ -6262,10 +6243,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Localities and residents concerned about unsafe outdoor shooting, by allowing localities to adopt ordinances prohibiting outdoor firearm discharge without reasonable care.",
+        "text": "Not stated in the official record.",
         "sourceLabel": "Official LIS summary, as introduced",
         "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB926",
-        "date": "Jan 13, 2026"
+        "date": "Jan 13, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "Localities may see an indeterminate fiscal impact. The Department of Planning and Budget says there is not enough information to reliably estimate jail population increases or fine revenue from new Class 1 misdemeanors.",
@@ -7241,10 +7223,11 @@
       "status": "reviewed",
       "updatedAt": "2026-12-31",
       "helps": {
-        "text": "Mental health service providers and their clients, by clarifying how providers may use artificial intelligence for administrative support with civil penalties for misuse.",
-        "sourceLabel": "Official LIS summary, as introduced",
-        "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB269",
-        "date": "Jan 12, 2026"
+        "text": "Not stated in the official record.",
+        "sourceLabel": "Fiscal Impact Statement (SB269S1, Senate substitute)",
+        "sourceUrl": "https://lis.blob.core.windows.net/files/1142306.PDF",
+        "date": "Feb 11, 2026",
+        "notStated": true
       },
       "pays": {
         "text": "Minimal and absorbable within existing resources for the Department of Health Professions; any increase to general fund revenue is indeterminate.",
