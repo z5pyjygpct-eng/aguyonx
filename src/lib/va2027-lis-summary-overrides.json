@@ -1,0 +1,12 @@
+{
+  "_note": "Site-owned corrections to official LIS summaries shown on /virginia-2027-bills. The research ledger (maintained elsewhere) picks SUMMARY AS INTRODUCED whenever a bill has one (build_ledger.py pick_summary), so a continued bill that LIS now shows under a later summary can display the introduced text. scripts/install-virginia-2027-bills.mjs applies these corrections on every install, so the daily ledger install cannot undo them. Each correction copies the official LIS summary of the current version word for word. Remove an entry only when the ledger itself carries the current official summary.",
+  "bills": {
+    "SB42": {
+      "summary_doc_id": "SB42SE",
+      "summary_type": "SUMMARY AS PASSED SENATE",
+      "summary_plain": "Department of Education; impact of requiring each school board to pay unpaid meal balance from uncollectible school meal debts; report. Directs the Department of Education to evaluate and submit to the chairs of the Senate Committees on Finance and Appropriations and Education and Health and the House Committees on Appropriations and Education by November 1, 2026, a report on the impact of requiring each school board, at the end of each school year, to pay for the total unpaid school meal balance on the nonprofit food service account of each public elementary or secondary school in the school division resulting from uncollectible school meal debts on any student account.",
+      "source": "https://lis.virginia.gov/bill-details/20271/SB42 (LIS shows 'Summary As Passed Senate', document SB42SE, dated 2026-02-18); LIS Summaries.csv row SB42SE; Senate substitute SB42S1 (26106624D-S1, Feb 3, 2026)",
+      "approved": "Scott approved fixing the SB42 card on Dec 31, 2026."
+    }
+  }
+}

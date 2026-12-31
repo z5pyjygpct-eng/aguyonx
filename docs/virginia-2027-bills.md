@@ -137,6 +137,10 @@ If a bill in `src/content/virginia-2027-bills.json` has **no** entry in the summ
 
 Published summaries written from the official LIS summary use the usual editorial label. Summaries written from official bill text use this label: “Plain-language summary written from the bill text by aguyonx, not an official LIS summary.” The bill-text link in that modal also shows the official text version date (`full_text_date1`).
 
+### Official-summary corrections (site-owned)
+
+The research ledger picks `SUMMARY AS INTRODUCED` whenever a bill has one, so a continued bill that LIS now shows under a later summary (for example `SUMMARY AS PASSED SENATE`) can arrive with the introduced text. `src/lib/va2027-lis-summary-overrides.json` holds site-owned corrections, each copied word for word from the official LIS summary of the bill's current version. `scripts/install-virginia-2027-bills.mjs` applies them on every install and lists the bill numbers in `summary_overrides_applied`, so the daily ledger install cannot undo them. Do not edit the research ledger for this. SB42 was corrected on Dec 31, 2026 (Scott approved): its card now shows the LIS `SUMMARY AS PASSED SENATE` text, and its plain-language summary was rewritten from that summary. The plain-language entry stays `reviewed: true`, and its `sourceFingerprint.summary_plain` matches the corrected summary so the daily summary check does not flag it.
+
 ### How a new bill gets a summary (daily 8 AM path)
 
 The daily tracker updater (CloudAgent `bc-527b98e1-aac5-5696-b2c2-118e59e362fe`, via the CoS 8 AM bill-watch) already refreshes the research ledger and installs `src/content/virginia-2027-bills.json`. That install does **not** write or overwrite the summaries file. After each install, the routine must run this exact command from the website repo root:

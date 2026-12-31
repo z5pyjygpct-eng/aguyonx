@@ -98,9 +98,33 @@ if (problems.length) {
   process.exit(1);
 }
 
+// Site-owned corrections to official LIS summaries (see the file's _note).
+// The research ledger prefers SUMMARY AS INTRODUCED, so a continued bill whose
+// current LIS summary is a later version can arrive with the introduced text.
+// Applying the corrections here means the daily install cannot undo them.
+const overridesPath = path.join(process.cwd(), "src/lib/va2027-lis-summary-overrides.json");
+const summaryOverrides = fs.existsSync(overridesPath)
+  ? (JSON.parse(fs.readFileSync(overridesPath, "utf8")).bills ?? {})
+  : {};
+const appliedOverrides = [];
+
 function publish(bill) {
   const next = { ...bill };
   delete next.source_fields;
+  const fix = summaryOverrides[next.bill_number];
+  if (fix && fix.summary_plain && fix.summary_type) {
+    next.summary_plain = fix.summary_plain;
+    next.summary_type = fix.summary_type;
+    if (next.summary && typeof next.summary === "object") {
+      next.summary = {
+        ...next.summary,
+        summary_doc_id: fix.summary_doc_id ?? next.summary.summary_doc_id,
+        summary_type: fix.summary_type,
+        summary_text_plain: fix.summary_plain,
+      };
+    }
+    appliedOverrides.push(next.bill_number);
+  }
   if (next.summary && typeof next.summary === "object") {
     const summary = { ...next.summary };
     delete summary.summary_text_html;
@@ -138,6 +162,7 @@ console.log(
     new_filings: out.new_filings.length,
     continued: out.continued.length,
     stripped: ["source_fields", "summary.summary_text_html"],
+    summary_overrides_applied: appliedOverrides,
     session: raw.meta?.session_code ?? null,
     captured_at: raw.meta?.captured_at ?? null,
     summaries_missing: missingSummaries.length,
