@@ -341,6 +341,20 @@ export const CANDIDATES_2027: Candidate2027[] = [
     locality: "Fairfax County",
     status: "declared",
   },
+  {
+    id: "trivelle-gambrell",
+    name: "Trivelle Gambrell",
+    officeSought: "House of Delegates, District 84 (Democratic nomination to succeed Del. Nadarius Clark)",
+    locality: "Suffolk",
+    status: "declared",
+  },
+  {
+    id: "shane-boswell",
+    name: "Shane Boswell",
+    officeSought: "House of Delegates, District 31",
+    locality: "Clarke County",
+    status: "declared",
+  },
 ];
 
 export function newsForCandidate(name: string): NewsItem[] {

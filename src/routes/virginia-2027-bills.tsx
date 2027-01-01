@@ -2,9 +2,11 @@ import { useMemo, type ReactNode } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { ExternalLink, Search } from "lucide-react";
 import { PlainSummaryModal } from "@/components/site/plain-summary-modal";
+import { BillHelpsPaysBox } from "@/components/site/bill-helps-pays-box";
 import { HowToUseModal } from "@/components/site/how-to-use-modal";
 import { BILLS_HOWTO_BULLETS, BILLS_HOWTO_CLOSE, BILLS_HOWTO_TITLE } from "@/lib/va2027-bills-howto";
 import { billTextVersionLabel, editorialLabelFor, pendingMessageFor, summaryFor } from "@/lib/va2027-bill-summaries";
+import { helpsPaysFor } from "@/lib/va2027-bill-helps-pays";
 import { SiteShell } from "@/components/site/shell";
 import { V4Main } from "@/components/site/lcps-v4";
 import { Breadcrumbs } from "@/components/site/breadcrumbs";
@@ -523,6 +525,7 @@ function BillCard({ bill, today }: { bill: BillRecord; today: ReturnType<typeof 
     : [];
   const patrons = [...chiefRow, ...sponsorRows];
   const rec = summaryFor(bill.bill_number);
+  const helpsPays = helpsPaysFor(bill.bill_number);
   const billTextLabel = rec.sourceUsed === "bill-text"
     ? billTextVersionLabel(bill.full_text_date1)
     : "Bill text";
@@ -571,6 +574,7 @@ function BillCard({ bill, today }: { bill: BillRecord; today: ReturnType<typeof 
           editorialLabel={editorialLabelFor(rec)}
           sourceLinks={sourceLinks}
           pendingMessage={pendingMessageFor(bill)}
+          afterSummary={helpsPays ? <BillHelpsPaysBox record={helpsPays} /> : null}
         />
       </div>
       <p className="mt-2 text-base font-semibold text-white">{bill.title}</p>
@@ -656,6 +660,8 @@ function BillCard({ bill, today }: { bill: BillRecord; today: ReturnType<typeof 
           <p className="mt-1 text-sm text-on-dark-muted">No Summaries.csv row in this capture.</p>
         )}
       </div>
+
+      {helpsPays ? <BillHelpsPaysBox record={helpsPays} /> : null}
 
       <p className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm">
         <a href={bill.lis_detail_url} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 font-semibold text-gold underline">

@@ -137,6 +137,10 @@ If a bill in `src/content/virginia-2027-bills.json` has **no** entry in the summ
 
 Published summaries written from the official LIS summary use the usual editorial label. Summaries written from official bill text use this label: “Plain-language summary written from the bill text by aguyonx, not an official LIS summary.” The bill-text link in that modal also shows the official text version date (`full_text_date1`).
 
+### Official-summary corrections (site-owned)
+
+The research ledger picks `SUMMARY AS INTRODUCED` whenever a bill has one, so a continued bill that LIS now shows under a later summary (for example `SUMMARY AS PASSED SENATE`) can arrive with the introduced text. `src/lib/va2027-lis-summary-overrides.json` holds site-owned corrections, each copied word for word from the official LIS summary of the bill's current version. `scripts/install-virginia-2027-bills.mjs` applies them on every install and lists the bill numbers in `summary_overrides_applied`, so the daily ledger install cannot undo them. Do not edit the research ledger for this. SB42 and 74 additional carried-over bills (75 total) were corrected on Dec 31, 2026 (Scott approved): each card now shows its latest official LIS summary (as passed House or Senate), its plain-language summary is rewritten from that latest summary, and its `lis_text_url` / `full_text_doc1` / `full_text_date1` point to the latest verified LIS text version (e.g., `SB42S1`, `HB92S1`). The plain-language entry stays `reviewed: true`, and its `sourceFingerprint.summary_plain` matches the corrected summary so the daily summary check does not flag it.
+
 ### How a new bill gets a summary (daily 8 AM path)
 
 The daily tracker updater (CloudAgent `bc-527b98e1-aac5-5696-b2c2-118e59e362fe`, via the CoS 8 AM bill-watch) already refreshes the research ledger and installs `src/content/virginia-2027-bills.json`. That install does **not** write or overwrite the summaries file. After each install, the routine must run this exact command from the website repo root:
@@ -161,3 +165,19 @@ When writing or updating a summary by hand:
 3. Run `node scripts/check-bill-summaries.mjs` again, and include the summaries file (and any new bill-text source copies) in the same preview/production change as the ledger only after the validator is clean.
 
 The install script itself prints `summaries_missing` and `summaries_missing_ids` so a missing entry is visible in the daily log. It does not fail the install, because a new filing should still go on the tracker as pending rather than block the update. The 8 AM update script then creates the pending stub and surfaces the gap.
+
+## "Who it helps / Who pays" notes
+
+`src/lib/va2027-bill-helps-pays.json` holds reviewed "Who it helps" and "Who pays" lines for Virginia 2027 bills, keyed by bill number. Missing or `pending` entries are never displayed on the site.
+
+- **Sourcing rule (strict):** Every line must come only from official records — the official LIS summary, the official bill text, or the latest official Fiscal Impact Statement (FIS) from `lis.virginia.gov` / `lis.blob.core.windows.net`. Save the official source text used under `/workspace/research/va2027-helps-pays-sources/` (outside the repo). Never guess, editorialize, or include unverified numbers.
+- **When a bill has no FIS yet:** Set `pays.text` to `"Not stated in the official record."` with `pays.notStated: true` and `pays.sourceLabel: "No fiscal impact statement is posted for this bill yet."`.
+- **When multiple versions or FIS documents exist:** Use the latest version and its latest FIS, and name the version and date in `sourceLabel` / `date`.
+- **Daily update:** The ledger installer never wipes `src/lib/va2027-bill-helps-pays.json`. Right after installing a new ledger, run:
+
+```bash
+node scripts/update-va2027-bill-helps-pays.mjs
+node scripts/check-bill-helps-pays.mjs
+```
+
+The update script adds any newly appearing bills as `status: "pending"` without overwriting `reviewed` entries. Fill in the pending entries from the official record and re-run `node scripts/check-bill-helps-pays.mjs` to confirm schema, official LIS URLs, neutral language, and that every number appears in the saved official source text.
