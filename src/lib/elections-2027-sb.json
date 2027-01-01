@@ -1,7 +1,7 @@
 {
  "office": "sb",
  "election": "2027-11-02",
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "source_url": "https://www.elections.virginia.gov/casting-a-ballot/candidate-list/",
  "filings_checked": [
   {
@@ -342,31 +342,6 @@
    "local_filing_source_url": "https://www.fairfaxcounty.gov/elections/sample-ballots",
    "candidates": [
     {
-     "name": "Robert Kyle McDaniel",
-     "incumbent": true,
-     "party": "Other",
-     "party_label": "Independent",
-     "endorsement": null,
-     "party_source_url": "https://cfreports.elections.virginia.gov/Committee/Index/20ca7eca-c89e-4a74-8a6d-650fe8f1ca22",
-     "filing_kind": "registration",
-     "label": "Registered campaign committee, not yet on the ballot",
-     "committee_name": "Elect Kyle McDaniel",
-     "committee_code": "CC-23-00457",
-     "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/20ca7eca-c89e-4a74-8a6d-650fe8f1ca22",
-     "filing_source_url": "https://cfreports.elections.virginia.gov/Committee/Index/20ca7eca-c89e-4a74-8a6d-650fe8f1ca22",
-     "statement_url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/20ca7eca-c89e-4a74-8a6d-650fe8f1ca22/pdf/cfreports",
-     "residence": "Fairfax County",
-     "office_sought_record": "Member School Board At Large",
-     "latest_report_filed": "7/15/2026",
-     "district_record": null,
-     "filed_date": null,
-     "filed_date_source_url": null,
-     "activity": [
-      "raised $2,898 on 2026 reports",
-      "current officeholder"
-     ]
-    },
-    {
      "name": "Ryan Leighton McElveen",
      "incumbent": true,
      "party": "D",
@@ -426,7 +401,7 @@
       "committee_url": "https://cfreports.elections.virginia.gov/Committee/Index/20ca7eca-c89e-4a74-8a6d-650fe8f1ca22",
       "committee_name": "Elect Kyle McDaniel",
       "election_cycle": "11/2027",
-      "latest_report_filed": "2026-07-15",
+      "latest_report_filed": "2026-12-31",
       "do_not_use": false
      }
     },

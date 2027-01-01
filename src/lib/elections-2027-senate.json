@@ -1,7 +1,7 @@
 {
  "office": "senate",
  "election": "2027-11-02",
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "source_url": "https://www.elections.virginia.gov/casting-a-ballot/candidate-list/",
  "filings_checked": [
   {
@@ -1329,7 +1329,7 @@
      "statement_url": "https://cf.elections.virginia.gov/Printable/StatementOfOrganization/5f4bb6e0-87a2-4072-bc93-8afb98947578/pdf/cfreports",
      "residence": "Suffolk City",
      "office_sought_record": "State Senate",
-     "latest_report_filed": "12/30/2026",
+     "latest_report_filed": "12/31/2026",
      "district_record": "17",
      "filed_date": null,
      "filed_date_source_url": null,
