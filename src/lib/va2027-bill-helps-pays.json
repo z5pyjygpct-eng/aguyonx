@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "note": "Official-record-only 'Who it helps' and 'Who pays' notes for Virginia 2027 bills. Keyed by bill number. Missing or pending entries are never displayed on the site.",
   "bills": {
     "SB837": {
@@ -9438,6 +9438,150 @@
     "SR6": {
       "status": "pending",
       "updatedAt": "2026-12-31",
+      "helps": {
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
+      },
+      "pays": {
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
+      }
+    },
+    "HB1591": {
+      "status": "pending",
+      "updatedAt": "2027-01-01",
+      "helps": {
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
+      },
+      "pays": {
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
+      }
+    },
+    "HB1592": {
+      "status": "pending",
+      "updatedAt": "2027-01-01",
+      "helps": {
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
+      },
+      "pays": {
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
+      }
+    },
+    "HR489": {
+      "status": "pending",
+      "updatedAt": "2027-01-01",
+      "helps": {
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
+      },
+      "pays": {
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
+      }
+    },
+    "HB1593": {
+      "status": "pending",
+      "updatedAt": "2027-01-01",
+      "helps": {
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
+      },
+      "pays": {
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
+      }
+    },
+    "HB1594": {
+      "status": "pending",
+      "updatedAt": "2027-01-01",
+      "helps": {
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
+      },
+      "pays": {
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
+      }
+    },
+    "SB898": {
+      "status": "pending",
+      "updatedAt": "2027-01-01",
+      "helps": {
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
+      },
+      "pays": {
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
+      }
+    },
+    "SB899": {
+      "status": "pending",
+      "updatedAt": "2027-01-01",
+      "helps": {
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
+      },
+      "pays": {
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
+      }
+    },
+    "SB901": {
+      "status": "pending",
+      "updatedAt": "2027-01-01",
+      "helps": {
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
+      },
+      "pays": {
+        "text": "",
+        "sourceLabel": "",
+        "sourceUrl": "",
+        "date": ""
+      }
+    },
+    "SB902": {
+      "status": "pending",
+      "updatedAt": "2027-01-01",
       "helps": {
         "text": "",
         "sourceLabel": "",

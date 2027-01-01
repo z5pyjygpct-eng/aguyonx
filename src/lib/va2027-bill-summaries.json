@@ -7511,6 +7511,124 @@
         "full_text_doc1": "SB897",
         "full_text_date1": "12/30/2026"
       }
+    },
+    "HB1591": {
+      "summary": "This bill would change the existing FIGHT TERRORISM special license plate into a revenue-sharing license plate. The money from those plates would be paid each year to the Pentagon Memorial Fund to help maintain and operate the National 9/11 Pentagon Memorial in Arlington. FIGHT TERRORISM plates issued before the bill takes effect would stay valid until they expire. Those older plates could be renewed if the proper fee is paid.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2027-01-01",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Special license plates; FIGHT TERRORISM; fees. Changes the existing FIGHT TERRORISM special license plate to a revenue-sharing license plate, the relevant funds from which will be paid annually to the Pentagon Memorial Fund and used to support the maintenance and operations of the National 9/11 Pentagon Memorial in Arlington. The bill also provides that existing FIGHT TERRORISM special license plates issued prior to the effective date of the bill will remain valid until their expiration and shall be renewed if the proper fee is paid.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1591/text/HB1591",
+        "full_text_doc1": "HB1591",
+        "full_text_date1": "12/30/2026"
+      }
+    },
+    "HB1592": {
+      "summary": "This bill would bar children under the age of 18 from working in or around certain businesses. The ban would apply where the main business is selling electronic smoking devices or cannabis at retail. It would also apply where the main business is entertainment of an obscene nature or casino gaming.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2027-01-01",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Child labor; employment prohibited; retailers of electronic smoking devices or cannabis; obscene entertainment; casinos. Prohibits children under the age of 18 from working in or about an establishment whose primary business is (i) the retail sale of electronic smoking devices or cannabis, (ii) entertainment of an obscene nature, or (iii) casino gaming.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1592/text/HB1592",
+        "full_text_doc1": "HB1592",
+        "full_text_date1": "12/30/2026"
+      }
+    },
+    "HR489": {
+      "summary": "This House resolution would commend the Lexus Global Lacrosse Games for promoting the sport of lacrosse at its first edition in 2026. The resolution says the inaugural games were held from December 8 through December 13, 2026, at The St. James sports complex in Springfield, with men's and women's national teams from the United States, Canada, Australia, and the Haudenosaunee Confederacy. It also asks the Clerk of the House of Delegates to prepare a copy of the resolution for Paul Rabil and Mike Rabil of the Premier Lacrosse League.",
+      "status": "ok",
+      "sourceUsed": "bill-text",
+      "generatedAt": "2027-01-01",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Commending the Lexus Global Lacrosse Games.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HR489/text/HR489",
+        "full_text_doc1": "HR489",
+        "full_text_date1": "12/30/2026",
+        "textHash": "825303048483bfa1d59c6970693fd733211aad4f7b4aec53fcfbf56cb55aba11"
+      }
+    },
+    "HB1593": {
+      "summary": "This bill is about the limits on what health insurance can make patients pay for prescription insulin drugs. For those cost-sharing limits, a drug that contains both insulin and a glucagon-like peptide 1 agonist, also called a GLP-1, and is used to treat diabetes would not count as a prescription insulin drug. The bill would take effect later, on January 1, 2028.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2027-01-01",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Health insurance; cost-sharing payments for prescription insulin drugs; glucagon-like peptide-1 agonists. Provides that, for the purposes of cost-sharing payment limits for prescription insulin drugs, the term 'prescription insulin drug' does not include a drug that contains both insulin and a glucagon-like peptide 1 agonist, also called a GLP-1, and is used to treat diabetes. The bill has a delayed effective date of January 1, 2028.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1593/text/HB1593",
+        "full_text_doc1": "HB1593",
+        "full_text_date1": "12/31/2026"
+      }
+    },
+    "HB1594": {
+      "summary": "This bill would add two more members to the Problem Gambling Treatment and Support Advisory Committee. One new member would be picked by the Virginia Council on Problem Gambling and would be a person in long-term recovery from problem gambling or a family member of such a person. The other new member would be a representative from the Virginia Partnership for Gaming and Health who has experience in treatment and recovery services.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2027-01-01",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Problem Gambling Treatment and Support Advisory Committee; membership. Adds two additional members to the Problem Gambling Treatment and Support Advisory Committee: (i) an individual selected by the Virginia Council on Problem Gambling who is in long-term recovery from problem gambling or a family member of such individual and (ii) a representative from the Virginia Partnership for Gaming and Health who is experienced in treatment and recovery services.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/HB1594/text/HB1594",
+        "full_text_doc1": "HB1594",
+        "full_text_date1": "12/31/2026"
+      }
+    },
+    "SB898": {
+      "summary": "This bill would stop law-enforcement agencies from using automatic license plate recognition systems unless they first get a search warrant. Police could use such a system without a warrant in an emergency that presents an imminent threat of death or serious bodily injury, during an active investigation of a missing or endangered person reasonably believed to be in immediate danger, or for any other reason authorized by law. When an exception is used, the bill would require a record of the facts behind it, the supervisor who approved it, the scope of the search, and any later court review required by law.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2027-01-01",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Automatic license plate recognition systems; warrant required; exceptions. Prohibits the use of automatic license plate recognition systems by law-enforcement agencies without first obtaining a search warrant. The bill permits warrantless use of such a system if (i) exigent circumstances exist that present an imminent threat of death or serious bodily injury; (ii) a search is performed as part of an active investigation related to a missing or endangered person who is reasonably believed to be in immediate danger; or (iii) for any other reason as authorized by law. The bill requires documentation of the facts supporting the use of an exception, the identity of the approving supervisor, the scope of the search, and any subsequent judicial review required by law.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB898/text/SB898",
+        "full_text_doc1": "SB898",
+        "full_text_date1": "12/31/2026"
+      }
+    },
+    "SB899": {
+      "summary": "This bill is about the ban on carrying an assault firearm in public areas. It would exempt licensed security guards from that ban while they are doing their duties. The official summary describes only this exemption.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2027-01-01",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Carrying assault firearm in public areas prohibited; exemption. Exempts licensed security guards in the performance of their duties from the prohibition on carrying assault firearms in public areas.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB899/text/SB899",
+        "full_text_doc1": "SB899",
+        "full_text_date1": "12/31/2026"
+      }
+    },
+    "SB901": {
+      "summary": "This bill would replace the word \"accident\" with \"crash\" when talking about motor vehicle collisions. It would direct the Virginia Code Commission to review the Code of Virginia for any leftover uses of \"accident\" or similar words for transportation-related collisions, and to decide whether new legislation is needed so the wording is consistent. It would also direct state agencies to update their forms, publications, reports, educational materials, and other public documents to say \"crash\" instead of \"accident\" for vehicle collisions.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2027-01-01",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Vehicle collisions; terminology. Replaces the term 'accident' with 'crash' when referring to motor vehicle collisions. The bill directs the Virginia Code Commission to conduct a comprehensive review of the Code of Virginia to identify any references to 'accident' or similar terms used to describe transportation-related collisions remaining in the Code of Virginia and identify if legislation is needed to ensure consistent terminology. The bill directs state agencies to update all forms, publications, reports, educational materials, and other public-facing documents to use 'crash' rather than 'accident' when referring to vehicle collisions.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB901/text/SB901",
+        "full_text_doc1": "SB901",
+        "full_text_date1": "12/31/2026"
+      }
+    },
+    "SB902": {
+      "summary": "This bill would stop a third-party restaurant reservation platform, as the bill defines it, from offering or arranging reservations for eating at a restaurant unless it first has a written agreement with that restaurant. The written agreement would have to clearly allow the platform to offer or arrange reservations for the restaurant. Breaking this agreement requirement would count as a prohibited practice under the Virginia Consumer Protection Act.",
+      "status": "ok",
+      "sourceUsed": "lis-summary",
+      "generatedAt": "2027-01-01",
+      "reviewed": false,
+      "sourceFingerprint": {
+        "summary_plain": "Virginia Consumer Protection Act; third-party restaurant reservation platforms; agreements with restaurants required; civil penalty. Prohibits a third-party restaurant reservation platform, as defined in the bill, from offering or arranging reservations for on-premises service at a restaurant without first obtaining a written agreement with the restaurant expressly authorizing the third-party restaurant reservation platform to offer or arrange reservations for the restaurant. The bill provides that a violation of such agreement requirement is a prohibited practice under the Virginia Consumer Protection Act.",
+        "lis_text_url": "https://lis.virginia.gov/bill-details/20271/SB902/text/SB902",
+        "full_text_doc1": "SB902",
+        "full_text_date1": "12/31/2026"
+      }
     }
   }
 }
