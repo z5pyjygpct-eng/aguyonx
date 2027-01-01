@@ -355,6 +355,41 @@ export const CANDIDATES_2027: Candidate2027[] = [
     locality: "Clarke County",
     status: "declared",
   },
+  {
+    id: "harris-mahedavi",
+    name: "Harris Mahedavi",
+    officeSought: "Loudoun Ashburn District Supervisor",
+    locality: "Loudoun County",
+    status: "declared",
+  },
+  {
+    id: "brian-allman",
+    name: "Brian Allman",
+    officeSought: "Loudoun Ashburn District Supervisor",
+    locality: "Loudoun County",
+    status: "declared",
+  },
+  {
+    id: "matt-mullin",
+    name: "Matt Mullin",
+    officeSought: "Virginia Senate, District 35 (Democratic primary)",
+    locality: "Fairfax County",
+    status: "declared",
+  },
+  {
+    id: "andrew-chen",
+    name: "Andrew Chen",
+    officeSought: "Virginia Senate, District 35 (Democratic primary)",
+    locality: "Fairfax County",
+    status: "declared",
+  },
+  {
+    id: "tyler-ray",
+    name: "Tyler Ray",
+    officeSought: "Fairfax Mason District Supervisor",
+    locality: "Fairfax County",
+    status: "declared",
+  },
 ];
 
 export function newsForCandidate(name: string): NewsItem[] {
