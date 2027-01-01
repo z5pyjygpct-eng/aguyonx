@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,150 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2027-01-01",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Thursday, Dec 31) local stories checked across ARLnow, FFXnow, Annandale Today, Blue Ridge Leader, WTOP, Loudoun Now, Loudoun Times-Mirror, Prince William Times, Potomac Local, Fairfax County Times, WJLA, NBC4 Washington, Patch local pages, InsideNoVA, All Virginia News, and News page entries dated Dec 31. 15 items kept (outlet headline on live page, published Dec 31 ET). Left out: repeat or follow-up coverage of earlier stories, roundups and newsletters, sports, opinion, press releases, community features, business openings and closings, event listings, year-in-review pieces, and statewide, national, regional, and independent-city stories when the locality was not one of the four counties. The News page had no entries with an outlet publication date of Dec 31.",
+      "items": [
+        {
+          "id": "updated-fire-rescue-units-respond-to-stabbing-loudounnow-2026-12-31",
+          "county": "Loudoun",
+          "headline": "Updated: Fire Rescue Units Respond to Stabbing in Sterling",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/updated-fire-rescue-units-respond-to-stabbing-in-sterling/article_323e95ee-cf23-4f20-bed9-1016423a12dc.html",
+          "published": "2026-12-31",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "check-thefts-continue-after-2-years-of-investigations-loudounnow-2026-12-31",
+          "county": "Loudoun",
+          "headline": "Check Thefts Continue After 2 Years of Investigations",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/check-thefts-continue-after-2-years-of-investigations/article_7150e5b4-1323-40b1-9ada-9a406ba685c4.html",
+          "published": "2026-12-31",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "its-official-sterling-post-office-will-be-named-ltm-2026-12-31",
+          "county": "Loudoun",
+          "headline": "It's official: Sterling post office will be named for fallen firefighter",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/news/community/its-official-sterling-post-office-will-be-named-for-fallen-firefighter/article_5d939830-4b19-4fa4-b6f9-6fa19c374b1d.html",
+          "published": "2026-12-31",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "loudoun-county-debt-clock-gross-debt-reaches-allvirginia-2026-12-31",
+          "county": "Loudoun",
+          "headline": "Loudoun County Debt Clock: Gross Debt Reaches $4.22 Billion in FY2025",
+          "outlet": "All Virginia News",
+          "url": "https://allvirginia.news/news/51107-fy2025-debt-clock-annual-release",
+          "published": "2026-12-31",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "more-homes-lower-prices-forecast-for-loudoun-patch-2026-12-31",
+          "county": "Loudoun",
+          "headline": "More Homes, Lower Prices Forecast For Loudoun County Housing Market In 2027",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/ashburn/more-homes-lower-prices-forecast-loudoun-county-housing-market-2027",
+          "published": "2026-12-31",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "fairfax-county-park-fees-increase-jan-1-patch-2026-12-31",
+          "county": "Fairfax",
+          "headline": "Fairfax County Park Fees Increase Jan. 1",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/reston/fairfax-county-park-fees-rise-jan-1-four-person-rec-membership-goes",
+          "published": "2026-12-31",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "pedestrian-crashes-injuries-in-vienna-at-17-patch-2026-12-31",
+          "county": "Fairfax",
+          "headline": "Pedestrian Crashes, Injuries In Vienna At 17-Year High",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/vienna/pedestrian-crashes-injuries-vienna-17-year-high",
+          "published": "2026-12-31",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "vienna-town-staff-recommends-maximum-allowable-patch-2026-12-31",
+          "county": "Fairfax",
+          "headline": "Vienna Town Staff Recommends Maximum Allowable Retail Cannabis Tax",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/vienna/vienna-town-staff-recommends-maximum-allowable-retail-cannabis-tax",
+          "published": "2026-12-31",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "arlington-county-car-thefts-fall-48-9-in-2025-allvirginia-2026-12-31",
+          "county": "Arlington",
+          "headline": "Arlington County car thefts fall 48.9% in 2025 under Sheriff Jose Quiroz and prosecutor Parisa Dehghani-Tafti",
+          "outlet": "All Virginia News",
+          "url": "https://allvirginia.news/news/arlington-county-car-thefts-fall-48-9-in-2025-under-sheriff-jose-quiroz-and-pros",
+          "published": "2026-12-31",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "police-blotter-woodbridge-man-19-charged-with-potomaclocal-2026-12-31",
+          "county": "Prince William",
+          "headline": "Police Blotter: Woodbridge Man, 19, Charged With Murder in Shooting Death on Belfry Lane",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/12/31/police-blotter-woodbridge-man-19-charged-with-murder-in-shooting-death-on-belfry-lane/",
+          "published": "2026-12-31",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "plan-to-replace-montclair-golf-course-with-potomaclocal-2026-12-31",
+          "county": "Prince William",
+          "headline": "Plan to replace Montclair Golf Course with 100 homes falls through",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/12/31/plan-to-replace-montclair-golf-course-with-100-homes-falls-through/",
+          "published": "2026-12-31",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "vega-demands-answers-what-if-graves-turn-up-potomaclocal-2026-12-31",
+          "county": "Prince William",
+          "headline": "Vega Demands Answers: What If Graves Turn Up Under Old School?",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2026/12/31/vega-demands-answers-what-if-graves-turn-up-under-old-school/",
+          "published": "2026-12-31",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "county-asks-for-community-input-on-flooding-pwt-2026-12-31",
+          "county": "Prince William",
+          "headline": "County asks for community input on flooding impacts",
+          "outlet": "Prince William Times",
+          "url": "https://www.princewilliamtimes.com/localnews/county-asks-for-community-input-on-flooding-impacts/article_d22ee986-c37a-460a-a055-e5d1454e6568.html",
+          "published": "2026-12-31",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-hate-incidents-jump-50-in-2025-allvirginia-2026-12-31",
+          "county": "Prince William",
+          "headline": "Prince William hate incidents jump 50% in 2025 under Sheriff Glen Hill and prosecutor Amy Ashworth",
+          "outlet": "All Virginia News",
+          "url": "https://allvirginia.news/news/prince-william-hate-incidents-jump-50-in-2025-under-sheriff-glen-hill-and-prosec",
+          "published": "2026-12-31",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "single-family-home-prices-expected-to-fall-patch-2026-12-31",
+          "county": "Prince William",
+          "headline": "Single-Family Home Prices Expected To Fall In Prince William County In 2027",
+          "outlet": "Patch",
+          "url": "https://patch.com/virginia/woodbridge-va/single-family-home-prices-expected-fall-prince-william-county-2027",
+          "published": "2026-12-31",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": []
+    },
     {
       "date": "2026-12-31",
       "status": "ok",
