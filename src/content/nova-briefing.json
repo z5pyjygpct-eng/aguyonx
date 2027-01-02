@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "counties": [
     "Loudoun",
     "Fairfax",
@@ -8,6 +8,78 @@
     "Arlington"
   ],
   "editions": [
+    {
+      "date": "2027-01-02",
+      "status": "ok",
+      "source": "verified-outlets",
+      "note": "Prior-day (Friday, Jan 1) local stories checked across ARLnow, FFXnow, Annandale Today, Blue Ridge Leader, WTOP, Loudoun Now, Loudoun Times-Mirror, Prince William Times, Potomac Local, Fairfax County Times, WJLA, NBC4 Washington, Patch local pages, InsideNoVA, All Virginia News, and News page entries dated Jan 1. 7 items kept (outlet headline on live page, published Jan 1 ET). Left out: repeat or follow-up coverage of earlier stories, roundups and newsletters, sports, opinion, press releases, community features and service notices, photo galleries, business openings and closings, event listings, year-in-review pieces, and statewide, national, regional, and independent-city stories when the locality was not one of the four counties. Fairfax County Times and the Loudoun Now RSS feed returned HTTP 429; Loudoun Now was checked on its news page, and the Fairfax County Times home page showed no Jan 1 local articles. The News page had one entry with an outlet publication date of Jan 1, the Loudoun Times-Mirror Ashburn supervisor story, which is included.",
+      "items": [
+        {
+          "id": "chandler-will-not-seek-reelection-as-school-board-chair-loudounnow-2027-01-01",
+          "county": "Loudoun",
+          "headline": "Chandler Will Not Seek Reelection as School Board Chair",
+          "outlet": "Loudoun Now",
+          "url": "https://www.loudounnow.com/news/chandler-will-not-seek-reelection-as-school-board-chair/article_46344240-716a-4d9f-ad41-74dc97a23522.html",
+          "published": "2027-01-01",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "print-only-4-democrats-seek-ashburn-district-supervisor-seat-ltm-2027-01-01",
+          "county": "Loudoun",
+          "headline": "**PRINT ONLY: 4 Democrats seek Ashburn District supervisor seat",
+          "outlet": "Loudoun Times-Mirror",
+          "url": "https://www.loudountimes.com/print-only-4-democrats-seek-ashburn-district-supervisor-seat/article_0d8fa4f6-09b6-4edf-9e07-a876bcd87a53.html",
+          "published": "2027-01-01",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "two-pedestrians-hospitalized-by-new-years-day-crashes-ffxnow-2027-01-01",
+          "county": "Fairfax",
+          "headline": "Two pedestrians hospitalized by New Year’s Day crashes on Route 50",
+          "outlet": "FFXnow",
+          "url": "https://www.ffxnow.com/2027/01/01/two-pedestrians-hospitalized-by-new-years-day-crashes-on-route-50/",
+          "published": "2027-01-01",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "arlingtons-10-3-violent-crime-drop-beat-virginias-allvirginia-2027-01-01",
+          "county": "Arlington",
+          "headline": "Arlington's 10.3% violent crime drop beat Virginia's 5.3% under Sheriff Jose Quiroz and prosecutor Parisa Dehghani-Tafti",
+          "outlet": "All Virginia News",
+          "url": "https://allvirginia.news/news/arlington-s-10-3-violent-crime-drop-beat-virginia-s-5-3-under-sheriff-jose-quiro",
+          "published": "2027-01-01",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "violent-crime-doubled-on-the-watch-of-sheriff-quiroz-allvirginia-2027-01-01",
+          "county": "Arlington",
+          "headline": "Violent crime doubled on the watch of Sheriff Quiroz and prosecutor Dehghani-Tafti in Arlington",
+          "outlet": "All Virginia News",
+          "url": "https://allvirginia.news/news/violent-crime-doubled-on-the-watch-of-sheriff-quiroz-and-prosecutor-dehghani-taf",
+          "published": "2027-01-01",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-to-verify-lot-grading-plans-potomaclocal-2027-01-01",
+          "county": "Prince William",
+          "headline": "Prince William to verify lot grading plans before issuing single-family building permits",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2027/01/01/prince-william-to-verify-lot-grading-plans-before-issuing-single-family-building-permits/",
+          "published": "2027-01-01",
+          "tier": "Reported Claim"
+        },
+        {
+          "id": "prince-william-educator-kate-olson-flynn-announces-potomaclocal-2027-01-01",
+          "county": "Prince William",
+          "headline": "Prince William educator Kate Olson-Flynn announces Occoquan School Board candidacy",
+          "outlet": "Potomac Local News",
+          "url": "https://www.potomaclocal.com/2027/01/01/prince-william-educator-kate-olson-flynn-announces-occoquan-school-board-candidacy/",
+          "published": "2027-01-01",
+          "tier": "Reported Claim"
+        }
+      ],
+      "gaps": []
+    },
     {
       "date": "2027-01-01",
       "status": "ok",
